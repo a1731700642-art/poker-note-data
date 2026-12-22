@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-23",
- "note": "추가 95 · 수정 16 · 삭제 0",
- "stamp": "20261223034937",
+ "note": "추가 95 · 수정 17 · 삭제 0",
+ "stamp": "20261223041147",
  "events": [
   {
    "name": "제9회 WPL 홀덤 마스터스",
@@ -164,7 +164,7 @@
    "buyin": "현금 바이인 안내 없음. WPL 온라인 새틀라이트에서 얻은 메인 이벤트 초대권으로 참가",
    "prize": "메인 이벤트 9억 GTD (멀티데이)",
    "entry": "WPL 앱의 온라인 새틀라이트·프리롤(12/7~12/31)에서 초대권 획득(새틀라이트 1~10위에 1장씩). 메인 DAY1 12/20~1/2 매일 10:00, DAY2·파이널 1/3",
-   "url": "https://wpl.winjoygame.com/NewsDetail/1638",
+   "url": "https://wpl.winjoygame.com/holdem-masters-10",
    "source": "https://wpl.winjoygame.com/NewsDetail/1638",
    "sourceName": "WPL 공식",
    "checked": "2026-12-19",
@@ -174,10 +174,6 @@
     {
      "t": "대회 공지에서 참가하기",
      "u": "https://wpl.winjoygame.com/NewsDetail/1638"
-    },
-    {
-     "t": "대회 공식 페이지 보기",
-     "u": "https://wpl.winjoygame.com/holdem-masters-10"
     }
    ],
    "satFee": "새틀라이트: 7억 코인 또는 7억 티켓(1~10위에 초대권 1장). 새틀 for 새틀: 7,000만 코인. 프리롤: 매일 17:00 무료. 코인은 게임머니입니다.",
