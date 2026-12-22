@@ -1,22 +1,48 @@
 {
- "at": "2026-12-23 02:42:16+09:00",
+ "at": "2026-12-23 02:48:36+09:00",
  "count": {
-  "ok": 99,
+  "ok": 131,
   "robots": 2,
+  "moved": 2,
   "gone": 2
  },
  "problems": [
   {
-   "u": "https://aspt.world/en/",
+   "u": "https://japanopenpoker.com/2027tokyo01/",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://events.japanopenpoker.com/jopt-2027-tokyo-01",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "jopt-2027-tokyo-01"
+   ]
+  },
+  {
+   "u": "https://nippon-series.jp/event-nippon-series-tokyo-2027.html",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://nippon-series.jp/event-nippon-series-tokyo-2027",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "nippon-series-tokyo-2027"
+   ]
+  },
+  {
+   "u": "https://www.poker-dream.com/en",
    "state": "gone",
    "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
    "final": "",
    "bad": 1,
    "lastOk": "",
-   "events": []
+   "events": [
+    "poker-dream-27-sri-lanka-2027",
+    "poker-dream-28-malaysia-2027"
+   ]
   },
   {
-   "u": "https://www.poker-dream.com/en",
+   "u": "https://aspt.world/en/",
    "state": "gone",
    "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
    "final": "",
@@ -27,17 +53,17 @@
  ],
  "unseen": [
   {
-   "u": "https://play.google.com/store/search?q=%ED%95%9C%EA%B2%8C%EC%9E%84%20%EB%A1%9C%EC%96%84%ED%99%80%EB%8D%A4&c=apps",
-   "why": "사이트가 로봇의 읽기를 막아 두어 확인 못 함",
-   "events": [
-    "kr-hpt-7-2027"
-   ]
-  },
-  {
    "u": "https://play.google.com/store/search?q=%ED%94%BC%EB%A7%9D%20%EC%87%BC%EB%8B%A4%EC%9A%B4%20%ED%99%80%EB%8D%A4&c=apps",
    "why": "사이트가 로봇의 읽기를 막아 두어 확인 못 함",
    "events": [
     "kr-pfgt-pmang-cl-2026"
+   ]
+  },
+  {
+   "u": "https://play.google.com/store/search?q=%ED%95%9C%EA%B2%8C%EC%9E%84%20%EB%A1%9C%EC%96%84%ED%99%80%EB%8D%A4&c=apps",
+   "why": "사이트가 로봇의 읽기를 막아 두어 확인 못 함",
+   "events": [
+    "kr-hpt-7-2027"
    ]
   }
  ]

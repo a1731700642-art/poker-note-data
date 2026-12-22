@@ -1085,7 +1085,7 @@
   "state": "gone",
   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
   "st": 200,
-  "at": "2026-12-23 02:42:16+09:00",
+  "at": "2026-12-23 02:48:36+09:00",
   "title": "ASIA SERIES POKER TOUR | ASPT Official Site",
   "lastOk": "",
   "bad": 1,
@@ -1315,7 +1315,7 @@
   "state": "gone",
   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
   "st": 200,
-  "at": "2026-12-23 02:42:16+09:00",
+  "at": "2026-12-23 02:48:36+09:00",
   "title": "Poker Dream - Dream The Impossible",
   "lastOk": "",
   "bad": 1,
@@ -1340,5 +1340,603 @@
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
+ },
+ "https://kphf.co.kr/tournament-series/2/tournament/115": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "PFGT X 피망 쇼다운 홀덤 챔피언스 리그(DAY-1) | KPHF",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "kr-pfgt-pmang-cl-2026": [
+    0.71,
+    "match"
+   ]
+  }
+ },
+ "https://japanopenpoker.com/2027tokyo01/": {
+  "state": "moved",
+  "why": "주소가 바뀜",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Players Guide 2027 Tokyo #01",
+  "final": "https://events.japanopenpoker.com/jopt-2027-tokyo-01",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "jopt-2027-tokyo-01": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://www.kpcpoker.com/seriesTournament.jhtml?leagueId=a08a683d-b1db-4d7e-b160-7723848140f0&lang=en": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "KPC Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "kr-kpc-jeju-2027-01": [
+    1.0,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-5": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Center-P Poker Master Season 5 / CPM | 2027.01.03 - 2027.01.14",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "center-p-poker-master-5-2027": [
+    0.25,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-summer-series": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Australian Poker Tour Summer Series / AUSTRALIANPOKERTOUR | 2027.01.08 - 2027.01.20",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "australian-poker-tour-melbourne-2027-01": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://www.pokernews.com/news/2026/12/888live-heads-back-to-madrid-to-open-2027-poker-season-53066.htm": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "888LIVE Madrid 2027: Full Poker Schedule and Preview | PokerNews",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "live888-madrid-2027": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://nippon-series.jp/event-nippon-series-tokyo-2027.html": {
+  "state": "moved",
+  "why": "주소가 바뀜",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "NIPPON SERIES TOKYO 2027 | NIPPON SERIES",
+  "final": "https://nippon-series.jp/event-nippon-series-tokyo-2027",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "nippon-series-tokyo-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Poker Dream 27 Sri Lanka / PD | 2027.01.11 - 2027.01.17",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "poker-dream-27-sri-lanka-2027": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://ctpclub.app/en/festivals/taiwan-millions-tournament-21": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Taiwan Millions Tournament 21 | CTP",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "tmt-21-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://www.apokerseries.com/index.php": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "APOKERSERIES",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "kr-aps-fulpot-3-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://battleofmalta.com/battle-of-malta-news/2026/12/battle-of-malta-heads-to-spain-barcelona-edition-2027-full-schedule.html": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Battle of Malta | Barcelona Edition 2027 | Full Poker Schedule",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "battle-of-malta-barcelona-2027": [
+    0.43,
+    "match"
+   ]
+  }
+ },
+ "https://aspt.world/en/events/aspt-korea-2027/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "ASPT KOREA 2027 | ASPT",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "aspt-korea-2027": [
+    1.0,
+    "match"
+   ]
+  }
+ },
+ "https://bsop.com.br/proximas-etapas/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "BSOP - Próximas etapas",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "bsop-summer-2027": [
+    0.6,
+    "none"
+   ],
+   "bsop-sao-paulo-2027-03": [
+    0.5,
+    "none"
+   ],
+   "bsop-sao-paulo-2027-07": [
+    0.5,
+    "none"
+   ],
+   "bsop-sao-paulo-2027-11": [
+    0.6,
+    "none"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/pslive/2027/manila-super-series-25": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Manila Super Series 25 / PSLIVE | 2027.01.22 - 2027.01.31",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "manila-super-series-25-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://www.thefestival.com/the-festival-series-bratislava-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "The Festival Bratislava 2027 - The Festival",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "the-festival-bratislava-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://godsofpoker.com/series/taipei-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Taipei 2027 - Gods of Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "gop-taipei-2027": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-vii-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Grand Loyal Poker Championship VII 2027 / GLPC | 2027.02.13 - 2027.02.23",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "grand-loyal-7-2027": [
+    0.4,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-29-taiwan-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Poker Dream 29 Taiwan 2027 / PD | 2027.02.19 - 2027.03.01",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "poker-dream-29-taiwan-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/news/pokerstars-live-manila-first-half-2027-schedule": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "PokerStars LIVE Manila 2027: First-Half Schedule and APPT Events",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "manila-megastack-26-2027": [
+    0.5,
+    "match"
+   ],
+   "ps-live-manila-special-2027": [
+    0.33,
+    "match"
+   ],
+   "okada-manila-millions-2027": [
+    0.25,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/australian-poker-league/2027/apl-million-sydney-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "APL Million Sydney 2027 / AUSTRALIAN-POKER-LEAGUE | 2027.02.24 - 2027.03.15",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "apl-million-sydney-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/rdpt/2027/rdpt-taiwan-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "RDPT Taiwan 2027 / RDPT | 2027.02.27 - 2027.03.07",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "rdpt-taiwan-2027": [
+    0.25,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/news/qpc-2027-schedule-festival-dates": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "QPC 2027 Festival Dates and Venue",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "qpc-spring-2027": [
+    0.33,
+    "match"
+   ],
+   "qpc-summer-2027": [
+    0.33,
+    "match"
+   ],
+   "qpc-autumn-2027": [
+    0.33,
+    "match"
+   ],
+   "qpc-winter-2027": [
+    0.33,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-v": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "RPT Championship VI / RPT | 2027.03.17 - 2027.03.28",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "rpt-championship-6-2027": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/appt/2027/appt-korea-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "APPT Korea 2027 / APPT | 2027.04.01 - 2027.04.12",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "appt-korea-2027": [
+    1.0,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/amsp/2027/asia-millions-circuit": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Asia Millions Circuit / AMSP | 2027.04.01 - 2027.04.12",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "asia-millions-circuit-2027-04": [
+    0.2,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/news/aussie-millions-returns-april-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Aussie Millions Poker Championship Returns in April 2027",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "aussie-millions-2027": [
+    0.33,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/poker-calendar/2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Poker Calendar | Somuchpoker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "center-p-poker-master-6-2027": [
+    0.25,
+    "other"
+   ],
+   "grand-loyal-8-2027": [
+    0.2,
+    "other"
+   ],
+   "center-p-poker-master-7-2027": [
+    0.25,
+    "other"
+   ],
+   "grand-loyal-9-2027": [
+    0.2,
+    "other"
+   ],
+   "center-p-poker-master-8-2027": [
+    0.25,
+    "other"
+   ],
+   "grand-loyal-10-2027": [
+    0.33,
+    "other"
+   ],
+   "rpt-grand-final-2-2027": [
+    0.17,
+    "other"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-vi": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "RPT Championship VII / RPT | 2027.06.02 - 2027.06.13",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "rpt-championship-7-2027": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://www.thefestival.com/the-festival-series-rozvadov-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "The Festival Rozvadov 2027 - The Festival",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "the-festival-rozvadov-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/appt/2027/appt-manila-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "APPT Manila 2027 / APPT | 2027.07.26 - 2027.08.09",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "appt-manila-2027": [
+    1.0,
+    "match"
+   ]
+  }
+ },
+ "https://www.pokerstarslive.com/ept/barcelona/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "EPT Barcelona",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "ept-barcelona-2027": [
+    1.0,
+    "match"
+   ]
+  }
+ },
+ "https://infinitypoker.co/editions/philippines": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "Infinity Poker Manila 2027 - 20 – 29 August 2027 | Infinity Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "infinity-poker-manila-2027": [
+    1.0,
+    "match"
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-vii": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "RPT Championship VIII / RPT | 2027.09.04 - 2027.09.15",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "rpt-championship-8-2027": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://www.thefestival.com/the-festival-series-malta-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "The Festival Malta 2027 - The Festival",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "the-festival-malta-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://www.pokerstarslive.com/ept/malta/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "European Poker Tour - EPT Malta",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "ept-malta-2027": [
+    1.0,
+    "match"
+   ]
+  }
+ },
+ "https://www.thefestival.com/the-festival-series-tallinn-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:48:36+09:00",
+  "title": "The Festival Tallinn 2027 - The Festival",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "the-festival-tallinn-2027": [
+    0.5,
+    "match"
+   ]
+  }
  }
 }

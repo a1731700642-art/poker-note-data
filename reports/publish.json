@@ -1,12 +1,19 @@
 {
- "at": "2026-12-23 02:43:17+09:00",
+ "at": "2026-12-23 02:49:42+09:00",
  "ok": true,
- "from": "2026-12-22",
- "stamp": "",
+ "from": "2026-12-23",
+ "stamp": "20261223024818",
  "errors": [],
- "fixed": [],
- "dropped": [],
+ "fixed": [
+  "jopt-2027-tokyo-01: 주소가 바뀌어 새 주소로 고침 → https://events.japanopenpoker.com/jopt-2027-tokyo-01",
+  "nippon-series-tokyo-2027: 주소가 바뀌어 새 주소로 고침 → https://nippon-series.jp/event-nippon-series-tokyo-2027"
+ ],
+ "dropped": [
+  "poker-dream-27-sri-lanka-2027: 연결 뺌(대회 페이지가 없어지고 첫 화면으로 넘어감) https://www.poker-dream.com/en",
+  "poker-dream-28-malaysia-2027: 연결 뺌(대회 페이지가 없어지고 첫 화면으로 넘어감) https://www.poker-dream.com/en",
+  "poker-dream-28-malaysia-2027: 출처 연결 뺌(대회 페이지가 없어지고 첫 화면으로 넘어감)"
+ ],
  "warn": [],
- "count": 45,
- "changed": false
+ "count": 105,
+ "changed": true
 }
