@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 06:39:34+09:00",
+ "at": "2026-12-23 06:49:57+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 6305
+   "best": 6178
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -64,16 +64,18 @@
   {
    "u": "https://player.pokerasiamanager.com/en/tournaments",
    "how": "js",
-   "ok": false,
-   "n": 0,
-   "st": null,
-   "why": "Error",
+   "ok": true,
+   "n": 44,
+   "st": 200,
+   "title": "PokerAsia Manager",
+   "text": 6339,
+   "why": "",
    "by": "화면",
    "id": "pokerasiamanager",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 43
+   "best": 44
   },
   {
    "u": "https://www.holdemmaster.com/tournaments",
@@ -143,7 +145,7 @@
    "n": 12,
    "st": 200,
    "title": "국내 홀덤 대회 일정 — 마이포커트립스",
-   "text": 3549,
+   "text": 3531,
    "why": "",
    "by": "글+화면",
    "id": "mypokertrips",
@@ -172,17 +174,17 @@
    "u": "https://www.bluffcatch.com/home",
    "how": "auto",
    "ok": true,
-   "n": 10,
+   "n": 9,
    "st": 200,
    "title": "Bluff&Catch | Asia-Pacific Poker News & Tournament",
-   "text": 9138,
+   "text": 9098,
    "why": "",
    "by": "글+화면",
    "id": "bluffcatch",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 10
+   "best": 9
   },
   {
    "u": "https://pokerroute.app/",
@@ -265,20 +267,32 @@
    "best": 16
   },
   {
+   "u": "https://www.cardplayer.com/poker-tournaments/monthly/{Y}/{M}",
+   "how": "months",
+   "ok": true,
+   "n": 175,
+   "opened": 15,
+   "wait": 0,
+   "why": "",
+   "id": "cardplayer-cal",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 175
+  },
+  {
    "u": "https://www.wsop.com/schedule/",
    "how": "auto",
-   "ok": true,
-   "n": 12,
-   "st": 200,
-   "title": "WSOP Tournament Schedule | Upcoming WSOP Events | WSOP.com",
-   "text": 3372,
-   "why": "",
+   "ok": false,
+   "n": 0,
+   "st": 403,
+   "why": "응답 403",
    "by": "글",
    "id": "wsop",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 12
+   "best": 11
   },
   {
    "u": "https://www.wsop.com/sitemap.xml",
@@ -414,7 +428,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 1761
+   "best": 1725
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -902,34 +916,32 @@
   {
    "u": "https://metrocardclub.com/big-events/",
    "how": "auto",
-   "ok": true,
-   "n": 7,
-   "st": 200,
-   "title": "Big Events – Metro Card Club",
-   "text": 1073,
-   "why": "",
-   "by": "글",
+   "ok": false,
+   "n": 0,
+   "st": null,
+   "why": "응답 없음",
+   "by": "글+화면",
    "id": "metro",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 7
+   "best": 6
   },
   {
    "u": "https://meritpoker.com/tournament-calendar/",
    "how": "auto",
-   "ok": true,
-   "n": 18,
+   "ok": false,
+   "n": 0,
    "st": 200,
-   "title": "Tournament Calendar - Merit Poker",
-   "text": 11351,
+   "title": "One moment, please...",
+   "text": 73,
    "why": "",
-   "by": "글",
+   "by": "글+화면",
    "id": "meritpoker",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 18
+   "best": 17
   },
   {
    "u": "https://www.kings-resort.com/poker",
@@ -954,7 +966,7 @@
    "n": 9,
    "st": 200,
    "title": "The Festival Series | Poker, Blackjack, Roulette & Sports Betting",
-   "text": 8359,
+   "text": 8159,
    "why": "",
    "by": "글",
    "opened": 0,
@@ -985,18 +997,18 @@
   {
    "u": "https://diamondpokerseries.com/",
    "how": "auto",
-   "ok": true,
-   "n": 17,
+   "ok": false,
+   "n": 0,
    "st": 200,
-   "title": "Pot-Limit Omaha Series | Batumi 2027 | Diamond Poker",
-   "text": 69655,
+   "title": "One moment, please...",
+   "text": 73,
    "why": "",
-   "by": "글",
+   "by": "글+화면",
    "id": "dps",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 17
+   "best": 16
   },
   {
    "u": "https://www.dublinpokerfestival.com/",
@@ -1013,6 +1025,38 @@
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
    "best": 2
+  },
+  {
+   "u": "https://bsop.com.br/proximas-etapas/",
+   "how": "auto",
+   "ok": true,
+   "n": 10,
+   "st": 200,
+   "title": "BSOP - Próximas etapas",
+   "text": 3035,
+   "why": "",
+   "by": "글",
+   "id": "bsop",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 10
+  },
+  {
+   "u": "https://rungood.com/",
+   "how": "auto",
+   "ok": true,
+   "n": 252,
+   "st": 200,
+   "title": "Home of the RunGood Poker Series and RunGoodGear Clothing.",
+   "text": 26727,
+   "why": "",
+   "by": "글",
+   "id": "rgps",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 252
   },
   {
    "u": "https://www.pokernews.com/rss.php",

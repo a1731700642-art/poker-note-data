@@ -14758,5 +14758,1507 @@
   "item": null,
   "why": "응답 403",
   "src": "wsop"
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2026/12": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "2026 Deepstack Extravaganza IV",
+    "start": "2026-11-16",
+    "end": "2026-12-23",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1753168-2026-deepstack-extravaganza-iv"
+   },
+   {
+    "title": "2026 Rock ‘n’ Roll Poker Open",
+    "start": "2026-11-17",
+    "end": "2026-12-02",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1638987-2026-rock-n-roll-poker-open"
+   },
+   {
+    "title": "2026 WSOP Circuit – Cherokee (Winter)",
+    "start": "2026-11-26",
+    "end": "2026-12-07",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1659747-2026-wsop-circuit-cherokee-winter-2"
+   },
+   {
+    "title": "2026 PlayLive Summer Championship",
+    "start": "2026-11-26",
+    "end": "2026-12-15",
+    "country": "호주",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1773611-2026-playlive-summer-championship"
+   },
+   {
+    "title": "2026 Rungood Dream Factory – Thunder Valley",
+    "start": "2026-11-27",
+    "end": "2026-12-02",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1728411-2026-rungood-dream-factory-thunder-valley"
+   },
+   {
+    "title": "2026 WPT World Championship",
+    "start": "2026-11-27",
+    "end": "2026-12-21",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1747476-2026-wpt-world-championship"
+   },
+   {
+    "title": "2026 Orleans Winter Open",
+    "start": "2026-11-27",
+    "end": "2026-12-20",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1766809-2026-orleans-winter-open"
+   },
+   {
+    "title": "2026 Smart Poker Tour – Sofia",
+    "start": "2026-11-28",
+    "end": "2026-12-06",
+    "country": "불가리아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1773612-2026-smart-poker-tour-sofia-3"
+   },
+   {
+    "title": "2026 PGT Aria High Roller Series",
+    "start": "2026-11-28",
+    "end": "2026-12-02",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1779693-2026-aria-high-roller-series"
+   },
+   {
+    "title": "2026 Aria Poker Open",
+    "start": "2026-11-29",
+    "end": "2026-12-20",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776883-2026-aria-poker-open"
+   },
+   {
+    "title": "2026 The PartyPoker Tour Murcia",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1773613-2026-the-partypoker-tour-murcia"
+   },
+   {
+    "title": "2026 Holiday Stack Tournament",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1777529-2026-holiday-stack-tournament"
+   },
+   {
+    "title": "2026 Winter Poker Classic Series",
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1659753-2026-winter-poker-classic-series"
+   },
+   {
+    "title": "2026 The Hendon Mob Challenge – London",
+    "start": "2026-12-01",
+    "end": "2026-12-06",
+    "country": "영국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741480-2026-the-hendon-mob-challenge-london"
+   },
+   {
+    "title": "2026 WSOP Paradise",
+    "start": "2026-12-02",
+    "end": "2026-12-17",
+    "country": "바하마",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1630472-2026-wsop-paradise"
+   },
+   {
+    "title": "2026 EPT Prague",
+    "start": "2026-12-02",
+    "end": "2026-12-13",
+    "country": "체코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1657083-2026-ept-prague"
+   },
+   {
+    "title": "2026 Winter of Omaha Series",
+    "start": "2026-12-02",
+    "end": "2026-12-20",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1777537-2026-winter-of-omaha-series"
+   },
+   {
+    "title": "2026 Gran Final Millonaria",
+    "start": "2026-12-03",
+    "end": "2026-12-09",
+    "country": "우루과이",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1767085-2026-gran-final-millonaria"
+   },
+   {
+    "title": "2026 Winter StAC Tournament",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1796941-2026-winter-stac-tournament"
+   },
+   {
+    "title": "2026 Kings of Vilnius Series",
+    "start": "2026-12-04",
+    "end": "2026-12-13",
+    "country": "리투아니아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1760075-2026-kings-of-vilnius-series"
+   },
+   {
+    "title": "2026 December Guaranteed Event",
+    "start": "2026-12-04",
+    "end": "2026-12-06",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1766781-2026-december-guaranteed-event"
+   },
+   {
+    "title": "2026 All Japan Poker Championship – Incheon",
+    "start": "2026-12-04",
+    "end": "2026-12-13",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://www.cardplayer.com/poker-tournaments/1767086-2026-all-japan-poker-championship-incheon"
+   },
+   {
+    "title": "2026 Electric City Mini Event",
+    "start": "2026-12-06",
+    "end": "2026-12-13",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1760199-2026-electric-city-mini-event"
+   },
+   {
+    "title": "2026 December Deep Stack Series",
+    "start": "2026-12-07",
+    "end": "2026-12-12",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1636441-2026-december-deep-stack-series"
+   },
+   {
+    "title": "2026 Southern Poker HoHoHo Series",
+    "start": "2026-12-08",
+    "end": "2026-12-13",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776885-2026-southern-poker-hohoho-series"
+   },
+   {
+    "title": "2026 Bally’s Winter Poker Open",
+    "start": "2026-12-09",
+    "end": "2026-12-20",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1680618-2026-ballys-poker-open"
+   },
+   {
+    "title": "2026 Moneymaker Tour – Palm Beach",
+    "start": "2026-12-09",
+    "end": "2026-12-21",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1766811-2026-moneymaker-tour-palm-beach"
+   },
+   {
+    "title": "2026 Partouch Poker Deepstack Series",
+    "start": "2026-12-09",
+    "end": "2026-12-13",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1767088-2026-partouch-poker-deepstack-series"
+   },
+   {
+    "title": "2026 Italian Series of Poker – Campione d’Italia",
+    "start": "2026-12-09",
+    "end": "2026-12-14",
+    "country": "이탈리아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776888-2026-italian-series-of-poker-campione-ditalia-2"
+   },
+   {
+    "title": "2026 Anniversary Series",
+    "start": "2026-12-10",
+    "end": "2026-12-21",
+    "country": "캐나다",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1766812-2026-anniversary-series"
+   },
+   {
+    "title": "2026 PGT Venetian High Rollers",
+    "start": "2026-12-10",
+    "end": "2026-12-11",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1779704-2026-pgt-venetian-high-rollers"
+   },
+   {
+    "title": "2026 France Poker Open – Paris",
+    "start": "2026-12-11",
+    "end": "2026-12-21",
+    "country": "프랑스",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1773614-2026-france-poker-open-paris"
+   },
+   {
+    "title": "2026 The PartyPoker Tour – London",
+    "start": "2026-12-12",
+    "end": "2026-12-20",
+    "country": "영국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1773615-2026-the-partypoker-tour-london-2"
+   },
+   {
+    "title": "2026 Circuito Argentino de Poker – Rosario",
+    "start": "2026-12-12",
+    "end": "2026-12-20",
+    "country": "아르헨티나",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776890-2026-circuito-argentino-de-poker-rosario"
+   },
+   {
+    "title": "2026 Winter Poker Open",
+    "start": "2026-12-13",
+    "end": "2026-12-20",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788015-2026-winter-poker-open-3"
+   },
+   {
+    "title": "2026 Pirates Poker Treasure Series",
+    "start": "2026-12-14",
+    "end": "2026-12-21",
+    "country": "체코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1807717-2026-pirates-poker-treasure-series-2"
+   },
+   {
+    "title": "2026 UK Poker League Grand Final",
+    "start": "2026-12-15",
+    "end": "2026-12-20",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1760076-2026-uk-poker-league-grand-final-2"
+   },
+   {
+    "title": "2026 Unibet DeepStack Open – Tallinn",
+    "start": "2026-12-15",
+    "end": "2026-12-20",
+    "country": "에스토니아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788021-2026-unibet-deepstack-open-tallinn"
+   },
+   {
+    "title": "2026 Ola Poker Tour – Taipei",
+    "start": "2026-12-16",
+    "end": "2026-12-21",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1748951-2026-ola-poker-tour-taipei"
+   },
+   {
+    "title": "2026 Prairie Knights Main Event Series",
+    "start": "2026-12-17",
+    "end": "2026-12-20",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1749300-2026-prairie-knights-main-event-series"
+   },
+   {
+    "title": "2026 Fall Championship",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1777563-2026-fall-championship"
+   },
+   {
+    "title": "2026 DeepStack Extravaganza (NYE)",
+    "start": "2026-12-24",
+    "end": "2027-01-10",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1766066-2026-deepstack-extravaganza-nye"
+   },
+   {
+    "title": "2026 Pure Grind Series – December",
+    "start": "2026-12-25",
+    "end": "2026-12-29",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1787989-2026-pure-grind-series-december"
+   },
+   {
+    "title": "2026 Fun in the Sun Poker Open",
+    "start": "2026-12-26",
+    "end": "2026-12-30",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1638988-2026-fun-in-the-sun-poker-open"
+   },
+   {
+    "title": "2027 Trailblazer Tour Poker – Houston",
+    "start": "2026-12-26",
+    "end": "2027-01-11",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston"
+   },
+   {
+    "title": "2026 The Gardens Winter Series",
+    "start": "2026-12-26",
+    "end": "2027-01-11",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series"
+   },
+   {
+    "title": "2026 Chips & Cheer Holiday Poker Festival",
+    "start": "2026-12-26",
+    "end": "2026-12-31",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804712-2026-chips-cheer-holiday-poker-festival"
+   },
+   {
+    "title": "2026 Horseshoe Poker Classic",
+    "start": "2026-12-26",
+    "end": "2027-01-03",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804745-2026-horseshoe-poker-classic"
+   },
+   {
+    "title": "2026 RPT Casino State Championship",
+    "start": "2026-12-30",
+    "end": "2027-01-03",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1749309-2026-rpt-casino-state-championship"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/01": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "2026 DeepStack Extravaganza (NYE)",
+    "start": "2026-12-24",
+    "end": "2027-01-10",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1766066-2026-deepstack-extravaganza-nye"
+   },
+   {
+    "title": "2027 Trailblazer Tour Poker – Houston",
+    "start": "2026-12-26",
+    "end": "2027-01-11",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston"
+   },
+   {
+    "title": "2026 The Gardens Winter Series",
+    "start": "2026-12-26",
+    "end": "2027-01-11",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series"
+   },
+   {
+    "title": "2026 Horseshoe Poker Classic",
+    "start": "2026-12-26",
+    "end": "2027-01-03",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804745-2026-horseshoe-poker-classic"
+   },
+   {
+    "title": "2026 RPT Casino State Championship",
+    "start": "2026-12-30",
+    "end": "2027-01-03",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1749309-2026-rpt-casino-state-championship"
+   },
+   {
+    "title": "2027 WSOP Circuit – Las Vegas (Winter)",
+    "start": "2027-01-01",
+    "end": "2027-01-12",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1787980-2027-wsop-circuit-las-vegas-winter"
+   },
+   {
+    "title": "2027 Euro Poker Million",
+    "start": "2027-01-01",
+    "end": "2027-01-13",
+    "country": "체코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1800685-2027-euro-poker-million"
+   },
+   {
+    "title": "2027 New Year’s Poker Open",
+    "start": "2027-01-01",
+    "end": "2027-01-03",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804702-2027-new-years-poker-open"
+   },
+   {
+    "title": "2027 Uncork Champagne Series",
+    "start": "2027-01-02",
+    "end": "2027-01-10",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1777151-2027-uncork-champagne-series"
+   },
+   {
+    "title": "2027 WPT Prime Taiwan",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1787972-2027-wpt-prime-taiwan"
+   },
+   {
+    "title": "2027 KPC January Poker Series",
+    "start": "2027-01-02",
+    "end": "2027-01-13",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788022-2027-kpc-january-poker-series"
+   },
+   {
+    "title": "2027 WSOP International Circuit – Lyon",
+    "start": "2027-01-03",
+    "end": "2027-01-12",
+    "country": "프랑스",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1796849-2027-wsop-international-circuit-lyon"
+   },
+   {
+    "title": "2027 PGT Last Chance",
+    "start": "2027-01-04",
+    "end": "2027-01-09",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1766019-2027-pgt-last-chance"
+   },
+   {
+    "title": "2027 Chicago Winter Showdown",
+    "start": "2027-01-05",
+    "end": "2027-01-10",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1760077-2027-mspt-east-chicago"
+   },
+   {
+    "title": "2027 Winter Showdown Series",
+    "start": "2027-01-06",
+    "end": "2027-01-17",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741435-2027-winter-showdown-series"
+   },
+   {
+    "title": "2027 The Heater Series",
+    "start": "2027-01-06",
+    "end": "2027-01-18",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776886-2027-the-heater-series"
+   },
+   {
+    "title": "2027 WSOP Circuit – Choctaw (Winter)",
+    "start": "2027-01-06",
+    "end": "2027-01-18",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1787977-2027-wsop-circuit-choctaw-winter"
+   },
+   {
+    "title": "2027 WSOP International Circuit – Canada",
+    "start": "2027-01-06",
+    "end": "2027-01-18",
+    "country": "캐나다",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1787988-2027-wsop-international-circuit-canada"
+   },
+   {
+    "title": "2027 Borgata Winter Open",
+    "start": "2027-01-06",
+    "end": "2027-01-21",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788000-2027-borgata-winter-open"
+   },
+   {
+    "title": "2027 PokerStars Open Campione",
+    "start": "2027-01-08",
+    "end": "2027-01-17",
+    "country": "이탈리아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775197-2027-pokerstars-open-campione"
+   },
+   {
+    "title": "2027 Australian Poker Tour – Melbourne",
+    "start": "2027-01-08",
+    "end": "2027-02-04",
+    "country": "호주",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1798773-2027-australian-poker-tour-melbourne"
+   },
+   {
+    "title": "2027 888Live Madrid",
+    "start": "2027-01-09",
+    "end": "2027-01-17",
+    "country": "스페인",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788023-2027-888live-madrid"
+   },
+   {
+    "title": "2027 The Opener Series",
+    "start": "2027-01-10",
+    "end": "2027-01-17",
+    "country": "벨기에",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788024-2027-the-opener-series"
+   },
+   {
+    "title": "2027 Wynn Signature Series",
+    "start": "2027-01-11",
+    "end": "2027-01-24",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1751676-2027-signature-series"
+   },
+   {
+    "title": "2027 PokerGO Tour Championship",
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1766020-2027-pokergo-tour-championship"
+   },
+   {
+    "title": "2027 Merit Poker Western Series",
+    "start": "2027-01-11",
+    "end": "2027-01-22",
+    "country": "키프로스",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1767087-2027-merit-poker-western-series"
+   },
+   {
+    "title": "2027 DeepStack Showdown",
+    "start": "2027-01-11",
+    "end": "2027-02-14",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1772645-2027-deepstack-showdown-i"
+   },
+   {
+    "title": "2027 Poker Dream 27 – Sri Lanka",
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "country": "스리랑카",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804666-2027-poker-dream-27-sri-lanka"
+   },
+   {
+    "title": "2027 WPT Seminole Hard Rock Poker Showdown",
+    "start": "2027-01-12",
+    "end": "2027-01-27",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741447-2027-seminole-hard-rock-poker-showdown"
+   },
+   {
+    "title": "2027 WPT Cambodia",
+    "start": "2027-01-12",
+    "end": "2027-02-02",
+    "country": "캄보디아",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741451-2027-wpt-cambodia"
+   },
+   {
+    "title": "2027 Ohio Poker State Championship",
+    "start": "2027-01-12",
+    "end": "2027-01-24",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1760079-2027-ohio-poker-state-championship"
+   },
+   {
+    "title": "2027 Dutch Open",
+    "start": "2027-01-12",
+    "end": "2027-01-17",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776892-2027-dutch-open"
+   },
+   {
+    "title": "2027 Mid-Atlantic Poker Open",
+    "start": "2027-01-12",
+    "end": "2027-01-25",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1783483-2027-mid-atlantic-poker-open"
+   },
+   {
+    "title": "2027 Sycuan SoCal Classic Series",
+    "start": "2027-01-12",
+    "end": "2027-01-18",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804775-2027-sycuan-socal-classic-series"
+   },
+   {
+    "title": "2027 WPT Los Angeles Poker Classic",
+    "start": "2027-01-14",
+    "end": "2027-03-07",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1751857-2027-wpt-los-angeles-poker-classic"
+   },
+   {
+    "title": "2027 GUKPT – London",
+    "start": "2027-01-14",
+    "end": "2027-01-24",
+    "country": "영국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776893-2027-gukpt-london"
+   },
+   {
+    "title": "2027 WSOP Circuit – California",
+    "start": "2027-01-14",
+    "end": "2027-01-25",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1777152-2027-wsop-circuit-california"
+   },
+   {
+    "title": "2027 WSOP Circuit – Virginia (Winter)",
+    "start": "2027-01-14",
+    "end": "2027-01-25",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1787985-2027-wsop-circuit-virginia-winter"
+   },
+   {
+    "title": "2027 WSOP International Circuit – Marrakech",
+    "start": "2027-01-14",
+    "end": "2027-01-24",
+    "country": "모로코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1796937-2027-wsop-international-circuit-marrakech"
+   },
+   {
+    "title": "2027 Blizzard Stack Tournament",
+    "start": "2027-01-14",
+    "end": "2027-01-16",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804707-2027-blizzard-stack-tournament"
+   },
+   {
+    "title": "2027 European Championship of Poker",
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "country": "프랑스",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1800687-2027-european-championship-of-poker"
+   },
+   {
+    "title": "2027 PlayLive Melbourne Millions",
+    "start": "2027-01-20",
+    "end": "2027-02-09",
+    "country": "호주",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2"
+   },
+   {
+    "title": "2027 Battle of Malta – Barcelona",
+    "start": "2027-01-20",
+    "end": "2027-01-24",
+    "country": "몰타",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776894-2027-battle-of-malta-barcelona"
+   },
+   {
+    "title": "2027 Smart Poker Tour – High Stakes",
+    "start": "2027-01-20",
+    "end": "2027-01-31",
+    "country": "불가리아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788033-2027-smart-poker-tour-high-stakes"
+   },
+   {
+    "title": "2027 WSOP Circuit – Tunica",
+    "start": "2027-01-21",
+    "end": "2027-02-01",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804667-2027-wsop-circuit-tunica"
+   },
+   {
+    "title": "2027 ASPT Korea",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://www.cardplayer.com/poker-tournaments/1769092-2027-aspt-korea"
+   },
+   {
+    "title": "2027 Balkan Poker Championship",
+    "start": "2027-01-22",
+    "end": "2027-02-01",
+    "country": "북마케도니아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776895-2027-balkan-poker-championship"
+   },
+   {
+    "title": "2027 APT Jeju Classic",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://www.cardplayer.com/poker-tournaments/1779729-2027-apt-jeju-classic"
+   },
+   {
+    "title": "2027 Unibet Open – Aix-en-Provence",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "프랑스",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1800688-2027-unibet-open-aix-en-provence"
+   },
+   {
+    "title": "2027 Onyx High Roller Series",
+    "start": "2027-01-23",
+    "end": "2027-01-31",
+    "country": "키프로스",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1800689-2027-onyx-high-roller-series"
+   },
+   {
+    "title": "2027 Chainsaw Mixed Series of Poker",
+    "start": "2027-01-23",
+    "end": "2027-01-31",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804683-2027-chainsaw-mixed-series-of-poker"
+   },
+   {
+    "title": "2027 WSOP Super Circuit LATAM",
+    "start": "2027-01-24",
+    "end": "2027-02-02",
+    "country": "도미니카공화국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1745121-2027-wsop-super-circuit-latam"
+   },
+   {
+    "title": "2027 Winter Poker Open",
+    "start": "2027-01-26",
+    "end": "2027-02-08",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1787971-2027-winter-poker-open"
+   },
+   {
+    "title": "2027 Winter Poker Fest",
+    "start": "2027-01-27",
+    "end": "2027-02-07",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788009-2027-winter-poker-fest"
+   },
+   {
+    "title": "2027 Blizzard on the Beach",
+    "start": "2027-01-27",
+    "end": "2027-02-07",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1796945-2027-blizzard-on-the-beach"
+   },
+   {
+    "title": "2027 Diamond Poker Championship",
+    "start": "2027-01-28",
+    "end": "2027-02-07",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741436-2027-diamond-poker-championship"
+   },
+   {
+    "title": "2027 World Cup of Cards",
+    "start": "2027-01-28",
+    "end": "2027-02-07",
+    "country": "캐나다",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788020-2027-world-cup-of-cards"
+   },
+   {
+    "title": "2027 Namur Winter Festival",
+    "start": "2027-01-28",
+    "end": "2027-02-07",
+    "country": "벨기에",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1795308-2027-namur-winter-festival"
+   },
+   {
+    "title": "2027 WSOP Circuit – Pompano Beach",
+    "start": "2027-01-28",
+    "end": "2027-02-08",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1805612-2027-wsop-circuit-pompano-beach"
+   },
+   {
+    "title": "2027 Italian Poker Open – Saint Vincent",
+    "start": "2027-01-29",
+    "end": "2027-02-09",
+    "country": "이탈리아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788034-2027-italian-poker-open-saint-vincent"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/02": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "2027 Australian Poker Tour – Melbourne",
+    "start": "2027-01-08",
+    "end": "2027-02-04",
+    "country": "호주",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1798773-2027-australian-poker-tour-melbourne"
+   },
+   {
+    "title": "2027 DeepStack Showdown",
+    "start": "2027-01-11",
+    "end": "2027-02-14",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1772645-2027-deepstack-showdown-i"
+   },
+   {
+    "title": "2027 WPT Cambodia",
+    "start": "2027-01-12",
+    "end": "2027-02-02",
+    "country": "캄보디아",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741451-2027-wpt-cambodia"
+   },
+   {
+    "title": "2027 WPT Los Angeles Poker Classic",
+    "start": "2027-01-14",
+    "end": "2027-03-07",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1751857-2027-wpt-los-angeles-poker-classic"
+   },
+   {
+    "title": "2027 PlayLive Melbourne Millions",
+    "start": "2027-01-20",
+    "end": "2027-02-09",
+    "country": "호주",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2"
+   },
+   {
+    "title": "2027 WSOP Circuit – Tunica",
+    "start": "2027-01-21",
+    "end": "2027-02-01",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804667-2027-wsop-circuit-tunica"
+   },
+   {
+    "title": "2027 Balkan Poker Championship",
+    "start": "2027-01-22",
+    "end": "2027-02-01",
+    "country": "북마케도니아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776895-2027-balkan-poker-championship"
+   },
+   {
+    "title": "2027 WSOP Super Circuit LATAM",
+    "start": "2027-01-24",
+    "end": "2027-02-02",
+    "country": "도미니카공화국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1745121-2027-wsop-super-circuit-latam"
+   },
+   {
+    "title": "2027 Winter Poker Open",
+    "start": "2027-01-26",
+    "end": "2027-02-08",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1787971-2027-winter-poker-open"
+   },
+   {
+    "title": "2027 Winter Poker Fest",
+    "start": "2027-01-27",
+    "end": "2027-02-07",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788009-2027-winter-poker-fest"
+   },
+   {
+    "title": "2027 Blizzard on the Beach",
+    "start": "2027-01-27",
+    "end": "2027-02-07",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1796945-2027-blizzard-on-the-beach"
+   },
+   {
+    "title": "2027 Diamond Poker Championship",
+    "start": "2027-01-28",
+    "end": "2027-02-07",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741436-2027-diamond-poker-championship"
+   },
+   {
+    "title": "2027 World Cup of Cards",
+    "start": "2027-01-28",
+    "end": "2027-02-07",
+    "country": "캐나다",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788020-2027-world-cup-of-cards"
+   },
+   {
+    "title": "2027 Namur Winter Festival",
+    "start": "2027-01-28",
+    "end": "2027-02-07",
+    "country": "벨기에",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1795308-2027-namur-winter-festival"
+   },
+   {
+    "title": "2027 WSOP Circuit – Pompano Beach",
+    "start": "2027-01-28",
+    "end": "2027-02-08",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1805612-2027-wsop-circuit-pompano-beach"
+   },
+   {
+    "title": "2027 Italian Poker Open – Saint Vincent",
+    "start": "2027-01-29",
+    "end": "2027-02-09",
+    "country": "이탈리아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788034-2027-italian-poker-open-saint-vincent"
+   },
+   {
+    "title": "2027 PGT Mixed Games Festival",
+    "start": "2027-02-01",
+    "end": "2027-02-10",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival"
+   },
+   {
+    "title": "2027 GUKPT – Manchester",
+    "start": "2027-02-04",
+    "end": "2027-02-14",
+    "country": "영국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776897-2027-gukpt-manchester"
+   },
+   {
+    "title": "2027 WSOP International Circuit – Slovakia",
+    "start": "2027-02-05",
+    "end": "2027-02-15",
+    "country": "슬로바키아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1796938-2027-wsop-international-circuit-slovakia"
+   },
+   {
+    "title": "2027 The Festival Series – Bratislava",
+    "start": "2027-02-08",
+    "end": "2027-02-14",
+    "country": "슬로바키아",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776898-2027-the-festival-series-bratislava"
+   },
+   {
+    "title": "2027 EPT – Paris",
+    "start": "2027-02-09",
+    "end": "2027-02-20",
+    "country": "프랑스",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775179-2027-ept-paris"
+   },
+   {
+    "title": "2027 Escalator X Series",
+    "start": "2027-02-10",
+    "end": "2027-03-07",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741448-2027-escalator-x-series"
+   },
+   {
+    "title": "2027 Trailblazer Poker Tour – Austin Season Finale",
+    "start": "2027-02-10",
+    "end": "2027-02-22",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1748955-2027-trailblazer-poker-tour-austin-season-finale"
+   },
+   {
+    "title": "2027 Dublin Poker Festival",
+    "start": "2027-02-11",
+    "end": "2027-02-21",
+    "country": "아일랜드",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1776900-2027-dublin-poker-festival"
+   },
+   {
+    "title": "2027 Super High Roller Bowl Mixed Games",
+    "start": "2027-02-11",
+    "end": "2027-02-11",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1779710-2027-super-high-roller-bowl-mixed-games"
+   },
+   {
+    "title": "2027 Wynn Millions",
+    "start": "2027-02-15",
+    "end": "2027-03-21",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions"
+   },
+   {
+    "title": "2027 Club Poker Championship",
+    "start": "2027-02-16",
+    "end": "2027-02-21",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741437-2027-club-poker-championship"
+   },
+   {
+    "title": "2027 Grand Sapphire Poker Festival",
+    "start": "2027-02-19",
+    "end": "2027-02-28",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788040-2027-grand-sapphire-poker-festival"
+   },
+   {
+    "title": "2027 The PartyPoker Tour – Bilbao",
+    "start": "2027-02-22",
+    "end": "2027-02-28",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804677-2027-the-partypoker-tour-bilbao"
+   },
+   {
+    "title": "2027 Vamos Poker Tour – Rozvadov",
+    "start": "2027-02-22",
+    "end": "2027-03-01",
+    "country": "체코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804678-2027-vamos-poker-tour-rozvadov"
+   },
+   {
+    "title": "2027 DeepStack Open Namur",
+    "start": "2027-02-26",
+    "end": "2027-03-07",
+    "country": "벨기에",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1795309-2027-deepstack-open-namur"
+   },
+   {
+    "title": "2027 Red Dragon Poker Tour – Taiwan",
+    "start": "2027-02-27",
+    "end": "2027-03-07",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804679-2027-red-dragon-poker-tour-taiwan"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/03": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "2027 WPT Los Angeles Poker Classic",
+    "start": "2027-01-14",
+    "end": "2027-03-07",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1751857-2027-wpt-los-angeles-poker-classic"
+   },
+   {
+    "title": "2027 Escalator X Series",
+    "start": "2027-02-10",
+    "end": "2027-03-07",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741448-2027-escalator-x-series"
+   },
+   {
+    "title": "2027 Wynn Millions",
+    "start": "2027-02-15",
+    "end": "2027-03-21",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions"
+   },
+   {
+    "title": "2027 Vamos Poker Tour – Rozvadov",
+    "start": "2027-02-22",
+    "end": "2027-03-01",
+    "country": "체코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804678-2027-vamos-poker-tour-rozvadov"
+   },
+   {
+    "title": "2027 DeepStack Open Namur",
+    "start": "2027-02-26",
+    "end": "2027-03-07",
+    "country": "벨기에",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1795309-2027-deepstack-open-namur"
+   },
+   {
+    "title": "2027 Red Dragon Poker Tour – Taiwan",
+    "start": "2027-02-27",
+    "end": "2027-03-07",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804679-2027-red-dragon-poker-tour-taiwan"
+   },
+   {
+    "title": "2027 Grosvenor UK Poker Open",
+    "start": "2027-03-04",
+    "end": "2027-03-14",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788049-2027-grosvenor-uk-poker-open"
+   },
+   {
+    "title": "2027 MSPT – South Bend",
+    "start": "2027-03-09",
+    "end": "2027-03-14",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741441-2027-mspt-south-bend"
+   },
+   {
+    "title": "2027 MSPT – Riverside",
+    "start": "2027-03-16",
+    "end": "2027-03-21",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741442-2027-mspt-riverside"
+   },
+   {
+    "title": "2027 Irish Open",
+    "start": "2027-03-18",
+    "end": "2027-03-29",
+    "country": "아일랜드",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775200-2027-irish-open"
+   },
+   {
+    "title": "2027 WSOP Europe",
+    "start": "2027-03-22",
+    "end": "2027-04-05",
+    "country": "체코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804162-2027-wsop-europe"
+   },
+   {
+    "title": "2027 Spring Poker Palooza",
+    "start": "2027-03-26",
+    "end": "2027-04-04",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741450-2027-spring-poker-palooza"
+   },
+   {
+    "title": "2027 MSPT – Larchwood",
+    "start": "2027-03-31",
+    "end": "2027-04-04",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/04": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "2027 WSOP Europe",
+    "start": "2027-03-22",
+    "end": "2027-04-05",
+    "country": "체코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804162-2027-wsop-europe"
+   },
+   {
+    "title": "2027 Spring Poker Palooza",
+    "start": "2027-03-26",
+    "end": "2027-04-04",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741450-2027-spring-poker-palooza"
+   },
+   {
+    "title": "2027 MSPT – Larchwood",
+    "start": "2027-03-31",
+    "end": "2027-04-04",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood"
+   },
+   {
+    "title": "2027 Minnesota Poker State Championship",
+    "start": "2027-04-06",
+    "end": "2027-04-18",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741444-2027-minnesota-poker-state-championship"
+   },
+   {
+    "title": "2027 Missouri Poker State Championship",
+    "start": "2027-04-20",
+    "end": "2027-04-25",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1804680-2027-missouri-poker-state-championship"
+   },
+   {
+    "title": "2027 EPT – Monte Carlo",
+    "start": "2027-04-21",
+    "end": "2027-05-02",
+    "country": "모나코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775184-2027-ept-monte-carlo"
+   },
+   {
+    "title": "2027 APT – Taipei",
+    "start": "2027-04-21",
+    "end": "2027-05-03",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1779730-2027-apt-taipei"
+   },
+   {
+    "title": "2027 MSPT – Milwaukee",
+    "start": "2027-04-27",
+    "end": "2027-05-02",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/05": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "2027 EPT – Monte Carlo",
+    "start": "2027-04-21",
+    "end": "2027-05-02",
+    "country": "모나코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775184-2027-ept-monte-carlo"
+   },
+   {
+    "title": "2027 APT – Taipei",
+    "start": "2027-04-21",
+    "end": "2027-05-03",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://www.cardplayer.com/poker-tournaments/1779730-2027-apt-taipei"
+   },
+   {
+    "title": "2027 MSPT – Milwaukee",
+    "start": "2027-04-27",
+    "end": "2027-05-02",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee"
+   },
+   {
+    "title": "2027 Michigan Poker State Championship",
+    "start": "2027-05-11",
+    "end": "2027-05-16",
+    "country": "미국",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741446-2027-michigan-poker-state-championship"
+   },
+   {
+    "title": "2027 May Deep Stack Series",
+    "start": "2027-05-11",
+    "end": "2027-05-23",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1741449-2027-may-deep-stack-series"
+   },
+   {
+    "title": "2027 Spring Poker Championship Series",
+    "start": "2027-05-12",
+    "end": "2027-05-23",
+    "country": "",
+    "region": "",
+    "link": "https://www.cardplayer.com/poker-tournaments/1788010-2027-spring-poker-championship-series"
+   },
+   {
+    "title": "2027 PokerStars Open Namur",
+    "start": "2027-05-26",
+    "end": "2027-06-06",
+    "country": "벨기에",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775199-2027-pokerstars-open-namur"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/06": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "Poker Tournaments",
+    "start": "2027-05-26",
+    "end": "2027-06-06",
+    "country": "벨기에",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775199-2027-pokerstars-open-namur"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/07": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": []
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/08": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "Poker Tournaments",
+    "start": "2027-08-15",
+    "end": "2027-08-28",
+    "country": "스페인",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775188-2027-ept-barcelona"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/09": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "Poker Tournaments",
+    "start": "2027-09-28",
+    "end": "2027-10-09",
+    "country": "몰타",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775191-2027-ept-malta"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/10": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "Poker Tournaments",
+    "start": "2027-09-28",
+    "end": "2027-10-09",
+    "country": "몰타",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775191-2027-ept-malta"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/11": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "Poker Tournaments",
+    "start": "2027-11-28",
+    "end": "2027-12-09",
+    "country": "체코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775194-2027-ept-prague"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/12": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": [
+   {
+    "title": "Poker Tournaments",
+    "start": "2027-11-28",
+    "end": "2027-12-09",
+    "country": "체코",
+    "region": "WW",
+    "link": "https://www.cardplayer.com/poker-tournaments/1775194-2027-ept-prague"
+   }
+  ]
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2028/01": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": []
+ },
+ "page:https://www.cardplayer.com/poker-tournaments/monthly/2028/02": {
+  "at": "2026-12-23",
+  "ok": true,
+  "why": "",
+  "items": []
  }
 }

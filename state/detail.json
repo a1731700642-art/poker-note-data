@@ -1,0 +1,962 @@
+{
+ "https://www.cardplayer.com/poker-tournaments/1753168-2026-deepstack-extravaganza-iv": {
+  "title": "2026 Deepstack Extravaganza IV",
+  "start": "2026-11-16",
+  "end": "2026-12-23",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 59,
+  "top": {
+   "name": "No-Limit Hold'em PokerAtlas Title",
+   "cur": "USD",
+   "buy": 2200,
+   "gtd": 1000000,
+   "usd": 1000000,
+   "day": "2026-12-12",
+   "days": 3
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1766066-2026-deepstack-extravaganza-nye": {
+  "title": "2026 DeepStack Extravaganza (NYE)",
+  "start": "2026-12-24",
+  "end": "2027-01-10",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 19,
+  "top": {
+   "name": "MSPT No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1600,
+   "gtd": 400000,
+   "usd": 400000,
+   "day": "2027-01-01",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1787989-2026-pure-grind-series-december": {
+  "title": "2026 Pure Grind Series – December",
+  "start": "2026-12-25",
+  "end": "2026-12-29",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 1,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 350,
+   "gtd": 200000,
+   "usd": 200000,
+   "day": "2026-12-25",
+   "days": 5
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1804712-2026-chips-cheer-holiday-poker-festival": {
+  "title": "2026 Chips & Cheer Holiday Poker Festival",
+  "start": "2026-12-26",
+  "end": "2026-12-31",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 8,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 600,
+   "gtd": 100000,
+   "usd": 100000,
+   "day": "2026-12-27",
+   "days": 2
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1638988-2026-fun-in-the-sun-poker-open": {
+  "title": "2026 Fun in the Sun Poker Open",
+  "start": "2026-12-26",
+  "end": "2026-12-30",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 6,
+  "top": {
+   "name": "No-Limit Hold'em Triple Stack",
+   "cur": "USD",
+   "buy": 1100,
+   "gtd": 100000,
+   "usd": 100000,
+   "day": "2026-12-28",
+   "days": 2
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1804745-2026-horseshoe-poker-classic": {
+  "title": "2026 Horseshoe Poker Classic",
+  "start": "2026-12-26",
+  "end": "2027-01-03",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 11,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series": {
+  "title": "2026 The Gardens Winter Series",
+  "start": "2026-12-26",
+  "end": "2027-01-11",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 19,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1100,
+   "gtd": 500000,
+   "usd": 500000,
+   "day": "2027-01-06",
+   "days": 6
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston": {
+  "title": "2027 Trailblazer Tour Poker – Houston",
+  "start": "2026-12-26",
+  "end": "2027-01-11",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 21,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 800,
+   "gtd": 500000,
+   "usd": 500000,
+   "day": "2027-01-06",
+   "days": 6
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1749309-2026-rpt-casino-state-championship": {
+  "title": "2026 RPT Casino State Championship",
+  "start": "2026-12-30",
+  "end": "2027-01-03",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 3,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1800685-2027-euro-poker-million": {
+  "title": "2027 Euro Poker Million",
+  "start": "2027-01-01",
+  "end": "2027-01-13",
+  "country": "체코",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 13,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "EUR",
+   "buy": 590,
+   "gtd": 3000000,
+   "usd": 3203390,
+   "day": "2027-01-01",
+   "days": 13
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1804702-2027-new-years-poker-open": {
+  "title": "2027 New Year’s Poker Open",
+  "start": "2027-01-01",
+  "end": "2027-01-03",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 1,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1787980-2027-wsop-circuit-las-vegas-winter": {
+  "title": "2027 WSOP Circuit – Las Vegas (Winter)",
+  "start": "2027-01-01",
+  "end": "2027-01-12",
+  "country": "미국",
+  "series": "wsop",
+  "at": "2026-12-23",
+  "n": 19,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1700,
+   "gtd": 500000,
+   "usd": 500000,
+   "day": "2027-01-07",
+   "days": 5
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1788022-2027-kpc-january-poker-series": {
+  "title": "2027 KPC January Poker Series",
+  "start": "2027-01-02",
+  "end": "2027-01-13",
+  "country": "한국",
+  "series": "kpc",
+  "at": "2026-12-23",
+  "n": 62,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 7000,
+   "gtd": 1000000,
+   "usd": 1000000,
+   "day": "2027-01-03",
+   "days": 3
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1777151-2027-uncork-champagne-series": {
+  "title": "2027 Uncork Champagne Series",
+  "start": "2027-01-02",
+  "end": "2027-01-10",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 10,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 600,
+   "gtd": 500000,
+   "usd": 500000,
+   "day": "2027-01-07",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1787972-2027-wpt-prime-taiwan": {
+  "title": "2027 WPT Prime Taiwan",
+  "start": "2027-01-02",
+  "end": "2027-01-11",
+  "country": "대만",
+  "series": "wpt",
+  "at": "2026-12-23",
+  "n": 47,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "TWD",
+   "buy": 35000,
+   "gtd": 30000000,
+   "usd": 906857,
+   "day": "2027-01-07",
+   "days": 5
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1796849-2027-wsop-international-circuit-lyon": {
+  "title": "2027 WSOP International Circuit – Lyon",
+  "start": "2027-01-03",
+  "end": "2027-01-12",
+  "country": "프랑스",
+  "series": "wsop",
+  "at": "2026-12-23",
+  "n": 10,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1766019-2027-pgt-last-chance": {
+  "title": "2027 PGT Last Chance",
+  "start": "2027-01-04",
+  "end": "2027-01-09",
+  "country": "미국",
+  "series": "pgt",
+  "at": "2026-12-23",
+  "n": 6,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1760077-2027-mspt-east-chicago": {
+  "title": "2027 Chicago Winter Showdown",
+  "start": "2027-01-05",
+  "end": "2027-01-10",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 11,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1110,
+   "gtd": 300000,
+   "usd": 300000,
+   "day": "2027-01-07",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1788000-2027-borgata-winter-open": {
+  "title": "2027 Borgata Winter Open",
+  "start": "2027-01-06",
+  "end": "2027-01-21",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 29,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 3500,
+   "gtd": 1500000,
+   "usd": 1500000,
+   "day": "2027-01-16",
+   "days": 5
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1776886-2027-the-heater-series": {
+  "title": "2027 The Heater Series",
+  "start": "2027-01-06",
+  "end": "2027-01-18",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 14,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1200,
+   "gtd": 2000000,
+   "usd": 2000000,
+   "day": "2027-01-14",
+   "days": 5
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1787977-2027-wsop-circuit-choctaw-winter": {
+  "title": "2027 WSOP Circuit – Choctaw (Winter)",
+  "start": "2027-01-06",
+  "end": "2027-01-18",
+  "country": "",
+  "series": "wsop",
+  "at": "2026-12-23",
+  "n": 27,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1700,
+   "gtd": 1000000,
+   "usd": 1000000,
+   "day": "2027-01-15",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1787988-2027-wsop-international-circuit-canada": {
+  "title": "2027 WSOP International Circuit – Canada",
+  "start": "2027-01-06",
+  "end": "2027-01-18",
+  "country": "캐나다",
+  "series": "wsop",
+  "at": "2026-12-23",
+  "n": 18,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1741435-2027-winter-showdown-series": {
+  "title": "2027 Winter Showdown Series",
+  "start": "2027-01-06",
+  "end": "2027-01-17",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 17,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1110,
+   "gtd": 300000,
+   "usd": 300000,
+   "day": "2027-01-14",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1798773-2027-australian-poker-tour-melbourne": {
+  "title": "2027 Australian Poker Tour – Melbourne",
+  "start": "2027-01-08",
+  "end": "2027-02-04",
+  "country": "호주",
+  "series": "auspt",
+  "at": "2026-12-23",
+  "n": 53,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "AUD",
+   "buy": 1500,
+   "gtd": 300000,
+   "usd": 195800,
+   "day": "2027-01-13",
+   "days": 5
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1775197-2027-pokerstars-open-campione": {
+  "title": "2027 PokerStars Open Campione",
+  "start": "2027-01-08",
+  "end": "2027-01-17",
+  "country": "이탈리아",
+  "series": "ept",
+  "at": "2026-12-23",
+  "n": 13,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "EUR",
+   "buy": 1250,
+   "gtd": 1000000,
+   "usd": 1068800,
+   "day": "2027-01-09",
+   "days": 9
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1788023-2027-888live-madrid": {
+  "title": "2027 888Live Madrid",
+  "start": "2027-01-09",
+  "end": "2027-01-17",
+  "country": "스페인",
+  "series": "live888",
+  "at": "2026-12-23",
+  "n": 10,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1788024-2027-the-opener-series": {
+  "title": "2027 The Opener Series",
+  "start": "2027-01-10",
+  "end": "2027-01-17",
+  "country": "벨기에",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 9,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "EUR",
+   "buy": 175,
+   "gtd": 175000,
+   "usd": 189000,
+   "day": "2027-01-10",
+   "days": 8
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1772645-2027-deepstack-showdown-i": {
+  "title": "2027 DeepStack Showdown",
+  "start": "2027-01-11",
+  "end": "2027-02-14",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 50,
+  "top": {
+   "name": "MSPT PokerBowl XI No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1600,
+   "gtd": 1000000,
+   "usd": 1000000,
+   "day": "2027-02-10",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1767087-2027-merit-poker-western-series": {
+  "title": "2027 Merit Poker Western Series",
+  "start": "2027-01-11",
+  "end": "2027-01-22",
+  "country": "키프로스",
+  "series": "merit",
+  "at": "2026-12-23",
+  "n": 8,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 5500,
+   "gtd": 3000000,
+   "usd": 3000000,
+   "day": "2027-01-17",
+   "days": 6
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1804666-2027-poker-dream-27-sri-lanka": {
+  "title": "2027 Poker Dream 27 – Sri Lanka",
+  "start": "2027-01-11",
+  "end": "2027-01-17",
+  "country": "스리랑카",
+  "series": "pokerdream",
+  "at": "2026-12-23",
+  "n": 34,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 800,
+   "gtd": 500000,
+   "usd": 500000,
+   "day": "2027-01-14",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1766020-2027-pokergo-tour-championship": {
+  "title": "2027 PokerGO Tour Championship",
+  "start": "2027-01-11",
+  "end": "2027-01-11",
+  "country": "미국",
+  "series": "pgt",
+  "at": "2026-12-23",
+  "n": 0,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1751676-2027-signature-series": {
+  "title": "2027 Wynn Signature Series",
+  "start": "2027-01-11",
+  "end": "2027-01-24",
+  "country": "미국",
+  "series": "wynn",
+  "at": "2026-12-23",
+  "n": 18,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 800,
+   "gtd": 300000,
+   "usd": 300000,
+   "day": "2027-01-21",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1776892-2027-dutch-open": {
+  "title": "2027 Dutch Open",
+  "start": "2027-01-12",
+  "end": "2027-01-17",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 13,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "EUR",
+   "buy": 250,
+   "gtd": 150000,
+   "usd": 160200,
+   "day": "2027-01-12",
+   "days": 3
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1783483-2027-mid-atlantic-poker-open": {
+  "title": "2027 Mid-Atlantic Poker Open",
+  "start": "2027-01-12",
+  "end": "2027-01-25",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 20,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1700,
+   "gtd": 500000,
+   "usd": 500000,
+   "day": "2027-01-21",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1760079-2027-ohio-poker-state-championship": {
+  "title": "2027 Ohio Poker State Championship",
+  "start": "2027-01-12",
+  "end": "2027-01-24",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 18,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1110,
+   "gtd": 500000,
+   "usd": 500000,
+   "day": "2027-01-21",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1804775-2027-sycuan-socal-classic-series": {
+  "title": "2027 Sycuan SoCal Classic Series",
+  "start": "2027-01-12",
+  "end": "2027-01-18",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 7,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 500,
+   "gtd": 100000,
+   "usd": 100000,
+   "day": "2027-01-15",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1741451-2027-wpt-cambodia": {
+  "title": "2027 WPT Cambodia",
+  "start": "2027-01-12",
+  "end": "2027-02-02",
+  "country": "캄보디아",
+  "series": "wpt",
+  "at": "2026-12-23",
+  "n": 2,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 3500,
+   "gtd": 1000000,
+   "usd": 1000000,
+   "day": "2027-01-27",
+   "days": 6
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1741447-2027-seminole-hard-rock-poker-showdown": {
+  "title": "2027 WPT Seminole Hard Rock Poker Showdown",
+  "start": "2027-01-12",
+  "end": "2027-01-27",
+  "country": "",
+  "series": "wpt",
+  "at": "2026-12-23",
+  "n": 57,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 3500,
+   "gtd": 3000000,
+   "usd": 3000000,
+   "day": "2027-01-22",
+   "days": 6
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1804707-2027-blizzard-stack-tournament": {
+  "title": "2027 Blizzard Stack Tournament",
+  "start": "2027-01-14",
+  "end": "2027-01-16",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 1,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 390,
+   "gtd": 40000,
+   "usd": 40000,
+   "day": "2027-01-14",
+   "days": 3
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1776893-2027-gukpt-london": {
+  "title": "2027 GUKPT – London",
+  "start": "2027-01-14",
+  "end": "2027-01-24",
+  "country": "영국",
+  "series": "gukpt",
+  "at": "2026-12-23",
+  "n": 8,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "GBP",
+   "buy": 1500,
+   "gtd": 300000,
+   "usd": 386600,
+   "day": "2027-01-21",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1751857-2027-wpt-los-angeles-poker-classic": {
+  "title": "2027 WPT Los Angeles Poker Classic",
+  "start": "2027-01-14",
+  "end": "2027-03-07",
+  "country": "미국",
+  "series": "wpt",
+  "at": "2026-12-23",
+  "n": 128,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 10000,
+   "gtd": 5000000,
+   "usd": 5000000,
+   "day": "2027-02-26",
+   "days": 6
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1777152-2027-wsop-circuit-california": {
+  "title": "2027 WSOP Circuit – California",
+  "start": "2027-01-14",
+  "end": "2027-01-25",
+  "country": "미국",
+  "series": "wsop",
+  "at": "2026-12-23",
+  "n": 15,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1700,
+   "gtd": 1000000,
+   "usd": 1000000,
+   "day": "2027-01-21",
+   "days": 5
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1787985-2027-wsop-circuit-virginia-winter": {
+  "title": "2027 WSOP Circuit – Virginia (Winter)",
+  "start": "2027-01-14",
+  "end": "2027-01-25",
+  "country": "미국",
+  "series": "wsop",
+  "at": "2026-12-23",
+  "n": 18,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1700,
+   "gtd": 500000,
+   "usd": 500000,
+   "day": "2027-01-21",
+   "days": 5
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1796937-2027-wsop-international-circuit-marrakech": {
+  "title": "2027 WSOP International Circuit – Marrakech",
+  "start": "2027-01-14",
+  "end": "2027-01-24",
+  "country": "모로코",
+  "series": "wsop",
+  "at": "2026-12-23",
+  "n": 13,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1800687-2027-european-championship-of-poker": {
+  "title": "2027 European Championship of Poker",
+  "start": "2027-01-18",
+  "end": "2027-01-24",
+  "country": "프랑스",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 6,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1776894-2027-battle-of-malta-barcelona": {
+  "title": "2027 Battle of Malta – Barcelona",
+  "start": "2027-01-20",
+  "end": "2027-01-24",
+  "country": "몰타",
+  "series": "bom",
+  "at": "2026-12-23",
+  "n": 5,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2": {
+  "title": "2027 PlayLive Melbourne Millions",
+  "start": "2027-01-20",
+  "end": "2027-02-09",
+  "country": "호주",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 21,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "AUD",
+   "buy": 2500,
+   "gtd": 1000000,
+   "usd": 661600,
+   "day": "2027-01-23",
+   "days": 18
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1788033-2027-smart-poker-tour-high-stakes": {
+  "title": "2027 Smart Poker Tour – High Stakes",
+  "start": "2027-01-20",
+  "end": "2027-01-31",
+  "country": "불가리아",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 11,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "EUR",
+   "buy": 320,
+   "gtd": 250000,
+   "usd": 267969,
+   "day": "2027-01-20",
+   "days": 3
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1804667-2027-wsop-circuit-tunica": {
+  "title": "2027 WSOP Circuit – Tunica",
+  "start": "2027-01-21",
+  "end": "2027-02-01",
+  "country": "미국",
+  "series": "wsop",
+  "at": "2026-12-23",
+  "n": 18,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1700,
+   "gtd": 400000,
+   "usd": 400000,
+   "day": "2027-01-29",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1779729-2027-apt-jeju-classic": {
+  "title": "2027 APT Jeju Classic",
+  "start": "2027-01-22",
+  "end": "2027-01-31",
+  "country": "한국",
+  "series": "apt",
+  "at": "2026-12-23",
+  "n": 101,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "KRW",
+   "buy": 2200000,
+   "gtd": 2200000000,
+   "usd": 1643000,
+   "day": "2027-01-24",
+   "days": 7
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1769092-2027-aspt-korea": {
+  "title": "2027 ASPT Korea",
+  "start": "2027-01-22",
+  "end": "2027-01-31",
+  "country": "한국",
+  "series": "aspt",
+  "at": "2026-12-23",
+  "n": 57,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1776895-2027-balkan-poker-championship": {
+  "title": "2027 Balkan Poker Championship",
+  "start": "2027-01-22",
+  "end": "2027-02-01",
+  "country": "북마케도니아",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 5,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "EUR",
+   "buy": 350,
+   "gtd": 300000,
+   "usd": 326571,
+   "day": "2027-01-24",
+   "days": 9
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1800688-2027-unibet-open-aix-en-provence": {
+  "title": "2027 Unibet Open – Aix-en-Provence",
+  "start": "2027-01-22",
+  "end": "2027-01-31",
+  "country": "프랑스",
+  "series": "unibet",
+  "at": "2026-12-23",
+  "n": 24,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1804683-2027-chainsaw-mixed-series-of-poker": {
+  "title": "2027 Chainsaw Mixed Series of Poker",
+  "start": "2027-01-23",
+  "end": "2027-01-31",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 9,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1800689-2027-onyx-high-roller-series": {
+  "title": "2027 Onyx High Roller Series",
+  "start": "2027-01-23",
+  "end": "2027-01-31",
+  "country": "키프로스",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 6,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 20500,
+   "gtd": 4000000,
+   "usd": 4000000,
+   "day": "2027-01-26",
+   "days": 3
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1745121-2027-wsop-super-circuit-latam": {
+  "title": "2027 WSOP Super Circuit LATAM",
+  "start": "2027-01-24",
+  "end": "2027-02-02",
+  "country": "도미니카공화국",
+  "series": "wsop",
+  "at": "2026-12-23",
+  "n": 18,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 3500,
+   "gtd": 2000000,
+   "usd": 2000000,
+   "day": "2027-01-28",
+   "days": 6
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1787971-2027-winter-poker-open": {
+  "title": "2027 Winter Poker Open",
+  "start": "2027-01-26",
+  "end": "2027-02-08",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 15,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1700,
+   "gtd": 300000,
+   "usd": 300000,
+   "day": "2027-02-04",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1796945-2027-blizzard-on-the-beach": {
+  "title": "2027 Blizzard on the Beach",
+  "start": "2027-01-27",
+  "end": "2027-02-07",
+  "country": "미국",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 10,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1500,
+   "gtd": 300000,
+   "usd": 300000,
+   "day": "2027-02-04",
+   "days": 4
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1788009-2027-winter-poker-fest": {
+  "title": "2027 Winter Poker Fest",
+  "start": "2027-01-27",
+  "end": "2027-02-07",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 7,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1741436-2027-diamond-poker-championship": {
+  "title": "2027 Diamond Poker Championship",
+  "start": "2027-01-28",
+  "end": "2027-02-07",
+  "country": "",
+  "series": "",
+  "at": "2026-12-23",
+  "n": 15,
+  "top": {
+   "name": "No-Limit Hold'em",
+   "cur": "USD",
+   "buy": 1100,
+   "gtd": 1000000,
+   "usd": 1000000,
+   "day": "2027-02-04",
+   "days": 4
+  }
+ }
+}

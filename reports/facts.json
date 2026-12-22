@@ -1,4 +1,497 @@
 {
- "at": "2026-12-23 06:39:35+09:00",
- "facts": {}
+ "at": "2026-12-23 06:52:33+09:00",
+ "facts": {
+  "2027-01-20-2027-playlive-melbourne-millions": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2",
+     "title": "2027 PlayLive Melbourne Millions Schedule (Jan 20, '27 - Feb 9, '27) - Poker Tournaments",
+     "when": [
+      "2027-01-20~2027-02-09",
+      "2027-01-20~2027-02-09"
+     ],
+     "venue": [
+      "Your Local Card Room Casino"
+     ],
+     "money": [
+      "ne) Complete Schedule of Events Event Starts Days Buy-In POY Coverage A$600 No-Limit Hold'em A$500K GTD * Jan 20",
+      "llion GTD * Jan 23 18 $1,654 A$600 No-Limit Hold'em Battlestax Jan 23 1 $397 A$1,150 No-Limit Hold'em Mystery Bo",
+      "GTD * Jan 24 5 $762 A$2,000 No-Limit Hold'em 6-Max A$250K GTD Jan 25 2 $1,325 A$10,500 No-Limit Hold'em A$500K G",
+      "t Omaha A$250K GTD Jan 26 2 $994 A$1,150 No-Limit Hold'em Hyper Turbo A$100K GTD Jan 27 1 $762 A$3,000 No-Limit ",
+      "250K GTD Jan 28 2 $1,987 A$1,500 No-Limit Hold'em A$750K GTD * Jan 28 8 $994 A$750 No-Limit Hold'em A$250K GTD *",
+      "No-Limit Hold'em A$250K GTD Jan 29 2 $3,312 A$26,000 No-Limit Hold'em A$500K GTD Jan 31 2 $17,223 A$1,500 Pot-Li",
+      "aha Hi/Lo Feb 1 1 $994 A$1,150 No-Limit Hold'em A$500K GTD * Feb 1 7 $762 A$1,500 No-Limit 2-7 Single Draw Feb 2"
+     ]
+    }
+   ]
+  },
+  "2027-01-14-2027-gukpt-london": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1776893-2027-gukpt-london"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1776893-2027-gukpt-london",
+     "title": "2027 GUKPT – London Schedule (Jan 14, '27 - Jan 24, '27) - Poker Tournaments",
+     "when": [
+      "2027-01-14~2027-01-24",
+      "2027-01-14~2027-01-24"
+     ],
+     "venue": [
+      "Your Local Card Room Casino"
+     ],
+     "money": [
+      "on) Complete Schedule of Events Event Starts Days Buy-In POY Coverage £1,000 No-Limit Hold'em £200K GTD * Jan 14",
+      "Cashout Playoff Final Jan 16 1 $0 National Poker League Invitational £100K GTD Jan 17 1 $0 £340 No-Limit Hold'em",
+      "8 £250 Pot-Limit Omaha £20K GTD Jan 19 1 $322 £2,500 No-Limit Hold'em £150K GTD Jan 20 2 $3,222 £1,500 No-Limit ",
+      "'em £300K GTD * Jan 21 4 $1,933 £560 No-Limit Hold'em £50K GTD Jan 23 2 $722 £250 No-Limit Hold'em £15K GTD Jan "
+     ]
+    }
+   ]
+  },
+  "2027-01-22-2027-unibet-open-aix-en-provence": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1800688-2027-unibet-open-aix-en-provence"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1800688-2027-unibet-open-aix-en-provence",
+     "title": "2027 Unibet Open – Aix-en-Provence Schedule (Jan 22, '27 - Jan 31, '27) - Poker Tournaments",
+     "when": [
+      "2027-01-22~2027-01-31",
+      "2027-01-22~2027-01-31"
+     ],
+     "venue": [
+      "Your Local Card Room Casino"
+     ],
+     "money": [
+      "ce) Complete Schedule of Events Event Starts Days Buy-In POY Coverage €550 No-Limit Hold'em * Jan 22 4 $587 €250"
+     ]
+    }
+   ]
+  },
+  "2027-02-01-2027-pgt-mixed-games-festival": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival",
+     "title": "2027 PGT Mixed Games Festival Schedule (Feb 1, '27 - Feb 10, '27) - Poker Tournaments",
+     "when": [
+      "2027-02-01~2027-02-10",
+      "2027-02-01~2027-02-10"
+     ],
+     "venue": [
+      "Your Local Card Room Casino"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-02-04-2027-gukpt-manchester": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1776897-2027-gukpt-manchester"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1776897-2027-gukpt-manchester",
+     "title": "2027 GUKPT – Manchester Schedule (Feb 4, '27 - Feb 14, '27) - Poker Tournaments",
+     "when": [
+      "2027-02-04~2027-02-14",
+      "2027-02-04~2027-02-14"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Grosvenor Casino"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-02-15-2027-wynn-millions": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions",
+     "title": "2027 Wynn Millions Schedule (Feb 15, '27 - Mar 21, '27) - Poker Tournaments",
+     "when": [
+      "2027-02-15~2027-03-21",
+      "2027-02-15~2027-03-21"
+     ],
+     "venue": [
+      "Your Local Card Room Casino"
+     ],
+     "money": [
+      "NV) Complete Schedule of Events Event Starts Days Buy-In POY Coverage $500 No-Limit Hold'em $50K GTD Feb 15 1 $5",
+      "it Hold'em Turbo $20K GTD Feb 15 1 $300 $500 No-Limit Hold'em Seniors $50K GTD Feb 16 1 $500 $400 Mixed Triple D",
+      "0 No-Limit Hold'em Turbo $10K GTD Feb 16 1 $200 $400 No-Limit Hold'em $100K GTD * Feb 17 3 $400 $400 T.O.R.S.E. ",
+      "it Hold'em Turbo $10K GTD Feb 17 1 $200 $400 Mixed Triple Draw Feb 18 1 $400 $200 No-Limit Hold'em Turbo $10K GT",
+      "00 $600 No-Limit Hold'em $300K GTD * Feb 19 4 $600 $400 T.O.E. Feb 19 1 $400 $200 No-Limit Hold'em Turbo $10K GT",
+      "o-Limit Hold'em $100K GTD * Feb 22 3 $400 $200 No-Limit Hold'em Turbo $10K GTD Feb 22 1 $200 $400 T.O.R.S.E. Feb",
+      "0 No-Limit Hold'em Turbo $10K GTD Feb 23 1 $200 $400 No-Limit Hold'em $200K GTD * Feb 24 5 $400 $600 Limit Omaha"
+     ]
+    }
+   ]
+  },
+  "2027-03-09-2027-mspt-south-bend": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1741441-2027-mspt-south-bend"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1741441-2027-mspt-south-bend",
+     "title": "2027 MSPT – South Bend Schedule (Mar 9, '27 - Mar 14, '27) - Poker Tournaments",
+     "when": [
+      "2027-03-09~2027-03-14",
+      "2027-03-09~2027-03-14"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Four Winds Casino"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-03-16-2027-mspt-riverside": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1741442-2027-mspt-riverside"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1741442-2027-mspt-riverside",
+     "title": "2027 MSPT – Riverside Schedule (Mar 16, '27 - Mar 21, '27) - Poker Tournaments",
+     "when": [
+      "2027-03-16~2027-03-21",
+      "2027-03-16~2027-03-21"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Riverside Casino",
+      "Golf Resort"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-03-31-2027-mspt-larchwood": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood",
+     "title": "2027 MSPT – Larchwood Schedule (Mar 31, '27 - Apr 4, '27) - Poker Tournaments",
+     "when": [
+      "2027-03-31~2027-04-04",
+      "2027-03-31~2027-04-04"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Grand Falls Casino"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-04-27-2027-mspt-milwaukee": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee",
+     "title": "2027 MSPT – Milwaukee Schedule (Apr 27, '27 - May 2, '27) - Poker Tournaments",
+     "when": [
+      "2027-04-27~2027-05-02",
+      "2027-04-27~2027-05-02"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Potawatomi Hotel"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2026-11-16-2026-deepstack-extravaganza-iv": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1753168-2026-deepstack-extravaganza-iv"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1753168-2026-deepstack-extravaganza-iv",
+     "title": "2026 Deepstack Extravaganza IV Schedule (Nov 16, '26 - Dec 23, '26) - Poker Tournaments",
+     "when": [
+      "2026-11-16~2026-12-23",
+      "2026-11-16~2026-12-23"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Venetian Hotel and Casino"
+     ],
+     "money": [
+      "(Las Vegas, NV) Today's Events Event Starts Days Buy-In POY Coverage $600 No-Limit Hold'em $150K GTD * Dec 20 4 ",
+      "200 Complete Schedule of Events Event Starts Days Buy-In POY Coverage $300 No-Limit Hold'em $75K GTD * Nov 16 3 ",
+      "GTD Nov 18 1 $300 Results $200 No-Limit Hold'em RaceDay Stack Nov 19 1 $200 Results $200 No-Limit Hold'em RaceDa",
+      "ack Nov 21 1 $200 Results $200 No-Limit Hold'em Nov 22 1 $200 Results $400 No-Limit Hold'em $75K GTD * Nov 23 3 ",
+      "esults $200 No-Limit Hold'em PKO Bounty $8K GTD Nov 23 1 $200 Results $200 No-Limit Hold'em Bounty $8K GTD Nov 2",
+      "t Hold'em $15K GTD Nov 25 1 $400 Results $200 No-Limit Hold'em Bounty $8K GTD Nov 25 1 $200 Results $300 No-Limi",
+      "GTD Nov 26 1 $300 Results $200 No-Limit Hold'em Bounty $8K GTD Nov 26 1 $200 Results $600 No-Limit Hold'em $30K "
+     ]
+    }
+   ]
+  },
+  "2026-12-26-2026-the-gardens-winter-series": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series",
+     "title": "2026 The Gardens Winter Series Schedule (Dec 26, '26 - Jan 11, '27) - Poker Tournaments",
+     "when": [
+      "2026-12-26~2027-01-11",
+      "2026-12-26~2027-01-11"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "The Gardens Casino"
+     ],
+     "money": [
+      "CA) Complete Schedule of Events Event Starts Days Buy-In POY Coverage $540 No-Limit Hold'em Deepstack $100K GTD ",
+      "'em Turbo $25K GTD Dec 26 1 $260 $360 No-Limit Hold'em Mystery Bounty $50K GTD Dec 27 1 $360 $260 No-Limit Hold'",
+      "ter Stack Bounty $25K GTD Dec 28 1 $260 $260 No-Limit Hold'em Seniors $25K GTD Dec 29 1 $260 $440 Pot-Limit Omah",
+      "Card Pot-Limit Omaha Dec 30 1 $440 $260 No-Limit Hold'em Monsterstack $25K GTD Dec 31 1 $260 $540 No-Limit Hold'",
+      "Jan 1 1 $540 $260 No-Limit Hold'em Monsterstack Turbo $25K GTD Jan 1 1 $260 $360 No-Limit Hold'em Bounty $50K GT",
+      "0 No-Limit Hold'em Bounty $75K GTD Jan 3 1 $440 $260 No-Limit Hold'em $25K GTD Jan 4 1 $260 $260 No-Limit Hold'e",
+      "GTD Jan 5 1 $260 $440 T.O.R.S.E. Jan 5 1 $440 $1,100 No-Limit Hold'em $500K GTD * Jan 6 6 $1,100 $260 No-Limit H"
+     ]
+    }
+   ]
+  },
+  "2026-12-26-2027-trailblazer-tour-poker-houston": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston",
+     "title": "2027 Trailblazer Tour Poker – Houston Schedule (Dec 26, '26 - Jan 11, '27) - Poker Tournaments",
+     "when": [
+      "2026-12-26~2027-01-11",
+      "2026-12-26~2027-01-11"
+     ],
+     "venue": [
+      "Your Local Card Room Casino"
+     ],
+     "money": [
+      "TX) Complete Schedule of Events Event Starts Days Buy-In POY Coverage $400 No-Limit Hold'em $100K GTD Dec 26 1 $",
+      "0 No-Limit Hold'em Ladies $5K GTD Dec 27 1 $150 $250 No-Limit Hold'em $30K GTD Dec 27 1 $250 $300 Limit Big O $5",
+      "D Dec 27 1 $300 $250 No-Limit Hold'em Super Deepstack $25K GTD Dec 28 1 $250 $130 Omaha All-in or Fold $10K GTD ",
+      "H.O.R.S.E. $5K GTD Dec 28 1 $300 $300 No-Limit Hold'em Bounty Dec 29 1 $300 $300 Pot-Limit Omaha $25K GTD Dec 29",
+      "$300 $300 Eight Game Mix $5K GTD Dec 29 1 $300 $150 No-Limit Hold'em $150K GTD * Dec 30 5 $150 $300 Triple Tripl",
+      "No-Limit Hold'em $25K GTD Jan 3 1 $140 $300 No-Limit 2-7 Single Draw $5K GTD Jan 3 1 $300 $150 No-Limit Hold'em",
+      "GTD Jan 4 1 $150 $250 No-Limit Hold'em Super Deepstack $25K GTD Jan 4 1 $250 $300 Pot-Limit Big O $10K GTD Jan 5"
+     ]
+    }
+   ]
+  },
+  "2027-01-01-epm-euro-poker-million-3million": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.kings-resort.com/poker/festival/epm-euro-poker-million-3million-301",
+    "https://www.cardplayer.com/poker-tournaments/1800685-2027-euro-poker-million"
+   ],
+   "pages": [
+    {
+     "u": "https://www.kings-resort.com/poker/festival/epm-euro-poker-million-3million-301",
+     "title": "King's Resort EPM Euro Poker Million €3Million",
+     "when": [],
+     "venue": [
+      "King's Resort"
+     ],
+     "money": [
+      "ncluding fee Fee deduction 16% from the prizepool Fri 1. 1. 14:00 EPM €3Million Main Event - Day 1A Part 1 (80 m",
+      "layed till end of level 8) €3.000.000 GTD €590 EPM Euro Poker Million €3Million EPM €3Million Main Event - Day 1",
+      "ncluding fee Fee deduction 16% from the prizepool Sat 2. 1. 12:00 EPM €3Million Main Event - Day 1B PART 1 (80 m",
+      "layed till end of level 8) €3.000.000 GTD €590 EPM Euro Poker Million €3Million EPM €3Million Main Event - Day 1",
+      "ncluding fee Fee deduction 16% from the prizepool Sun 3. 1. 13:00 EPM €3Million Main Event - Day 1A/B PART 2 (80",
+      "t KMP 3500€) €3.000.000 GTD €590 EPM Euro Poker Million €3Million EPM €3Million Main Event - Day 1A/B PART 2 (80",
+      ") EPM €3Million Main Event - Day 1A/B PART 2 (80 minutes) (15% ITM MC 1200€ • played till 10% • TOP 5 Chipleader"
+     ]
+    },
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1800685-2027-euro-poker-million",
+     "title": "2027 Euro Poker Million Schedule (Jan 1, '27 - Jan 13, '27) - Poker Tournaments",
+     "when": [
+      "2027-01-01~2027-01-13",
+      "2027-01-01~2027-01-13"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Kings Casino"
+     ],
+     "money": [
+      "ov) Complete Schedule of Events Event Starts Days Buy-In POY Coverage €50 No-Limit Hold'em €100K GTD * Jan 1 3 $",
+      "it Hold'em €3 Million GTD * Jan 1 13 $630 €130 No-Limit Hold'em Turbo €15K GTD Jan 1 1 $139 €130 No-Limit Hold'e",
+      "GTD Jan 2 1 $139 €250 No-Limit Hold'em Mystery Bounty €200K GTD Jan 3 4 $267 €130 No-Limit Hold'em Turbo €10K GT",
+      "t-Limit Omaha KO €10K GTD Jan 5 1 $139 €130 No-Limit Hold'em Turbo KO €10K GTD Jan 7 1 $139 €130 No-Limit Hold'e",
+      "Turbo €10K GTD Jan 7 1 $139 €170 Pot-Limit Omaha Turbo €10K GTD Jan 8 1 $181 €130 No-Limit Hold'em Turbo €10K GT",
+      "No-Limit Hold'em Ladies €3K GTD Jan 9 1 $181 €1,100 No-Limit Hold'em €200K GTD Jan 10 2 $1,174 * Indicates multi"
+     ]
+    }
+   ]
+  },
+  "2027-01-02-2027-uncork-champagne-series": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1777151-2027-uncork-champagne-series"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1777151-2027-uncork-champagne-series",
+     "title": "2027 Uncork Champagne Series Schedule (Jan 2, '27 - Jan 10, '27) - Poker Tournaments",
+     "when": [
+      "2027-01-02~2027-01-10",
+      "2027-01-02~2027-01-10"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Thunder Valley Casino Resort"
+     ],
+     "money": [
+      "CA) Complete Schedule of Events Event Starts Days Buy-In POY Coverage $400 No-Limit Hold'em $100K GTD Jan 2 1 $4",
+      "$300 No-Limit Hold'em $100K GTD * Jan 3 3 $300 $200 Omaha 8 Jan 5 1 $200 $300 No-Limit Hold'em Bounty Jan 5 1 $3",
+      "$200 No-Limit Hold'em $20K GTD Jan 5 1 $200 $200 H.E.R.O.S. Jan 6 1 $200 $300 No-Limit Hold'em $30K GTD Jan 6 1 ",
+      "Hold'em Seniors Jan 7 1 $300 $600 No-Limit Hold'em $500K GTD * Jan 7 4 $600 $400 No-Limit Hold'em $50K GTD Jan 1"
+     ]
+    }
+   ]
+  },
+  "2027-01-06-2027-borgata-winter-open": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1788000-2027-borgata-winter-open"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1788000-2027-borgata-winter-open",
+     "title": "2027 Borgata Winter Open Schedule (Jan 6, '27 - Jan 21, '27) - Poker Tournaments",
+     "when": [
+      "2027-01-06~2027-01-21",
+      "2027-01-06~2027-01-21"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Borgata Hotel Casino"
+     ],
+     "money": [
+      "NJ) Complete Schedule of Events Event Starts Days Buy-In POY Coverage $800 No-Limit Hold'em Deep Stack $1 Millio",
+      "/ No-Limit Hold'em Jan 14 1 $800 $600 Chainsaw's 8-Game Mix Jan 15 1 $600 $3,500 No-Limit Hold'em $1.5 Million G"
+     ]
+    }
+   ]
+  },
+  "2027-01-06-2027-the-heater-series": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1776886-2027-the-heater-series"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1776886-2027-the-heater-series",
+     "title": "2027 The Heater Series Schedule (Jan 6, '27 - Jan 18, '27) - Poker Tournaments",
+     "when": [
+      "2027-01-06~2027-01-18",
+      "2027-01-06~2027-01-18"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Beau Rivage Resort"
+     ],
+     "money": [
+      "MS) Complete Schedule of Events Event Starts Days Buy-In POY Coverage $400 No-Limit Hold'em $250K GTD Jan 6 2 $4",
+      "ld'em $1.5 Million GTD * Jan 7 4 $400 $500 No-Limit Hold'em Freezeout $50K GTD Jan 10 1 $500 $500 No-Limit Hold'",
+      "Mystery Bounty $1 Million GTD * Jan 10 4 $500 $2,000 No-Limit Hold'em $250K GTD Jan 10 2 $2,000 $400 Omaha 8/OB ",
+      "GTD Jan 11 1 $400 $500 No-Limit Hold'em Triple Stack $200K GTD Jan 13 1 $500 $600 Pot-Limit Omaha $100K GTD Jan ",
+      "old'em $2 Million GTD * Jan 14 5 $1,200 $400 No-Limit Hold'em Seniors $250K GTD Jan 15 1 $400 $300 No-Limit Hold",
+      "GTD Jan 16 1 $300 $400 No-Limit Hold'em Double Stack $100K GTD Jan 17 1 $400 $600 No-Limit Hold'em $100K GTD Jan"
+     ]
+    }
+   ]
+  },
+  "2027-01-12-2027-mid-atlantic-poker-open": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1783483-2027-mid-atlantic-poker-open"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1783483-2027-mid-atlantic-poker-open",
+     "title": "2027 Mid-Atlantic Poker Open Schedule (Jan 12, '27 - Jan 25, '27) - Poker Tournaments",
+     "when": [
+      "2027-01-12~2027-01-25",
+      "2027-01-12~2027-01-25"
+     ],
+     "venue": [
+      "Your Local Card Room Casino"
+     ],
+     "money": [
+      "GTD Jan 12 1 $400 $400 Pot-Limit Omaha 5-Card Bounty $10K GTD Jan 12 1 $400 $200 No-Limit Hold'em Quad Stacks Bo",
+      "ty $25K GTD Jan 12 1 $200 $600 No-Limit Hold'em $300K GTD * Jan 13 5 $600 $400 Pot-Limit Omaha Bounty $10K GTD J",
+      "$400 $300 T.O.R.S.E. $10K GTD Jan 14 1 $300 $400 Pot-Limit Omaha Mix $10K GTD Jan 15 1 $400 $400 R.O.S.E. $10K G",
+      "Hold'em Freezeout $10K GTD Jan 16 1 $400 $400 No-Limit Hold'em 6-Max $30K GTD Jan 17 1 $400 $300 No-Limit Hold'e",
+      "Bounty Turbo Jan 17 1 $300 $500 No-Limit Hold'em $100K GTD Jan 18 1 $500 $220 No-Limit Hold'em $100K GTD * Jan 1",
+      "D * Jan 21 4 $1,700 $300 Pot-Limit Omaha 5-Card Double Board Bomb Pot $10K GTD Jan 21 1 $300 $400 No-Limit Hold'",
+      "$400 Big O $10K GTD Jan 23 1 $400 $1,100 No-Limit Hold'em Deep Stack $50K GTD Jan 24 1 $1,100 $200 No-Limit Hold"
+     ]
+    }
+   ]
+  },
+  "2027-01-12-2027-ohio-poker-state-championship": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1760079-2027-ohio-poker-state-championship"
+   ],
+   "pages": [
+    {
+     "u": "https://www.cardplayer.com/poker-tournaments/1760079-2027-ohio-poker-state-championship",
+     "title": "2027 Ohio Poker State Championship Schedule (Jan 12, '27 - Jan 24, '27) - Poker Tournaments",
+     "when": [
+      "2027-01-12~2027-01-24",
+      "2027-01-12~2027-01-24"
+     ],
+     "venue": [
+      "Your Local Card Room Casino",
+      "Jack Cleveland Casino"
+     ],
+     "money": [
+      "OH) Complete Schedule of Events Event Starts Days Buy-In POY Coverage $400 No-Limit Hold'em Tag Team Jan 12 1 $4",
+      "No-Limit Hold'em Jan 12 1 $250 $300 No-Limit Hold'em 40/30/40 Jan 13 1 $300 $400 No-Limit Hold'em $100K GTD * Ja",
+      "eniors Jan 20 1 $400 $300 Pot-Limit Omaha/No-Limit Hold'em Mix Jan 20 1 $300 $1,110 No-Limit Hold'em $500K GTD *"
+     ]
+    }
+   ]
+  }
+ }
 }
