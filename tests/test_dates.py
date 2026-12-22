@@ -3,6 +3,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from dates import find_ranges, find_days
 T = dt.date(2026, 12, 23)
 OK = [
+ ("実施期間 2027.03.18 Thu – 03.22 Mon 実施場所", "2027-03-18", "2027-03-22"),
+ ("Jan 22 Fri - Jan 31 Sun, 2027", "2027-01-22", "2027-01-31"),
  ("Festival Dates: January 8-17, 2027", "2027-01-08", "2027-01-17"),
  ("Jan 27 - Feb 7, 2027", "2027-01-27", "2027-02-07"),
  ("2 - 13 Jan 2027 · South Korea", "2027-01-02", "2027-01-13"),

@@ -7,7 +7,7 @@ MON = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct n
 M = r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?"
 WD = r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.?,?\s+"
 ORD = r"(?:st|nd|rd|th)?"
-DOW = r"(?:\s*[\(（\[]\s*[^\)）\]]{1,9}[\)）\]])?"                     # (목), (Thu)
+DOW = r"(?:\s*[\(（\[]\s*[^\)）\]]{1,9}[\)）\]]|\s+(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.?(?![a-z]))?"                     # (목), (Thu), Fri
 CONN = r"\s*(?:-|–|—|―|−|~|〜|～|∼|to|through|thru|until|till|부터|에서|から|至|到)\s*"
 Y = r"(?P<{0}>20[2-4]\d)"
 

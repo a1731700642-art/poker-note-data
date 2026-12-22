@@ -69,10 +69,6 @@
     "min": 3
    },
    {
-    "u": "https://pubfelt.com/",
-    "min": 3
-   },
-   {
     "u": "https://pubfelt.com/events/feed.xml",
     "how": "rss"
    }
@@ -272,6 +268,18 @@
   ]
  },
  {
+  "id": "wynn",
+  "name": "Wynn Las Vegas",
+  "role": "official",
+  "where": "Las Vegas, USA",
+  "watch": [
+   {
+    "u": "https://www.wynnpoker.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
   "id": "apl",
   "name": "Ace Poker League",
   "role": "official",
@@ -411,6 +419,18 @@
     "how": "posts",
     "only": "\\.pdf",
     "all": 1
+   }
+  ]
+ },
+ {
+  "id": "ola",
+  "name": "OLA Poker Tour",
+  "role": "official",
+  "series": "ola",
+  "watch": [
+   {
+    "u": "https://jp.olapokertour.com/series/",
+    "min": 1
    }
   ]
  },

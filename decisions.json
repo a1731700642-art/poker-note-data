@@ -1,0 +1,173 @@
+{
+ "2026-11-08-orca-winter-series-2026": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "ORCA WINTER SERIES 2026",
+  "start": "2026-11-08",
+  "why": "매장 몇 곳이 함께 여는 초청 시리즈"
+ },
+ "2026-12-12-qpc-winter-2026": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "QPC Winter 2026",
+  "start": "2026-12-12",
+  "why": "오늘 끝남"
+ },
+ "2026-12-20-jopt-2027-tokyo-01-한국-day1-구로-g-stadium-서울": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "JOPT 2027 Tokyo #01 한국 DAY1 구로 G-STADIUM 서울",
+  "start": "2026-12-20",
+  "id": "jopt-2027-tokyo-01"
+ },
+ "2026-12-21-주최-측-공식-페이지-기준": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "주최 측 공식 페이지 기준",
+  "start": "2026-12-21",
+  "why": "대회 이름이 아님"
+ },
+ "2026-12-22-wpt-warm-up": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "WPT Warm Up",
+  "start": "2026-12-22",
+  "why": "매장에서 여는 작은 대회"
+ },
+ "2026-12-25-lfes-poker-tournament-2026": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "LFES POKER TOURNAMENT 2026",
+  "start": "2026-12-25",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2026-12-26-i-love-poker-2026-12": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "I LOVE POKER 2026.12",
+  "start": "2026-12-26",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2026-12-29-ポ-カ-戦国乱世-天下布武-by-p1-circuit": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "ポーカー戦国乱世 天下布武 by P1 CIRCUIT",
+  "start": "2026-12-29",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-01-07-ost-2027-1": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "OST 2027.1",
+  "start": "2027-01-07",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-01-08-spt-u-30-学生ポ-カ-選手権-2026-winter": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "SPT × U-30 学生ポーカー選手権 2026 WINTER",
+  "start": "2027-01-08",
+  "why": "학생 대상 대회"
+ },
+ "2027-01-18-battle-of-malta-heads-to-spain-barcelona-edition-2027-full-s": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "Battle of Malta Heads to Spain: Barcelona Edition 2027 (Full Schedule",
+  "start": "2027-01-18",
+  "id": "battle-of-malta-barcelona-2027"
+ },
+ "2027-01-22-fst-in-kitakyushu": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "FST in KITAKYUSHU",
+  "start": "2027-01-22",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-01-23-onyx-hrs": {
+  "do": "later",
+  "on": "2026-12-23",
+  "title": "ONYX HRS",
+  "start": "2027-01-23",
+  "why": "참가 방법과 상금을 확인하지 못함",
+  "until": "2027-01-02"
+ },
+ "2027-01-28-jopt-2027-sapporo-01": {
+  "do": "later",
+  "on": "2026-12-23",
+  "title": "JOPT 2027 Sapporo #01",
+  "start": "2027-01-28",
+  "why": "JOPT 공식 일정에는 아직 없음",
+  "until": "2027-01-02"
+ },
+ "2027-02-03-amateras-invitation-amateras-season2": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "AMATERAS INVITATION／AMATERAS Season2",
+  "start": "2027-02-03",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-02-03-wolf-series-of-poker-2027-01": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "WOLF SERIES of POKER 2027 #01",
+  "start": "2027-02-03",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-02-11-xpt-yamaguchi-3rd": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "XPT -YAMAGUCHI- 3rd",
+  "start": "2027-02-11",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-02-19-戦国ポ-カ-ツア-2027-春の陣": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "戦国ポーカーツアー 2027 -春の陣",
+  "start": "2027-02-19",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-02-24-qpc-spring-2027": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "QPC Spring 2027",
+  "start": "2027-02-24",
+  "id": "qpc-spring-2027"
+ },
+ "2027-03-05-spt-final-2026": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "SPT Final 2026",
+  "start": "2027-03-05",
+  "why": "참가 자격이 정해진 결선"
+ },
+ "2027-03-19-fst6-0": {
+  "do": "skip",
+  "on": "2026-12-23",
+  "title": "FST6.0",
+  "start": "2027-03-19",
+  "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-07-02-rpt-championship-vii": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "RPT Championship VII",
+  "start": "2027-07-02",
+  "id": "rpt-championship-7-2027"
+ },
+ "2027-08-31-qpc-autumn-2027": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "QPC Autumn 2027",
+  "start": "2027-08-31",
+  "id": "qpc-autumn-2027"
+ },
+ "2027-12-30-asia-millions-high-roller-series": {
+  "do": "later",
+  "on": "2026-12-23",
+  "title": "Asia Millions High Roller Series",
+  "start": "2027-12-30",
+  "why": "잠정 일정. 공식 발표 뒤 다시 확인",
+  "until": "2027-02-21"
+ }
+}
