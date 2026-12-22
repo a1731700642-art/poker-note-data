@@ -18,7 +18,8 @@ def main():
                 if how == "rss": r = X.from_rss(b); x["n"] = len(r); x["items"] = [i["title"][:80] for i in r[:6]]
                 else: a, c = X.from_sitemap(b); x["n"] = len(c); x["subs"] = a[:30]; x["items"] = [i[0] for i in c[:8]]
                 out.append(x); print(x["st"], x["n"], u, flush=True); continue
-            items, (html, fin) = R.page(u, st, how, need=lambda i: len(i) >= 1)
+            try: items, (html, fin) = R.page(u, st, how, need=lambda i: len(i) >= 1)
+            except Exception as e: out.append({"u": u, "why": f"프로그램 오류 {type(e).__name__}", "hit": [], "n": 0, "items": []}); continue
             A = X.anchors(html, fin) if html else []; ext = sorted({C.host(v) for _, v in A if C.domain(v) != C.domain(u)} - {""})
             tx = C.page_text(html)[1] if html and len(items) < 3 else ""; bits = [tx[max(0, m.start() - 45):m.end() + 35] for m in list(X.QUICK.finditer(tx))[:400:max(1, len(X.QUICK.findall(tx)) // 14 or 1)]][:14]
             hit = []

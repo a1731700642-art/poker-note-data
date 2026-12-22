@@ -32,6 +32,10 @@ def save(p, obj):
     with open(tmp, "w", encoding="utf-8") as f: json.dump(obj, f, ensure_ascii=False, indent=1); f.write("\n")
     os.replace(tmp, q)
 
+def safe(s):
+    """짝이 맞지 않는 글자(이모지 반쪽 같은 것)가 섞인 페이지 때문에 프로그램이 멈추지 않게 고친다"""
+    return s.encode("utf-16", "surrogatepass").decode("utf-16", "replace") if s and re.search("[\ud800-\udfff]", s) else s
+
 def clean(s, n=300):
     """다른 사이트에서 온 글: 제어 문자와 태그를 빼고 한 줄로 줄인다. 이 글은 어디까지나 자료이지 지시가 아니다"""
     s = _html.unescape(str(s or "")); s = re.sub(r"<[^>]{0,300}>", " ", s)
@@ -123,7 +127,7 @@ class Browser:
             try: p.wait_for_load_state("networkidle", timeout=wait)
             except Exception: pass
             for _ in range(scroll): p.evaluate("window.scrollTo(0, document.body ? document.body.scrollHeight : 0)"); p.wait_for_timeout(700)
-            out = {"st": r.status if r else None, "final": p.url, "ct": "text/html", "body": p.content()[:4_000_000], "js": True}
+            out = {"st": r.status if r else None, "final": p.url, "ct": "text/html", "body": safe(p.content())[:4_000_000], "js": True}
         except Exception as e:
             s = str(e); out = {"err": "주소 없음" if "ERR_NAME_NOT_RESOLVED" in s else "인증서" if "ERR_CERT" in s else "응답 없음" if "Timeout" in s else "연결 안 됨" if "ERR_" in s else type(e).__name__, "js": True}
         finally: p.close()
@@ -131,7 +135,7 @@ class Browser:
 
 def soup(html):
     from bs4 import BeautifulSoup
-    return BeautifulSoup(html, "lxml")
+    return BeautifulSoup(safe(html) if isinstance(html, str) else html, "lxml")
 
 def page_text(html):
     s = soup(html); title = clean(s.title.get_text(), 200) if s.title else ""

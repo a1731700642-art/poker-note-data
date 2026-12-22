@@ -40,4 +40,6 @@ r = from_html(G, "https://p.example.com/", T); chk("안내 말은 이름이 아�
 H = """<html><body><h3>【12.27】 FINAL CUP 釜山・ソウル</h3><p>開催地 釜山</p><h3>【2027.01.02～01.13】 KPC Jeju 2027</h3><p>開催日程 2027.01.02(土)～01.13(水)</p><h3>まとめ｜大会を選ぶときは</h3><p>2027.02.25～03.20</p></body></html>"""
 X.HEADS[0] = True; r = from_html(H, "https://l.example.com/", T); X.HEADS[0] = False; t = {x["title"]: x for x in r}
 chk("소제목의 하루 날짜", t.get("FINAL CUP 釜山・ソウル", {}).get("start") == "2026-12-27" and t["FINAL CUP 釜山・ソウル"]["end"] == "2026-12-27", r); chk("소제목의 기간", t.get("KPC Jeju 2027", {}).get("end") == "2027-01-13" and len(t) == 2, r)
+import common as C
+chk("짝이 맞지 않는 글자", C.page_text("<html><title>제목\ud835</title><body>본문 \ud835 글</body></html>")[1].startswith("제목") and C.safe("\ud83d\ude00") == "😀")
 print("뽑기 시험:", "모두 통과" if not bad else f"{bad}건 틀림"); sys.exit(1 if bad else 0)

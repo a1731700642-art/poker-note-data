@@ -20,3 +20,5 @@ https://somuchpoker.com/events-calendar/tour/grand-loyal-poker-championship find
 https://somuchpoker.com/events-calendar/tour/royal-poker-tour find=official|website
 https://somuchpoker.com/events-calendar/tour/australian-poker-tour find=official|website
 https://somuchpoker.com/events-calendar/aptau/2027/australian-poker-tour-melbourne-2027 find=official|website
+
+# 다시 보기 1

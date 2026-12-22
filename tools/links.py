@@ -82,15 +82,18 @@ def main():
         return u, C.fetch(u, tries=2)
     got = dict(C.pool(first, todo, 10)); res = {}
     with C.Browser() as br:
-        for u in todo:
+        def see(u):
             o = got[u]
-            if o.get("robots"): res[u] = ("robots", "사이트가 로봇의 읽기를 막아 두어 확인 못 함", "", "", o); continue
+            if o.get("robots"): return "robots", "사이트가 로봇의 읽기를 막아 두어 확인 못 함", "", "", o
             r = judge(u, o)
             # 글로 읽어서 안 되거나 내용이 비면 진짜 화면으로 한 번 더. 로봇을 막은 곳은 더 두드리지 않는다
             if r[0] != "blocked" and C.host(u) not in STORE and (r[0] in ("gone", "down") or len(r[3]) < 400):
                 o2 = br.get(u, wait=8000); r2 = judge(u, o2)
                 if r2[0] in ("ok", "moved", "blocked") or r[0] not in ("ok", "moved"): r, o = r2, o2
-            res[u] = (*r, o)
+            return (*r, o)
+        for u in todo:                                                      # 이상한 페이지 하나 때문에 검수 전체가 멈추지 않게 한다
+            try: res[u] = see(u)
+            except Exception as e: res[u] = ("down", f"프로그램 오류 {type(e).__name__}", "", "", {})
     for u, (s, why, title, text, o) in res.items():
         old = state.get(u, {}); good = s in ("ok", "moved"); x = {"state": s, "why": why, "st": o.get("st"), "at": str(nw), "title": title[:120]}
         if o.get("final") and s in ("moved", "gone") and C.norm(o["final"]) != C.norm(u): x["final"] = o["final"][:400]
