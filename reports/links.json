@@ -1,99 +1,11 @@
 {
- "at": "2026-12-23 02:02:16+09:00",
+ "at": "2026-12-23 02:08:21+09:00",
  "count": {
-  "ok": 86,
+  "ok": 95,
   "robots": 2,
-  "moved": 9,
   "gone": 1
  },
  "problems": [
-  {
-   "u": "https://apps.apple.com/kr/app/id6443477650",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://apps.apple.com/kr/app/%ED%95%9C%EA%B2%8C%EC%9E%84-%EB%A1%9C%EC%96%84%ED%99%80%EB%8D%A4/id6443477650",
-   "bad": 0,
-   "lastOk": "2026-12-23",
-   "events": [
-    "kr-hpt-7-2027"
-   ]
-  },
-  {
-   "u": "https://tritonpokerseries.com/news/headlines/two-familiar-favorites-and-a-mystery-new-location-as-triton-reveals-2027-schedule",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://tritonpokerseries.com/en-US/news/headlines/two-familiar-favorites-and-a-mystery-new-location-as-triton-reveals-2027-schedule",
-   "bad": 0,
-   "lastOk": "2026-12-23",
-   "events": [
-    "triton-jeju-2027",
-    "triton-montenegro-2027"
-   ]
-  },
-  {
-   "u": "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2027",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2027/events",
-   "bad": 0,
-   "lastOk": "2026-12-23",
-   "events": [
-    "apt-taipei-2027"
-   ]
-  },
-  {
-   "u": "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2027",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2027/events",
-   "bad": 0,
-   "lastOk": "2026-12-23",
-   "events": [
-    "apt-incheon-2027"
-   ]
-  },
-  {
-   "u": "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2027",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2027/events",
-   "bad": 0,
-   "lastOk": "2026-12-23",
-   "events": [
-    "apt-jeju-2027"
-   ]
-  },
-  {
-   "u": "https://www.theasianpokertour.com/series/apt-championship-taiwan-2027",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://www.theasianpokertour.com/series/apt-championship-taiwan-2027/events",
-   "bad": 0,
-   "lastOk": "2026-12-23",
-   "events": [
-    "apt-championship-2027"
-   ]
-  },
-  {
-   "u": "https://apps.apple.com/kr/app/id6476336847",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://apps.apple.com/kr/app/%ED%94%BC%EB%A7%9D-%EC%87%BC%EB%8B%A4%EC%9A%B4-%ED%99%80%EB%8D%A4-%ED%85%8D%EC%82%AC%EC%8A%A4-%ED%99%80%EB%8D%A4-%ED%8F%AC%EC%BB%A4-%ED%86%A0%EB%84%88%EB%A8%BC%ED%8A%B8/id6476336847",
-   "bad": 0,
-   "lastOk": "2026-12-23",
-   "events": [
-    "kr-pfgt-pmang-cl-2026"
-   ]
-  },
-  {
-   "u": "https://tritonpokerseries.com/",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://tritonpokerseries.com/en-US/home",
-   "bad": 0,
-   "lastOk": "2026-12-23",
-   "events": []
-  },
   {
    "u": "https://aspt.world/en/",
    "state": "gone",
@@ -101,15 +13,6 @@
    "final": "",
    "bad": 1,
    "lastOk": "",
-   "events": []
-  },
-  {
-   "u": "https://runnerpoker.com/",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://runnerpoker.com/ko/main",
-   "bad": 0,
-   "lastOk": "2026-12-23",
    "events": []
   }
  ],
