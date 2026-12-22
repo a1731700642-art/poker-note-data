@@ -2075,5 +2075,159 @@
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
+ },
+ "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:06:41+09:00",
+  "title": "CPG Masters 2026 / CPG | 2026.12.18 - 2026.12.24",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "cpg-masters-sanya-2026": [
+    0.6,
+    "match"
+   ]
+  }
+ },
+ "https://events.japanopenpoker.com/jopt-2027-tokyo-01": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:06:41+09:00",
+  "title": "Players Guide 2027 Tokyo #01",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "jopt-2027-tokyo-01": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://metrocardclub.com/big-events/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:06:41+09:00",
+  "title": "Big Events – Metro Card Club",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "metro-million-showdown-2027-01": [
+    0.4,
+    "match"
+   ],
+   "ppt-manila-2027-02": [
+    0.33,
+    "match"
+   ],
+   "metro-million-showdown-2027-03": [
+    0.4,
+    "match"
+   ],
+   "metro-summer-event-2027": [
+    0.33,
+    "match"
+   ],
+   "metro-walk-to-a-million-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://nippon-series.jp/event-nippon-series-tokyo-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:06:41+09:00",
+  "title": "NIPPON SERIES TOKYO 2027 | NIPPON SERIES",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "nippon-series-tokyo-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://spadie.japanopenpoker.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:06:41+09:00",
+  "title": "HOME - SPADIE POKER LEAGUE",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "spadie-fukuoka-2-2027": [
+    0.25,
+    "other"
+   ],
+   "spadie-osaka-4-2027": [
+    0.75,
+    "match"
+   ],
+   "spadie-tokyo-44-2027": [
+    0.75,
+    "match"
+   ]
+  }
+ },
+ "https://www.dublinpokerfestival.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:06:41+09:00",
+  "title": "Dublin Poker Festival",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "dublin-poker-festival-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://nippon-series.jp/event-go-utsunomiya": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:06:41+09:00",
+  "title": "GO by NIPPON SERIES 宇都宮 2027 | NIPPON SERIES",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "nippon-go-utsunomiya-2027": [
+    0.75,
+    "match"
+   ]
+  }
+ },
+ "https://jp.olapokertour.com/series/ola-poker-tour-2027-taipei/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:06:41+09:00",
+  "title": "OLA Poker Tour | OLA POKER TOUR 2027 TAIPEI",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "ola-taipei-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://jp.olapokertour.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:06:41+09:00",
+  "title": "OLA Poker Tour",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
  }
 }
