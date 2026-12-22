@@ -10,6 +10,7 @@ import unicodedata
 from collections import Counter
 
 import common as C
+import detail
 import match as M
 import names as N
 import places as P
@@ -139,8 +140,8 @@ def update(R, A, ours, decided, src_ok, listed, today, bad=lambda u: False):
             fix[x["id"]] = {"was": was, "set": {"note": (note + " " if note else "") + "요즘 주최사 일정 목록에서 이 대회가 보이지 않습니다. 참가 전에 주최사에 확인하세요."}, "why": f"{x['last']} 뒤로 공식 일정에서 안 보임", "seen": td}
     return {"add": dict(sorted(add.items(), key=lambda t: t[1]["e"]["start"])), "fix": fix, "held": held}
 
-def merged(evs, A=None):
-    """확인을 마친 목록에 자동으로 찾은 것을 보탠다. 보탠 대회와 고친 대회에는 auto 를 표시해 관문이 한 번 더 살핀다"""
+def merged(evs, A=None, T=None):
+    """확인을 마친 목록에 자동으로 찾은 것과 비어 있는 참가비·상금(detail.py)을 보탠다. 보탠 대회와 고친 대회에는 auto 를 표시해 관문이 한 번 더 살핀다"""
     A = A if A is not None else C.load("state/auto.json", {}) or {}; out = []; known = []
     for e in evs:
         f = (A.get("fix") or {}).get(e.get("id")); e = dict(e)
@@ -150,7 +151,7 @@ def merged(evs, A=None):
     for i, a in (A.get("add") or {}).items():
         p = M.prep(a["e"])
         if i not in ids and not any(M.compare(p, k) in ("known", "moved") for k in known): out.append({**a["e"], "auto": "new"})
-    return out
+    return detail.fill(out, T)
 
 def main():
     today = C.today(); R = C.load("reports/candidates.json", {}) or {}; A = C.load("state/auto.json", {}) or {}

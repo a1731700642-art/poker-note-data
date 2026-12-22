@@ -155,6 +155,18 @@
   ]
  },
  {
+  "id": "cardplayer-cal",
+  "name": "Card Player 달력",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://www.cardplayer.com/poker-tournaments/monthly/{Y}/{M}",
+    "how": "months",
+    "next": 15
+   }
+  ]
+ },
+ {
   "id": "wsop",
   "name": "WSOP",
   "role": "official",
@@ -698,6 +710,30 @@
    {
     "u": "https://www.dublinpokerfestival.com/",
     "min": 1
+   }
+  ]
+ },
+ {
+  "id": "bsop",
+  "name": "BSOP",
+  "role": "official",
+  "series": "bsop",
+  "where": "Brazil",
+  "watch": [
+   {
+    "u": "https://bsop.com.br/proximas-etapas/"
+   }
+  ]
+ },
+ {
+  "id": "rgps",
+  "name": "RunGood Poker Series",
+  "role": "official",
+  "series": "rgps",
+  "low": true,
+  "watch": [
+   {
+    "u": "https://rungood.com/"
    }
   ]
  },

@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -q "requests>=2.32,<3" "beautifulsoup4>=4.12,<5" "lxml>=5,<7" "playwright>=1.49,<2"
       - name: 프로그램 스스로 시험
-        run: python tests/test_dates.py && python tests/test_gate.py && python tests/test_auto.py
+        run: python tests/test_dates.py && python tests/test_gate.py && python tests/test_auto.py && python tests/test_detail.py
       - name: 처음 보는 연결 열어 보기
         run: python tools/links.py --new
       - name: 통과한 것만 올리기

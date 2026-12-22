@@ -237,7 +237,7 @@ def sift(raw, ours, decided, seen, listed, today):
         if M.closed(c, decided, td): continue
         if "moved" in res.values(): c["ours"] = [i for i, r in res.items() if r == "moved"][:3]; moved.append(c); continue
         c["tier"] = 0 if c["region"] == "KR" else 1 if c["region"] == "AS" else 2 if c["series"] else 3
-        if all(q.get("low") for q in xs) and c["region"] not in ("KR", "AS"): c["tier"] = 3                          # 지역 대회가 많은 곳에서만 보인 것
+        if any(q.get("low") for q in xs) and c["region"] not in ("KR", "AS"): c["tier"] = 3                          # 지역 대회가 많은 곳에서만 보인 것
         if c["days"] == 1 and c["tier"] > 0: c["tier"] = 3                       # 해외의 하루짜리는 큰 대회 안의 한 경기인 경우가 대부분이다
         (local if c["tier"] == 3 else cand).append(c)
     cand.sort(key=lambda c: (c["tier"], -len(c["sources"]), c["start"])); local.sort(key=lambda c: (c["start"], c["title"]))

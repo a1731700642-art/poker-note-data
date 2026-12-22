@@ -9,7 +9,7 @@ from common import clean, place, soup
 from dates import DM, KMD, MD, YMD, find_ranges  # noqa: F401 (다른 파일이 X.find_ranges 로 쓴다)
 
 QUICK = re.compile(r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d|\d\s*(?:st|nd|rd|th)?\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)|\d{1,2}\s?[月월]|20\d\d\s?[.\-/年년]|\d{1,2}[./]\d{1,2}|\d\s+de\s+(?:jan|fev|feb|mar|abr|mai|may|jun|jul|ago|set|sep|out|oct|nov|dez|dic|ene)", re.I)
-DULL = re.compile(r"^(?:more( info(rmation)?)?|read more|view( all| event| details| more)?|details?|learn more|add to calendar|buy (now|tickets?)|register( now)?|book( now)?|upcoming|ongoing|live|schedule|events?|festivals?|tournaments?|see (all|more)|info|here|link|results?|home|news|순위|결과|자세히( 보기)?|더 ?보기|일정|신청(하기)?|예약|바로가기|공지(사항)?|대회 ?일정|詳細|もっと見る|開催中|予定|festival dates?:?|dates?:?|when:?|where:?|date|기간|장소|날짜|미정|예정|開催(?:場所|日程|日時|期間|日|地)|会場|場所|日程|日時|期間|venue|location|진행 ?중|종료|tba|n/?a|公式サイト.*|公式.{0,4}|詳細はこちら.*|こちら.{0,3}|official (?:web)?(?:site|page).{0,4}|공식 ?(?:사이트|홈페이지|페이지).{0,6}|visit website|website|all series|full schedule|main event|메인 ?이벤트|event schedule|schedule & results|마지막 갱신.{0,20}|최근 갱신.{0,20}|last updated.{0,30}|register as .{0,20}|log ?in|sign ?in)$", re.I)
+DULL = re.compile(r"^(?:more( info(rmation)?)?|read more|view( all| event| details| more)?|details?|learn more|add to calendar|buy (now|tickets?)|register( now)?|book( now)?|upcoming|ongoing|live|schedule|events?|festivals?|tournaments?|see (all|more)|info|here|link|results?|home|news|순위|결과|자세히( 보기)?|더 ?보기|일정|신청(하기)?|예약|바로가기|공지(사항)?|대회 ?일정|詳細|もっと見る|開催中|予定|festival dates?:?|dates?:?|when:?|where:?|date|기간|장소|날짜|미정|예정|開催(?:場所|日程|日時|期間|日|地)|会場|場所|日程|日時|期間|venue|location|진행 ?중|종료|tba|n/?a|公式サイト.*|公式.{0,4}|詳細はこちら.*|こちら.{0,3}|official (?:web)?(?:site|page).{0,4}|공식 ?(?:사이트|홈페이지|페이지).{0,6}|visit website|website|saiba mais|em breve|pr[oó]xima etapa|veja como foi|realizado|inscreva-se|m[aá]s informaci[oó]n|pr[oó]ximamente|ver m[aá]s|en savoir plus|mehr infos?|all series|full schedule|main event|메인 ?이벤트|event schedule|schedule & results|마지막 갱신.{0,20}|최근 갱신.{0,20}|last updated.{0,30}|register as .{0,20}|log ?in|sign ?in)$", re.I)
 LABEL = re.compile(r"^(?:[■●・▶◆🗓📅\-*]\s*)?(?:開催)?(?:予定)?(?:日程|日時|期間|場所|会場|開催日|開催地)|^(?:대회 ?)?(?:일정|기간|일시|날짜|장소)\b|^(?:festival )?dates?\b|^when\b", re.I)
 ONEDATE = re.compile("|".join("(?:" + re.sub(r"[?]P<[a-z]>", "", x) + ")" for x in (MD, DM, YMD, KMD)), re.I)   # 날짜 하나
 MONEYISH = re.compile(r"\b(?:gtd|guaranteed|usd|krw|twd|eur|php|vnd|jpy|cny|hkd|million|billion|total|prize|buy-?in|events?|entries)\b|총상금|보장|억|만|원|円|保証|総額", re.I)      # "1,900,000,000 GTD" 는 이름이 아니다
@@ -77,7 +77,7 @@ def title_in(card, rng_texts):
         t = clean(t, 160)
         for r in rng_texts:
             if r.strip(): t = t.replace(r, " ")
-        t = re.sub(r"\b(20\d\d)\b\s*$", r"\1", re.sub(r"\s+", " ", t)).strip(" -–—·|,:~•▶►[]()")
+        t = re.sub(r"\b(20\d\d)\b\s*$", r"\1", re.sub(r"\s+", " ", t)).strip(" -–—·|,:~•▶►[]()"); t += ")" if t.count("(") > t.count(")") else ""
         if len(re.sub(r"[^A-Za-z가-힣ぁ-んァ-ン一-龥]", "", ONEDATE.sub(" ", t))) < 3 or DULL.match(t): return ""
         if find_ranges(t) and len(t) < 40: return ""
         if len(re.sub(r"[^A-Za-z가-힣ぁ-んァ-ン一-龥]", "", MONEYISH.sub(" ", t))) < 3 or FRAG.search(t): return ""

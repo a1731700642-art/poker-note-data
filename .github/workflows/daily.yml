@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/watch.py", "tools/extract.py", "tools/dates.py", "tools/match.py", "tools/common.py", "tools/links.py", "tools/auto.py", "tools/names.py", "tools/places.py", "sources.json", ".github/workflows/daily.yml", "state/run-request.txt"]
+    paths: ["tools/watch.py", "tools/extract.py", "tools/dates.py", "tools/match.py", "tools/common.py", "tools/links.py", "tools/auto.py", "tools/detail.py", "tools/names.py", "tools/places.py", "sources.json", ".github/workflows/daily.yml", "state/run-request.txt"]
 permissions:
   contents: write
 concurrency:
@@ -53,9 +53,12 @@ jobs:
       - name: 준비
         run: pip install -q "requests>=2.32,<3" "beautifulsoup4>=4.12,<5" "lxml>=5,<7" "playwright>=1.49,<2"
       - name: 프로그램 스스로 시험
-        run: python tests/test_dates.py && python tests/test_extract.py && python tests/test_gate.py && python tests/test_auto.py
+        run: python tests/test_dates.py && python tests/test_extract.py && python tests/test_gate.py && python tests/test_auto.py && python tests/test_detail.py
       - name: 새 대회 찾기
         run: python tools/watch.py
+        continue-on-error: true
+      - name: 참가비와 보장 상금 읽기
+        run: python tools/detail.py
         continue-on-error: true
       - name: 빠짐 점검
         run: python tools/gaps.py

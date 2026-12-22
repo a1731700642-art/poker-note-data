@@ -7,6 +7,7 @@ import sys
 
 import common as C
 import match as M
+from detail import won
 
 FULL = "more" in sys.argv; today = C.today(); td = str(today)
 def cut(L, n): return L if FULL else L[:n]
@@ -17,8 +18,9 @@ def age(at):
     try: return (C.now() - dt.datetime.fromisoformat(at)).total_seconds() / 3600
     except (TypeError, ValueError): return 999
 
-def facts(k, F, n=3):
+def facts(k, F, n=3, top=None):
     """미리 모아 둔 확인 거리: 장소와 참가비·상금 토막"""
+    if top: print(f"   Card Player 일정표: 보장 상금이 가장 큰 이벤트 {won(top['buy'], top['cur'])} · {won(top['gtd'], top['cur'])} 개런티 · {top['day']} 시작 · {top['name'][:50]}")
     ps = (F.get(k) or {}).get("pages", []); v = [x for p in ps for x in p["venue"]][:3]; m = [x for p in ps for x in p["money"]][:n]
     if v: print("   장소로 보이는 말: " + " / ".join(v))
     for x in m: print("   · " + x)
@@ -58,7 +60,7 @@ def main():
     new = waiting(cand.get("new", []), ours)
     for t, tier in (("5. 새 후보: 한국", 0), ("6. 새 후보: 아시아·태평양", 1), ("7. 새 후보: 그 밖의 큰 시리즈", 2)):
         L = [c for c in new if c["tier"] == tier]; head(t, len(L)); n = 40 if tier < 2 else 20
-        for c in cut(L, n): print(f" - {c['key']}\n   {c['start']}~{c['end']} {c['country']} {c['title'][:90]}" + (f" [{','.join(c['series'])}]" if c["series"] else "") + f" · {','.join(c['sources'])}{' · 주최사 페이지' if c['official'] else ''} · {' '.join(c['links'][:2])}" + (f"\n   ※ 앱에 자동으로 실려 있다. 확인한 뒤 문서 id 를 {done[c['key']]} 그대로 해서 넣고 참가비·상금·장소를 채운다" if c["key"] in done else f"\n   (자동으로 싣지 않은 까닭: {why[c['key']]})" if c["key"] in why else "")); facts(c["key"], F)
+        for c in cut(L, n): print(f" - {c['key']}\n   {c['start']}~{c['end']} {c['country']} {c['title'][:90]}" + (f" [{','.join(c['series'])}]" if c["series"] else "") + f" · {','.join(c['sources'])}{' · 주최사 페이지' if c['official'] else ''} · {' '.join(c['links'][:2])}" + (f"\n   ※ 앱에 자동으로 실려 있다. 확인한 뒤 문서 id 를 {done[c['key']]} 그대로 해서 넣고 참가비·상금·장소를 채운다" if c["key"] in done else f"\n   (자동으로 싣지 않은 까닭: {why[c['key']]})" if c["key"] in why else "")); facts(c["key"], F, top=c.get("top"))
         rest(L, n)
     L = [g for g in gap.get("gaps", []) if (M.d((checked.get("gap") or {}).get(g["key"])) or dt.date(2000, 1, 1)) < today - dt.timedelta(days=14)]
     head("8. 빠짐 점검(다음 일정이 나왔는지 찾아본다. 본 것은 decide.py gap)", len(L))

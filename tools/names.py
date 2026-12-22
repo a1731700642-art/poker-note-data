@@ -23,7 +23,7 @@ def tidy(t):
     """앞뒤 군더더기를 뺀다: 그림 글자, 화살표, 줄 뒤의 사이트 이름, 'Special Event:' 같은 머리말"""
     t = unicodedata.normalize("NFKC", t or ""); t = "".join(c for c in t if unicodedata.category(c) not in ("So", "Cs", "Co", "Cf"))
     t = re.split(r"\s+[|›»]\s*|\s*[›»→]\s*$", t.strip())[0]; t = re.sub(r"^\s*(?:special event|upcoming|next|festival)\s*[:\-–]\s*", "", t, flags=re.I)
-    return re.sub(r"\s+", " ", t).strip(" -–—·:,.")
+    return re.sub(r"\s+[-–]\s+[A-Z]{2}$", "", re.sub(r"\s+", " ", t).strip(" -–—·:,."))                                    # 'São Paulo - SP' 의 주 이름
 
 def from_slug(u, ser):
     """주소 끝의 이름: .../wsop-circuit-card-casino-february-2027/ → wsop circuit card casino 2027"""

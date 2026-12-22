@@ -77,11 +77,13 @@ def main():
             rep["auto"].append(f"{e['id']}: 공식 페이지에서 날짜가 확인되지 않아 {'싣지 않음' if a == 'new' else '옛 날짜를 그대로 둠'}({e.get('start')}) {e.get('source', '')}")
             if a == "date": every.append(e["raw"])
             continue
-        if a: rep["auto"].append(f"{e['id']}: " + {"new": f"새 대회로 실음 {e.get('start')}~{e.get('end')} {e['name']}", "date": f"날짜를 고쳐 실음 → {e.get('start')}~{e.get('end')}", "note": "안내를 덧붙임"}[a])
+        if a: rep["auto"].append(f"{e['id']}: " + {"new": f"새 대회로 실음 {e.get('start')}~{e.get('end')} {e['name']}", "date": f"날짜를 고쳐 실음 → {e.get('start')}~{e.get('end')}", "note": "안내를 덧붙임", "info": f"참가비와 보장 상금을 채움 {e.get('buyin', '')} · {e.get('prize', '')}"}[a])
         every.append(e)
     for e0 in every:
         e = {k: e0[k] for k in FIELDS if k in e0}; e["id"] = e0.get("id"); bad = valid(e, today)
         if e0.get("auto"): e["auto"] = e0["auto"]                          # 프로그램이 스스로 싣거나 고친 것이라는 표시
+        first = prev[e["id"]].get("added") if e["id"] in prev else td      # 앱에 처음 올라온 날. 앱이 '새로 올라온 대회'를 모아 보여 줄 때 쓴다
+        if first: e["added"] = first
         if bad:
             rep["errors"].append(f"{e.get('id')}: {bad}")
             if e.get("id") in prev and e["id"] not in ids: out.append(prev[e["id"]]); ids.add(e["id"])

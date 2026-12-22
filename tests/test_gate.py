@@ -29,7 +29,7 @@ chk("금지한 사이트는 빠지고 스토어는 남음", E["ban-1"]["url"] ==
 chk("끊긴 대회 페이지는 주최사 일정으로", E["gop-1"]["url"] == "https://gop.example.com/series" and E["gop-1"]["urlKind"] == "schedule", E["gop-1"]); chk("일정 페이지가 없으면 첫 화면으로", E["zed-1"]["url"] == "https://zed.example.org/" and E["zed-1"]["urlKind"] == "home", E["zed-1"])
 chk("옮긴 주소는 새 주소로", E["moved-1"]["url"] == "https://good.com/to"); chk("잠깐 멈춘 곳은 사흘까지 둠", E["down-1"]["url"] == "https://good.com/down" and E["down-9"]["url"] == "", (E["down-1"]["url"], E["down-9"]["url"]))
 chk("로봇을 막은 곳은 최근에 손으로 확인한 것만", E["robots-1"]["url"] and not E["robots-9"]["url"]); chk("틀린 날짜는 이전 내용 유지", E["keep-old"]["start"] == D(30), E["keep-old"]); chk("이름 없는 것·태그는 안 나감", "noname" not in E and "tag-1" not in E)
-chk("같은 id 는 하나만", sum(e["id"] == "ok-1" for e in C.load("events.json")["events"]) == 1); chk("끊긴 출처는 빠짐", E["gone-src"]["source"] == ""); chk("오래 지난 대회는 빠짐", "past-1" not in E); chk("https 가 아니면 빠짐", E["http-1"]["url"] == ""); chk("날짜 미정도 실림", "tba-1" in E)
+chk("새로 올라온 날을 적고, 전부터 있던 것에는 적지 않음", E["ok-1"].get("added") == D(0) and "added" not in E["keep-old"], (E["ok-1"].get("added"), E["keep-old"].get("added"))); chk("같은 id 는 하나만", sum(e["id"] == "ok-1" for e in C.load("events.json")["events"]) == 1); chk("끊긴 출처는 빠짐", E["gone-src"]["source"] == ""); chk("오래 지난 대회는 빠짐", "past-1" not in E); chk("https 가 아니면 빠짐", E["http-1"]["url"] == ""); chk("날짜 미정도 실림", "tba-1" in E)
 before = open(C.path("events.json"), encoding="utf-8").read(); C.save("incoming/events.json", {"updated": D(0), "events": new[:3]}); sys.stdout = open(os.devnull, "w")
 try: P.main(); stop = False
 except SystemExit as e: stop = e.code == 1
