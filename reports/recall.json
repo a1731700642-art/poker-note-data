@@ -1,12 +1,12 @@
 {
- "at": "2026-12-23 06:42:12+09:00",
- "tested": 127,
- "found": 127,
- "lost": [],
+ "at": "2026-12-23 06:58:10+09:00",
+ "tested": 130,
+ "found": 128,
+ "lost": [
+  "wsopc-horseshoe-las-vegas-2027-01",
+  "wsopc-choctaw-2027-01"
+ ],
  "unseen": [
-  "kr-r1-runner-one-s2-2027",
-  "bsop-sao-paulo-2027-03",
-  "bsop-sao-paulo-2027-07",
-  "bsop-sao-paulo-2027-11"
+  "kr-r1-runner-one-s2-2027"
  ]
 }
