@@ -1,17 +1,23 @@
-# 한 줄에 하나: 주소 [js|rss|sitemap] [find=찾을_말|찾을_말]
-https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-5 find=Hanoi|Ho_Chi_Minh|Da_Nang|Center_Point|Main_Event
-https://somuchpoker.com/events-calendar/amsp/2027/asia-millions-circuit find=Hanoi|Quads
-https://somuchpoker.com/events-calendar/tour/super-cup find=Samsung|sponsor|Ltd|Inc|Co\.|partner|presented|website|instagram
-https://mypokertrips.com/korea/2027-super-cup-in-jeju find=주최|운영|문의|공식|참가비
-https://mypokertrips.com/korea/pokerlife-fullpot-poker-x-aps-championship-2027-01-15 find=주최|운영|문의|공식|참가비|바이인
-https://www.apokerseries.com/bbs/content.php?co_id=company find=사업자|대표|주소|통신판매
-https://apislive.com/tournaments/orca01/ find=주최|운영|기간|장소|会場|主催|총상금
-https://www.thefestival.com/the-festival-series-rozvadov-2027 find=Venue|Resort|June
-https://www.thefestival.com/the-festival-series-malta-2027 find=Venue|Casino|September
-https://www.thefestival.com/the-festival-series-tallinn-2027 find=Venue|Casino|November
-https://www.thefestival.com/the-festival-series-bratislava-2027 find=Venue|Casino|Hotel
-https://meritpoker.com/tournament-calendar/
-https://www.pgt.com/schedule find=PokerGO_Cup|Poker_Masters|U.S._Poker_Open
-https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/ find=Tokyo|Osaka|Venue|Main_Event|Colossus
-https://somuchpoker.com/poker-calendar/2027 find=APPT|Special|Asia_Millions
-https://player.pokerasiamanager.com/en/tournament/267 js find=Organi|Host|Venue|Casino|Hotel
+# 새 자료처를 등록하기 전에 여기 적어 올리면 reports/explore.json 에 읽히는지 나온다
+https://metrocardclub.com/big-events/ find=2027|GTD|guarantee|buy-in
+https://sigma.world/poker/ find=manila|2027
+https://sigma.world/sigma-poker-tour/ find=manila|2027
+https://somuchpoker.com/events-calendar/amsp find=2027
+https://somuchpoker.com/events-calendar/sigma find=2027
+https://meritpoker.com/tournament-calendar/ find=onyx
+https://japanopenpoker.com/events/ find=sapporo|札幌
+https://player.pokerasiamanager.com/en/tournament/272 js find=sapporo
+https://light-three.com/korea-poker-event/ find=FINAL_NINE|APL_JEJU_2027|APL_SEOUL_2027
+https://light-three.com/pokerevent-world-japan/ find=SiGMA_Poker|Super_Circuit|Annual_Championship|High_Roller_Series|Metro_Million|Philippine_Poker_Tournament|Metro_Summer
+https://pokerguild.jp/spadie/ js find=2027|osaka|fukuoka
+https://pokerguild.jp/spadie/spadie-poker-league/ js find=44|2027
+https://acepokerleague.com/ko/event/ js find=2027
+https://acepokerleague.com/ko/ js find=2027|제주
+https://jp.olapokertour.com/series/ola-poker-tour-2027-taipei/ find=2027|main|buy|TWD|NT
+https://samurai.ajpc.jp/ find=taipei|台北
+https://nippon-series.jp/event-go-utsunomiya.html find=チケット|参加費|main|メイン
+https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026 find=main_event|buy-in|guarantee|CNY|RMB
+https://www.mpokerfest.com/ js find=2027
+https://m-poker.jp/ js find=2027|FEST
+https://dublinpokerfestival.com/ find=2027
+https://www.pokernews.com/tours/dublin-poker-festival/ find=2027
