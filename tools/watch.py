@@ -7,6 +7,8 @@
   js      처음부터 진짜 화면으로 읽는다
   rss     새 소식 목록
   sitemap 사이트가 스스로 공개하는 주소 목록. 처음 보는 주소를 알려 주고, open 에 맞는 주소는 열어서 날짜를 읽는다
+  pages   사이트맵에서 고른 모음 페이지(open)를 며칠에 나눠 돌아가며 읽는다. 시리즈마다 지난 대회와 다음 대회가 함께 적힌 페이지에 쓴다
+  links   목록 페이지에서 대회 페이지로 가는 링크(only)를 모아 하나씩 열어 이름과 날짜를 읽는다. 주최사 사이트에 가장 정확하다
   posts   공지 게시판. 처음 보는 글 제목을 알려 준다
   probe   주소 끝 번호를 하나씩 올려 보며 새 대회 페이지가 생겼는지 본다
 쓰기: python3 tools/watch.py [자료처 이름 일부 ...]"""
@@ -61,10 +63,35 @@ class Reader:
         else: return None, "날짜 없음"
         return X.item(name, a, b, fin, text[:300], "", w.get("where", src.get("where", ""))), ""
 
+def open_each(R, src, w, urls, st):
+    """대회 페이지들을 열어 날짜까지 읽는다. 한 번 본 것은 며칠(again) 뒤에 다시 보고, 하루에 여는 수(max)를 넘지 않는다"""
+    today = C.today(); td = str(today); again = str(today - dt.timedelta(days=w.get("again", 5))); near = str(today + dt.timedelta(days=45))
+    def due(v):
+        o = R.opened.get(v); 
+        if not o: return True
+        it = o.get("item")
+        if it and it["end"] < td: return o["at"] <= str(today - dt.timedelta(days=30))            # 끝난 대회는 한 달에 한 번
+        return o["at"] <= again or bool(it and it["start"] <= near and o["at"] < str(today - dt.timedelta(days=1)))   # 곧 열리는 대회는 이틀마다
+    L = sorted((v for v in urls if due(v)), key=lambda v: R.opened.get(v, {}).get("at", "")); cap = w.get("max", 25)
+    for v in L[:cap]:
+        it, why = R.event(v, src, w); R.opened[v] = {"at": td, "item": it, "why": why, "src": src["id"]}
+    st["opened"] = min(len(L), cap); st["wait"] = max(0, len(L) - cap)
+    return [R.opened[v]["item"] for v in urls if R.opened.get(v, {}).get("item")]
+
+def round_pages(R, src, w, urls, st):
+    """시리즈 모음 페이지들을 며칠에 나눠 읽고, 읽어 둔 것을 함께 돌려준다"""
+    today = C.today(); td = str(today); again = str(today - dt.timedelta(days=w.get("again", 5))); key = lambda v: "page:" + v
+    L = sorted((v for v in urls if R.opened.get(key(v), {}).get("at", "") <= again), key=lambda v: R.opened.get(key(v), {}).get("at", "")); cap = w.get("first", 80) if not any(key(v) in R.opened for v in urls) else w.get("max", 16)
+    for v in L[:cap]:
+        s2 = {"ok": False}; items, _ = R.page(v, s2, need=lambda i: True, src=src, w=w)
+        if s2["ok"] or key(v) not in R.opened: R.opened[key(v)] = {"at": td, "why": s2.get("why", ""), "items": [{k: x for k, x in i.items() if k != "ctx"} for i in items]}
+    st["opened"] = min(len(L), cap); st["wait"] = max(0, len(L) - cap)
+    return [{**i, "ctx": ""} for v in urls for i in R.opened.get(key(v), {}).get("items", [])]
+
 def read(R, src, w):
     """감시 항목 하나 → (대회들, 새 소식, 주소·글 목록, 상태)"""
     u, how = w["u"], w.get("how", "auto"); st = {"u": u, "how": how, "ok": False, "n": 0}; today = C.today(); td = str(today)
-    if how in ("rss", "sitemap"):
+    if how in ("rss", "sitemap", "pages"):
         a = C.allowed(u)
         if not a: st["why"] = "사이트가 로봇의 읽기를 막아 둠" if a is False else "robots.txt 를 읽을 수 없음"; return [], [], [], st
         o = C.fetch(u); st["st"] = o.get("st"); b = o.get("body") or ""
@@ -74,13 +101,20 @@ def read(R, src, w):
         for s in [s for s in subs if re.search(w.get("sub", "."), s)][:w.get("subs", 8)]:
             if C.allowed(s): urls += X.from_sitemap((C.fetch(s).get("body") or ""))[1]
         urls = [x for x in urls if re.search(w.get("only", "."), x[0])]; st.update(ok=bool(urls), n=len(urls), why="" if urls else "주소가 하나도 읽히지 않음"); items = []
+        if how == "pages": items = round_pages(R, src, w, sorted({x[0] for x in urls} | set(w.get("plus", []))), st); st["n"] = len(items); return items, [], [], st
         if w.get("open"):                                            # 대회 페이지로 보이는 주소는 열어서 날짜까지 읽는다. 한 번 본 것은 며칠 뒤에 다시 본다
-            fresh = str(today - dt.timedelta(days=w.get("fresh", 45))); pick = [x for x in urls if re.search(w["open"], x[0]) or (w.get("byDate") and x[1] >= fresh)]
-            due = sorted((x[0] for x in pick if R.opened.get(x[0], {}).get("at", "") <= str(today - dt.timedelta(days=w.get("again", 5)))), key=lambda v: R.opened.get(v, {}).get("at", ""))
-            for v in due[:w.get("max", 25)]:
-                it, why = R.event(v, src, w); R.opened[v] = {"at": td, "item": it, "why": why, "src": src["id"]}
-            items = [R.opened[x[0]]["item"] for x in pick if R.opened.get(x[0], {}).get("item")]; st["opened"] = len(items); st["wait"] = max(0, len(due) - w.get("max", 25))
+            fresh = str(today - dt.timedelta(days=w.get("fresh", 45))); items = open_each(R, src, w, [x[0] for x in urls if re.search(w["open"], x[0]) or (w.get("byDate") and x[1] >= fresh)], st)
         return items, [], [{"link": a, "date": b, "t": ""} for a, b in urls], st
+    if how == "links":
+        _, (html, fin) = R.page(u, st, "js" if w.get("js") else "auto", need=(lambda i: False) if w.get("js") else (lambda i: True), src=src, w=w)
+        V = []
+        for t, v in (X.anchors(html, fin) if html else []):
+            v = v.split("#")[0]
+            if re.search(w["only"], v) and v not in V and not re.search(w.get("no", r"$^"), v): V.append(v)
+        items = open_each(R, src, w, V[:w.get("top", 60)], st) if V else []; st["n"] = len(items); st["links"] = len(V); st["ok"] = bool(V)
+        if not V: st["why"] = st.get("why") or "대회 페이지로 가는 링크를 찾지 못함"; st["hints"] = [[t[:60], v[:160]] for t, v in (X.anchors(html, fin) if html else []) if HINT.search(t + " " + v) and C.domain(v) == C.domain(u)][:14]
+        elif not items: st["why"] = "대회 페이지는 있으나 날짜를 읽지 못함"
+        return items, [], [], st
     if how == "probe":                                               # .../?series_id={n}
         k = u; mem = R.opened.setdefault("probe:" + k, {"n": w["from"]}); items, got = [], 0
         for n in range(max(w["from"], mem["n"] - w.get("back", 1)), mem["n"] + w.get("span", 4) + 1):
@@ -120,7 +154,7 @@ def main():
                 for x in items: raw.append({**x, "src": s["id"], "role": s.get("role", ""), "ser": s.get("series", "")})
                 for x in ns: news.append({**x, "src": s["id"]})
                 for x in ms: maps.append({**x, "src": s["id"], "kw": bool(w.get("tell", True))})
-        C.save("state/opened.json", {k: v for k, v in R.opened.items() if k.startswith("probe:") or v.get("at", "") >= str(today - dt.timedelta(days=120))})
+        C.save("state/opened.json", {k: v for k, v in R.opened.items() if k.startswith(("probe:", "page:")) or v.get("at", "") >= str(today - dt.timedelta(days=120))})
     # 앞으로 18개월 안의 것만, 같은 대회끼리 묶기
     lim = today + dt.timedelta(days=560); groups = []; dump = []
     for x in raw:
@@ -155,7 +189,7 @@ def main():
         if dec and not (dec.get("do") == "later" and dec.get("until", "") <= td): continue
         if "moved" in res.values(): c["ours"] = [i for i, r in res.items() if r == "moved"][:3]; moved.append(c); continue
         c["tier"] = 0 if c["region"] == "KR" else 1 if c["region"] == "AS" else 2 if c["series"] else 3
-        if c["days"] == 1 and c["tier"] > 0 and not c["official"]: c["tier"] = 3
+        if c["days"] == 1 and c["tier"] > 0: c["tier"] = 3                       # 해외의 하루짜리는 큰 대회 안의 한 경기인 경우가 대부분이다
         (local if c["tier"] == 3 else cand).append(c)
     cand.sort(key=lambda c: (c["tier"], -len(c["sources"]), c["start"])); local.sort(key=lambda c: (c["start"], c["title"]))
     # 전에는 주최사 일정에 있었는데 사흘 넘게 안 보이는 우리 대회(취소·연기 의심). 그 자료처가 오늘 잘 읽힌 경우만

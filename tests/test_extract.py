@@ -30,4 +30,8 @@ E = """<html><body><ul><li><a href="/series/apt-jeju-2024/events"><h3>Jeju, Sout
 r = from_html(E, "https://q.example.com/", T, None, "Incheon, Korea"); t = {x["title"]: x for x in r}
 chk("지난 대회의 해", t.get("Jeju, South Korea 2024", {}).get("start") == "2024-04-26", r); chk("올해 대회의 해", t.get("Incheon, South Korea 2027", {}).get("start") == "2027-08-11", r)
 chk("기본 장소보다 제목의 장소", t.get("Infinity Poker Manila 2027", {}).get("country") == "필리핀", r); chk("앞말 떼기", "QPC Winter 2026 Hanoi" in t, list(t))
+F = """<html><body><h3>JOPT 2027 Grand Final</h3><ul><li><strong>開催場所</strong>: 東京</li><li><strong>開催日程</strong>：2027.04.28(水)～05.09(日)</li><li>公式サイト: <a href="https://o.example.com/">公式サイトはこちら▷</a></li></ul>
+<div class="ev"><p>Feb 25, 2027</p><p>- Mar 7, 2027</p><p>Triton ONE Jeju</p></div></body></html>"""
+r = from_html(F, "https://g.example.com/", T); t = {x["title"]: x for x in r}
+chk("이름표 줄은 위 제목이 이름", t.get("JOPT 2027 Grand Final", {}).get("end") == "2027-05-09", r); chk("날짜만 있는 글은 이름이 아님", t.get("Triton ONE Jeju", {}).get("start") == "2027-02-25", r)
 print("뽑기 시험:", "모두 통과" if not bad else f"{bad}건 틀림"); sys.exit(1 if bad else 0)

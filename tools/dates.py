@@ -20,6 +20,7 @@ YMD = r"(?P<y>20[2-4]\d)\s?(?:[.\-/]|[年년])\s?(?P<m>\d{1,2})\s?(?:[.\-/]|[月
 yMD = r"(?<!\d)(?P<y>2\d)\.\s?(?P<m>\d{1,2})\.\s?(?P<d>\d{1,2})\.?"                        # 26. 12. 7
 KMD = r"(?P<m>\d{1,2})\s?[月월]\s?(?P<d>\d{1,2})\s?[日일]"
 SMD = r"(?<![\d.:/])(?P<m>\d{1,2})\s?[./]\s?(?P<d>\d{1,2})(?![\d:%]|[./]\d)"                # 1.28, 1/28
+DMY = r"(?<![\d.])(?P<d>\d{1,2})\.\s?(?P<m>\d{1,2})\.\s?(?P<y>20[2-4]\d)"                      # 11. 1. 2027 (유럽식)
 FULL = [MD, DM, YMD, yMD, KMD, SMD]
 
 PATS = []
@@ -28,6 +29,8 @@ for a in FULL:                                                   # 날짜 ~ 날�
         if a is SMD and b not in (SMD, KMD): continue
         if a is yMD and b not in (yMD, SMD): continue
         PATS.append(re.compile(n(a, 1) + DOW + CONN + n(b, 2), re.I))
+PATS.append(re.compile(n(DMY, 1) + DOW + CONN + n(DMY, 2), re.I))
+PATS.append(re.compile(rf"(?<![\d.])(?P<d1>\d{{1,2}})\.\s?(?P<m1>\d{{1,2}})\.{DOW}{CONN}(?P<d2>\d{{1,2}})\.\s?(?P<m2>\d{{1,2}})\.\s?(?P<y2>20[2-4]\d)", re.I))      # 1. 1. - 11. 1. 2027
 PATS.append(re.compile(rf"(?P<m1>{M})\s*(?P<d1>\d{{1,2}}){ORD}{DOW}{CONN}(?P<d2>\d{{1,2}}){ORD}(?!\s*(?:{M}|:|\d|%))(?:\s*,?\s*(?P<y2>20[2-4]\d))?", re.I))   # Jan 22-31, 2027
 PATS.append(re.compile(rf"(?<![\d.])(?P<d1>\d{{1,2}}){ORD}{CONN}(?P<d2>\d{{1,2}}){ORD}\s*(?:of\s+)?(?P<m2>{M})(?:\s*,?\s*(?P<y2>20[2-4]\d))?", re.I))              # 22-31 Jan 2027
 PATS.append(re.compile(rf"(?:(?P<y1>20[2-4]\d)\s?[年년.\-/]\s?)?(?P<m1>\d{{1,2}})\s?[月월]\s?(?P<d1>\d{{1,2}})\s?[日일]?{DOW}{CONN}(?P<d2>\d{{1,2}})\s?[日일]", re.I))       # 2027년 1월 28일~31일
@@ -75,7 +78,7 @@ def find_ranges(text, today=None, year=None, max_days=100):
 def find_days(text, today=None, year=None):
     """하루짜리 날짜까지 모두 찾는다(연결 검수에서 '이 날짜가 페이지에 적혀 있나'를 볼 때 쓴다)"""
     today = today or dt.date.today(); out = set()
-    for p in (MD, DM, YMD, yMD, KMD, SMD):
+    for p in (MD, DM, YMD, yMD, DMY, KMD, SMD):
         for m in re.finditer(p, text, re.I):
             g = m.groupdict(); mo, d, y = _mon(g["m"]), int(g["d"]), _yr(g.get("y"))
             if not (1 <= mo <= 12 and 1 <= d <= 31): continue

@@ -20,7 +20,8 @@ def main():
                 out.append(x); print(x["st"], x["n"], u, flush=True); continue
             items, (html, fin) = R.page(u, st, how, need=lambda i: len(i) >= 1)
             A = X.anchors(html, fin) if html else []; ext = sorted({C.host(v) for _, v in A if C.domain(v) != C.domain(u)} - {""})
-            out.append({"u": u, "st": st.get("st"), "ok": st["ok"], "why": st.get("why", ""), "by": st.get("by"), "final": fin, "title": st.get("title", ""), "text": st.get("text"), "n": len(items), "items": [[i["title"][:70], i["start"], i["end"], i["country"], i["link"][:140]] for i in items[:25]],
+            tx = C.page_text(html)[1] if html and len(items) < 3 else ""; bits = [tx[max(0, m.start() - 45):m.end() + 35] for m in list(X.QUICK.finditer(tx))[:400:max(1, len(X.QUICK.findall(tx)) // 14 or 1)]][:14]
+            out.append({"u": u, "bits": bits, "st": st.get("st"), "ok": st["ok"], "why": st.get("why", ""), "by": st.get("by"), "final": fin, "title": st.get("title", ""), "text": st.get("text"), "n": len(items), "items": [[i["title"][:70], i["start"], i["end"], i["country"], i["link"][:140]] for i in items[:25]],
                         "hints": [[t[:50], v[:150]] for t, v in A if HINT.search(t + " " + v) and C.domain(v) == C.domain(u)][:25], "ext": ext[:25]}); print(st.get("st"), len(items), u, st.get("why", ""), flush=True)
     C.save("reports/explore.json", {"at": str(C.now()), "pages": out})
 
