@@ -1,11 +1,10 @@
 {
- "at": "2026-12-23 02:23:02+09:00",
+ "at": "2026-12-23 02:37:16+09:00",
  "count": {
-  "ok": 83,
+  "ok": 86,
   "blocked": 13,
   "robots": 2,
-  "gone": 1,
-  "down": 1
+  "gone": 2
  },
  "problems": [
   {
@@ -18,12 +17,12 @@
    "events": []
   },
   {
-   "u": "https://metrocardclub.com/",
-   "state": "down",
-   "why": "응답 없음",
+   "u": "https://www.poker-dream.com/en",
+   "state": "gone",
+   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
    "final": "",
    "bad": 1,
-   "lastOk": "2026-12-23",
+   "lastOk": "",
    "events": []
   }
  ],

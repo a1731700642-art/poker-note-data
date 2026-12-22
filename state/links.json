@@ -1085,7 +1085,7 @@
   "state": "gone",
   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
   "st": 200,
-  "at": "2026-12-23 02:23:02+09:00",
+  "at": "2026-12-23 02:37:16+09:00",
   "title": "ASIA SERIES POKER TOUR | ASPT Official Site",
   "lastOk": "",
   "bad": 1,
@@ -1222,13 +1222,13 @@
   "about": {}
  },
  "https://metrocardclub.com/": {
-  "state": "down",
-  "why": "응답 없음",
-  "st": null,
-  "at": "2026-12-23 02:23:02+09:00",
-  "title": "",
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:37:16+09:00",
+  "title": "Metro Card Club – The Biggest and Best Card Room in the Country",
   "lastOk": "2026-12-23",
-  "bad": 1,
+  "bad": 0,
   "about": {}
  },
  "https://a1731700642-art.github.io/poker-note-data/privacy.html": {
@@ -1307,6 +1307,36 @@
   "st": 200,
   "at": "2026-12-23 02:23:02+09:00",
   "title": "PARADISE CITY POKER SERIES",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://www.poker-dream.com/en": {
+  "state": "gone",
+  "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
+  "st": 200,
+  "at": "2026-12-23 02:37:16+09:00",
+  "title": "Poker Dream - Dream The Impossible",
+  "lastOk": "",
+  "bad": 1,
+  "about": {}
+ },
+ "https://quadspoker.vn/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:37:16+09:00",
+  "title": "하노이 포커 클럽 | Quads Poker Club",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://www.apokerseries.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:37:16+09:00",
+  "title": "APOKERSERIES",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
