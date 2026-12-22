@@ -32,4 +32,4 @@ def land(text): return next((k for k, p in LAND if p.search(text or "")), "")
 
 def cities(name, city=""):
     """이름과 도시 칸에 나오는 도시 모두"""
-    return {k for k, _, p in CITY if p.search(name or "") or k in (city or "")}
+    ct = set(re.split(r"[^가-힣]+", city or "")); return {k for k, _, p in CITY if p.search(name or "") or k in ct}

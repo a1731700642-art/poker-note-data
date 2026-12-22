@@ -14,8 +14,9 @@ Y = r"(?P<{0}>20[2-4]\d)"
 def n(p, i):  # 이름 있는 묶음을 번호로 구분한다
     return p.replace("<d>", f"<d{i}>").replace("<m>", f"<m{i}>").replace("<y>", f"<y{i}>")
 
-MD = rf"(?:{WD})?(?P<m>{M})\s*(?P<d>\d{{1,2}}){ORD}(?:\s*,?\s*(?P<y>20[2-4]\d))?"          # Jan 22, 2027
-DM = rf"(?:{WD})?(?P<d>\d{{1,2}}){ORD}\s*(?:of\s+)?(?P<m>{M})(?:\s*,?\s*(?P<y>20[2-4]\d))?"  # 22 Jan 2027
+YY = r"20[2-4]\d|['’]2\d(?!\d)"                                                         # 2027, '27
+MD = rf"(?:{WD})?(?P<m>{M})\s*(?P<d>\d{{1,2}}){ORD}(?:\s*,?\s*(?P<y>{YY}))?"                 # Jan 22, 2027
+DM = rf"(?:{WD})?(?P<d>\d{{1,2}}){ORD}\s*(?:of\s+)?(?P<m>{M})(?:\s*,?\s*(?P<y>{YY}))?"                       # 22 Jan 2027
 YMD = r"(?P<y>20[2-4]\d)\s?(?:[.\-/]|[年년])\s?(?P<m>\d{1,2})\s?(?:[.\-/]|[月월])\s?(?P<d>\d{1,2})\s?[日일.]?"
 yMD = r"(?<!\d)(?P<y>2\d)\.\s?(?P<m>\d{1,2})\.\s?(?P<d>\d{1,2})\.?"                        # 26. 12. 7
 KMD = r"(?P<m>\d{1,2})\s?[月월]\s?(?P<d>\d{1,2})\s?[日일]"
@@ -37,13 +38,18 @@ PATS.append(re.compile(rf"(?:(?P<y1>20[2-4]\d)\s?[年년.\-/]\s?)?(?P<m1>\d{{1,2
 PATS.append(re.compile(rf"(?P<y1>20[2-4]\d)\.\s?(?P<m1>\d{{1,2}})\.\s?(?P<d1>\d{{1,2}})\.?{DOW}{CONN}(?P<m2>\d{{1,2}})\.\s?(?P<d2>\d{{1,2}})(?![\d.])", re.I))   # 2027.01.28 ~ 01.31
 PATS.append(re.compile(rf"(?P<m1>{M})\s*(?P<d1>\d{{1,2}})\s+(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+\d+\s+days?\s+(?P<m2>{M})\s*(?P<d2>\d{{1,2}})", re.I))              # Feb 12 Fri 11 days Feb 22
 
+# 포르투갈어·스페인어: 18 a 24 de março de 2027, 27 de febrero al 7 de marzo de 2027
+LM = r"(?:janeiro|fevereiro|mar[cç]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro|enero|febrero|marzo|mayo|junio|julio|septiembre|setiembre|octubre|noviembre|diciembre)"
+LMON = {k: i + 1 for i, ks in enumerate(("jan ene", "fev feb", "mar", "abr", "mai may", "jun", "jul", "ago", "set sep", "out oct", "nov", "dez dic")) for k in ks.split()}
+PATS.append(re.compile(rf"(?<![\d.])(?P<d1>\d{{1,2}})\s+(?:de\s+(?P<m1>{LM})\s+(?:de\s+(?P<y1>20[2-4]\d)\s+)?)?(?:a|al|e|y|até|hasta|-|–)\s+(?P<d2>\d{{1,2}})\s+de\s+(?P<m2>{LM})(?:\s+(?:de|del)\s+(?P<y2>20[2-4]\d))?", re.I))
+
 def _mon(s):
     if s is None: return None
-    return int(s) if s.isdigit() else MON.get(s[:3].lower())
+    return int(s) if s.isdigit() else MON.get(s[:3].lower()) or LMON.get(s[:3].lower())
 
 def _yr(s):
     if s is None: return None
-    return int(s) + 2000 if len(s) == 2 else int(s)
+    s = s.lstrip("'’"); return int(s) + 2000 if len(s) == 2 else int(s)
 
 def _mk(y, m, d):
     try: return dt.date(y, m, d)

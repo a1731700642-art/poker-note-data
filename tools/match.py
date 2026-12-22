@@ -70,9 +70,13 @@ def beside(A, K):
     return any(up(x) == up(y) and "/" in up(x) for x in A for y in K if x != y)
 
 def apart(a, k):
-    """같은 시리즈가 비슷한 때 열더라도 다른 대회라는 증거: 도시가 다르거나, 주최사 사이트에 페이지가 따로 있다"""
+    """같은 시리즈가 비슷한 때 열더라도 다른 대회라는 증거: 나라나 도시가 다르거나, 주최사 사이트에 페이지가 따로 있다"""
     if a["u"] & k["u"] or a["x"] & k["x"] or a["ci"] & k["ci"]: return False
-    return bool(a["ci"] and k["ci"]) or beside(a["u"], k["u"])
+    return bool(a["ci"] and k["ci"]) or bool(a["c"] and k["c"] and a["c"] != k["c"]) or beside(a["u"], k["u"])
+
+def clash(a, k):
+    """어느 대회인지 가려 주는 말이 양쪽에 다 있는데 하나도 겹치지 않는다: 'WPT Seminole' 과 'WPT Cambodia'"""
+    return bool(a["x"] and k["x"]) and not (a["x"] & k["x"] or a["ci"] & k["ci"] or a["u"] & k["u"])
 
 def grade(a, k):
     """a: 후보, k: 우리 일정 → (known 이미 있음 / moved 날짜가 달라진 듯 / '' 다른 대회, 확실한 정도 0~2)"""

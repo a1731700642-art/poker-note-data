@@ -8,6 +8,7 @@
   rss     새 소식 목록
   sitemap 사이트가 스스로 공개하는 주소 목록. 처음 보는 주소를 알려 주고, open 에 맞는 주소는 열어서 날짜를 읽는다
   pages   사이트맵에서 고른 모음 페이지(open)를 며칠에 나눠 돌아가며 읽는다. 시리즈마다 지난 대회와 다음 대회가 함께 적힌 페이지에 쓴다
+  months  달마다 페이지가 따로 있는 달력. 주소의 {Y}/{M} 을 이번 달부터 next 달까지 바꿔 가며, 하루에 몇 장씩(max) 돌아가며 읽는다
   links   목록 페이지에서 대회 페이지로 가는 링크(only)를 모아 하나씩 열어 이름과 날짜를 읽는다. 주최사 사이트에 가장 정확하다
   posts   공지 게시판. 처음 보는 글 제목을 알려 준다
   probe   주소 끝 번호를 하나씩 올려 보며 새 대회 페이지가 생겼는지 본다
@@ -113,13 +114,18 @@ def round_pages(R, src, w, urls, st):
     L = sorted((v for v in urls if R.opened.get(key(v), {}).get("at", "") <= again), key=lambda v: R.opened.get(key(v), {}).get("at", "")); cap = w.get("first", 80) if not any(key(v) in R.opened for v in urls) else w.get("max", 16)
     for v in L[:cap]:
         s2 = {"ok": False}; items, _ = R.page(v, s2, need=lambda i: True, src=src, w=w)
-        if s2["ok"] or key(v) not in R.opened: R.opened[key(v)] = {"at": td, "why": s2.get("why", ""), "items": [{k: x for k, x in i.items() if k != "ctx"} for i in items]}
+        if s2["ok"] or key(v) not in R.opened: R.opened[key(v)] = {"at": td, "ok": s2["ok"], "why": s2.get("why", ""), "items": [{k: x for k, x in i.items() if k != "ctx"} for i in items]}
     st["opened"] = min(len(L), cap); st["wait"] = max(0, len(L) - cap)
     return [{**i, "ctx": ""} for v in urls for i in R.opened.get(key(v), {}).get("items", [])]
 
 def read(R, src, w):
     """감시 항목 하나 → (대회들, 새 소식, 주소·글 목록, 상태)"""
     u, how = w["u"], w.get("how", "auto"); st = {"u": u, "how": how, "ok": False, "n": 0}; today = C.today(); td = str(today)
+    if how == "months":
+        a = C.allowed(u)
+        if not a: st["why"] = "사이트가 로봇의 읽기를 막아 둠" if a is False else "robots.txt 를 읽을 수 없음"; return [], [], [], st
+        ym = [(today.year * 12 + today.month - 1 + n) for n in range(w.get("next", 14))]; urls = [u.replace("{Y}", str(m // 12)).replace("{M}", f"{m % 12 + 1:02d}") for m in ym]
+        items = round_pages(R, src, {"again": 3, "max": 6, "first": 20, **w}, urls, st); st["n"] = len(items); st["ok"] = any(R.opened.get("page:" + v, {}).get("ok") for v in urls); st["why"] = "" if items else "달력이 읽히지 않음"; return items, [], [], st
     if how in ("rss", "sitemap", "pages"):
         a = C.allowed(u)
         if not a: st["why"] = "사이트가 로봇의 읽기를 막아 둠" if a is False else "robots.txt 를 읽을 수 없음"; return [], [], [], st
@@ -162,10 +168,22 @@ def read(R, src, w):
         if html: st["hints"] = [[t[:60], v[:160]] for t, v in X.anchors(html, fin) if HINT.search(t + " " + v) and C.domain(v) == C.domain(u)][:14]
     return items, [], [], st
 
+def readied(raw):
+    """견줄 모양으로 바꾼다. 여러 대회가 한 주소를 같이 쓰면 그 주소는 모음 페이지이므로 '같은 페이지면 같은 대회'라는 증거로 쓰지 않는다"""
+    D = {}
+    for x in raw: D.setdefault(C.norm(x["link"]) if x["link"] else "", set()).add(x["start"])
+    many = {u for u, s in D.items() if len(s) > 2 or (len(s) == 2 and abs((M.d(max(s)) - M.d(min(s))).days) > 14)}; out = []
+    for x in raw:
+        p = M.prep({**x, "link": "" if not x["link"] or C.norm(x["link"]) in many else x["link"]})
+        if x["ser"]: p["b"].add(x["ser"])
+        out.append(p)
+    return out
+
 def sift(raw, ours, decided, seen, listed, today):
     """읽은 것을 같은 대회끼리 묶고 우리 일정과 견준다 → 새 후보(new), 날짜가 달라진 우리 대회(moved), 지역 대회(local), 취소 표시가 붙은 것(gone), 이미 있는 수(known), 읽은 것 전부(dump), 같은 대회로 보고 넘겼지만 이름이 다른 것(doubt)"""
     td = str(today); known = [M.prep(e) for e in ours]
     lim = today + dt.timedelta(days=560); groups = []; dump = []                                               # 앞으로 18개월 안의 것만
+    L = []
     for x in raw:
         a, b = M.d(x["start"]), M.d(x["end"])
         if not a or not b: continue
@@ -173,12 +191,12 @@ def sift(raw, ours, decided, seen, listed, today):
         if len(ty) == 1 and b.year + 1 in ty: a, b = next_year(a), next_year(b); x = {**x, "start": str(a), "end": str(b)}
         if b < today or a > lim or (b - a).days > 75: continue
         if C.domain(x["link"]) in SOCIAL and (len(x["title"]) > 60 or N.NOISE.search(x["title"])): continue       # 사이트에 붙어 나오는 SNS 글의 문장
-        p = M.prep(x)
-        if x["ser"]: p["b"].add(x["ser"])
+        L.append(x)
+    for x, p in zip(L, readied(L)):
         dump.append([x["src"], x["title"], x["start"], x["end"], x["country"], x["link"]]); hit = None
         for g in groups:                                                    # 가장 확실하게 맞는 묶음에 넣는다. 같은 나라에서 비슷한 때 열리는 같은 시리즈의 다른 대회와 섞이지 않게
             v, n = M.best(g["p"][:8], p)
-            if v == "known" and n > (hit[0] if hit else 0): hit = (n, g)
+            if v == "known" and n > (hit[0] if hit else 0) and (n == 2 or not any(M.clash(p, q) for q in g["p"][:8])): hit = (n, g)
             if n == 2 and hit: break
         hit = hit and hit[1]
         if hit: hit["p"].append(p); hit["x"].append(x)
@@ -219,7 +237,7 @@ def sift(raw, ours, decided, seen, listed, today):
         if M.closed(c, decided, td): continue
         if "moved" in res.values(): c["ours"] = [i for i, r in res.items() if r == "moved"][:3]; moved.append(c); continue
         c["tier"] = 0 if c["region"] == "KR" else 1 if c["region"] == "AS" else 2 if c["series"] else 3
-        if all(q.get("low") for q in xs): c["tier"] = 3                          # 지역 대회가 많은 곳에서만 보인 것
+        if all(q.get("low") for q in xs) and c["region"] not in ("KR", "AS"): c["tier"] = 3                          # 지역 대회가 많은 곳에서만 보인 것
         if c["days"] == 1 and c["tier"] > 0: c["tier"] = 3                       # 해외의 하루짜리는 큰 대회 안의 한 경기인 경우가 대부분이다
         (local if c["tier"] == 3 else cand).append(c)
     cand.sort(key=lambda c: (c["tier"], -len(c["sources"]), c["start"])); local.sort(key=lambda c: (c["start"], c["title"]))

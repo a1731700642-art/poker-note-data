@@ -3,13 +3,13 @@
 다시 찾지 못한 것이 있으면 같은 처지의 새 대회도 놓친다는 뜻이다. 어느 자료처에도 안 보이는 대회는 자료처를 더해야 할 곳이다. 결과는 reports/recall.json"""
 import common as C
 import match as M
-from watch import sift
+from watch import readied, sift
 
 def main():
     today = C.today(); info = {s["id"]: s for s in C.load("sources.json", []) or []}; raw = []
     for i, t, a, b, co, u in C.load("state/items.json", []) or []:
         s = info.get(i, {}); raw.append({"title": t, "start": a, "end": b, "country": co, "region": next((g for n, g, _ in C.PLACES if n == co), ""), "link": u, "src": i, "role": s.get("role", ""), "ser": s.get("series", ""), "low": bool(s.get("low"))})
-    ours = [e for e in (C.load("incoming/events.json") or {"events": []})["events"] if e.get("start") and e["end"] >= str(today)]; P = [M.prep({**x, "series": x["ser"] or None}) for x in raw]; base = {c["key"] for k in ("new", "moved", "local") for c in sift(raw, ours, {}, {}, {}, today)[k]}
+    ours = [e for e in (C.load("incoming/events.json") or {"events": []})["events"] if e.get("start") and e["end"] >= str(today)]; P = readied(raw); base = {c["key"] for k in ("new", "moved", "local") for c in sift(raw, ours, {}, {}, {}, today)[k]}
     found, none, lost = 0, [], []
     for e in ours:
         k = M.prep(e)
