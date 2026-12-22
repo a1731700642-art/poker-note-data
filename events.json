@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "note": "추가 89 · 수정 10 · 삭제 0",
+ "note": "추가 92 · 수정 15 · 삭제 0",
  "linksAt": "2026-12-23",
  "events": [
   {
@@ -562,9 +562,9 @@
    "buyin": "서머 시리즈(1/8~20) 메인 AUD 1,500. 하이롤러 시리즈(1/17~2/4) 메인 AUD 8,000 · 1/22~26. 하이롤러는 AUD 5,000~10만",
    "prize": "서머 시리즈 메인 AUD 30만 개런티",
    "entry": "현장 직접 등록. 새틀라이트 있음",
-   "url": "",
-   "source": "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-summer-series",
-   "sourceName": "SoMuchPoker",
+   "url": "https://australianpokertour.com.au/SeriesDetail?id=6a39dc1d6c2b79d538560ea4",
+   "source": "https://australianpokertour.com.au/SeriesDetail?id=6a39dc1d6c2b79d538560ea4",
+   "sourceName": "Australian Poker Tour 공식",
    "checked": "2026-12-23",
    "korea": false,
    "note": "이어서 열리는 두 시리즈를 함께 적었습니다. 아시안 포커 투어(APT)와는 다른 대회입니다.",
@@ -576,7 +576,8 @@
    "en": "Australian Poker Tour Summer Series · High Roller Series 2027",
    "series": "auspt",
    "id": "australian-poker-tour-melbourne-2027-01",
-   "urlKind": ""
+   "urlKind": "event",
+   "linkAt": "2026-12-23"
   },
   {
    "name": "PokerStars Open Campione",
@@ -1433,6 +1434,30 @@
    "linkAt": "2026-12-23"
   },
   {
+   "name": "오스트레일리안 포커 투어 애들레이드 2027",
+   "tour": "ETC",
+   "organizer": "Australian Poker Tour",
+   "venue": "크라운 플라자 애들레이드 모슨 레이크스",
+   "city": "애들레이드",
+   "country": "호주",
+   "start": "2027-02-12",
+   "end": "2027-02-22",
+   "buyin": "",
+   "prize": "",
+   "entry": "세부 일정 발표 전",
+   "url": "https://australianpokertour.com.au/",
+   "source": "https://australianpokertour.com.au/",
+   "sourceName": "Australian Poker Tour 공식",
+   "checked": "2026-12-23",
+   "korea": false,
+   "note": "아시안 포커 투어(APT)와는 다른 대회입니다.",
+   "en": "Australian Poker Tour Adelaide Champs II",
+   "series": "auspt",
+   "id": "australian-poker-tour-adelaide-2027-02",
+   "urlKind": "home",
+   "linkAt": "2026-12-23"
+  },
+  {
    "name": "Gods of Poker 타이베이 2027",
    "tour": "ETC",
    "organizer": "Gods of Poker",
@@ -1473,7 +1498,7 @@
    "buyin": "",
    "prize": "",
    "entry": "세부 일정 발표 전",
-   "url": "",
+   "url": "https://grandloyal.vn/series",
    "source": "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-vii-2027",
    "sourceName": "SoMuchPoker",
    "checked": "2026-12-23",
@@ -1481,7 +1506,8 @@
    "en": "Grand Loyal Poker Championship VII 2027",
    "series": "glpc",
    "id": "grand-loyal-7-2027",
-   "urlKind": ""
+   "urlKind": "schedule",
+   "linkAt": "2026-12-23"
   },
   {
    "name": "필리핀 포커 토너먼트 (PPT) 2027",
@@ -1577,7 +1603,7 @@
    "buyin": "메인 이벤트 AUD 1,500 · 2/28~3/15. 하이롤러 AUD 2,500 · 3/6~7, 샷클락 챌린지 AUD 5,000",
    "prize": "",
    "entry": "현장 직접 등록. 메인 새틀라이트 AUD 180, 350",
-   "url": "",
+   "url": "https://www.playapl.com/",
    "source": "https://somuchpoker.com/events-calendar/australian-poker-league/2027/apl-million-sydney-2027",
    "sourceName": "SoMuchPoker",
    "checked": "2026-12-23",
@@ -1591,7 +1617,8 @@
    "en": "APL Million Sydney 2027",
    "series": "auleague",
    "id": "apl-million-sydney-2027",
-   "urlKind": ""
+   "urlKind": "home",
+   "linkAt": "2026-12-23"
   },
   {
    "name": "R1 러너원 포커 시리즈 시즌2 (RUNNER ONE)",
@@ -2004,6 +2031,30 @@
    "linkAt": "2026-12-23"
   },
   {
+   "name": "오스트레일리안 포커 투어 시드니 2027",
+   "tour": "ETC",
+   "organizer": "Australian Poker Tour",
+   "venue": "리비즈비 워커스 클럽",
+   "city": "시드니",
+   "country": "호주",
+   "start": "2027-03-19",
+   "end": "2027-03-29",
+   "buyin": "",
+   "prize": "",
+   "entry": "세부 일정 발표 전",
+   "url": "https://australianpokertour.com.au/",
+   "source": "https://australianpokertour.com.au/",
+   "sourceName": "Australian Poker Tour 공식",
+   "checked": "2026-12-23",
+   "korea": false,
+   "note": "아시안 포커 투어(APT)와는 다른 대회입니다.",
+   "en": "Australian Poker Tour Sydney Champs II",
+   "series": "auspt",
+   "id": "australian-poker-tour-sydney-2027-03",
+   "urlKind": "home",
+   "linkAt": "2026-12-23"
+  },
+  {
    "name": "2027 WSOP Europe",
    "tour": "WSOP",
    "organizer": "World Series of Poker",
@@ -2156,6 +2207,30 @@
    "series": "aussie",
    "id": "aussie-millions-2027",
    "urlKind": ""
+  },
+  {
+   "name": "오스트레일리안 포커 투어 멜버른 2027 (4월)",
+   "tour": "ETC",
+   "organizer": "Australian Poker Tour",
+   "venue": "Crown Melbourne",
+   "city": "멜버른",
+   "country": "호주",
+   "start": "2027-04-08",
+   "end": "2027-04-18",
+   "buyin": "",
+   "prize": "",
+   "entry": "세부 일정 발표 전",
+   "url": "https://australianpokertour.com.au/",
+   "source": "https://australianpokertour.com.au/",
+   "sourceName": "Australian Poker Tour 공식",
+   "checked": "2026-12-23",
+   "korea": false,
+   "note": "아시안 포커 투어(APT)와는 다른 대회입니다. 같은 기간에 같은 곳에서 오지 밀리언스도 열립니다.",
+   "en": "Australian Poker Tour Melbourne Champs IV",
+   "series": "auspt",
+   "id": "australian-poker-tour-melbourne-2027-04",
+   "urlKind": "home",
+   "linkAt": "2026-12-23"
   },
   {
    "name": "센터피 포커 마스터 시즌6 (하노이)",
@@ -2412,7 +2487,7 @@
    "buyin": "",
    "prize": "",
    "entry": "세부 일정 발표 전",
-   "url": "",
+   "url": "https://grandloyal.vn/series",
    "source": "https://somuchpoker.com/poker-calendar/2027",
    "sourceName": "SoMuchPoker",
    "checked": "2026-12-23",
@@ -2420,7 +2495,8 @@
    "en": "Grand Loyal Poker Championship VIII 2027",
    "series": "glpc",
    "id": "grand-loyal-8-2027",
-   "urlKind": ""
+   "urlKind": "schedule",
+   "linkAt": "2026-12-23"
   },
   {
    "name": "AJPC 사무라이 서킷 타이베이 2027",
@@ -2794,7 +2870,7 @@
    "buyin": "",
    "prize": "",
    "entry": "세부 일정 발표 전",
-   "url": "",
+   "url": "https://grandloyal.vn/series",
    "source": "https://somuchpoker.com/poker-calendar/2027",
    "sourceName": "SoMuchPoker",
    "checked": "2026-12-23",
@@ -2802,7 +2878,8 @@
    "en": "Grand Loyal Poker Championship IX 2027",
    "series": "glpc",
    "id": "grand-loyal-9-2027",
-   "urlKind": ""
+   "urlKind": "schedule",
+   "linkAt": "2026-12-23"
   },
   {
    "name": "Infinity Poker Manila 2027",
@@ -3116,7 +3193,7 @@
    "buyin": "",
    "prize": "",
    "entry": "세부 일정 발표 전",
-   "url": "",
+   "url": "https://grandloyal.vn/series",
    "source": "https://somuchpoker.com/poker-calendar/2027",
    "sourceName": "SoMuchPoker",
    "checked": "2026-12-23",
@@ -3124,7 +3201,8 @@
    "en": "Grand Loyal Poker Championship X Ultimate Showdown 2027",
    "series": "glpc",
    "id": "grand-loyal-10-2027",
-   "urlKind": ""
+   "urlKind": "schedule",
+   "linkAt": "2026-12-23"
   },
   {
    "name": "APT Championship 2027",

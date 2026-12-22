@@ -2357,5 +2357,95 @@
     "match"
    ]
   }
+ },
+ "https://australianpokertour.com.au/SeriesDetail?id=6a39dc1d6c2b79d538560ea4": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:48:21+09:00",
+  "title": "Series Detail | APT Tournament Schedule",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "australian-poker-tour-melbourne-2027-01": [
+    0.0,
+    "none"
+   ]
+  }
+ },
+ "https://australianpokertour.com.au/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:48:21+09:00",
+  "title": "APT Tournament Schedule",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "australian-poker-tour-adelaide-2027-02": [
+    0.0,
+    "none"
+   ],
+   "australian-poker-tour-sydney-2027-03": [
+    0.0,
+    "none"
+   ],
+   "australian-poker-tour-melbourne-2027-04": [
+    0.17,
+    "none"
+   ]
+  }
+ },
+ "https://grandloyal.vn/series": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:48:21+09:00",
+  "title": "Grand Loyal",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "grand-loyal-7-2027": [
+    0.2,
+    "other"
+   ],
+   "grand-loyal-8-2027": [
+    0.2,
+    "match"
+   ],
+   "grand-loyal-9-2027": [
+    0.2,
+    "other"
+   ],
+   "grand-loyal-10-2027": [
+    0.5,
+    "other"
+   ]
+  }
+ },
+ "https://www.playapl.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:48:21+09:00",
+  "title": "Australian Poker League",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "apl-million-sydney-2027": [
+    0.25,
+    "none"
+   ]
+  }
+ },
+ "https://grandloyal.vn/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:48:21+09:00",
+  "title": "Grand Loyal",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
  }
 }
