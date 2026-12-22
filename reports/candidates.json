@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 01:31:41+09:00",
- "known": 16,
+ "at": "2026-12-23 01:44:00+09:00",
+ "known": 17,
  "new": [
   {
    "key": "2026-11-30-online-to-offline",
@@ -99,82 +99,6 @@
    "tier": 0
   },
   {
-   "key": "2027-01-30-jeju-classic-south-korea-2026",
-   "title": "Jeju Classic, South Korea 2026",
-   "start": "2027-01-30",
-   "end": "2027-02-08",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-jeju-classic-south-korea-2026/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-04-26-jeju-south-korea-2024",
-   "title": "Jeju, South Korea 2024",
-   "start": "2027-04-26",
-   "end": "2027-05-05",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-jeju-2024/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-08-01-incheon-south-korea-2025",
-   "title": "Incheon, South Korea 2025",
-   "start": "2027-08-01",
-   "end": "2027-08-10",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2025/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-08-07-incheon-south-korea-2026",
-   "title": "Incheon, South Korea 2026",
-   "start": "2027-08-07",
-   "end": "2027-08-16",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2026/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
    "key": "2027-08-11-incheon-south-korea-2027",
    "title": "Incheon, South Korea 2027",
    "start": "2027-08-11",
@@ -194,31 +118,10 @@
    "tier": 0
   },
   {
-   "key": "2027-08-20-infinity-poker-manila-2027",
-   "title": "Infinity Poker Manila 2027",
-   "start": "2027-08-20",
-   "end": "2027-08-29",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "infip"
-   ],
-   "sources": [
-    "infip"
-   ],
-   "links": [
-    "https://infinitypoker.co/editions/philippines"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-08-25-incheon-south-korea-2023",
-   "title": "Incheon, South Korea 2023",
-   "start": "2027-08-25",
-   "end": "2027-09-03",
+   "key": "2027-10-01-jeju-south-korea-2027",
+   "title": "Jeju, South Korea 2027",
+   "start": "2027-10-01",
+   "end": "2027-10-10",
    "country": "한국",
    "region": "KR",
    "series": [],
@@ -226,45 +129,7 @@
     "apt"
    ],
    "links": [
-    "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2023/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-09-25-jeju-south-korea-2026",
-   "title": "Jeju, South Korea 2026",
-   "start": "2027-09-25",
-   "end": "2027-10-07",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2026/events"
-   ],
-   "official": true,
-   "days": 13,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-09-26-jeju-south-korea-2025",
-   "title": "Jeju, South Korea 2025",
-   "start": "2027-09-26",
-   "end": "2027-10-05",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2025/events"
+    "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2027"
    ],
    "official": true,
    "days": 10,
@@ -297,8 +162,8 @@
    "tier": 1
   },
   {
-   "key": "2026-12-12-ongoing-qpc-winter-2026-hanoi-quads-hanoi-poker-club",
-   "title": "Ongoing QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
+   "key": "2026-12-12-qpc-winter-2026-hanoi-quads-hanoi-poker-club",
+   "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
    "start": "2026-12-12",
    "end": "2026-12-23",
    "country": "베트남",
@@ -320,8 +185,8 @@
    "tier": 1
   },
   {
-   "key": "2026-12-18-ongoing-cpg-masters-2026-sanya-jw-marriott-sanya-dadonghai-b",
-   "title": "Ongoing CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
+   "key": "2026-12-18-cpg-masters-2026-sanya-jw-marriott-sanya-dadonghai-bay",
+   "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
    "start": "2026-12-18",
    "end": "2026-12-24",
    "country": "중국",
@@ -404,63 +269,6 @@
    "tier": 1
   },
   {
-   "key": "2027-02-03-hanoi-vietnam-2023",
-   "title": "Hanoi, Vietnam 2023",
-   "start": "2027-02-03",
-   "end": "2027-02-12",
-   "country": "베트남",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-hanoi-2023/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-07-manila-classic-philippines-2025",
-   "title": "Manila Classic, Philippines 2025",
-   "start": "2027-02-07",
-   "end": "2027-02-16",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-manila-classic-2025/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-28-taipei-2024",
-   "title": "Taipei 2024",
-   "start": "2027-02-28",
-   "end": "2027-03-10",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-taipei-2024/events"
-   ],
-   "official": true,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-03-18-what-makes-a-great-online-mtt-platform-from-the-intercontine",
    "title": "What Makes a Great Online MTT Platform? From , the Intercontinental Series of Poker (ISOP) will take place in Taichung, Taiwan, featuring a",
    "start": "2027-03-18",
@@ -499,25 +307,6 @@
    "tier": 1
   },
   {
-   "key": "2027-03-24-phu-quoc-vietnam-2023",
-   "title": "Phu Quoc, Vietnam 2023",
-   "start": "2027-03-24",
-   "end": "2027-04-02",
-   "country": "베트남",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-phu-quoc-2023/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-04-21-taipei-taiwan-2027",
    "title": "Taipei, Taiwan 2027",
    "start": "2027-04-21",
@@ -533,63 +322,6 @@
    ],
    "official": true,
    "days": 13,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-22-taipei-taiwan-2026",
-   "title": "Taipei, Taiwan 2026",
-   "start": "2027-04-22",
-   "end": "2027-05-03",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2026/events"
-   ],
-   "official": true,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-25-taipei-taiwan-2025",
-   "title": "Taipei, Taiwan 2025",
-   "start": "2027-04-25",
-   "end": "2027-05-04",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2025/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-28-taipei-taiwan-2023",
-   "title": "Taipei, Taiwan 2023",
-   "start": "2027-04-28",
-   "end": "2027-05-07",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-taipei-2023/events"
-   ],
-   "official": true,
-   "days": 10,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -613,25 +345,6 @@
    "tier": 1
   },
   {
-   "key": "2027-05-26-summer-series-hanoi-vietnam-2023",
-   "title": "Summer Series Hanoi, Vietnam 2023",
-   "start": "2027-05-26",
-   "end": "2027-06-04",
-   "country": "베트남",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-summer-series-hanoi-vietnam-2023/events"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-05-27-2027-fukuoka-01",
    "title": "2027 Fukuoka #01",
    "start": "2027-05-27",
@@ -651,40 +364,23 @@
    "tier": 1
   },
   {
-   "key": "2027-07-21-summer-series-da-nang-vietnam-2023",
-   "title": "Summer Series Da Nang, Vietnam 2023",
-   "start": "2027-07-21",
-   "end": "2027-07-30",
-   "country": "베트남",
+   "key": "2027-08-20-infinity-poker-manila-2027",
+   "title": "Infinity Poker Manila 2027",
+   "start": "2027-08-20",
+   "end": "2027-08-29",
+   "country": "필리핀",
    "region": "AS",
-   "series": [],
+   "series": [
+    "infip"
+   ],
    "sources": [
-    "apt"
+    "infip"
    ],
    "links": [
-    "https://www.theasianpokertour.com/series/apt-summer-series-da-nang-vietnam-2023/events"
+    "https://infinitypoker.co/editions/philippines"
    ],
    "official": true,
    "days": 10,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-09-27-taipei-poker-classic-2024",
-   "title": "Taipei Poker Classic 2024",
-   "start": "2027-09-27",
-   "end": "2027-10-07",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "apt"
-   ],
-   "links": [
-    "https://www.theasianpokertour.com/series/apt-taipeipc-2024/events"
-   ],
-   "official": true,
-   "days": 11,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -729,55 +425,16 @@
    "days": 7,
    "first": "2026-12-23",
    "tier": 2
-  },
-  {
-   "key": "2027-05-26-wsop-설명과-2026-메인-이벤트-결과",
-   "title": "WSOP 설명과 2026 메인 이벤트 결과",
-   "start": "2027-05-26",
-   "end": "2027-07-15",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemlens"
-   ],
-   "links": [
-    "https://holdemlens.com/wsop/"
-   ],
-   "official": false,
-   "days": 51,
-   "first": "2026-12-23",
-   "tier": 2
   }
  ],
  "moved": [],
+ "lost": [],
  "local": [
   {
-   "key": "2027-01-25-pokergo-cup-7-10-500-no-limit-hold-em",
-   "title": "PokerGO Cup #7: $10,500 No-Limit Hold'em",
-   "start": "2027-01-25",
-   "end": "2027-01-25",
-   "country": "미국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "pgt"
-   ],
-   "links": [
-    "https://www.pgt.com/schedule"
-   ],
-   "official": true,
-   "days": 1,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-01-28-pokergo-cup-10-10-500-no-limit-hold-em",
-   "title": "PokerGO Cup #10: $10,500 No-Limit Hold'em",
-   "start": "2027-01-28",
-   "end": "2027-01-28",
+   "key": "2027-01-29-pokergo-cup-11-15-700-no-limit-hold-em",
+   "title": "PokerGO Cup #11: $15,700 No-Limit Hold'em",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
    "country": "미국",
    "region": "WW",
    "series": [],
