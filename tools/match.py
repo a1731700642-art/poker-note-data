@@ -19,11 +19,11 @@ def brand(name):
         _AL = []
         for s in series():
             for a in s.get("aliases", []) + [s["name"]]:
-                w = a.lower(); _AL.append((len(w), re.compile((r"(?<![a-z0-9가-힣])" if re.match(r"[a-z0-9]", w) else "") + re.escape(w) + (r"(?![a-z0-9])" if re.search(r"[a-z0-9]$", w) else ""), re.I), s["id"]))
+                w = a.lower(); _AL.append((len(w), re.compile((r"(?<![a-z0-9가-힣])" if re.match(r"[a-z0-9]", w) else "") + re.escape(w) + (r"(?![a-z0-9])" if re.search(r"[a-z0-9]$", w) else ""), re.I), s["id"], re.compile(s["unless"], re.I) if s.get("unless") else None))
         _AL.sort(key=lambda x: -x[0])
     t = unicodedata.normalize("NFKC", name or ""); out = []
-    for _, p, i in _AL:
-        if i not in out and p.search(t): out.append(i)
+    for _, p, i, no in _AL:                                    # unless: 이 말이 있으면 다른 시리즈다(예: Australian Poker Tour 는 APT 가 아니다)
+        if i not in out and p.search(t) and not (no and no.search(t)): out.append(i)
     return out
 
 def toks(name):

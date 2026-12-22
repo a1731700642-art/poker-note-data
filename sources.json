@@ -6,11 +6,13 @@
   "watch": [
    {
     "u": "https://somuchpoker.com/events-calendar",
-    "min": 5
+    "min": 5,
+    "slug": "https://somuchpoker\\.com/events-calendar/[a-z0-9-]+/20\\d\\d/([a-z0-9-]+)/?$"
    },
    {
     "u": "https://somuchpoker.com/poker-calendar/{y1}",
-    "min": 5
+    "min": 5,
+    "slug": "https://somuchpoker\\.com/events-calendar/[a-z0-9-]+/20\\d\\d/([a-z0-9-]+)/?$"
    },
    {
     "u": "https://somuchpoker.com/sitemap.xml",
@@ -18,7 +20,8 @@
     "only": "/events-calendar/tour/[^/]+/?$",
     "sub": "event|calendar|page",
     "max": 16,
-    "again": 4
+    "again": 4,
+    "slug": "https://somuchpoker\\.com/events-calendar/[a-z0-9-]+/20\\d\\d/([a-z0-9-]+)/?$"
    },
    {
     "u": "https://somuchpoker.com/feed",
@@ -45,11 +48,13 @@
   "watch": [
    {
     "u": "https://www.holdemmaster.com/tournaments",
-    "min": 5
+    "min": 5,
+    "year": "title"
    },
    {
     "u": "https://www.holdemmaster.com/ja/tournaments",
-    "min": 5
+    "min": 5,
+    "year": "title"
    }
   ]
  },
@@ -168,9 +173,7 @@
     "u": "https://www.worldpokertour.com/sitemap.xml",
     "how": "sitemap",
     "only": "/event/",
-    "sub": "event|page",
-    "open": "season-{y1}",
-    "max": 20
+    "sub": "event|page"
    }
   ]
  },
@@ -382,6 +385,43 @@
     "how": "posts",
     "only": "\\.pdf",
     "all": 1
+   }
+  ]
+ },
+ {
+  "id": "ajpc",
+  "name": "AJPC 사무라이 서킷",
+  "role": "official",
+  "series": "ajpc",
+  "watch": [
+   {
+    "u": "https://samurai.ajpc.jp/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "pps",
+  "name": "Paradise City Poker Series(m)",
+  "role": "official",
+  "where": "Incheon, Korea",
+  "series": "pps",
+  "watch": [
+   {
+    "u": "https://mpj-portal.jp/pps/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "ctp",
+  "name": "CTP Club(타이베이)",
+  "role": "official",
+  "where": "Taipei, Taiwan",
+  "watch": [
+   {
+    "u": "https://ctpclub.app/en/festivals",
+    "min": 1
    }
   ]
  },

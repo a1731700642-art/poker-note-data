@@ -7,21 +7,15 @@ import re
 
 import common as C
 import match as M
+from watch import by_slug
 
 HIST = re.compile(r"^https://somuchpoker\.com/events-calendar/([^/]+)/(20\d\d)/([^/]+)/?$")
 DEAD = re.compile(r"cancel|postpone|취소|연기", re.I)
 
 def history():
-    """시리즈 모음 페이지에 적힌 대회들: 주소 → 대회. 한 대회가 여러 페이지에 나오면 이름이 가장 긴 것"""
-    H = {}
-    for k, v in (C.load("state/opened.json", {}) or {}).items():
-        if not k.startswith("page:"): continue
-        for i in v.get("items", []):
-            m = HIST.match(i.get("link", ""))
-            if not m or not M.d(i["start"]) or not M.d(i["end"]): continue
-            o = H.get(i["link"]); x = {**i, "tour": m[1], "u": i["link"], "title": i["title"][:90]}
-            if not o or (m[3].replace("-", " ")[:14] in i["title"].lower() and len(i["title"]) < len(o["title"])): H[i["link"]] = x
-    return H
+    """시리즈 모음 페이지에 적힌 대회들: 주소 → 대회"""
+    it = [i for k, v in (C.load("state/opened.json", {}) or {}).items() if k.startswith("page:") for i in v.get("items", []) if M.d(i["start"]) and M.d(i["end"])]
+    return {i["link"]: {**i, "tour": HIST.match(i["link"])[1], "u": i["link"], "title": i["title"][:90]} for i in by_slug(it, r"https://somuchpoker\.com/events-calendar/[^/]+/20\d\d/([^/]+)/?$")}
 
 def main():
     H = history(); today = C.today(); D = dt.timedelta

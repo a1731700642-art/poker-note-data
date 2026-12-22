@@ -43,7 +43,8 @@ class Reader:
             if o.get("err") or (o.get("st") or 0) >= 400 or not b: st["why"] = o.get("err") or f"응답 {o.get('st')}"; return
             title, text = C.page_text(b)
             if C.is_challenge(o, title, text): st["why"] = "사람 확인 화면이 나와 읽지 않음"; return
-            X.HEADS[0] = bool(w.get("heads")); got = X.from_html(b, o.get("final") or u, today, year, where); X.HEADS[0] = False
+            yr = year if year != "title" else next((int(y) for y in re.findall(r"20[2-3]\d", title)), None)
+            X.HEADS[0] = bool(w.get("heads")); got = X.from_html(b, o.get("final") or u, today, yr, where); X.HEADS[0] = False
             if len(got) >= len(items): items, last = got, (b, o.get("final") or u)
             st.update(ok=len(text) > 200, title=title[:80], text=max(len(text), st.get("text") or 0), why="")
         if how != "js": take(C.fetch(u), "글")
@@ -61,9 +62,27 @@ class Reader:
         yr = {int(y) for y in re.findall(r"(?<!\d)(20[2-3]\d)(?!\d)", name + " " + u)}; yr = yr.pop() if len(yr) == 1 else None
         rs = [r for r in X.find_ranges(text[:6000], today, None) if (r[1] - r[0]).days >= 2 and (yr is None or yr in (r[0].year, r[1].year))]
         if ld: a, b = M.d(ld[0]["start"]), M.d(ld[0]["end"])
-        elif rs: a, b = rs[0][0], rs[0][1]
+        elif rs:
+            at = [k for k in (text.lower().find(x[:40].lower()) for x in (h1, name) if len(x) > 5) if k >= 0]; at = min(at) if at else 0
+            r = next((r for r in rs if r[2] >= at), rs[0]); a, b = r[0], r[1]
         else: return None, "날짜 없음"
         return X.item(name, a, b, fin, text[:300], "", w.get("where", src.get("where", ""))), ""
+
+def by_slug(items, rx):
+    """대회마다 고유한 주소가 있는 자료처: 주소 끝의 이름과 맞는 것만 남기고, 같은 주소는 하나로 합친다(장소·기사·통계 줄을 걸러 낸다)"""
+    G = {}
+    for i in items:
+        m = re.match(rx, i["link"].split("#")[0].split("?")[0])
+        if not m: continue
+        want = {w for w in m[1].lower().split("-") if len(w) > 1 or w.isdigit()}; have = set(re.findall(r"[a-z0-9]+", i["title"].lower().replace("'", "")))
+        if len(want & have) < max(1, 0.6 * len(want)): continue
+        G.setdefault(m[0].rstrip("/"), []).append((len(have - want), len(i["title"]), i))
+    out = []
+    for u, L in G.items():
+        L.sort(key=lambda x: x[:2]); i = dict(L[0][2]); i["title"] = re.sub(r"\s*\*[^*]*\*\s*", " ", i["title"]).strip(); i["link"] = u
+        if not i["country"]: i["country"], i["region"] = next(((x["country"], x["region"]) for *_, x in L if x["country"]), ("", ""))
+        out.append(i)
+    return out
 
 def open_each(R, src, w, urls, st):
     """대회 페이지들을 열어 날짜까지 읽는다. 한 번 본 것은 며칠(again) 뒤에 다시 보고, 하루에 여는 수(max)를 넘지 않는다"""
@@ -148,7 +167,9 @@ def main():
                 w = {k: v.replace("{y1}", str(today.year + 1)).replace("{y}", str(today.year)) if isinstance(v, str) else v for k, v in w.items()}      # {y} 올해, {y1} 내년
                 old = health0.get(w["u"], {})
                 if w.get("off"): continue
-                try: items, ns, ms, st = read(R, s, w)
+                try:
+                    items, ns, ms, st = read(R, s, w)
+                    if w.get("slug"): items = by_slug(items, w["slug"]); st["n"] = len(items)
                 except Exception as e: items, ns, ms, st = [], [], [], {"u": w["u"], "how": w.get("how", "auto"), "ok": False, "n": 0, "why": f"프로그램 오류 {type(e).__name__}: {str(e)[:80]}"}
                 st.update(id=s["id"], role=s.get("role", ""), checked=td)
                 st["lastOk"] = td if st["ok"] and st["n"] else old.get("lastOk", ""); st["best"] = max(st["n"], int(old.get("best", 0) * 0.98))

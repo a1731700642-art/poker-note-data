@@ -56,7 +56,8 @@
   "region": "AS",
   "official": "https://www.theasianpokertour.com/",
   "schedule": "https://www.theasianpokertour.com/series",
-  "big": true
+  "big": true,
+  "unless": "australian"
  },
  {
   "id": "triton",
@@ -147,7 +148,9 @@
    "apl spring",
    "ace poker league",
    "에이스 포커 리그",
-   "apl korea"
+   "apl korea",
+   "apl 제주",
+   "apl jeju"
   ],
   "tour": "KR",
   "region": "KR",
@@ -502,10 +505,12 @@
   "aliases": [
    "ajpc",
    "all japan poker championship",
-   "samurai circuit"
+   "samurai circuit",
+   "사무라이 서킷"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://samurai.ajpc.jp/"
  },
  {
   "id": "wpc",
@@ -564,5 +569,64 @@
   ],
   "tour": "ETC",
   "region": "WW"
+ },
+ {
+  "id": "pps",
+  "name": "Paradise City Poker Series",
+  "aliases": [
+   "paradise city poker series",
+   "pps season"
+  ],
+  "tour": "ETC",
+  "region": "KR",
+  "official": "https://mpj-portal.jp/pps/"
+ },
+ {
+  "id": "asiam",
+  "name": "Asia Millions",
+  "aliases": [
+   "asia millions"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "rpt",
+  "name": "RPT Championship(하노이)",
+  "aliases": [
+   "rpt championship",
+   "rpt grand final",
+   "royal poker tour"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "auleague",
+  "name": "Australian Poker League",
+  "aliases": [
+   "apl million",
+   "australian poker league"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "sigma",
+  "name": "SiGMA Poker Tour",
+  "aliases": [
+   "sigma poker tour"
+  ],
+  "tour": "ETC",
+  "region": "WW"
+ },
+ {
+  "id": "zsop",
+  "name": "Zodiac Series of Poker",
+  "aliases": [
+   "zodiac series of poker"
+  ],
+  "tour": "ETC",
+  "region": "AS"
  }
 ]

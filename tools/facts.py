@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """후보마다 확인할 거리를 미리 모은다: 그 대회를 적은 페이지를 열어 기간·장소·참가비·보장 상금이 적힌 짧은 토막만 reports/facts.json 에 적는다.
 사람(또는 매일 작업)이 후보를 확인할 때 쓰는 참고 자료이고, 그대로 올리지 않는다. 결정이 끝난 후보의 토막은 지운다.
-쓰기: python3 tools/facts.py [후보 수=45]"""
+쓰기: python3 tools/facts.py [후보 수=70]"""
 import re
 import sys
 
@@ -27,7 +27,7 @@ def bits(text, name):
     out.sort(key=lambda x: (-x[0], x[1])); return [s for *_, s in sorted(out[:7], key=lambda x: x[1])]
 
 def main():
-    lim = int(sys.argv[1]) if len(sys.argv) > 1 else 45; R = C.load("reports/candidates.json", {}) or {}; F = C.load("reports/facts.json", {}) or {}; F = F.get("facts", {}); L = [c for c in R.get("moved", []) + R.get("new", [])][:lim]; out = {}
+    lim = int(sys.argv[1]) if len(sys.argv) > 1 else 70; R = C.load("reports/candidates.json", {}) or {}; F = C.load("reports/facts.json", {}) or {}; F = F.get("facts", {}); L = [c for c in R.get("moved", []) + R.get("new", [])][:lim]; out = {}
     for c in L:
         old = F.get(c["key"]); links = [u for u in c["links"] if C.domain(u) not in ("go.link",)][:3]
         if old and old.get("links") == links and old.get("at", "") >= str(C.today() - __import__("datetime").timedelta(days=6)): out[c["key"]] = old; continue
@@ -36,7 +36,7 @@ def main():
             if not C.allowed(u): continue
             o = C.fetch(u, tries=2)
             if o.get("err") or (o.get("st") or 0) >= 400 or not o.get("body"): continue
-            title, text = C.page_text(o["body"])
+            sp = X.soup(o["body"]); [t.decompose() for t in sp(["header", "nav", "footer", "aside"])]; title, text = C.page_text(str(sp))      # 메뉴와 옆 목록은 빼고 본문만
             if C.is_challenge(o, title, text): continue
             i = text.lower().find(c["title"].lower()[:18]); body = text if len(text) < 9000 or i < 0 else text[max(0, i - 200):i + 9000]      # 모음 페이지면 그 대회가 적힌 곳만
             vs = [C.clean(v, 70) for v in VEN.findall(body)[:2]] + [C.clean(m.group(0), 60) for m in VEN2.finditer(body[:5000])]; seen = []
