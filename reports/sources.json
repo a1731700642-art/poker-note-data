@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 02:18:32+09:00",
+ "at": "2026-12-23 02:41:17+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -15,7 +15,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 150
+   "best": 147
   },
   {
    "u": "https://somuchpoker.com/poker-calendar/2027",
@@ -31,7 +31,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 67
+   "best": 65
   },
   {
    "u": "https://somuchpoker.com/sitemap.xml",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 7880
+   "best": 7722
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -155,6 +155,96 @@
    "best": 23
   },
   {
+   "u": "https://mypokertrips.com/korea",
+   "how": "auto",
+   "ok": true,
+   "n": 12,
+   "st": 200,
+   "title": "국내 홀덤 대회 일정 — 마이포커트립스",
+   "text": 3531,
+   "why": "",
+   "by": "글+화면",
+   "id": "mypokertrips",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 12
+  },
+  {
+   "u": "https://mypokertrips.com/",
+   "how": "auto",
+   "ok": true,
+   "n": 0,
+   "st": 200,
+   "title": "마이포커트립스 - 전 세계 포커 대회 일정",
+   "text": 4977,
+   "why": "열리지만 대회 날짜를 찾지 못함",
+   "by": "글+화면",
+   "hints": [
+    [
+     "시리즈",
+     "https://mypokertrips.com/series"
+    ],
+    [
+     "전체 49",
+     "https://mypokertrips.com/schedule"
+    ],
+    [
+     "서울 제10회 홀덤 마스터스",
+     "https://mypokertrips.com/series/wpl-holdem-masters-10"
+    ],
+    [
+     "제주 2027 SUPER CUP IN JEJU",
+     "https://mypokertrips.com/series/2027-super-cup-in-jeju"
+    ],
+    [
+     "제주 APT Jeju Classic 2027",
+     "https://mypokertrips.com/series/apt-jeju-classic-2027-2027-01-22"
+    ],
+    [
+     "제주 Triton ONE Jeju 2027",
+     "https://mypokertrips.com/series/triton-api-triton-one-jeju-2027"
+    ],
+    [
+     "국내 APPT Korea 2027",
+     "https://mypokertrips.com/series/appt-korea-2027-2027-04-01"
+    ],
+    [
+     "인천 APT Incheon 2027",
+     "https://mypokertrips.com/series/apt-incheon-2027-2027-08-11"
+    ],
+    [
+     "제주 APT Jeju 2027",
+     "https://mypokertrips.com/series/apt-jeju-2027-2027-10-01"
+    ],
+    [
+     "서울 제10회 홀덤 마스터스",
+     "https://mypokertrips.com/series/pokerlife-wpl-10th-the-holdem-masters"
+    ],
+    [
+     "서울 Fullpot Poker X APS Championship III",
+     "https://mypokertrips.com/series/pokerlife-fullpot-poker-x-aps-championship-2027-01-15"
+    ],
+    [
+     "서울 2027 HPT Premium 7th",
+     "https://mypokertrips.com/series/hangame-hpt-7"
+    ],
+    [
+     "제주 Triton SHRS Jeju S6",
+     "https://mypokertrips.com/series/triton-api-triton-shrs-jeju-s6"
+    ],
+    [
+     "제주 [CANCELLED] The Olympus Return – GOP Jeju 2026",
+     "https://mypokertrips.com/series/the-olympus-return-gop-jeju-2026-12-14-12-23"
+    ]
+   ],
+   "id": "mypokertrips",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "",
+   "best": 0
+  },
+  {
    "u": "https://holdemlens.com/events/",
    "how": "auto",
    "ok": true,
@@ -235,6 +325,22 @@
    "best": 77
   },
   {
+   "u": "https://light-three.com/korea-poker-event/",
+   "how": "auto",
+   "ok": true,
+   "n": 19,
+   "st": 200,
+   "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
+   "text": 16921,
+   "why": "",
+   "by": "글",
+   "id": "lightthree",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 19
+  },
+  {
    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
    "how": "auto",
    "ok": true,
@@ -253,16 +359,18 @@
   {
    "u": "https://www.wsop.com/schedule/",
    "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": 403,
-   "why": "응답 403",
+   "ok": true,
+   "n": 12,
+   "st": 200,
+   "title": "WSOP Tournament Schedule | Upcoming WSOP Events | WSOP.com",
+   "text": 3372,
+   "why": "",
    "by": "글",
    "id": "wsop",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 11
+   "best": 12
   },
   {
    "u": "https://www.wsop.com/sitemap.xml",
@@ -271,7 +379,7 @@
    "n": 685,
    "st": 200,
    "why": "",
-   "opened": 20,
+   "opened": 0,
    "wait": 0,
    "id": "wsop",
    "role": "official",
@@ -398,7 +506,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 2205
+   "best": 2160
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -585,6 +693,22 @@
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
    "best": 1
+  },
+  {
+   "u": "https://www.apokerseries.com/index.php",
+   "how": "auto",
+   "ok": true,
+   "n": 9,
+   "st": 200,
+   "title": "APOKERSERIES",
+   "text": 3912,
+   "why": "",
+   "by": "글",
+   "id": "aps",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 9
   },
   {
    "u": "https://www.kpcpoker.com/",
@@ -775,34 +899,68 @@
    "best": 15
   },
   {
+   "u": "https://www.poker-dream.com/en",
+   "how": "auto",
+   "ok": true,
+   "n": 3,
+   "st": 200,
+   "title": "Poker Dream - Dream The Impossible",
+   "text": 1954,
+   "why": "",
+   "by": "글+화면",
+   "id": "pokerdream",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 3
+  },
+  {
+   "u": "https://quadspoker.vn/",
+   "how": "auto",
+   "ok": true,
+   "n": 4,
+   "st": 200,
+   "title": "하노이 포커 클럽 | Quads Poker Club",
+   "text": 733,
+   "why": "",
+   "by": "글",
+   "id": "qpc",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 4
+  },
+  {
    "u": "https://metrocardclub.com/big-events/",
    "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": null,
-   "why": "응답 없음",
-   "by": "글+화면",
+   "ok": true,
+   "n": 7,
+   "st": 200,
+   "title": "Big Events – Metro Card Club",
+   "text": 1073,
+   "why": "",
+   "by": "글",
    "id": "metro",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 6
+   "best": 7
   },
   {
    "u": "https://meritpoker.com/tournament-calendar/",
    "how": "auto",
-   "ok": false,
-   "n": 0,
+   "ok": true,
+   "n": 18,
    "st": 200,
-   "title": "One moment, please...",
-   "text": 73,
+   "title": "Tournament Calendar - Merit Poker",
+   "text": 11348,
    "why": "",
-   "by": "글+화면",
+   "by": "글",
    "id": "meritpoker",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 17
+   "best": 18
   },
   {
    "u": "https://www.kings-resort.com/poker",
@@ -921,6 +1079,19 @@
    "best": 10
   },
   {
+   "u": "https://www.asportstv.kr/rss/allArticle.xml",
+   "how": "rss",
+   "ok": true,
+   "n": 50,
+   "st": 200,
+   "why": "",
+   "id": "asports",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 50
+  },
+  {
    "u": "https://www.gametoc.co.kr/rss/allArticle.xml",
    "how": "rss",
    "ok": true,
@@ -937,14 +1108,14 @@
    "u": "https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4%20%EB%8C%80%ED%9A%8C%20%EC%B4%9D%EC%83%81%EA%B8%88&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
    "how": "rss",
    "ok": true,
-   "n": 6,
+   "n": 12,
    "st": 200,
    "why": "",
    "id": "bingnews",
    "role": "news",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 6
+   "best": 12
   },
   {
    "u": "https://www.bing.com/news/search?q=%ED%8F%AC%EC%BB%A4%20%EB%8C%80%ED%9A%8C%20%EA%B0%9C%EC%B5%9C&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
