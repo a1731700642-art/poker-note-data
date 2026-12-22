@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 03:36:01+09:00",
+ "at": "2026-12-23 03:47:14+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 6977
+   "best": 6837
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -174,17 +174,17 @@
    "u": "https://www.bluffcatch.com/home",
    "how": "auto",
    "ok": true,
-   "n": 10,
+   "n": 9,
    "st": 200,
    "title": "Bluff&Catch | Asia-Pacific Poker News & Tournament",
-   "text": 9138,
+   "text": 9098,
    "why": "",
    "by": "글+화면",
    "id": "bluffcatch",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 10
+   "best": 9
   },
   {
    "u": "https://pokerroute.app/",
@@ -214,7 +214,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 49
+   "best": 48
   },
   {
    "u": "https://light-three.com/pokerevent-world-japan/",
@@ -228,7 +228,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 73
+   "best": 71
   },
   {
    "u": "https://light-three.com/korea-poker-event/",
@@ -242,7 +242,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 14
+   "best": 13
   },
   {
    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
@@ -251,7 +251,7 @@
    "n": 16,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 8878,
+   "text": 7694,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
@@ -410,7 +410,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 1950
+   "best": 1911
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -445,7 +445,7 @@
    "best": 19
   },
   {
-   "u": "https://www.wynnpoker.com/",
+   "u": "https://www.wynnlasvegas.com/casino/poker",
    "how": "auto",
    "ok": true,
    "n": 4,
@@ -870,7 +870,7 @@
    "n": 18,
    "st": 200,
    "title": "Tournament Calendar - Merit Poker",
-   "text": 11348,
+   "text": 11350,
    "why": "",
    "by": "글",
    "id": "meritpoker",
@@ -902,7 +902,7 @@
    "n": 9,
    "st": 200,
    "title": "The Festival Series | Poker, Blackjack, Roulette & Sports Betting",
-   "text": 8359,
+   "text": 8159,
    "why": "",
    "by": "글",
    "opened": 0,
