@@ -27,8 +27,7 @@ def waiting(cs, ours):
     """찾은 뒤에 우리 목록에 넣었거나 어떻게 할지 적어 둔 후보는 뺀다"""
     D = C.load("decisions.json", {}) or {}; known = [M.prep(e) for e in ours.values()]; out = []
     for c in cs:
-        x = D.get(c["key"])
-        if x and not (x.get("do") == "later" and x.get("until", "") <= td): continue
+        if M.closed(c, D, td): continue
         p = M.prep({**c, "id": ""}); p["b"] |= set(c.get("series", []))
         if not any(M.compare(p, k) == "known" for k in known): out.append(c)
     return out

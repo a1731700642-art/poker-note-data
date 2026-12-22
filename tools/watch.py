@@ -220,8 +220,8 @@ def main():
         c = {"key": C.key_of(x["title"], x["start"]), "title": x["title"], "start": x["start"], "end": x["end"], "country": next((q["country"] for q in xs if q["country"]), ""), "region": next((q["region"] for q in xs if q["region"]), ""),
              "series": sorted(set().union(*[p["b"] for p in g["p"]])), "sources": srcs, "links": links[:4], "official": any(q["role"] == "official" for q in xs), "days": (M.d(x["end"]) - M.d(x["start"])).days + 1}
         if "known" in res.values(): n_known += 1; continue
-        c["first"] = seen.setdefault(c["key"], td); dec = decided.get(c["key"])
-        if dec and not (dec.get("do") == "later" and dec.get("until", "") <= td): continue
+        c["first"] = seen.setdefault(c["key"], td)
+        if M.closed(c, decided, td): continue
         if "moved" in res.values(): c["ours"] = [i for i, r in res.items() if r == "moved"][:3]; moved.append(c); continue
         c["tier"] = 0 if c["region"] == "KR" else 1 if c["region"] == "AS" else 2 if c["series"] else 3
         if all(q.get("low") for q in xs): c["tier"] = 3                          # 지역 대회가 많은 곳에서만 보인 것

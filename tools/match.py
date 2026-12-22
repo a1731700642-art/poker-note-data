@@ -58,3 +58,18 @@ def compare(a, k):
         j = len(tk) / len(a["t"] | k["t"])
         if j >= 0.6 and ds <= 75 and a["s"].year == k["s"].year and a["c"] and a["c"] == k["c"]: return "moved"
     return ""
+
+def verdict(c, D):
+    """후보에 대해 적어 둔 결정. 자료처마다 이름이 조금씩 달라 key 가 바뀌어도 같은 대회면 찾아낸다"""
+    if c["key"] in D: return D[c["key"]]
+    t, s = toks(c["title"]), d(c["start"])
+    for x in D.values():
+        s2 = d(x.get("start"))
+        if not t or not s or not s2 or abs((s - s2).days) > 2: continue
+        t2 = toks(x.get("title", ""))
+        if t2 and len(t & t2) / len(t | t2) >= 0.6: return x
+    return None
+
+def closed(c, D, day):
+    """더 볼 필요가 없는 후보인가(나중에 보기로 한 것은 그날이 되면 다시 나온다)"""
+    x = verdict(c, D); return bool(x) and not (x.get("do") == "later" and x.get("until", "") <= day)
