@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 02:55:17+09:00",
+ "at": "2026-12-23 03:06:07+09:00",
  "facts": {
   "2027-07-02-rpt-championship-vii": {
    "at": "2026-12-23",
@@ -12,31 +12,6 @@
      "title": "PokerAsia Manager",
      "when": [],
      "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2026-12-30-jopt-2028-tokyo-01": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/events/"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/events/",
-     "title": "Events - Japan Open Poker Tour",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2027-03-18~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30"
-     ],
-     "venue": [
-      "Sapporo Factory Hall",
-      "GARDEN SAPPORO Sapporo Factory Hall",
-      "Convention Hall",
-      "Port Hall"
-     ],
      "money": []
     }
    ]
@@ -164,7 +139,7 @@
     }
    ]
   },
-  "2026-12-21-마지막-갱신": {
+  "2026-12-21-주최-측-공식-페이지-기준": {
    "at": "2026-12-23",
    "links": [
     "https://pubfelt.com/"
@@ -182,76 +157,6 @@
      "venue": [
       "와 이번 주 일정",
       "·일정 정리 국내 오프라인 홀덤 대회 6 개를 다음 일정이 가까운 순서로 놓았다. 날짜와 장소는 각 주최 측 공식 페이지를 다"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2026-12-23-12월-셋째-주부터-구로-시흥-광진": {
-   "at": "2026-12-23",
-   "links": [
-    "https://pubfelt.com/event/"
-   ],
-   "pages": [
-    {
-     "u": "https://pubfelt.com/event/",
-     "title": "12월~1월 국내 오프라인 홀덤 대회 장소·일정 정리 | 펍펠트",
-     "when": [
-      "2026-12-05~2026-12-13",
-      "2026-10-02~2026-12-13",
-      "2026-12-13~2026-12-28",
-      "2026-12-23~2026-12-27"
-     ],
-     "venue": [
-      "·일정 정리",
-      "가 바뀌면 이 쪽과 반영 기록을 고친다. 반영 기록은 RSS(/events/feed.xml)로도 받아 볼 수 있다. 근거 R1"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-01-02-12-27-final-nine-champions-cup-釜山-ソウル": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/korea-poker-event/",
-     "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-     "when": [
-      "2027-01-02~2027-01-13",
-      "2027-01-02~2027-01-13",
-      "2027-01-05~2027-01-10",
-      "2027-01-22~2027-01-31"
-     ],
-     "venue": [
-      "開催地",
-      "Casino Jeju Shinhwa World"
-     ],
-     "money": [
-      "公式サイトはこちら▷ UAEを拠点とするInfinity Pokerが、初のシリーズを仁川で開きます。全114トーナメントのうち、参加費約54,000円(45万ウォン)のMini Mainは約1,800万円保証です。 各フラ"
-     ]
-    }
-   ]
-  },
-  "2027-01-28-에-있다": {
-   "at": "2026-12-23",
-   "links": [
-    "https://pubfelt.com/events/2027-01/"
-   ],
-   "pages": [
-    {
-     "u": "https://pubfelt.com/events/2027-01/",
-     "title": "2027년 1월 홀덤 대회 일정 | 펍펠트",
-     "when": [
-      "2027-01-01~2027-01-03",
-      "2027-01-28~2027-01-31",
-      "2027-02-25~2027-03-07",
-      "2026-11-30~2027-01-29"
-     ],
-     "venue": [
-      "는 공식 페이지에 ‘서울 종로구 HW 컨벤션센터 그랜드볼룸’으로 나와 있다. 제10회 WPL, 1월 1~3일 광진 DAY1은"
      ],
      "money": []
     }
@@ -1164,23 +1069,6 @@
    ],
    "pages": []
   },
-  "2026-12-28-2026-rgps-golden-expedition-japan": {
-   "at": "2026-12-23",
-   "links": [
-    "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/"
-   ],
-   "pages": [
-    {
-     "u": "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/",
-     "title": "2026 RGPS Golden Expedition Japan | PokerNews",
-     "when": [
-      "2026-12-28~2026-12-30"
-     ],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
   "2027-01-08-spt-u-30-学生ポ-カ-選手権-2026-winter": {
    "at": "2026-12-23",
    "links": [
@@ -1204,36 +1092,6 @@
       "メインDAY 1Aで使える10,000円分のバウチャーが付きます。 Main Event・Mini Main・Dark",
       "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
       "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-01-13-register-as-player": {
-   "at": "2026-12-23",
-   "links": [
-    "https://ctpclub.app/en/"
-   ],
-   "pages": [
-    {
-     "u": "https://ctpclub.app/en/",
-     "title": "Homepage | CTP",
-     "when": [
-      "2027-01-13~2027-02-01",
-      "2027-01-13~2027-02-01",
-      "2026-12-22~2026-12-27",
-      "2026-12-22~2026-12-27"
-     ],
-     "venue": [
-      "CTP Club"
-     ],
-     "money": [
-      "ll. View all tournaments CTP Keelung 新人菁英賽 2026-11-05 - 14:00 Buy-in: NT$550 Prize Pool NT$ 7,000 CTP Zhongli 中壢",
-      "000 CTP Kaohsiung 13/14 #1 - CTPKH 3400TLT 2026-11-19 - 15:30 Buy-in: NT$3,400 Prize Pool NT$ 42,000 CTP Kaohsiu",
-      "NT$ 6,000 CTP Kaohsiung 5/7 #1 - 3400TLT#3 2026-11-23 - 20:04 Buy-in: NT$3,400 Prize Pool NT$ 21,000 CTP Kaohsiu",
-      "NT$3,400 CTP Kaohsiung 5/6 #1 - 3400TLT#1 2026-11-23 - 23:07 Buy-in: NT$3,400 Prize Pool NT$ 18,000 CTP Keelung ",
-      "- 18:00 Buy-in: NT$1,000 CTP Keelung 週六競技夜 2026-11-28 - 18:00 Buy-in: NT$1,500 Prize Pool NT$ 40,000 CTP Kaohsiu",
-      "000 View all tournaments CTP Keelung 新人菁英賽 2026-11-05 - 14:00 Buy-in: NT$550 Prize Pool NT$ 7,000 CTP Zhongli 中壢",
-      "000 CTP Kaohsiung 13/14 #1 - CTPKH 3400TLT 2026-11-19 - 15:30 Buy-in: NT$3,400 Prize Pool NT$ 42,000 CTP Kaohsiu"
      ]
     }
    ]
@@ -1345,31 +1203,6 @@
       "Metro Card Club"
      ],
      "money": []
-    }
-   ]
-  },
-  "2027-04-28-ゴ-ルデンウィ-クをまたぐ12日間": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-04-28~2027-05-09",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30",
-      "2027-07-15~2027-07-19"
-     ],
-     "venue": [
-      "はベルサール高田馬場です。 JOPT 2027 Grand Final 開催場所 開催地",
-      "を確認する プレイヤーズガイドは未公表です JOPT 2027 Fukuoka #01 2026年夏に始まったJOPT福岡は、2027年に2"
-     ],
-     "money": [
-      "ーイベントへの出場を目指す 公式アプリです。 トライアルは基本無料ですが、サテライトステージ以降はSilver以上のサブスクリプション(月額980円〜)とエントリー用チケットが必要です。対象イベントや日程は、本文中のオンライ"
-     ]
     }
    ]
   },
@@ -1567,67 +1400,7 @@
     }
    ]
   },
-  "2027-01-11-western-festival": {
-   "at": "2026-12-23",
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "pages": [
-    {
-     "u": "https://meritpoker.com/tournament-calendar/",
-     "title": "Tournament Calendar - Merit Poker",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
   "2027-01-23-onyx-hrs": {
-   "at": "2026-12-23",
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "pages": [
-    {
-     "u": "https://meritpoker.com/tournament-calendar/",
-     "title": "Tournament Calendar - Merit Poker",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-03-17-merit-poker-series": {
-   "at": "2026-12-23",
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "pages": [
-    {
-     "u": "https://meritpoker.com/tournament-calendar/",
-     "title": "Tournament Calendar - Merit Poker",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-05-01-wsop": {
-   "at": "2026-12-23",
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "pages": [
-    {
-     "u": "https://meritpoker.com/tournament-calendar/",
-     "title": "Tournament Calendar - Merit Poker",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-09-15-merit-pokeer-classic": {
    "at": "2026-12-23",
    "links": [
     "https://meritpoker.com/tournament-calendar/"

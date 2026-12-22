@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 02:54:30+09:00",
- "known": 90,
+ "at": "2026-12-23 03:06:06+09:00",
+ "known": 98,
  "new": [
   {
    "key": "2027-01-10-2027-super-cup-in-jeju",
@@ -69,8 +69,8 @@
    "tier": 0
   },
   {
-   "key": "2026-12-21-마지막-갱신",
-   "title": "마지막 갱신",
+   "key": "2026-12-21-주최-측-공식-페이지-기준",
+   "title": "주최 측 공식 페이지 기준",
    "start": "2026-12-21",
    "end": "2026-12-27",
    "country": "한국",
@@ -84,63 +84,6 @@
    ],
    "official": false,
    "days": 7,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2026-12-23-12월-셋째-주부터-구로-시흥-광진",
-   "title": "12월 셋째 주부터, 구로·시흥·광진",
-   "start": "2026-12-23",
-   "end": "2026-12-27",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "pubfelt"
-   ],
-   "links": [
-    "https://pubfelt.com/event/"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-01-02-12-27-final-nine-champions-cup-釜山-ソウル",
-   "title": "【12.27】 FINAL NINE CHAMPIONS CUP 釜山・ソウル",
-   "start": "2027-01-02",
-   "end": "2027-01-13",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-01-28-에-있다",
-   "title": "에 있다.",
-   "start": "2027-01-28",
-   "end": "2027-01-31",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "pubfelt"
-   ],
-   "links": [
-    "https://pubfelt.com/events/2027-01/"
-   ],
-   "official": false,
-   "days": 4,
    "first": "2026-12-23",
    "tier": 0
   },
@@ -604,25 +547,6 @@
    "tier": 1
   },
   {
-   "key": "2026-12-28-2026-rgps-golden-expedition-japan",
-   "title": "2026 RGPS Golden Expedition Japan",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "pokernews-cal"
-   ],
-   "links": [
-    "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/"
-   ],
-   "official": false,
-   "days": 3,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-01-08-spt-u-30-学生ポ-カ-選手権-2026-winter",
    "title": "SPT × U-30 学生ポーカー選手権 2026 WINTER",
    "start": "2027-01-08",
@@ -638,25 +562,6 @@
    ],
    "official": false,
    "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-13-register-as-player",
-   "title": "Register as Player",
-   "start": "2027-01-13",
-   "end": "2027-02-01",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "ctp"
-   ],
-   "links": [
-    "https://ctpclub.app/en/"
-   ],
-   "official": true,
-   "days": 20,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -738,25 +643,6 @@
    ],
    "official": true,
    "days": 7,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-28-ゴ-ルデンウィ-クをまたぐ12日間",
-   "title": "ゴールデンウィークをまたぐ12日間",
-   "start": "2027-04-28",
-   "end": "2027-05-09",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 12,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -931,27 +817,6 @@
    "tier": 2
   },
   {
-   "key": "2027-01-11-western-festival",
-   "title": "Western Festival",
-   "start": "2027-01-11",
-   "end": "2027-01-22",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
    "key": "2027-01-23-onyx-hrs",
    "title": "ONYX HRS",
    "start": "2027-01-23",
@@ -969,70 +834,6 @@
    ],
    "official": true,
    "days": 8,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-03-17-merit-poker-series",
-   "title": "Merit Poker Series",
-   "start": "2027-03-17",
-   "end": "2027-03-28",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-05-01-wsop",
-   "title": "WSOP",
-   "start": "2027-05-01",
-   "end": "2027-05-11",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit",
-    "wsop"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-15-merit-pokeer-classic",
-   "title": "Merit Pokeer Classic",
-   "start": "2027-09-15",
-   "end": "2027-09-26",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 12,
    "first": "2026-12-23",
    "tier": 2
   }
@@ -1059,29 +860,6 @@
    "first": "2026-12-23",
    "ours": [
     "rpt-championship-7-2027"
-   ]
-  },
-  {
-   "key": "2026-12-30-jopt-2028-tokyo-01",
-   "title": "JOPT 2028 Tokyo #01",
-   "start": "2026-12-30",
-   "end": "2027-01-10",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "ours": [
-    "jopt-2027-tokyo-01"
    ]
   }
  ],
@@ -1291,27 +1069,6 @@
    ],
    "official": true,
    "days": 15,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-01-29-pokergo-cup-11-15-700-no-limit-hold-em",
-   "title": "PokerGO Cup #11: $15,700 No-Limit Hold'em",
-   "start": "2027-01-29",
-   "end": "2027-01-29",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "pgt"
-   ],
-   "sources": [
-    "pgt"
-   ],
-   "links": [
-    "https://www.pgt.com/schedule"
-   ],
-   "official": true,
-   "days": 1,
    "first": "2026-12-23",
    "tier": 3
   },

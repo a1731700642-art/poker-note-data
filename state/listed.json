@@ -434,7 +434,8 @@
   "lightthree": "2026-12-23"
  },
  "kr-pfgt-pmang-cl-2026": {
-  "pubfelt": "2026-12-23"
+  "pubfelt": "2026-12-23",
+  "lightthree": "2026-12-23"
  },
  "kr-aps-fulpot-3-2027": {
   "mypokertrips": "2026-12-23",
@@ -478,5 +479,23 @@
  },
  "the-festival-tallinn-2027": {
   "thefestival": "2026-12-23"
+ },
+ "rgps-japan-2026-12": {
+  "pokernews-cal": "2026-12-23"
+ },
+ "pokergo-cup-2027": {
+  "pgt": "2026-12-23"
+ },
+ "merit-western-2027-01": {
+  "meritpoker": "2026-12-23"
+ },
+ "merit-carmen-2027-03": {
+  "meritpoker": "2026-12-23"
+ },
+ "wsop-merit-cyprus-2027-05": {
+  "meritpoker": "2026-12-23"
+ },
+ "merit-classic-2027-09": {
+  "meritpoker": "2026-12-23"
  }
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 02:54:30+09:00",
+ "at": "2026-12-23 03:06:06+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -15,7 +15,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 144
+   "best": 141
   },
   {
    "u": "https://somuchpoker.com/poker-calendar/2027",
@@ -31,7 +31,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 63
+   "best": 61
   },
   {
    "u": "https://somuchpoker.com/sitemap.xml",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 7567
+   "best": 7415
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -113,7 +113,7 @@
    "u": "https://pubfelt.com/event/",
    "how": "auto",
    "ok": true,
-   "n": 10,
+   "n": 7,
    "st": 200,
    "title": "12월~1월 국내 오프라인 홀덤 대회 장소·일정 정리 | 펍펠트",
    "text": 6260,
@@ -123,7 +123,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 10
+   "best": 9
   },
   {
    "u": "https://pubfelt.com/",
@@ -161,7 +161,7 @@
    "n": 12,
    "st": 200,
    "title": "국내 홀덤 대회 일정 — 마이포커트립스",
-   "text": 3549,
+   "text": 3531,
    "why": "",
    "by": "글+화면",
    "id": "mypokertrips",
@@ -177,7 +177,7 @@
    "n": 0,
    "st": 200,
    "title": "마이포커트립스 - 전 세계 포커 대회 일정",
-   "text": 4959,
+   "text": 4977,
    "why": "열리지만 대회 날짜를 찾지 못함",
    "by": "글+화면",
    "hints": [
@@ -338,7 +338,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 18
+   "best": 17
   },
   {
    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
@@ -347,7 +347,7 @@
    "n": 16,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 7694,
+   "text": 8863,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
@@ -506,7 +506,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 2116
+   "best": 2073
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -634,7 +634,7 @@
    "u": "https://hangamepokertour.com/static/event/hpt/pc",
    "how": "auto",
    "ok": true,
-   "n": 5,
+   "n": 4,
    "st": 200,
    "title": "HPT 7회 총상금 18억 GTD",
    "text": 2291,
@@ -644,7 +644,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 5
+   "best": 4
   },
   {
    "u": "https://runnerpoker.com/ko/notice",
@@ -953,7 +953,7 @@
    "n": 18,
    "st": 200,
    "title": "Tournament Calendar - Merit Poker",
-   "text": 11351,
+   "text": 11350,
    "why": "",
    "by": "글",
    "id": "meritpoker",

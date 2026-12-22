@@ -153,14 +153,6 @@
  ],
  [
   "pubfelt",
-  "12월 셋째 주부터, 구로·시흥·광진",
-  "2026-12-20",
-  "2027-01-02",
-  "한국",
-  "https://pubfelt.com/event/"
- ],
- [
-  "pubfelt",
   "JOPT 2027 Tokyo #01 한국 DAY1 구로 G-STADIUM 서울",
   "2026-12-20",
   "2027-01-03",
@@ -177,7 +169,7 @@
  ],
  [
   "pubfelt",
-  "마지막 갱신",
+  "주최 측 공식 페이지 기준",
   "2026-12-21",
   "2026-12-27",
   "한국",
@@ -190,14 +182,6 @@
   "2026-12-27",
   "대만",
   "https://media.ctpclub.app/WPT2026前哨 (1).jpg"
- ],
- [
-  "pubfelt",
-  "12월 셋째 주부터, 구로·시흥·광진",
-  "2026-12-23",
-  "2026-12-27",
-  "한국",
-  "https://pubfelt.com/event/"
  ],
  [
   "holdemmaster",
@@ -472,6 +456,14 @@
   "https://light-three.com/pokerevent/"
  ],
  [
+  "lightthree",
+  "FINAL NINE CHAMPIONS CUP 釜山・ソウル",
+  "2026-12-27",
+  "2026-12-27",
+  "한국",
+  "https://light-three.com/korea-poker-event/"
+ ],
+ [
   "pokernews-cal",
   "2026 RGPS Golden Expedition Japan",
   "2026-12-28",
@@ -502,14 +494,6 @@
   "2027-01-03",
   "일본",
   "https://light-three.com/pokerevent/"
- ],
- [
-  "holdemmaster",
-  "JOPT 2028 Tokyo #01",
-  "2026-12-30",
-  "2027-01-10",
-  "일본",
-  "https://japanopenpoker.com/events/"
  ],
  [
   "pokernews-cal",
@@ -646,14 +630,6 @@
   "2027-01-11",
   "대만",
   "https://www.bluffcatch.com/article/2177"
- ],
- [
-  "lightthree",
-  "【12.27】 FINAL NINE CHAMPIONS CUP 釜山・ソウル",
-  "2027-01-02",
-  "2027-01-13",
-  "한국",
-  "https://light-three.com/korea-poker-event/"
  ],
  [
   "aps",
@@ -912,6 +888,14 @@
   "https://nippon-series.jp/event-nippon-series-tokyo-2027.html"
  ],
  [
+  "holdemmaster",
+  "NIPPON SERIES TOKYO 2027",
+  "2027-01-09",
+  "2027-01-11",
+  "일본",
+  "https://nippon-series.jp/event-nippon-series-tokyo-2027.html"
+ ],
+ [
   "pokerroute",
   "NIPPON SERIES TOKYO 2027",
   "2027-01-09",
@@ -1121,7 +1105,7 @@
  ],
  [
   "ctp",
-  "Register as Player",
+  "TMT",
   "2027-01-13",
   "2027-02-01",
   "대만",
@@ -1476,6 +1460,14 @@
   "BSOP Summer 2027",
   "2027-01-22",
   "2027-01-30",
+  "브라질",
+  "https://bsop.com.br/proximas-etapas/"
+ ],
+ [
+  "holdemmaster",
+  "BSOP Summer 2027",
+  "2027-01-22",
+  "2027-01-30",
   "",
   "https://bsop.com.br/proximas-etapas/"
  ],
@@ -1586,6 +1578,14 @@
  [
   "holdemmaster",
   "WPT Prime Cambodia Championship 2027",
+  "2027-01-22",
+  "2027-01-26",
+  "캄보디아",
+  "https://www.worldpokertour.com/event/schedule"
+ ],
+ [
+  "holdemmaster",
+  "WPT Prime 캄보디아 챔피언십 2027",
   "2027-01-22",
   "2027-01-26",
   "캄보디아",
@@ -1704,20 +1704,20 @@
   "https://www.worldpokertour.com/event/schedule"
  ],
  [
+  "holdemmaster",
+  "WPT 캄보디아 챔피언십 2027",
+  "2027-01-27",
+  "2027-02-01",
+  "캄보디아",
+  "https://www.worldpokertour.com/event/schedule"
+ ],
+ [
   "mypokertrips",
   "2027 HPT Premium 7th",
   "2027-01-28",
   "2027-01-31",
   "한국",
   "https://mypokertrips.com/korea/hangame-hpt-7"
- ],
- [
-  "hpt",
-  "EVENT SCHEDULE",
-  "2027-01-28",
-  "2027-01-31",
-  "한국",
-  "https://hangamepokertour.com/static/event/hpt/pc"
  ],
  [
   "hpt",
@@ -1750,14 +1750,6 @@
   "2027-02-08",
   "미국",
   "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-january-2027/"
- ],
- [
-  "pubfelt",
-  "에 있다.",
-  "2027-01-28",
-  "2027-01-31",
-  "한국",
-  "https://pubfelt.com/events/2027-01/"
  ],
  [
   "pubfelt",
@@ -2768,6 +2760,14 @@
   "https://player.pokerasiamanager.com/en/tournament/133"
  ],
  [
+  "holdemmaster",
+  "JOPT 2027 Osaka #01",
+  "2027-03-18",
+  "2027-03-22",
+  "일본",
+  "https://japanopenpoker.com/events/"
+ ],
+ [
   "pokerroute",
   "JOPT 2027 Osaka #01",
   "2027-03-18",
@@ -3224,6 +3224,22 @@
   "https://japanopenpoker.com/events/"
  ],
  [
+  "holdemmaster",
+  "JOPT 2027 Grand Final",
+  "2027-04-28",
+  "2027-05-09",
+  "일본",
+  "https://japanopenpoker.com/events/"
+ ],
+ [
+  "lightthree",
+  "JOPT 2027 Grand Final",
+  "2027-04-28",
+  "2027-05-09",
+  "일본",
+  "https://light-three.com/pokerevent/"
+ ],
+ [
   "lightthree",
   "JOPT 2027 Grand Final",
   "2027-04-28",
@@ -3246,14 +3262,6 @@
   "2027-05-09",
   "일본",
   "https://japanopenpoker.com/events/"
- ],
- [
-  "lightthree",
-  "ゴールデンウィークをまたぐ12日間",
-  "2027-04-28",
-  "2027-05-09",
-  "일본",
-  "https://light-three.com/pokerevent/"
  ],
  [
   "meritpoker",
@@ -3408,6 +3416,14 @@
   "https://player.pokerasiamanager.com/en/tournament/273"
  ],
  [
+  "holdemmaster",
+  "JOPT 2027 Fukuoka #01",
+  "2027-05-27",
+  "2027-05-30",
+  "일본",
+  "https://japanopenpoker.com/events/"
+ ],
+ [
   "pokerroute",
   "JOPT 2027 Fukuoka #01",
   "2027-05-27",
@@ -3526,6 +3542,14 @@
   "2027-07-26",
   "베트남",
   "https://light-three.com/pokerevent-world-japan/"
+ ],
+ [
+  "holdemmaster",
+  "JOPT 2027 Tokyo #02",
+  "2027-07-15",
+  "2027-07-19",
+  "일본",
+  "https://japanopenpoker.com/events/"
  ],
  [
   "lightthree",
@@ -3808,6 +3832,14 @@
   "https://japanopenpoker.com/events/"
  ],
  [
+  "holdemmaster",
+  "JOPT 2027 Osaka #02",
+  "2027-09-09",
+  "2027-09-12",
+  "일본",
+  "https://japanopenpoker.com/events/"
+ ],
+ [
   "lightthree",
   "JOPT 2027 Osaka #02",
   "2027-09-09",
@@ -3992,6 +4024,14 @@
   "https://japanopenpoker.com/events/"
  ],
  [
+  "holdemmaster",
+  "JOPT 2027 Tokyo #03",
+  "2027-10-07",
+  "2027-10-11",
+  "일본",
+  "https://japanopenpoker.com/events/"
+ ],
+ [
   "lightthree",
   "JOPT 2027 Tokyo #03",
   "2027-10-07",
@@ -4106,6 +4146,14 @@
  [
   "jopt",
   "2027 Fukuoka #02",
+  "2027-11-18",
+  "2027-11-21",
+  "일본",
+  "https://japanopenpoker.com/events/"
+ ],
+ [
+  "holdemmaster",
+  "JOPT 2027 Fukuoka #02",
   "2027-11-18",
   "2027-11-21",
   "일본",
@@ -4294,6 +4342,14 @@
   "2028-01-10",
   "베트남",
   "https://light-three.com/pokerevent-world-japan/"
+ ],
+ [
+  "holdemmaster",
+  "JOPT 2028 Tokyo #01",
+  "2027-12-30",
+  "2028-01-10",
+  "일본",
+  "https://japanopenpoker.com/events/"
  ],
  [
   "lightthree",
