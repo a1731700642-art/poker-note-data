@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 01:44:00+09:00",
+ "at": "2026-12-23 01:53:48+09:00",
  "pages": [
   {
    "u": "https://pokerdb.thehendonmob.com/festival.php?a=l&y=2027&m=all&c=",
@@ -369,8 +369,8 @@
    "how": "auto",
    "ok": false,
    "n": 0,
-   "st": 404,
-   "why": "응답 404",
+   "st": 502,
+   "why": "응답 502",
    "by": "글+화면",
    "id": "triton",
    "role": "official",
@@ -764,59 +764,17 @@
    "u": "https://www.kings-resort.com/",
    "how": "auto",
    "ok": true,
-   "n": 0,
+   "n": 3,
    "st": 200,
    "title": "King's Resort Be the King at King's",
-   "text": 22863,
-   "why": "열리지만 대회 날짜를 찾지 못함",
-   "by": "글+화면",
-   "hints": [
-    [
-     "Satellite to Czech Poker Masters - Day 1B",
-     "https://www.kings-resort.com/poker/tournament/satellite-to-czech-poker-masters-day-1b-13924"
-    ],
-    [
-     "Czech Poker Masters \"Christmas Edition\" - Day 1B",
-     "https://www.kings-resort.com/poker/tournament/czech-poker-masters-christmas-edition-day-1b-13938"
-    ],
-    [
-     "Poker events",
-     "https://www.kings-resort.com/poker"
-    ],
-    [
-     "Schedule",
-     "https://www.kings-resort.com/poker"
-    ],
-    [
-     "See All Tournaments",
-     "https://www.kings-resort.com/poker"
-    ],
-    [
-     "Guarantee €400.000 21. 12. 2026 - 28. 12. 2026 Czech Poker M",
-     "https://www.kings-resort.com/poker/festival/czech-poker-master-christmas-edition-297"
-    ],
-    [
-     "Guarantee €3.000.000 1. 1. 2027 - 11. 1. 2027 EPM Euro Poker",
-     "https://www.kings-resort.com/poker/festival/epm-euro-poker-million-3million-301"
-    ],
-    [
-     "Guarantee €400.000 11. 1. 2027 - 18. 1. 2027 Dutch Poker Mas",
-     "https://www.kings-resort.com/poker/festival/dutch-poker-masters-302"
-    ],
-    [
-     "King's Prague King's Prague is the host of the European Poke",
-     "https://www.kings-resort.com/prague/poker"
-    ],
-    [
-     "Prevention",
-     "https://www.kings-resort.com/prevention"
-    ]
-   ],
+   "text": 5534,
+   "why": "",
+   "by": "글",
    "id": "kings",
    "role": "official",
    "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
+   "lastOk": "2026-12-23",
+   "best": 3
   },
   {
    "u": "https://www.battleofmalta.com/",

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 01:44:00+09:00",
+ "at": "2026-12-23 01:53:48+09:00",
  "known": 17,
  "new": [
   {
@@ -61,8 +61,8 @@
    "tier": 0
   },
   {
-   "key": "2027-01-28-메인-이벤트",
-   "title": "메인 이벤트",
+   "key": "2027-01-28-hw-컨벤션센터",
+   "title": "HW 컨벤션센터",
    "start": "2027-01-28",
    "end": "2027-01-31",
    "country": "한국",
@@ -385,23 +385,23 @@
    "tier": 1
   },
   {
-   "key": "2027-01-09-pgt-last-chance-6-10-500-no-limit-hold-em-single-day",
-   "title": "PGT Last Chance #6: $10,500 No-Limit Hold'em (Single-Day)",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "country": "미국",
+   "key": "2027-01-11-dutch-poker-masters",
+   "title": "Dutch Poker Masters",
+   "start": "2027-01-11",
+   "end": "2027-01-18",
+   "country": "체코",
    "region": "WW",
    "series": [
     "pgt"
    ],
    "sources": [
-    "pgt"
+    "kings"
    ],
    "links": [
-    "https://www.pgt.com/schedule"
+    "https://www.kings-resort.com/poker/festival/dutch-poker-masters-302"
    ],
    "official": true,
-   "days": 1,
+   "days": 8,
    "first": "2026-12-23",
    "tier": 2
   },
@@ -430,6 +430,65 @@
  "moved": [],
  "lost": [],
  "local": [
+  {
+   "key": "2026-12-21-czech-poker-master-christmas-edition",
+   "title": "Czech Poker Master \"Christmas Edition\"",
+   "start": "2026-12-21",
+   "end": "2026-12-28",
+   "country": "체코",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "kings"
+   ],
+   "links": [
+    "https://www.kings-resort.com/poker/festival/czech-poker-master-christmas-edition-297"
+   ],
+   "official": true,
+   "days": 8,
+   "first": "2026-12-23",
+   "tier": 3
+  },
+  {
+   "key": "2027-01-01-epm-euro-poker-million-3million",
+   "title": "EPM Euro Poker Million €3Million",
+   "start": "2027-01-01",
+   "end": "2027-01-11",
+   "country": "체코",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "kings"
+   ],
+   "links": [
+    "https://www.kings-resort.com/poker/festival/epm-euro-poker-million-3million-301"
+   ],
+   "official": true,
+   "days": 11,
+   "first": "2026-12-23",
+   "tier": 3
+  },
+  {
+   "key": "2027-01-09-pgt-last-chance-6-10-500-no-limit-hold-em-single-day",
+   "title": "PGT Last Chance #6: $10,500 No-Limit Hold'em (Single-Day)",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "country": "미국",
+   "region": "WW",
+   "series": [
+    "pgt"
+   ],
+   "sources": [
+    "pgt"
+   ],
+   "links": [
+    "https://www.pgt.com/schedule"
+   ],
+   "official": true,
+   "days": 1,
+   "first": "2026-12-23",
+   "tier": 3
+  },
   {
    "key": "2027-01-29-pokergo-cup-11-15-700-no-limit-hold-em",
    "title": "PokerGO Cup #11: $15,700 No-Limit Hold'em",
