@@ -1,0 +1,198 @@
+{
+ "at": "2026-12-23 01:31:41+09:00",
+ "count": {
+  "ok": 63,
+  "robots": 2,
+  "moved": 9,
+  "gone": 1,
+  "blocked": 1,
+  "down": 1
+ },
+ "problems": [
+  {
+   "u": "https://www.worldpokertour.com/event/main-tour-wpt-world-championship-at-wynn-las-vegas-season-2026",
+   "state": "check",
+   "why": "페이지에 다른 날짜만 적혀 있음",
+   "events": [
+    "wpt-world-championship-2026"
+   ],
+   "start": "2026-11-27"
+  },
+  {
+   "u": "https://www.worldpokertour.com/event/main-tour-wpt-world-championship-at-wynn-las-vegas-season-2026",
+   "state": "check",
+   "why": "페이지에 다른 날짜만 적혀 있음",
+   "events": [
+    "wpt-world-championship-2026"
+   ],
+   "start": "2026-11-27"
+  },
+  {
+   "u": "https://www.wsop.com/schedule/",
+   "state": "check",
+   "why": "페이지에 다른 날짜만 적혀 있음",
+   "events": [
+    "wsop-paradise-2026"
+   ],
+   "start": "2026-12-02"
+  },
+  {
+   "u": "https://www.wsop.com/schedule/",
+   "state": "check",
+   "why": "페이지에 대회 이름이 거의 안 나옴",
+   "events": [
+    "wsop-2027"
+   ],
+   "start": ""
+  },
+  {
+   "u": "https://runnerpoker.com/ko/notice/34",
+   "state": "check",
+   "why": "페이지에 다른 날짜만 적혀 있음",
+   "events": [
+    "kr-r1-runner-one-2026"
+   ],
+   "start": "2026-12-05"
+  },
+  {
+   "u": "https://apps.apple.com/kr/app/id6443477650",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://apps.apple.com/kr/app/%ED%95%9C%EA%B2%8C%EC%9E%84-%EB%A1%9C%EC%96%84%ED%99%80%EB%8D%A4/id6443477650",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "kr-hpt-7-2027"
+   ]
+  },
+  {
+   "u": "https://tritonpokerseries.com/news/headlines/two-familiar-favorites-and-a-mystery-new-location-as-triton-reveals-2027-schedule",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://tritonpokerseries.com/en-US/news/headlines/two-familiar-favorites-and-a-mystery-new-location-as-triton-reveals-2027-schedule",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "triton-jeju-2027",
+    "triton-jeju-2027",
+    "triton-montenegro-2027",
+    "triton-montenegro-2027"
+   ]
+  },
+  {
+   "u": "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2027",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2027/events",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "apt-taipei-2027",
+    "apt-taipei-2027"
+   ]
+  },
+  {
+   "u": "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2027",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2027/events",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "apt-incheon-2027",
+    "apt-incheon-2027"
+   ]
+  },
+  {
+   "u": "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2027",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2027/events",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "apt-jeju-2027",
+    "apt-jeju-2027"
+   ]
+  },
+  {
+   "u": "https://www.theasianpokertour.com/series/apt-championship-taiwan-2027",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://www.theasianpokertour.com/series/apt-championship-taiwan-2027/events",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "apt-championship-2027"
+   ]
+  },
+  {
+   "u": "https://apps.apple.com/kr/app/id6476336847",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://apps.apple.com/kr/app/%ED%94%BC%EB%A7%9D-%EC%87%BC%EB%8B%A4%EC%9A%B4-%ED%99%80%EB%8D%A4-%ED%85%8D%EC%82%AC%EC%8A%A4-%ED%99%80%EB%8D%A4-%ED%8F%AC%EC%BB%A4-%ED%86%A0%EB%84%88%EB%A8%BC%ED%8A%B8/id6476336847",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "kr-pfgt-pmang-cl-2026"
+   ]
+  },
+  {
+   "u": "https://www.worldpokertour.com/schedule/",
+   "state": "gone",
+   "why": "페이지 없음(404)",
+   "final": "",
+   "bad": 1,
+   "lastOk": "",
+   "events": []
+  },
+  {
+   "u": "https://tritonpokerseries.com/",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://tritonpokerseries.com/en-US/home",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": []
+  },
+  {
+   "u": "https://runnerpoker.com/",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://runnerpoker.com/ko/main",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": []
+  },
+  {
+   "u": "https://www.gukpt.com/",
+   "state": "down",
+   "why": "응답 없음",
+   "final": "",
+   "bad": 1,
+   "lastOk": "",
+   "events": []
+  }
+ ],
+ "unseen": [
+  {
+   "u": "https://play.google.com/store/search?q=%ED%95%9C%EA%B2%8C%EC%9E%84%20%EB%A1%9C%EC%96%84%ED%99%80%EB%8D%A4&c=apps",
+   "why": "사이트가 로봇의 읽기를 막아 두어 확인 못 함",
+   "events": [
+    "kr-hpt-7-2027"
+   ]
+  },
+  {
+   "u": "https://play.google.com/store/search?q=%ED%94%BC%EB%A7%9D%20%EC%87%BC%EB%8B%A4%EC%9A%B4%20%ED%99%80%EB%8D%A4&c=apps",
+   "why": "사이트가 로봇의 읽기를 막아 두어 확인 못 함",
+   "events": [
+    "kr-pfgt-pmang-cl-2026"
+   ]
+  },
+  {
+   "u": "https://www.pmang.com/",
+   "why": "사이트가 로봇을 막음(403)",
+   "events": []
+  }
+ ]
+}
