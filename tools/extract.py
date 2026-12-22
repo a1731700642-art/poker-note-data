@@ -12,6 +12,9 @@ QUICK = re.compile(r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.
 DULL = re.compile(r"^(?:more( info(rmation)?)?|read more|view( all| event| details| more)?|details?|learn more|add to calendar|buy (now|tickets?)|register( now)?|book( now)?|upcoming|ongoing|live|schedule|events?|festivals?|tournaments?|see (all|more)|info|here|link|results?|home|news|순위|결과|자세히( 보기)?|더 ?보기|일정|신청(하기)?|예약|바로가기|공지(사항)?|대회 ?일정|詳細|もっと見る|開催中|予定|festival dates?:?|dates?:?|when:?|where:?|date|기간|장소|날짜|미정|예정|開催(?:場所|日程|日時|期間|日|地)|会場|場所|日程|日時|期間|venue|location|진행 ?중|종료|tba|n/?a|公式サイト.*|公式.{0,4}|詳細はこちら.*|こちら.{0,3}|official (?:web)?(?:site|page).{0,4}|공식 ?(?:사이트|홈페이지|페이지).{0,6}|visit website|website|all series|full schedule|main event|메인 ?이벤트|event schedule|schedule & results)$", re.I)
 LABEL = re.compile(r"^(?:[■●・▶◆🗓📅\-*]\s*)?(?:開催)?(?:予定)?(?:日程|日時|期間|場所|会場|開催日|開催地)|^(?:대회 ?)?(?:일정|기간|일시|날짜|장소)\b|^(?:festival )?dates?\b|^when\b", re.I)
 ONEDATE = re.compile("|".join("(?:" + re.sub(r"[?]P<[a-z]>", "", x) + ")" for x in (MD, DM, YMD, KMD)), re.I)   # 날짜 하나
+MONEYISH = re.compile(r"\b(?:gtd|guaranteed|usd|krw|twd|eur|php|vnd|jpy|cny|hkd|million|billion|total|prize|buy-?in|events?|entries)\b|총상금|보장|억|만|원|円|保証|総額", re.I)      # "1,900,000,000 GTD" 는 이름이 아니다
+FRAG = re.compile(r"[、。]$|日間に|連休|エントリー$|円?保証$|できる$|共催$|(?:は|が|を|に)、?$|入賞|開催(?:され|します|決定)|합니다|입니다")        # 문장 토막도 이름이 아니다
+HEADS = [False]   # 글 가운데 대회마다 소제목이 있는 페이지: 소제목을 이름으로 쓰고 그 아래에서 가장 긴 기간을 고른다
 BLOCKS = ("li", "tr", "article", "section", "div", "p", "td", "a", "dl", "dd", "h1", "h2", "h3", "h4", "h5", "h6", "span", "figure", "button", "time", "strong", "b", "em")
 
 def iso(s):
@@ -76,6 +79,7 @@ def title_in(card, rng_texts):
         t = re.sub(r"\b(20\d\d)\b\s*$", r"\1", re.sub(r"\s+", " ", t)).strip(" -–—·|,:~•▶►[]()")
         if len(re.sub(r"[^A-Za-z가-힣ぁ-んァ-ン一-龥]", "", ONEDATE.sub(" ", t))) < 3 or DULL.match(t): return ""
         if find_ranges(t) and len(t) < 40: return ""
+        if len(re.sub(r"[^A-Za-z가-힣ぁ-んァ-ン一-龥]", "", MONEYISH.sub(" ", t))) < 3 or FRAG.search(t): return ""
         return t
     for sel in ("h1,h2,h3,h4,h5,h6", "[class*=title i],[class*=name i],[class*=heading i]", "a", "strong,b"):
         for x in card.select(sel):
@@ -119,9 +123,9 @@ def from_blocks(html, base, today=None, year=None, where=""):
         k = (id(card))
         if k in used: continue
         used.add(k); a, b, m0, m1 = r[0]
-        name = "" if LABEL.match(ct) and not card.select("h1,h2,h3,h4,h5,h6") else title_in(card, [rt[m0:m1]])      # "일정: ..." 처럼 이름표만 있는 줄은 위 제목이 대회 이름이다
+        name = "" if HEADS[0] or LABEL.match(ct) and not card.select("h1,h2,h3,h4,h5,h6") else title_in(card, [rt[m0:m1]])      # "일정: ..." 처럼 이름표만 있는 줄은 위 제목이 대회 이름이다
         if not name:                                                           # 칸 안에 이름이 없으면 바로 앞 제목
-            h = card.find_previous(["h1", "h2", "h3", "h4", "h5"])
+            h = card.find_previous(["h2", "h3", "h4"] if HEADS[0] else ["h1", "h2", "h3", "h4", "h5"])
             name = clean(h.get_text(" ", strip=True), 140) if h else ""
         if not name: continue
         link = ""
@@ -130,6 +134,27 @@ def from_blocks(html, base, today=None, year=None, where=""):
             if h and not h.startswith(("#", "javascript", "mailto", "tel")): link = urljoin(base, h); break
         alts = " ".join(im.get("alt", "") + " " + im.get("title", "") for im in card.select("img[alt],img[title],i[title],span[title]"))[:200]
         out.append(item(name, a, b, link or base, ct, ct + " " + alts, where))
+    if HEADS[0]:
+        best = {}
+        for x in out:
+            o = best.get(x["title"])
+            if not o or (iso(x["end"]) - iso(x["start"])) > (iso(o["end"]) - iso(o["start"])): best[x["title"]] = x
+        out = list(best.values())
+    return out
+
+DAILY = re.compile(r"(20\d\d-\d\d-\d\d)\s+([A-Za-z][A-Za-z&'’. -]{3,48}?)\s+(?=\d{1,2}\s)")
+def from_daily(text, base, where=""):
+    """달력 칸마다 날짜와 대회 이름이 되풀이되는 페이지: 이어진 날을 한 대회로 묶는다"""
+    days = {}
+    for a, n in DAILY.findall(text): days.setdefault(clean(n, 60), set()).add(iso(a))
+    out = []
+    for n, ds in days.items():
+        run = []
+        for d in sorted(x for x in ds if x) + [None]:
+            if run and (d is None or (d - run[-1]).days > 2):
+                if len(run) >= 3: out.append(item(n, run[0], run[-1], base, n, "", where))
+                run = []
+            if d: run.append(d)
     return out
 
 def from_html(html, base, today=None, year=None, where=""):
@@ -140,6 +165,9 @@ def from_html(html, base, today=None, year=None, where=""):
         try: out += from_json(json.loads(tx), base)
         except ValueError: pass
     out += from_blocks(html, base, today, year, where)
+    if not out:
+        for t in s(["script", "style", "noscript"]): t.decompose()
+        out = from_daily(re.sub(r"\s+", " ", s.get_text(" ")), base, where)
     return out
 
 def anchors(html, base):

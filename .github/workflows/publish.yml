@@ -1,0 +1,33 @@
+# 올리기 관문: 대회 목록(incoming/)이 바뀌면 형식을 검사하고, 처음 보는 연결을 직접 열어 확인한 뒤, 통과한 것만 앱이 읽는 events.json 으로 올린다.
+name: 올리기 관문
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["incoming/**", "series.json", "domains.json", "tools/publish.py", ".github/workflows/publish.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: poker-note-gate
+  cancel-in-progress: false
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main                    # 앞 작업을 기다리는 사이에 바뀐 것까지 받는다
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q "requests>=2.32,<3" "beautifulsoup4>=4.12,<5" "lxml>=5,<7" "playwright>=1.49,<2"
+      - name: 프로그램 스스로 시험
+        run: python tests/test_dates.py && python tests/test_gate.py
+      - name: 처음 보는 연결 열어 보기
+        run: python tools/links.py --new
+      - name: 통과한 것만 올리기
+        run: python tools/publish.py
+        continue-on-error: true
+      - name: 결과 저장
+        run: bash tools/save.sh "올리기 관문 $(TZ=Asia/Seoul date '+%F %H:%M')"

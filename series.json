@@ -26,7 +26,7 @@
   "tour": "WPT",
   "region": "WW",
   "official": "https://www.worldpokertour.com/",
-  "schedule": "https://www.worldpokertour.com/schedule/",
+  "schedule": "https://www.worldpokertour.com/event/schedule",
   "big": true
  },
  {
@@ -35,14 +35,14 @@
   "aliases": [
    "ept",
    "pokerstars open",
-   "pokerstars live",
    "eureka poker tour",
-   "유러피언 포커 투어"
+   "유러피언 포커 투어",
+   "european poker tour"
   ],
   "tour": "EPT",
   "region": "WW",
   "official": "https://www.pokerstarslive.com/",
-  "schedule": "https://www.pokerstarslive.com/",
+  "schedule": "https://www.pokerstarslive.com/ept/",
   "big": true
  },
  {
@@ -68,7 +68,8 @@
   "tour": "ETC",
   "region": "WW",
   "official": "https://tritonpokerseries.com/",
-  "big": true
+  "big": true,
+  "schedule": "https://tritonpokerseries.com/en-US/events"
  },
  {
   "id": "irish",
@@ -79,8 +80,11 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://www.irishpokeropen.com/",
-  "big": true
+  "official": "https://irishpokeropen.com/",
+  "big": true,
+  "domains": [
+   "irishpokeropen.com"
+  ]
  },
  {
   "id": "pgt",
@@ -117,16 +121,21 @@
    "asia series poker tour"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://aspt.world/en/",
+  "schedule": "https://aspt.world/en/events/"
  },
  {
   "id": "kpc",
   "name": "KPC Poker Series",
   "aliases": [
-   "kpc"
+   "kpc",
+   "k poker cup",
+   "king poker cup"
   ],
   "tour": "KR",
-  "region": "AS"
+  "region": "KR",
+  "official": "https://www.kpcpoker.com/"
  },
  {
   "id": "apl",
@@ -154,7 +163,8 @@
   ],
   "tour": "KR",
   "region": "KR",
-  "official": "https://wpl.winjoygame.com/"
+  "official": "https://wpl.winjoygame.com/",
+  "schedule": "https://wpl.winjoygame.com/News"
  },
  {
   "id": "hpt",
@@ -172,7 +182,8 @@
   "name": "R1 러너원 포커 시리즈",
   "aliases": [
    "runner one",
-   "러너원"
+   "러너원",
+   "r1 러너원"
   ],
   "tour": "KR",
   "region": "KR",
@@ -208,7 +219,9 @@
    "red dragon"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://playreddragon.com/",
+  "schedule": "https://playreddragon.com/series-schedule.html"
  },
  {
   "id": "gop",
@@ -218,7 +231,9 @@
    "gop"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://godsofpoker.com/",
+  "schedule": "https://godsofpoker.com/series"
  },
  {
   "id": "tmt",
@@ -239,28 +254,37 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://japanopenpoker.com/"
+  "official": "https://japanopenpoker.com/",
+  "schedule": "https://japanopenpoker.com/events/"
  },
  {
   "id": "usop",
   "name": "U Series of Poker",
   "aliases": [
    "usop",
-   "u series of poker"
+   "u series of poker",
+   "u series champ",
+   "u series championship"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://userieschampionship.com/"
  },
  {
   "id": "manila",
-  "name": "PokerStars Live Manila",
+  "name": "APPT · PokerStars Live Manila",
   "aliases": [
    "manila megastack",
    "megastack",
-   "appt"
+   "appt",
+   "manila super series",
+   "okada manila millions",
+   "asia pacific poker tour",
+   "red dragon manila"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://www.pokerstarslive.com/appt/"
  },
  {
   "id": "qpc",
@@ -332,8 +356,7 @@
    "goliath"
   ],
   "tour": "ETC",
-  "region": "WW",
-  "official": "https://www.gukpt.com/"
+  "region": "WW"
  },
  {
   "id": "unibet",
@@ -343,7 +366,8 @@
    "unibet poker series"
   ],
   "tour": "ETC",
-  "region": "WW"
+  "region": "WW",
+  "official": "https://www.unibetopen.com/"
  },
  {
   "id": "mspt",
@@ -362,7 +386,8 @@
    "bsop"
   ],
   "tour": "ETC",
-  "region": "WW"
+  "region": "WW",
+  "official": "https://bsop.com.br/"
  },
  {
   "id": "aussie",
@@ -372,5 +397,160 @@
   ],
   "tour": "ETC",
   "region": "AS"
+ },
+ {
+  "id": "nippon",
+  "name": "NIPPON SERIES",
+  "aliases": [
+   "nippon series"
+  ],
+  "tour": "ETC",
+  "region": "AS",
+  "official": "https://nippon-series.jp/"
+ },
+ {
+  "id": "supercup",
+  "name": "Super Cup",
+  "aliases": [
+   "super cup"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "cpm",
+  "name": "Center-P Poker Master",
+  "aliases": [
+   "center-p",
+   "center point poker master"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "cpg",
+  "name": "China Poker Games",
+  "aliases": [
+   "china poker games",
+   "cpg masters",
+   "cpg"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "auspt",
+  "name": "Australian Poker Tour",
+  "aliases": [
+   "australian poker tour"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "ola",
+  "name": "OLA Poker Tour",
+  "aliases": [
+   "ola poker tour"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "jpf",
+  "name": "Jeju Poker Festival",
+  "aliases": [
+   "jeju poker festival",
+   "jpf"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "lapt-les",
+  "name": "Les A Poker Tour",
+  "aliases": [
+   "les a poker tour"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "tlpt",
+  "name": "The Lord Poker Tour",
+  "aliases": [
+   "the lord poker"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "ajpc",
+  "name": "All Japan Poker Championship",
+  "aliases": [
+   "ajpc",
+   "all japan poker championship",
+   "samurai circuit"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "wpc",
+  "name": "Won Poker Cup",
+  "aliases": [
+   "won poker cup"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "players",
+  "name": "Players Championship(타이베이)",
+  "aliases": [
+   "ps championship",
+   "players series"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "live888",
+  "name": "888LIVE",
+  "aliases": [
+   "888live"
+  ],
+  "tour": "ETC",
+  "region": "WW"
+ },
+ {
+  "id": "mpt",
+  "name": "Metro Card Club",
+  "aliases": [
+   "metro million showdown",
+   "metro summer event"
+  ],
+  "tour": "ETC",
+  "region": "AS",
+  "official": "https://metrocardclub.com/"
+ },
+ {
+  "id": "ppt",
+  "name": "Philippine Poker Tournament",
+  "aliases": [
+   "philippine poker tournament",
+   "philippine poker tour"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "dublin",
+  "name": "Dublin Poker Festival",
+  "aliases": [
+   "dublin poker festival"
+  ],
+  "tour": "ETC",
+  "region": "WW"
  }
 ]

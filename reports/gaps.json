@@ -1,0 +1,17 @@
+{
+ "at": "2026-12-23 01:49:36+09:00",
+ "history": 0,
+ "gaps": [
+  {
+   "key": "next-wpl",
+   "tour": "WPL 홀덤 마스터스",
+   "series": [
+    "wpl"
+   ],
+   "why": "다음 대회가 일정에 없음",
+   "kr": true,
+   "last": [],
+   "page": "https://wpl.winjoygame.com/"
+  }
+ ]
+}

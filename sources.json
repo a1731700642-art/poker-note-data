@@ -1,21 +1,7 @@
 [
  {
-  "id": "hendonmob",
-  "name": "The Hendon Mob",
-  "role": "list",
-  "watch": [
-   {
-    "u": "https://pokerdb.thehendonmob.com/festival.php?a=l&y=2027&m=all&c=",
-    "min": 20
-   },
-   {
-    "u": "https://pokerdb.thehendonmob.com/festival.php?a=l&y=2026&m=12&c="
-   }
-  ]
- },
- {
   "id": "somuchpoker",
-  "name": "SoMuchPoker 일정",
+  "name": "SoMuchPoker(아시아·태평양)",
   "role": "list",
   "watch": [
    {
@@ -23,10 +9,16 @@
     "min": 5
    },
    {
+    "u": "https://somuchpoker.com/poker-calendar/{y1}",
+    "min": 5
+   },
+   {
     "u": "https://somuchpoker.com/sitemap.xml",
-    "how": "sitemap",
-    "only": "events-calendar",
-    "sub": "event|calendar|page"
+    "how": "pages",
+    "only": "/events-calendar/tour/[^/]+/?$",
+    "sub": "event|calendar|page",
+    "max": 16,
+    "again": 4
    },
    {
     "u": "https://somuchpoker.com/feed",
@@ -35,62 +27,90 @@
   ]
  },
  {
-  "id": "asiapokerhub",
-  "name": "Asia Poker Hub",
+  "id": "pokerasiamanager",
+  "name": "PokerAsia Manager(아시아)",
   "role": "list",
-  "where": "",
   "watch": [
    {
-    "u": "https://asiapokerhub.com/",
+    "u": "https://player.pokerasiamanager.com/en/tournaments",
+    "how": "js",
+    "min": 5
+   }
+  ]
+ },
+ {
+  "id": "holdemmaster",
+  "name": "홀덤마스터(국내·해외)",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://www.holdemmaster.com/tournaments",
     "min": 5
    },
    {
-    "u": "https://asiapokerhub.com/sitemap.xml",
-    "how": "sitemap"
-   }
-  ]
- },
- {
-  "id": "pokerasiamanager",
-  "name": "PokerAsia Manager",
-  "role": "list",
-  "watch": [
-   {
-    "u": "https://player.pokerasiamanager.com/tournaments",
-    "min": 5
-   }
-  ]
- },
- {
-  "id": "bluffcatch",
-  "name": "Bluff & Catch",
-  "role": "list",
-  "watch": [
-   {
-    "u": "https://www.bluffcatch.com/en",
-    "min": 3
-   }
-  ]
- },
- {
-  "id": "pokeratlas",
-  "name": "PokerAtlas(미국·캐나다)",
-  "role": "list",
-  "where": "USA",
-  "watch": [
-   {
-    "u": "https://www.pokeratlas.com/poker-tournament-series",
+    "u": "https://www.holdemmaster.com/ja/tournaments",
     "min": 5
    }
   ]
  },
  {
   "id": "holdemlens",
-  "name": "홀덤렌즈",
+  "name": "홀덤렌즈(국내)",
   "role": "list",
   "watch": [
    {
     "u": "https://holdemlens.com/events/",
+    "min": 2
+   }
+  ]
+ },
+ {
+  "id": "bluffcatch",
+  "name": "Bluff & Catch(아시아)",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://www.bluffcatch.com/home",
+    "min": 3
+   }
+  ]
+ },
+ {
+  "id": "pokerroute",
+  "name": "ポーカールート(일본)",
+  "role": "list",
+  "where": "Japan",
+  "watch": [
+   {
+    "u": "https://pokerroute.app/",
+    "min": 5
+   }
+  ]
+ },
+ {
+  "id": "lightthree",
+  "name": "ライトスリー(일본·세계)",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://light-three.com/pokerevent/",
+    "min": 5,
+    "where": "Japan"
+   },
+   {
+    "u": "https://light-three.com/pokerevent-world-japan/",
+    "min": 5,
+    "heads": 1
+   }
+  ]
+ },
+ {
+  "id": "pokernews-cal",
+  "name": "PokerNews 예정 대회",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
     "min": 3
    }
   ]
@@ -99,19 +119,18 @@
   "id": "wsop",
   "name": "WSOP",
   "role": "official",
+  "series": "wsop",
   "watch": [
    {
     "u": "https://www.wsop.com/schedule/",
     "min": 5
    },
    {
-    "u": "https://www.wsop.com/circuit/",
-    "min": 5
-   },
-   {
     "u": "https://www.wsop.com/sitemap.xml",
     "how": "sitemap",
-    "only": "/tournaments/"
+    "only": "/tournaments/",
+    "open": "/tournaments/[^/]*(?:{y}|{y1})",
+    "max": 25
    }
   ]
  },
@@ -119,38 +138,61 @@
   "id": "wpt",
   "name": "WPT",
   "role": "official",
+  "series": "wpt",
   "watch": [
    {
-    "u": "https://www.worldpokertour.com/schedule/",
-    "min": 5
+    "u": "https://www.worldpokertour.com/event/schedule",
+    "min": 3
    },
    {
     "u": "https://www.worldpokertour.com/sitemap.xml",
     "how": "sitemap",
     "only": "/event/",
-    "sub": "event|page"
+    "sub": "event|page",
+    "open": "season-{y1}",
+    "max": 20
    }
   ]
  },
  {
   "id": "pokerstarslive",
-  "name": "PokerStars Live",
+  "name": "PokerStars Live(EPT·PokerStars Open·APPT)",
   "role": "official",
+  "series": "ept",
   "watch": [
    {
     "u": "https://www.pokerstarslive.com/",
     "min": 3
    },
    {
+    "u": "https://www.pokerstarslive.com/ept/",
+    "min": 3
+   },
+   {
     "u": "https://www.pokerstarslive.com/sitemap.xml",
-    "how": "sitemap"
+    "how": "sitemap",
+    "open": "/(?:ept|pokerstarsopen|irishopen)/(?!buy-in|schedule)[a-z0-9-]+/$",
+    "max": 30
+   }
+  ]
+ },
+ {
+  "id": "appt",
+  "name": "APPT·PokerStars Live Manila",
+  "role": "official",
+  "series": "manila",
+  "watch": [
+   {
+    "u": "https://www.pokerstarslive.com/appt/",
+    "min": 3
    }
   ]
  },
  {
   "id": "apt",
-  "name": "APT",
+  "name": "APT(Asian Poker Tour)",
   "role": "official",
+  "series": "apt",
   "watch": [
    {
     "u": "https://www.theasianpokertour.com/series",
@@ -159,7 +201,7 @@
    {
     "u": "https://www.theasianpokertour.com/sitemap.xml",
     "how": "sitemap",
-    "only": "/series/|/news/"
+    "only": "/news/"
    }
   ]
  },
@@ -167,19 +209,11 @@
   "id": "triton",
   "name": "Triton",
   "role": "official",
+  "series": "triton",
   "watch": [
    {
-    "u": "https://tritonpokerseries.com/",
+    "u": "https://tritonpokerseries.com/en-US/events",
     "min": 1
-   },
-   {
-    "u": "https://tritonpokerseries.com/schedule",
-    "min": 1
-   },
-   {
-    "u": "https://tritonpokerseries.com/sitemap.xml",
-    "how": "sitemap",
-    "only": "/news/|/events?/"
    }
   ]
  },
@@ -188,6 +222,7 @@
   "name": "PokerGO Tour",
   "role": "official",
   "where": "Las Vegas",
+  "series": "pgt",
   "watch": [
    {
     "u": "https://www.pgt.com/schedule",
@@ -200,35 +235,56 @@
   "name": "Ace Poker League",
   "role": "official",
   "where": "Seoul, Korea",
+  "series": "apl",
   "watch": [
    {
-    "u": "https://acepokerleague.com/event/",
+    "u": "https://acepokerleague.com/series/",
+    "how": "js",
     "min": 1
    },
    {
+    "u": "https://acepokerleague.com/ko/event/?series_id={n}",
+    "how": "probe",
+    "from": 32
+   },
+   {
     "u": "https://acepokerleague.com/",
-    "min": 1
+    "how": "posts",
+    "js": 1,
+    "only": "acepokerleague.com/(?!event_photo|zh)[a-z0-9-]{12,}"
    }
   ]
  },
  {
   "id": "wpl",
-  "name": "WPL",
+  "name": "WPL 홀덤 마스터스",
   "role": "official",
   "where": "Seoul, Korea",
+  "series": "wpl",
   "watch": [
    {
-    "u": "https://wpl.winjoygame.com/",
-    "min": 1
+    "u": "https://wpl.winjoygame.com/News",
+    "how": "posts",
+    "only": "NewsDetail"
+   },
+   {
+    "u": "https://wpl.winjoygame.com/holdem-masters-{n}",
+    "how": "probe",
+    "from": 10
    }
   ]
  },
  {
   "id": "hpt",
-  "name": "HPT",
+  "name": "HPT 한게임 포커 투어",
   "role": "official",
   "where": "Seoul, Korea",
+  "series": "hpt",
   "watch": [
+   {
+    "u": "https://hangamepokertour.com/",
+    "min": 1
+   },
    {
     "u": "https://hangamepokertour.com/static/event/hpt/pc",
     "min": 1
@@ -237,25 +293,85 @@
  },
  {
   "id": "runner1",
-  "name": "러너포커",
+  "name": "러너포커(러너원)",
   "role": "official",
   "where": "Seoul, Korea",
+  "series": "runner1",
   "watch": [
    {
     "u": "https://runnerpoker.com/ko/notice",
-    "min": 1
+    "how": "posts",
+    "js": 1,
+    "only": "/notice/\\d+"
    }
   ]
  },
  {
   "id": "pmang",
-  "name": "피망",
+  "name": "피망(PFGT)",
   "role": "official",
   "where": "Korea",
+  "series": "pfgt",
   "watch": [
    {
     "u": "https://www.pmang.com/notice",
+    "how": "posts",
+    "js": 1,
+    "only": "notice/view"
+   }
+  ]
+ },
+ {
+  "id": "kpc",
+  "name": "KPC Poker",
+  "role": "official",
+  "where": "Jeju, Korea",
+  "series": "kpc",
+  "watch": [
+   {
+    "u": "https://www.kpcpoker.com/",
+    "how": "links",
+    "only": "seriesTournament\\.jhtml\\?leagueId=",
+    "js": 1,
+    "ojs": 1,
+    "max": 4
+   }
+  ]
+ },
+ {
+  "id": "rdpt",
+  "name": "Red Dragon Poker Tour",
+  "role": "official",
+  "series": "rdpt",
+  "watch": [
+   {
+    "u": "https://playreddragon.com/series-schedule.html",
     "min": 1
+   }
+  ]
+ },
+ {
+  "id": "aspt",
+  "name": "ASPT",
+  "role": "official",
+  "series": "aspt",
+  "watch": [
+   {
+    "u": "https://aspt.world/en/events/",
+    "how": "links",
+    "only": "/en/events/aspt-[a-z0-9-]+"
+   }
+  ]
+ },
+ {
+  "id": "gop",
+  "name": "Gods of Poker",
+  "role": "official",
+  "series": "gop",
+  "watch": [
+   {
+    "u": "https://godsofpoker.com/series",
+    "min": 2
    }
   ]
  },
@@ -263,21 +379,10 @@
   "id": "infip",
   "name": "Infinity Poker",
   "role": "official",
-  "where": "Incheon, Korea",
+  "series": "infip",
   "watch": [
    {
     "u": "https://infinitypoker.co/",
-    "min": 1
-   }
-  ]
- },
- {
-  "id": "pokerdream",
-  "name": "Poker Dream",
-  "role": "official",
-  "watch": [
-   {
-    "u": "https://pokerdream.live/",
     "min": 1
    }
   ]
@@ -287,22 +392,36 @@
   "name": "JOPT",
   "role": "official",
   "where": "Japan",
+  "series": "jopt",
   "watch": [
    {
-    "u": "https://japanopenpoker.com/",
+    "u": "https://japanopenpoker.com/events/",
+    "min": 5
+   }
+  ]
+ },
+ {
+  "id": "nippon",
+  "name": "NIPPON SERIES",
+  "role": "official",
+  "where": "Japan",
+  "series": "nippon",
+  "watch": [
+   {
+    "u": "https://nippon-series.jp/",
     "min": 1
    }
   ]
  },
  {
-  "id": "irish",
-  "name": "Irish Poker Open",
+  "id": "metro",
+  "name": "Metro Card Club(필리핀)",
   "role": "official",
-  "where": "Dublin, Ireland",
+  "where": "Manila, Philippines",
   "watch": [
    {
-    "u": "https://www.irishpokeropen.com/",
-    "min": 1
+    "u": "https://metrocardclub.com/big-events/",
+    "min": 2
    }
   ]
  },
@@ -311,9 +430,10 @@
   "name": "Merit Poker",
   "role": "official",
   "where": "Cyprus",
+  "series": "merit",
   "watch": [
    {
-    "u": "https://meritpoker.com/",
+    "u": "https://meritpoker.com/tournament-calendar/",
     "min": 1
    }
   ]
@@ -323,10 +443,25 @@
   "name": "King's Resort",
   "role": "official",
   "where": "Rozvadov, Czech",
+  "series": "kings",
   "watch": [
    {
-    "u": "https://www.kings-resort.com/",
-    "min": 1
+    "u": "https://www.kings-resort.com/poker",
+    "min": 3
+   }
+  ],
+  "low": 1
+ },
+ {
+  "id": "thefestival",
+  "name": "The Festival",
+  "role": "official",
+  "series": "thefestival",
+  "watch": [
+   {
+    "u": "https://www.thefestival.com/",
+    "how": "links",
+    "only": "/the-festival-(?:series|weekend)-[a-z-]+-(?:{y}|{y1})"
    }
   ]
  },
@@ -334,22 +469,10 @@
   "id": "bom",
   "name": "Battle of Malta",
   "role": "official",
-  "where": "Malta",
+  "series": "bom",
   "watch": [
    {
     "u": "https://www.battleofmalta.com/",
-    "min": 1
-   }
-  ]
- },
- {
-  "id": "gukpt",
-  "name": "GUKPT",
-  "role": "official",
-  "where": "UK",
-  "watch": [
-   {
-    "u": "https://www.gukpt.com/",
     "min": 1
    }
   ]
@@ -361,17 +484,6 @@
   "watch": [
    {
     "u": "https://www.pokernews.com/rss.php",
-    "how": "rss"
-   }
-  ]
- },
- {
-  "id": "pokerorg",
-  "name": "Poker.org",
-  "role": "news",
-  "watch": [
-   {
-    "u": "https://www.poker.org/feed/",
     "how": "rss"
    }
   ]
@@ -410,6 +522,17 @@
   ]
  },
  {
+  "id": "ggrasia",
+  "name": "GGRAsia",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.ggrasia.com/feed/",
+    "how": "rss"
+   }
+  ]
+ },
+ {
   "id": "gametoc",
   "name": "게임톡",
   "role": "news",
@@ -417,6 +540,39 @@
    {
     "u": "https://www.gametoc.co.kr/rss/allArticle.xml",
     "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "hendonmob",
+  "name": "The Hendon Mob",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://pokerdb.thehendonmob.com/",
+    "off": "로봇을 막음(403)"
+   }
+  ]
+ },
+ {
+  "id": "pokeratlas",
+  "name": "PokerAtlas",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://www.pokeratlas.com/poker-tournament-series",
+    "off": "로봇을 막음(403)"
+   }
+  ]
+ },
+ {
+  "id": "asiapokerhub",
+  "name": "Asia Poker Hub",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://asiapokerhub.com/",
+    "off": "로봇을 막음(429)"
    }
   ]
  }

@@ -7,16 +7,16 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/**", "sources.json", "series.json", ".github/workflows/daily.yml", "state/run-request.txt"]
+    paths: ["tools/watch.py", "tools/extract.py", "tools/dates.py", "tools/match.py", "tools/common.py", "tools/links.py", "sources.json", ".github/workflows/daily.yml", "state/run-request.txt"]
 permissions:
   contents: write
 concurrency:
-  group: poker-note-data
+  group: poker-note-daily
   cancel-in-progress: false
 jobs:
   daily:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,19 +25,25 @@ jobs:
       - name: 준비
         run: pip install -q "requests>=2.32,<3" "beautifulsoup4>=4.12,<5" "lxml>=5,<7" "playwright>=1.49,<2"
       - name: 프로그램 스스로 시험
-        run: python tests/test_dates.py && python tests/test_extract.py
+        run: python tests/test_dates.py && python tests/test_extract.py && python tests/test_gate.py
       - name: 새 대회 찾기
         run: python tools/watch.py
         continue-on-error: true
+      - name: 빠짐 점검
+        run: python tools/gaps.py
+        continue-on-error: true
+      - name: 새 후보의 확인 거리 모으기
+        run: python tools/facts.py
+        continue-on-error: true
+      - name: 사이에 바뀐 목록 받기
+        run: |
+          git config user.name "poker-note-bot"; git config user.email "poker-note-bot@users.noreply.github.com"
+          git add reports state && git commit -q -m "대회 찾기 $(TZ=Asia/Seoul date +%F)" || true
+          git pull -q --rebase origin main
       - name: 연결 검수
         run: python tools/links.py
       - name: 통과한 것만 올리기
-        run: python tools/publish.py --dry      # 처음에는 시험으로만 돌린다
+        run: python tools/publish.py
         continue-on-error: true
       - name: 결과 저장
-        run: |
-          git config user.name "poker-note-bot"; git config user.email "poker-note-bot@users.noreply.github.com"
-          git add events.json reports state
-          git diff --cached --quiet && exit 0
-          git commit -q -m "대회 찾기와 연결 검수 $(TZ=Asia/Seoul date +%F)"
-          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
+        run: KEEP=1 bash tools/save.sh "대회 찾기와 연결 검수 $(TZ=Asia/Seoul date +%F)"

@@ -11,6 +11,7 @@
   links   목록 페이지에서 대회 페이지로 가는 링크(only)를 모아 하나씩 열어 이름과 날짜를 읽는다. 주최사 사이트에 가장 정확하다
   posts   공지 게시판. 처음 보는 글 제목을 알려 준다
   probe   주소 끝 번호를 하나씩 올려 보며 새 대회 페이지가 생겼는지 본다
+주소와 only, open 에는 {y}(올해)와 {y1}(내년)을 쓸 수 있다.
 쓰기: python3 tools/watch.py [자료처 이름 일부 ...]"""
 import datetime as dt
 import re
@@ -41,7 +42,7 @@ class Reader:
             if o.get("err") or (o.get("st") or 0) >= 400 or not b: st["why"] = o.get("err") or f"응답 {o.get('st')}"; return
             title, text = C.page_text(b)
             if C.is_challenge(o, title, text): st["why"] = "사람 확인 화면이 나와 읽지 않음"; return
-            got = X.from_html(b, o.get("final") or u, today, year, where)
+            X.HEADS[0] = bool(w.get("heads")); got = X.from_html(b, o.get("final") or u, today, year, where); X.HEADS[0] = False
             if len(got) >= len(items): items, last = got, (b, o.get("final") or u)
             st.update(ok=len(text) > 200, title=title[:80], text=max(len(text), st.get("text") or 0), why="")
         if how != "js": take(C.fetch(u), "글")
@@ -51,7 +52,7 @@ class Reader:
 
     def event(self, u, src, w):
         """대회 하나만 다루는 공식 페이지: 이름은 제목에서, 기간은 페이지에서 가장 먼저 나오는(이틀 이상인) 기간으로"""
-        st = {"ok": False}; items, (html, fin) = self.page(u, st, need=lambda i: True, src=src, w=w); today = C.today()
+        st = {"ok": False}; items, (html, fin) = self.page(u, st, "js" if w.get("ojs") else "auto", need=lambda i: True, src=src, w=w); today = C.today()
         if not html: return None, st.get("why", "")
         s = X.soup(html); h = s.find("h1"); title, text = C.page_text(html); name = SITE.sub("", SITE.sub("", title)); h1 = C.clean(h.get_text(" ", strip=True), 120) if h else ""
         if len(name) < 6 and h1: name = h1
@@ -143,6 +144,7 @@ def main():
         R = Reader(br)
         for s in src:
             for w in s.get("watch", []):
+                w = {k: v.replace("{y1}", str(today.year + 1)).replace("{y}", str(today.year)) if isinstance(v, str) else v for k, v in w.items()}      # {y} 올해, {y1} 내년
                 old = health0.get(w["u"], {})
                 if w.get("off"): continue
                 try: items, ns, ms, st = read(R, s, w)
@@ -151,7 +153,7 @@ def main():
                 st["lastOk"] = td if st["ok"] and st["n"] else old.get("lastOk", ""); st["best"] = max(st["n"], int(old.get("best", 0) * 0.98))
                 if st["ok"] and old.get("best", 0) >= 5 and st["n"] == 0: st["why"] = "전에는 읽혔는데 이제 하나도 안 읽힘(사이트가 바뀐 듯)"; st["ok"] = False
                 pages.append(st); print(("  " if st["ok"] else "! ") + s["id"], st["n"], st.get("why", ""), w["u"], flush=True)
-                for x in items: raw.append({**x, "src": s["id"], "role": s.get("role", ""), "ser": s.get("series", "")})
+                for x in items: raw.append({**x, "src": s["id"], "role": s.get("role", ""), "ser": s.get("series", ""), "low": bool(s.get("low"))})
                 for x in ns: news.append({**x, "src": s["id"]})
                 for x in ms: maps.append({**x, "src": s["id"], "kw": bool(w.get("tell", True))})
         C.save("state/opened.json", {k: v for k, v in R.opened.items() if k.startswith(("probe:", "page:")) or v.get("at", "") >= str(today - dt.timedelta(days=120))})
@@ -189,6 +191,7 @@ def main():
         if dec and not (dec.get("do") == "later" and dec.get("until", "") <= td): continue
         if "moved" in res.values(): c["ours"] = [i for i, r in res.items() if r == "moved"][:3]; moved.append(c); continue
         c["tier"] = 0 if c["region"] == "KR" else 1 if c["region"] == "AS" else 2 if c["series"] else 3
+        if all(q.get("low") for q in xs): c["tier"] = 3                          # 지역 대회가 많은 곳에서만 보인 것
         if c["days"] == 1 and c["tier"] > 0: c["tier"] = 3                       # 해외의 하루짜리는 큰 대회 안의 한 경기인 경우가 대부분이다
         (local if c["tier"] == 3 else cand).append(c)
     cand.sort(key=lambda c: (c["tier"], -len(c["sources"]), c["start"])); local.sort(key=lambda c: (c["start"], c["title"]))

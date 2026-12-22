@@ -7,10 +7,10 @@ import datetime as dt
 import os
 import re
 import sys
-from urllib.parse import urlsplit
 
 import common as C
 import match as M
+from links import kind
 
 FIELDS = ["name", "tour", "organizer", "venue", "city", "country", "start", "end", "buyin", "prize", "entry", "url", "source", "sourceName", "checked", "korea", "note", "links", "satFee", "prizeType", "prizeNote", "mainName", "mainBuyin", "mainGtd", "cur", "mainNet",
           "scope", "bizVerified", "bizName", "noCashout", "heldCount", "heldNote", "payout", "en", "series"]
@@ -54,7 +54,7 @@ def main():
         if dm in NO or C.host(u) in NO: return "", "연결하지 않기로 한 사이트"
         if dm not in OK and C.host(u) not in STORE: return "", "등록되지 않은 사이트(" + dm + ")"
         s = state.get(u) or {}; k = s.get("state")
-        if k == "ok": return u, ""
+        if k == "ok" or (k == "robots" and C.host(u) in STORE): return u, ""
         if k == "moved":
             f = s.get("final") or ""; fd = C.domain(f) if f else ""
             return (f, "moved") if f.startswith("https://") and fd in OK and fd not in NO else (u, "")
@@ -79,7 +79,7 @@ def main():
         for k, u in chain:
             v, why = link(u, e, hand or k != "url")
             if v:
-                p = urlsplit(v); e["url"] = v; e["urlKind"] = "home" if k == "official" or (len(p.path.strip("/")) < 3 and not p.query) else "schedule" if k == "schedule" or re.search(r"/(schedule|events?|tours?|series|calendar)/?$", p.path) else "event"
+                e["url"] = v; e["urlKind"] = "home" if k == "official" else "schedule" if k == "schedule" else kind(v, s)
                 if k != "url" and want: rep["fixed"].append(f"{e['id']}: 대회 페이지가 안 열려({why0}) 주최사 {'일정 페이지' if k == 'schedule' else '첫 화면'}로 바꿈")
                 elif why == "moved": rep["fixed"].append(f"{e['id']}: 주소가 바뀌어 새 주소로 고침 → {v}")
                 break
@@ -100,7 +100,7 @@ def main():
         if e["url"]:
             st = state.get(e["url"]) or state.get(want) or {}; e["linkAt"] = td if st.get("state") in ("ok", "moved") else st.get("lastOk") or e.get("checked", "")
             ab = (st.get("about") or {}).get(e["id"])
-            if ab and ab[1] == "other": rep["warn"].append(f"{e['id']}: 공식 페이지에 {e.get('start')} 가 안 보이고 다른 날짜가 있음")
+            if ab and ab[1] == "other" and e["urlKind"] == "event" and e.get("end", "") >= td: rep["warn"].append(f"{e['id']}: 대회 페이지에 {e.get('start')} 가 안 보이고 다른 날짜가 있음 {e['url']}")
         out.append(e)
     # 같은 대회가 두 번 실렸는지
     P = [(e, M.prep(e)) for e in out if e.get("start")]
