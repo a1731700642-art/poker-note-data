@@ -1,28 +1,67 @@
 {
- "at": "2026-12-23 04:12:23+09:00",
- "known": 112,
+ "at": "2026-12-23 06:26:57+09:00",
+ "known": 130,
  "new": [
   {
-   "key": "2027-11-27-26-nov-reminder-unfortunately-the-apt-gold-coast-series-orig",
-   "title": "26 Nov REMINDER. Unfortunately the APT Gold Coast series originally scheduled was postponed until 2027, at a date to be announced.",
-   "start": "2027-11-27",
-   "end": "2027-12-06",
-   "country": "호주",
-   "region": "AS",
+   "key": "2027-01-11-dutch-poker-masters",
+   "title": "Dutch Poker Masters",
+   "start": "2027-01-11",
+   "end": "2027-01-18",
+   "country": "체코",
+   "region": "WW",
    "series": [
-    "apt",
-    "auspt"
+    "kings",
+    "pgt"
    ],
    "sources": [
-    "auspt"
+    "kings",
+    "pgt",
+    "pokernews-cal"
    ],
    "links": [
-    "https://www.facebook.com/1540213274774663/posts/1782692310526757"
+    "https://www.kings-resort.com/poker/festival/dutch-poker-masters-302",
+    "https://www.pgt.com/schedule",
+    "https://www.pokernews.com/tours/pokergo-tour/2026-pgt-championship/"
    ],
    "official": true,
-   "days": 10,
+   "days": 8,
    "first": "2026-12-23",
-   "tier": 1
+   "by": [
+    {
+     "src": "kings",
+     "role": "official",
+     "ser": "kings",
+     "low": true,
+     "t": "Dutch Poker Masters",
+     "s": "2027-01-11",
+     "e": "2027-01-18",
+     "c": "체코",
+     "u": "https://www.kings-resort.com/poker/festival/dutch-poker-masters-302"
+    },
+    {
+     "src": "pgt",
+     "role": "official",
+     "ser": "pgt",
+     "low": false,
+     "t": "PGT Championship",
+     "s": "2027-01-11",
+     "e": "2027-01-11",
+     "c": "미국",
+     "u": "https://www.pgt.com/schedule"
+    },
+    {
+     "src": "pokernews-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2026 PGT Championship",
+     "s": "2027-01-11",
+     "e": "2027-01-12",
+     "c": "",
+     "u": "https://www.pokernews.com/tours/pokergo-tour/2026-pgt-championship/"
+    }
+   ],
+   "tier": 2
   }
  ],
  "moved": [],
@@ -47,6 +86,19 @@
    "official": true,
    "days": 8,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "kings",
+     "role": "official",
+     "ser": "kings",
+     "low": true,
+     "t": "Czech Poker Master \"Christmas Edition\"",
+     "s": "2026-12-21",
+     "e": "2026-12-28",
+     "c": "체코",
+     "u": "https://www.kings-resort.com/poker/festival/czech-poker-master-christmas-edition-297"
+    }
+   ],
    "tier": 3
   },
   {
@@ -66,6 +118,19 @@
    "official": false,
    "days": 4,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "pokernews-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 RPT Casino State Championship",
+     "s": "2026-12-31",
+     "e": "2027-01-03",
+     "c": "",
+     "u": "https://www.pokernews.com/tours/roughrider-poker-tour/2027-rpt-casino-state-championship/"
+    }
+   ],
    "tier": 3
   },
   {
@@ -87,13 +152,26 @@
    "official": true,
    "days": 11,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "kings",
+     "role": "official",
+     "ser": "kings",
+     "low": true,
+     "t": "EPM Euro Poker Million €3Million",
+     "s": "2027-01-01",
+     "e": "2027-01-11",
+     "c": "체코",
+     "u": "https://www.kings-resort.com/poker/festival/epm-euro-poker-million-3million-301"
+    }
+   ],
    "tier": 3
   },
   {
-   "key": "2027-01-04-pgt-last-chance-1-10-500-no-limit-hold-em",
-   "title": "PGT Last Chance #1: $10,500 No-Limit Hold'em",
-   "start": "2027-01-04",
-   "end": "2027-01-04",
+   "key": "2027-01-09-pgt-last-chance-6-10-500-no-limit-hold-em-single-day",
+   "title": "PGT Last Chance #6: $10,500 No-Limit Hold'em (Single-Day)",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
    "country": "미국",
    "region": "WW",
    "series": [
@@ -108,32 +186,74 @@
    "official": true,
    "days": 1,
    "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-01-09-pgt-last-chance-6-10-500-no-limit-hold-em-single-day",
-   "title": "PGT Last Chance #6: $10,500 No-Limit Hold'em (Single-Day)",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "kings",
-    "pgt"
+   "by": [
+    {
+     "src": "pgt",
+     "role": "official",
+     "ser": "pgt",
+     "low": false,
+     "t": "PGT Last Chance #6: $10,500 No-Limit Hold'em (Single-Day)",
+     "s": "2027-01-09",
+     "e": "2027-01-09",
+     "c": "미국",
+     "u": "https://www.pgt.com/schedule"
+    },
+    {
+     "src": "pgt",
+     "role": "official",
+     "ser": "pgt",
+     "low": false,
+     "t": "PGT Last Chance #1: $10,500 No-Limit Hold'em",
+     "s": "2027-01-04",
+     "e": "2027-01-04",
+     "c": "미국",
+     "u": "https://www.pgt.com/schedule"
+    },
+    {
+     "src": "pgt",
+     "role": "official",
+     "ser": "pgt",
+     "low": false,
+     "t": "PGT Last Chance #2: $10,500 No-Limit Hold'em",
+     "s": "2027-01-05",
+     "e": "2027-01-05",
+     "c": "미국",
+     "u": "https://www.pgt.com/schedule"
+    },
+    {
+     "src": "pgt",
+     "role": "official",
+     "ser": "pgt",
+     "low": false,
+     "t": "PGT Last Chance #3: $10,500 No-Limit Hold'em",
+     "s": "2027-01-06",
+     "e": "2027-01-06",
+     "c": "미국",
+     "u": "https://www.pgt.com/schedule"
+    },
+    {
+     "src": "pgt",
+     "role": "official",
+     "ser": "pgt",
+     "low": false,
+     "t": "PGT Last Chance #4: $10,500 No-Limit Hold'em",
+     "s": "2027-01-07",
+     "e": "2027-01-07",
+     "c": "미국",
+     "u": "https://www.pgt.com/schedule"
+    },
+    {
+     "src": "pgt",
+     "role": "official",
+     "ser": "pgt",
+     "low": false,
+     "t": "PGT Last Chance #5: $10,500 No-Limit Hold'em",
+     "s": "2027-01-08",
+     "e": "2027-01-08",
+     "c": "미국",
+     "u": "https://www.pgt.com/schedule"
+    }
    ],
-   "sources": [
-    "kings",
-    "pgt",
-    "pokernews-cal"
-   ],
-   "links": [
-    "https://www.pgt.com/schedule",
-    "https://www.kings-resort.com/poker/festival/dutch-poker-masters-302",
-    "https://www.pokernews.com/tours/pokergo-tour/2026-pgt-championship/"
-   ],
-   "official": true,
-   "days": 1,
-   "first": "2026-12-23",
    "tier": 3
   },
   {
@@ -153,6 +273,19 @@
    "official": false,
    "days": 5,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "pokernews-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "€888 Main Event",
+     "s": "2027-01-13",
+     "e": "2027-01-17",
+     "c": "",
+     "u": "https://www.pokernews.com/live-reporting/upcoming.htm"
+    }
+   ],
    "tier": 3
   },
   {
@@ -172,6 +305,19 @@
    "official": false,
    "days": 4,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "pokernews-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 FPN Vegas National Championship",
+     "s": "2027-01-14",
+     "e": "2027-01-17",
+     "c": "미국",
+     "u": "https://www.pokernews.com/tours/fpn/2027-fpn-vegas-national-championship/"
+    }
+   ],
    "tier": 3
   },
   {
@@ -193,6 +339,19 @@
    "official": true,
    "days": 5,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "kings",
+     "role": "official",
+     "ser": "kings",
+     "low": true,
+     "t": "EPSC European Poker Sport Championship",
+     "s": "2027-01-20",
+     "e": "2027-01-24",
+     "c": "체코",
+     "u": "https://www.kings-resort.com/poker/festival/epsc-european-poker-sport-championship-303"
+    }
+   ],
    "tier": 3
   },
   {
@@ -212,6 +371,19 @@
    "official": false,
    "days": 5,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "pokernews-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "Industry Event Jan 19, 2027",
+     "s": "2027-01-20",
+     "e": "2027-01-24",
+     "c": "",
+     "u": "https://www.pokernews.com/live-reporting/upcoming.htm"
+    }
+   ],
    "tier": 3
   },
   {
@@ -233,6 +405,19 @@
    "official": true,
    "days": 15,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "kings",
+     "role": "official",
+     "ser": "kings",
+     "low": true,
+     "t": "IPS €2Million Winter Edition",
+     "s": "2027-01-26",
+     "e": "2027-02-09",
+     "c": "체코",
+     "u": "https://www.kings-resort.com/poker/festival/ips-2million-winter-edition-304"
+    }
+   ],
    "tier": 3
   },
   {
@@ -255,6 +440,19 @@
    "official": true,
    "days": 8,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "kings",
+     "role": "official",
+     "ser": "kings",
+     "low": true,
+     "t": "Polish Poker Masters Mystery Bounty",
+     "s": "2027-02-08",
+     "e": "2027-02-15",
+     "c": "체코",
+     "u": "https://www.kings-resort.com/poker/festival/polish-poker-masters-mystery-bounty-305"
+    }
+   ],
    "tier": 3
   },
   {
@@ -277,6 +475,19 @@
    "official": true,
    "days": 7,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "kings",
+     "role": "official",
+     "ser": "kings",
+     "low": true,
+     "t": "Austrian Poker Masters",
+     "s": "2027-02-15",
+     "e": "2027-02-21",
+     "c": "체코",
+     "u": "https://www.kings-resort.com/poker/festival/austrian-poker-masters-306"
+    }
+   ],
    "tier": 3
   },
   {
@@ -298,6 +509,19 @@
    "official": true,
    "days": 8,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "kings",
+     "role": "official",
+     "ser": "kings",
+     "low": true,
+     "t": "Vamos Poker Tour",
+     "s": "2027-02-22",
+     "e": "2027-03-01",
+     "c": "체코",
+     "u": "https://www.kings-resort.com/poker/festival/vamos-poker-tour-307"
+    }
+   ],
    "tier": 3
   },
   {
@@ -319,7 +543,124 @@
    "official": true,
    "days": 16,
    "first": "2026-12-23",
+   "by": [
+    {
+     "src": "kings",
+     "role": "official",
+     "ser": "kings",
+     "low": true,
+     "t": "King's Million",
+     "s": "2027-03-01",
+     "e": "2027-03-16",
+     "c": "체코",
+     "u": "https://www.kings-resort.com/poker/festival/kings-million-308"
+    }
+   ],
    "tier": 3
+  }
+ ],
+ "doubt": [
+  {
+   "key": "2027-08-12-wpt-prime-taiwan-2027-second-special",
+   "title": "WPT Prime Taiwan 2027 (second special)",
+   "start": "2027-08-12",
+   "end": "2027-08-23",
+   "country": "대만",
+   "sources": [
+    "lightthree",
+    "pokerasiamanager",
+    "somuchpoker"
+   ],
+   "links": [
+    "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027-second-special",
+    "https://player.pokerasiamanager.com/en/tournament/259",
+    "https://www.worldpokertour.com/"
+   ],
+   "ours": [
+    "wpt-taiwan-2027-08"
+   ]
+  },
+  {
+   "key": "2027-01-27-wpt-캄보디아-챔피언십-2027",
+   "title": "WPT 캄보디아 챔피언십 2027",
+   "start": "2027-01-27",
+   "end": "2027-02-01",
+   "country": "캄보디아",
+   "sources": [
+    "holdemmaster"
+   ],
+   "links": [
+    "https://www.worldpokertour.com/event/schedule"
+   ],
+   "ours": [
+    "wpt-cambodia-2027"
+   ]
+  },
+  {
+   "key": "2026-12-13-pfgt-x-피망-쇼다운-홀덤-cl-2026-본선",
+   "title": "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
+   "start": "2026-12-13",
+   "end": "2026-12-28",
+   "country": "한국",
+   "sources": [
+    "pubfelt"
+   ],
+   "links": [
+    "https://pubfelt.com/event/pfgt-cl-2026/"
+   ],
+   "ours": [
+    "kr-pfgt-pmang-cl-2026"
+   ]
+  },
+  {
+   "key": "2027-04-08-2027-aussie-millions-내년-4월-8일-개막-crown-melbourne서-17일간-개최",
+   "title": "2027 Aussie Millions, 내년 4월 8일 개막…Crown Melbourne서 17일간 개최",
+   "start": "2027-04-08",
+   "end": "2027-04-24",
+   "country": "호주",
+   "sources": [
+    "bluffcatch",
+    "lightthree"
+   ],
+   "links": [
+    "https://www.bluffcatch.com/article/2166",
+    "https://light-three.com/pokerevent-world-japan/"
+   ],
+   "ours": [
+    "aussie-millions-2027"
+   ]
+  },
+  {
+   "key": "2027-02-14-5-000-ept-main-event",
+   "title": "€5,000 EPT Main Event",
+   "start": "2027-02-14",
+   "end": "2027-02-20",
+   "country": "",
+   "sources": [
+    "pokernews-cal"
+   ],
+   "links": [
+    "https://www.pokernews.com/live-reporting/upcoming.htm"
+   ],
+   "ours": [
+    "ept-paris-2027"
+   ]
+  },
+  {
+   "key": "2027-01-29-pokergo-cup-11-15-700-no-limit-hold-em",
+   "title": "PokerGO Cup #11: $15,700 No-Limit Hold'em",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "country": "미국",
+   "sources": [
+    "pgt"
+   ],
+   "links": [
+    "https://www.pgt.com/schedule"
+   ],
+   "ours": [
+    "pokergo-cup-2027"
+   ]
   }
  ]
 }

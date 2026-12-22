@@ -223,7 +223,8 @@
   "bluffcatch": "2026-12-23",
   "pokerroute": "2026-12-23",
   "lightthree": "2026-12-23",
-  "jopt": "2026-12-23"
+  "jopt": "2026-12-23",
+  "pubfelt": "2026-12-23"
  },
  "center-p-poker-master-5-2027": {
   "somuchpoker": "2026-12-23",
@@ -593,5 +594,9 @@
  },
  "apl600-gold-coast-2027-05": {
   "auleague": "2026-12-23"
+ },
+ "battle-of-malta-barcelona-2027": {
+  "pokernews-cal": "2026-12-23",
+  "bom": "2026-12-23"
  }
 }

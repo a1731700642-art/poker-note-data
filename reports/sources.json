@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 04:12:23+09:00",
+ "at": "2026-12-23 06:26:57+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 6566
+   "best": 6434
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -145,7 +145,7 @@
    "n": 12,
    "st": 200,
    "title": "국내 홀덤 대회 일정 — 마이포커트립스",
-   "text": 3549,
+   "text": 3531,
    "why": "",
    "by": "글+화면",
    "id": "mypokertrips",
@@ -205,44 +205,50 @@
   {
    "u": "https://light-three.com/pokerevent/",
    "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": null,
-   "why": "응답 없음",
-   "by": "글+화면",
+   "ok": true,
+   "n": 52,
+   "st": 200,
+   "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
+   "text": 17289,
+   "why": "",
+   "by": "글",
    "id": "lightthree",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 46
+   "best": 52
   },
   {
    "u": "https://light-three.com/pokerevent-world-japan/",
    "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": null,
-   "why": "연결 안 됨",
-   "by": "글+화면",
+   "ok": true,
+   "n": 77,
+   "st": 200,
+   "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
+   "text": 48094,
+   "why": "",
+   "by": "글",
    "id": "lightthree",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 67
+   "best": 77
   },
   {
    "u": "https://light-three.com/korea-poker-event/",
    "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": null,
-   "why": "연결 안 됨",
-   "by": "글+화면",
+   "ok": true,
+   "n": 16,
+   "st": 200,
+   "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
+   "text": 16921,
+   "why": "",
+   "by": "글",
    "id": "lightthree",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 11
+   "best": 16
   },
   {
    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
@@ -251,7 +257,7 @@
    "n": 16,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 7694,
+   "text": 8863,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
@@ -410,7 +416,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 1834
+   "best": 1797
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -467,7 +473,7 @@
    "n": 17,
    "st": 200,
    "title": "Series Ace Poker League",
-   "text": 1912,
+   "text": 1910,
    "why": "",
    "by": "화면",
    "id": "apl",
@@ -576,7 +582,7 @@
    "n": 15,
    "st": 200,
    "title": "피망 - 대한민국 No.1 게임포털 피망!",
-   "text": 1929,
+   "text": 1930,
    "why": "",
    "by": "글+화면",
    "id": "pmang",
@@ -918,7 +924,7 @@
    "n": 18,
    "st": 200,
    "title": "Tournament Calendar - Merit Poker",
-   "text": 11351,
+   "text": 11348,
    "why": "",
    "by": "글",
    "id": "meritpoker",
@@ -946,18 +952,21 @@
   {
    "u": "https://www.thefestival.com/",
    "how": "links",
-   "ok": false,
-   "n": 0,
-   "st": 502,
-   "why": "응답 502",
+   "ok": true,
+   "n": 9,
+   "st": 200,
+   "title": "The Festival Series | Poker, Blackjack, Roulette & Sports Betting",
+   "text": 8159,
+   "why": "",
    "by": "글",
-   "links": 0,
-   "hints": [],
+   "opened": 0,
+   "wait": 0,
+   "links": 12,
    "id": "thefestival",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 8
+   "best": 9
   },
   {
    "u": "https://www.battleofmalta.com/",
