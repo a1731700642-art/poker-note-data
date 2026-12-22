@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 03:22:30+09:00",
+ "at": "2026-12-23 03:24:28+09:00",
  "count": {
   "ok": 148,
   "robots": 2,
@@ -16,6 +16,15 @@
    "events": [
     "wynn-signature-series-2027-01"
    ]
+  },
+  {
+   "u": "https://mpj-portal.jp/pps/",
+   "state": "check",
+   "why": "대회 페이지에 우리와 다른 날짜만 적혀 있음",
+   "events": [
+    "pps-6-incheon-2027"
+   ],
+   "start": "2027-03-18"
   }
  ],
  "unseen": [
