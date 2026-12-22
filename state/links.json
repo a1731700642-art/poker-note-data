@@ -2342,5 +2342,20 @@
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
+ },
+ "https://www.wynnlasvegas.com/casino/poker": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:30:08+09:00",
+  "title": "Las Vegas Poker Room | Poker Tournaments & Cash Games | Wynn Las Vegas",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "wynn-signature-series-2027-01": [
+    0.67,
+    "match"
+   ]
+  }
  }
 }
