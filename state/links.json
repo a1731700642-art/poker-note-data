@@ -1049,5 +1049,215 @@
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
+ },
+ "https://www.worldpokertour.com/event/schedule": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Event Schedule - World Poker Tour",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://www.pokerstarslive.com/ept/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "European Poker Tour - EPT - Live Poker Tournaments",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://tritonpokerseries.com/en-US/events": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Triton - Events | Triton Poker Series",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://irishpokeropen.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Home - Irish Poker Open",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://aspt.world/en/": {
+  "state": "gone",
+  "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "ASIA SERIES POKER TOUR | ASPT Official Site",
+  "lastOk": "",
+  "bad": 1,
+  "about": {}
+ },
+ "https://aspt.world/en/events/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "All Series | ASPT",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://www.kpcpoker.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "KPC Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://wpl.winjoygame.com/News": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "윈조이 홀덤 게임 뉴스(소식) - WPL",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://playreddragon.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Red Dragon Poker Tour",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://playreddragon.com/series-schedule.html": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Jeju Poker Festival Event Schedule",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://godsofpoker.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Gods of Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://godsofpoker.com/series": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Tournaments - Gods of Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://japanopenpoker.com/events/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Events - Japan Open Poker Tour",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://userieschampionship.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Home | U Series Of Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://www.pokerstarslive.com/appt/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Asia Pacific Poker Tour - APPT - Live Poker Tournaments",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://www.unibetopen.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Unibet Open – The Most Exciting Poker Tournament in Europe",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://bsop.com.br/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "BSOP - Campeonato Brasileiro de Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://nippon-series.jp/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "NIPPON SERIES | ポーカー全国大会",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://metrocardclub.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "Metro Card Club – The Biggest and Best Card Room in the Country",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://a1731700642-art.github.io/poker-note-data/privacy.html": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "개인정보처리방침 | 포커일기",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://a1731700642-art.github.io/poker-note-data/terms.html": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 01:56:28+09:00",
+  "title": "이용약관 | 포커일기",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
  }
 }

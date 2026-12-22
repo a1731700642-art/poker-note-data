@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 01:56:05+09:00",
+ "at": "2026-12-23 01:56:42+09:00",
  "ok": true,
  "from": "2026-12-22",
  "stamp": "",
@@ -13,11 +13,7 @@
   "apt-championship-2027: 주소가 바뀌어 새 주소로 고침 → https://www.theasianpokertour.com/series/apt-championship-taiwan-2027/events"
  ],
  "dropped": [],
- "warn": [
-  "wpt-world-championship-2026: 공식 페이지에 2026-11-27 가 안 보이고 다른 날짜가 있음",
-  "wsop-paradise-2026: 공식 페이지에 2026-12-02 가 안 보이고 다른 날짜가 있음",
-  "kr-r1-runner-one-2026: 공식 페이지에 2026-12-05 가 안 보이고 다른 날짜가 있음"
- ],
+ "warn": [],
  "count": 45,
  "changed": true
 }

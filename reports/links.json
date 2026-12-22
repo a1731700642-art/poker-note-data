@@ -1,59 +1,13 @@
 {
- "at": "2026-12-23 01:53:48+09:00",
+ "at": "2026-12-23 01:56:28+09:00",
  "count": {
-  "ok": 63,
+  "ok": 82,
   "robots": 2,
   "moved": 9,
   "gone": 1,
-  "blocked": 1,
-  "down": 1
+  "blocked": 1
  },
  "problems": [
-  {
-   "u": "https://www.worldpokertour.com/event/main-tour-wpt-world-championship-at-wynn-las-vegas-season-2026",
-   "state": "check",
-   "why": "페이지에 다른 날짜만 적혀 있음",
-   "events": [
-    "wpt-world-championship-2026"
-   ],
-   "start": "2026-11-27"
-  },
-  {
-   "u": "https://www.worldpokertour.com/event/main-tour-wpt-world-championship-at-wynn-las-vegas-season-2026",
-   "state": "check",
-   "why": "페이지에 다른 날짜만 적혀 있음",
-   "events": [
-    "wpt-world-championship-2026"
-   ],
-   "start": "2026-11-27"
-  },
-  {
-   "u": "https://www.wsop.com/schedule/",
-   "state": "check",
-   "why": "페이지에 다른 날짜만 적혀 있음",
-   "events": [
-    "wsop-paradise-2026"
-   ],
-   "start": "2026-12-02"
-  },
-  {
-   "u": "https://www.wsop.com/schedule/",
-   "state": "check",
-   "why": "페이지에 대회 이름이 거의 안 나옴",
-   "events": [
-    "wsop-2027"
-   ],
-   "start": ""
-  },
-  {
-   "u": "https://runnerpoker.com/ko/notice/34",
-   "state": "check",
-   "why": "페이지에 다른 날짜만 적혀 있음",
-   "events": [
-    "kr-r1-runner-one-2026"
-   ],
-   "start": "2026-12-05"
-  },
   {
    "u": "https://apps.apple.com/kr/app/id6443477650",
    "state": "moved",
@@ -74,8 +28,6 @@
    "lastOk": "2026-12-23",
    "events": [
     "triton-jeju-2027",
-    "triton-jeju-2027",
-    "triton-montenegro-2027",
     "triton-montenegro-2027"
    ]
   },
@@ -87,7 +39,6 @@
    "bad": 0,
    "lastOk": "2026-12-23",
    "events": [
-    "apt-taipei-2027",
     "apt-taipei-2027"
    ]
   },
@@ -99,7 +50,6 @@
    "bad": 0,
    "lastOk": "2026-12-23",
    "events": [
-    "apt-incheon-2027",
     "apt-incheon-2027"
    ]
   },
@@ -111,7 +61,6 @@
    "bad": 0,
    "lastOk": "2026-12-23",
    "events": [
-    "apt-jeju-2027",
     "apt-jeju-2027"
    ]
   },
@@ -138,15 +87,6 @@
    ]
   },
   {
-   "u": "https://www.worldpokertour.com/schedule/",
-   "state": "gone",
-   "why": "페이지 없음(404)",
-   "final": "",
-   "bad": 1,
-   "lastOk": "",
-   "events": []
-  },
-  {
    "u": "https://tritonpokerseries.com/",
    "state": "moved",
    "why": "주소가 바뀜",
@@ -156,21 +96,21 @@
    "events": []
   },
   {
+   "u": "https://aspt.world/en/",
+   "state": "gone",
+   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
+   "final": "",
+   "bad": 1,
+   "lastOk": "",
+   "events": []
+  },
+  {
    "u": "https://runnerpoker.com/",
    "state": "moved",
    "why": "주소가 바뀜",
    "final": "https://runnerpoker.com/ko/main",
    "bad": 0,
    "lastOk": "2026-12-23",
-   "events": []
-  },
-  {
-   "u": "https://www.gukpt.com/",
-   "state": "down",
-   "why": "응답 없음",
-   "final": "",
-   "bad": 1,
-   "lastOk": "",
    "events": []
   }
  ],
