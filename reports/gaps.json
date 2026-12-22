@@ -1,17 +1,666 @@
 {
- "at": "2026-12-23 01:49:36+09:00",
- "history": 0,
+ "at": "2026-12-23 02:06:18+09:00",
+ "history": 667,
  "gaps": [
   {
-   "key": "next-wpl",
-   "tour": "WPL 홀덤 마스터스",
+   "key": "next-jpf",
+   "tour": "jpf",
    "series": [
-    "wpl"
+    "jpf"
    ],
    "why": "다음 대회가 일정에 없음",
    "kr": true,
-   "last": [],
-   "page": "https://wpl.winjoygame.com/"
+   "last": [
+    {
+     "name": "Jeju Poker Festival 2025",
+     "start": "2025-11-01",
+     "end": "2025-11-12",
+     "country": "한국"
+    },
+    {
+     "name": "Jeju Poker Festival 2026",
+     "start": "2026-10-28",
+     "end": "2026-11-11",
+     "country": "한국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/jpf/2026/jeju-poker-festival-2026"
+  },
+  {
+   "key": "next-lapt",
+   "tour": "lapt",
+   "series": [
+    "lapt-les"
+   ],
+   "why": "다음 대회가 일정에 없음",
+   "kr": true,
+   "last": [
+    {
+     "name": "Les A Poker Tour",
+     "start": "2026-12-06",
+     "end": "2026-12-12",
+     "country": "한국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/lapt/2026/les-a-poker-tour-december-2026"
+  },
+  {
+   "key": "next-tlpt",
+   "tour": "tlpt",
+   "series": [
+    "tlpt"
+   ],
+   "why": "다음 대회가 일정에 없음",
+   "kr": true,
+   "last": [
+    {
+     "name": "The Lord Poker Tournament Jeju 2026",
+     "start": "2026-05-15",
+     "end": "2026-05-25",
+     "country": "한국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/tlpt/2026/the-lord-poker-tournament-jeju-2026"
+  },
+  {
+   "key": "next-zsop",
+   "tour": "zsop",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": true,
+   "last": [
+    {
+     "name": "ZSOP The Horse Awakens 2026",
+     "start": "2026-03-12",
+     "end": "2026-03-23",
+     "country": "대만"
+    },
+    {
+     "name": "ZSOP The Rising Horse 2026",
+     "start": "2026-06-04",
+     "end": "2026-06-15",
+     "country": "한국"
+    },
+    {
+     "name": "ZSOP The Final Horse 2026",
+     "start": "2026-09-03",
+     "end": "2026-09-14",
+     "country": "대만"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/zsop/2026/zsop-the-final-horse-2026"
+  },
+  {
+   "key": "year-apl-2026-06",
+   "tour": "apl",
+   "series": [
+    "apl"
+   ],
+   "why": "작년 6월에 한국에서 열렸는데 올해 일정이 없음",
+   "kr": true,
+   "last": [
+    {
+     "name": "APL Jeju 2026",
+     "start": "2026-06-19",
+     "end": "2026-06-28",
+     "country": "한국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/apl/2026/apl-jeju-2026"
+  },
+  {
+   "key": "year-kpc-2026-07",
+   "tour": "kpc",
+   "series": [
+    "kpc"
+   ],
+   "why": "작년 7월에 한국에서 열렸는데 올해 일정이 없음",
+   "kr": true,
+   "last": [
+    {
+     "name": "2026 July K Poker Cup King Poker Cup Series",
+     "start": "2026-07-25",
+     "end": "2026-08-10",
+     "country": "한국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/kpc/2026/2026-july-k-poker-cup-king-poker-cup-series"
+  },
+  {
+   "key": "year-pd-2026-05",
+   "tour": "pd",
+   "series": [
+    "pokerdream"
+   ],
+   "why": "작년 5월에 한국에서 열렸는데 올해 일정이 없음",
+   "kr": true,
+   "last": [
+    {
+     "name": "Poker Dream 22 Jeju",
+     "start": "2026-05-01",
+     "end": "2026-05-10",
+     "country": "한국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-22-jeju"
+  },
+  {
+   "key": "year-rdpt-2026-04",
+   "tour": "rdpt",
+   "series": [
+    "rdpt"
+   ],
+   "why": "작년 4월에 한국에서 열렸는데 올해 일정이 없음",
+   "kr": true,
+   "last": [
+    {
+     "name": "RDPT Plus 2026",
+     "start": "2026-04-10",
+     "end": "2026-04-21",
+     "country": "한국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/rdpt/2026/rdpt-plus-2026"
+  },
+  {
+   "key": "year-rdpt-2026-07",
+   "tour": "rdpt",
+   "series": [
+    "rdpt"
+   ],
+   "why": "작년 7월에 한국에서 열렸는데 올해 일정이 없음",
+   "kr": true,
+   "last": [
+    {
+     "name": "RDPT Plus Jeju Summer 2026",
+     "start": "2026-07-08",
+     "end": "2026-07-19",
+     "country": "한국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/rdpt/2026/rdpt-plus-jeju-summer-2026"
+  },
+  {
+   "key": "year-sc-2026-06",
+   "tour": "sc",
+   "series": [
+    "supercup"
+   ],
+   "why": "작년 6월에 한국에서 열렸는데 올해 일정이 없음",
+   "kr": true,
+   "last": [
+    {
+     "name": "Super Cup 6 Busan 2026",
+     "start": "2026-06-08",
+     "end": "2026-06-16",
+     "country": "한국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/sc/2026/super-cup-7-busan-2026"
+  },
+  {
+   "key": "next-apc",
+   "tour": "apc",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "APC Taipei II 2026",
+     "start": "2026-05-05",
+     "end": "2026-05-10",
+     "country": "대만"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/apc/2026/apc-taipei-ii-2026"
+  },
+  {
+   "key": "next-crm",
+   "tour": "crm",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "Victorian Poker Championship 2026",
+     "start": "2026-10-12",
+     "end": "2026-10-27",
+     "country": "호주"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/crm/2026/victorian-poker-championship-2026"
+  },
+  {
+   "key": "next-dpt",
+   "tour": "dpt",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "NCPC Poker Championship 2025",
+     "start": "2025-11-21",
+     "end": "2025-12-01",
+     "country": "베트남"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/dpt/2025/ncpc-poker-championship-2025"
+  },
+  {
+   "key": "next-hkppa",
+   "tour": "hkppa",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "Harbour Poker Cup Autumn 2026",
+     "start": "2026-09-30",
+     "end": "2026-10-04",
+     "country": "대만"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/hkppa/2026/harbour-poker-cup-autumn-2026"
+  },
+  {
+   "key": "next-hsop",
+   "tour": "hsop",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "HSOP Grinder Series 2026",
+     "start": "2026-07-02",
+     "end": "2026-07-13",
+     "country": "베트남"
+    },
+    {
+     "name": "HSOP Grinder Series II 2026",
+     "start": "2026-08-19",
+     "end": "2026-08-29",
+     "country": "베트남"
+    },
+    {
+     "name": "HSOP Grinder Series III 2026",
+     "start": "2026-10-28",
+     "end": "2026-11-08",
+     "country": "베트남"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/hsop/2026/hsop-grinder-series-iii-2026"
+  },
+  {
+   "key": "next-mgm",
+   "tour": "mgm",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "MGM Poker Open 2026",
+     "start": "2026-03-20",
+     "end": "2026-03-29",
+     "country": "마카오"
+    },
+    {
+     "name": "MGM Poker Classic 2026",
+     "start": "2026-06-26",
+     "end": "2026-07-06",
+     "country": "마카오"
+    },
+    {
+     "name": "MGM Poker Championship 2026",
+     "start": "2026-10-23",
+     "end": "2026-11-02",
+     "country": "마카오"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/mgm/2026/mgm-poker-championship-2026"
+  },
+  {
+   "key": "next-rspt",
+   "tour": "rspt",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "Royal Spade Poker Tour",
+     "start": "2026-07-08",
+     "end": "2026-07-13",
+     "country": "스리랑카"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/rspt/2026/royal-spade-poker-tour-sri-lanka-2026"
+  },
+  {
+   "key": "next-spc",
+   "tour": "spc",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "SPC XXI",
+     "start": "2026-06-05",
+     "end": "2026-06-07",
+     "country": "싱가포르"
+    },
+    {
+     "name": "SPC XXII",
+     "start": "2026-09-18",
+     "end": "2026-09-20",
+     "country": "싱가포르"
+    },
+    {
+     "name": "SPC XXIII",
+     "start": "2026-12-18",
+     "end": "2026-12-20",
+     "country": "싱가포르"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/spc/2026/spc-xxiii"
+  },
+  {
+   "key": "next-tps",
+   "tour": "tps",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "Trident Poker Series",
+     "start": "2026-12-04",
+     "end": "2026-12-06",
+     "country": "싱가포르"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/tps/2026/trident-poker-series-edition-1"
+  },
+  {
+   "key": "next-usc",
+   "tour": "usc",
+   "series": [
+    "usop"
+   ],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "U Series Champ. Japan Q1 2026",
+     "start": "2026-02-27",
+     "end": "2026-03-04",
+     "country": "일본"
+    },
+    {
+     "name": "U Series Champ. Osaka Q2 2026",
+     "start": "2026-04-29",
+     "end": "2026-05-06",
+     "country": "일본"
+    },
+    {
+     "name": "U Series Champ. Osaka Q3 2026",
+     "start": "2026-10-02",
+     "end": "2026-10-06",
+     "country": "일본"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/usc/2026/u-series-champ-osaka-q3-2026"
+  },
+  {
+   "key": "next-vpl",
+   "tour": "vpl",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "VPL Vietnam Poker League III 2026",
+     "start": "2026-04-29",
+     "end": "2026-05-11",
+     "country": "베트남"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/vpl/2026/vpl-vietnam-poker-league-iii-2026"
+  },
+  {
+   "key": "next-vpt",
+   "tour": "vpt",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "VPT Championship II 2025",
+     "start": "2025-10-30",
+     "end": "2025-11-10",
+     "country": "베트남"
+    },
+    {
+     "name": "VPT Championship III 2026",
+     "start": "2026-05-06",
+     "end": "2026-05-18",
+     "country": "베트남"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/vpt/2026/vpt-championship-iii-2026"
+  },
+  {
+   "key": "next-wpc",
+   "tour": "wpc",
+   "series": [
+    "wpc"
+   ],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "Won Poker Cup IV",
+     "start": "2026-04-06",
+     "end": "2026-04-13",
+     "country": "캄보디아"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/wpc/2026/won-poker-cup-iv"
+  },
+  {
+   "key": "next-wpg",
+   "tour": "wpg",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "WPG Taiwan 2026",
+     "start": "2026-05-23",
+     "end": "2026-05-31",
+     "country": "대만"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/wpg/2026/world-poker-games-taiwan-2026"
+  },
+  {
+   "key": "next-wwp",
+   "tour": "wwp",
+   "series": [],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "WWP Series 4 - Born to Win",
+     "start": "2026-07-25",
+     "end": "2026-08-02",
+     "country": "대만"
+    },
+    {
+     "name": "WWP Series 6",
+     "start": "2026-12-03",
+     "end": "2026-12-13",
+     "country": "대만"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/wwp/2026/wwp-series-6"
+  },
+  {
+   "key": "year-apl-2026-02",
+   "tour": "apl",
+   "series": [
+    "apl"
+   ],
+   "why": "작년 2월에 일본에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "Ace Poker League Osaka 2026",
+     "start": "2026-02-19",
+     "end": "2026-02-23",
+     "country": "일본"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/apl/2026/ace-poker-league-osaka-2026"
+  },
+  {
+   "key": "year-apl-2026-08",
+   "tour": "apl",
+   "series": [
+    "apl"
+   ],
+   "why": "작년 8월에 일본에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "APL OSAKA Ⅱ 2026",
+     "start": "2026-08-02",
+     "end": "2026-08-16",
+     "country": "일본"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/apl/2026/apl-osaka-ii-2026"
+  },
+  {
+   "key": "year-australian-poker-league-2026-08",
+   "tour": "australian-poker-league",
+   "series": [],
+   "why": "작년 8월에 호주에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "2026 APL Million",
+     "start": "2026-08-14",
+     "end": "2026-08-31",
+     "country": "호주"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/australian-poker-league/2026/2026-apl-million"
+  },
+  {
+   "key": "year-gop-2026-03",
+   "tour": "gop",
+   "series": [
+    "gop"
+   ],
+   "why": "작년 3월에 캄보디아에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "The Coiled Path - GOP Phnom Penh 2026",
+     "start": "2026-03-26",
+     "end": "2026-04-05",
+     "country": "캄보디아"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/gop/2026/the-coiled-path-gop-phnom-penh-2026"
+  },
+  {
+   "key": "year-pd-2026-04",
+   "tour": "pd",
+   "series": [
+    "pokerdream"
+   ],
+   "why": "작년 4월에 말레이시아에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "Poker Dream 21 Malaysia",
+     "start": "2026-04-09",
+     "end": "2026-04-20",
+     "country": "말레이시아"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-21-malaysia"
+  },
+  {
+   "key": "year-pd-2026-06",
+   "tour": "pd",
+   "series": [
+    "pokerdream"
+   ],
+   "why": "작년 6월에 대만에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "Poker Dream 23 Taiwan",
+     "start": "2026-06-26",
+     "end": "2026-07-06",
+     "country": "대만"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-23-taiwan"
+  },
+  {
+   "key": "year-pd-2026-07",
+   "tour": "pd",
+   "series": [
+    "pokerdream"
+   ],
+   "why": "작년 7월에 말레이시아에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "Poker Dream 25 Malaysia",
+     "start": "2026-07-23",
+     "end": "2026-08-03",
+     "country": "말레이시아"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-25-malaysia"
+  },
+  {
+   "key": "year-players-2026-08",
+   "tour": "players",
+   "series": [
+    "players"
+   ],
+   "why": "작년 8월에 대만에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "PS Championship IV Taipei 2026",
+     "start": "2026-08-19",
+     "end": "2026-08-31",
+     "country": "대만"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/players/2026/ps-championship-iv-taipei-2026"
+  },
+  {
+   "key": "year-wpt-2026-08",
+   "tour": "wpt",
+   "series": [
+    "wpt"
+   ],
+   "why": "작년 8월에 캄보디아에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "WPT Cambodia Passport to the World Championship 2026",
+     "start": "2026-08-12",
+     "end": "2026-08-24",
+     "country": "캄보디아"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/wpt/2026/wpt-cambodia-passport-to-the-world-championship-2026"
   }
  ]
 }

@@ -1,10 +1,17 @@
 {
  "kr-apl-winter-games-2026": {
   "somuchpoker": "2026-12-23",
-  "pokerasiamanager": "2026-12-23"
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "apl": "2026-12-23"
  },
  "wpt-prime-taiwan-2027-01": {
-  "bluffcatch": "2026-12-23"
+  "bluffcatch": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "wpt": "2026-12-23"
  },
  "wsopc-horseshoe-las-vegas-2027-01": {
   "wsop": "2026-12-23"
@@ -37,24 +44,140 @@
   "wsop": "2026-12-23"
  },
  "ps-open-campione-2027": {
-  "pokerstarslive": "2026-12-23"
+  "pokerstarslive": "2026-12-23",
+  "lightthree": "2026-12-23"
  },
  "ept-paris-2027": {
-  "pokerstarslive": "2026-12-23"
+  "pokerstarslive": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "pokernews-cal": "2026-12-23"
  },
  "irish-open-2027": {
-  "pokerstarslive": "2026-12-23"
+  "pokerstarslive": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "lightthree": "2026-12-23"
  },
  "ept-monte-carlo-2027": {
-  "pokerstarslive": "2026-12-23"
+  "pokerstarslive": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "pokernews-cal": "2026-12-23"
  },
  "apt-championship-2027": {
-  "apt": "2026-12-23"
+  "apt": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "lightthree": "2026-12-23"
  },
  "kr-wpl-holdem-masters-10-2026": {
   "wpl": "2026-12-23"
  },
  "infinity-poker-incheon-2027": {
-  "infip": "2026-12-23"
+  "infip": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "lightthree": "2026-12-23"
+ },
+ "kr-kpc-jeju-2027-01": {
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "kpc": "2026-12-23"
+ },
+ "wpt-cambodia-2027": {
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "wpt": "2026-12-23"
+ },
+ "apt-jeju-classic-2027": {
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "apt": "2026-12-23"
+ },
+ "kr-r1-runner-one-s2-2027": {
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "triton": "2026-12-23"
+ },
+ "triton-jeju-2027": {
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "triton": "2026-12-23",
+  "holdemmaster": "2026-12-23"
+ },
+ "wsop-europe-2027": {
+  "somuchpoker": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "wsop": "2026-12-23"
+ },
+ "apt-taipei-2027": {
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "apt": "2026-12-23"
+ },
+ "triton-montenegro-2027": {
+  "somuchpoker": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "triton": "2026-12-23"
+ },
+ "apt-incheon-2027": {
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "apt": "2026-12-23"
+ },
+ "wpt-taiwan-2027-08": {
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "lightthree": "2026-12-23"
+ },
+ "ept-barcelona-2027": {
+  "somuchpoker": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "pokernews-cal": "2026-12-23",
+  "pokerstarslive": "2026-12-23"
+ },
+ "ept-malta-2027": {
+  "somuchpoker": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "pokernews-cal": "2026-12-23",
+  "pokerstarslive": "2026-12-23"
+ },
+ "apt-jeju-2027": {
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "apt": "2026-12-23"
+ },
+ "ept-prague-2027": {
+  "somuchpoker": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "pokernews-cal": "2026-12-23",
+  "pokerstarslive": "2026-12-23"
+ },
+ "wsopc-bratislava-2027-02": {
+  "wsop": "2026-12-23"
+ },
+ "wpt-seminole-showdown-2027": {
+  "wpt": "2026-12-23"
+ },
+ "wpt-lapc-2027": {
+  "wpt": "2026-12-23"
+ },
+ "ps-open-namur-2027": {
+  "pokerstarslive": "2026-12-23"
+ },
+ "kr-hpt-7-2027": {
+  "hpt": "2026-12-23"
  }
 }

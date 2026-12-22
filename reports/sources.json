@@ -1,34 +1,6 @@
 {
- "at": "2026-12-23 01:53:48+09:00",
+ "at": "2026-12-23 02:06:17+09:00",
  "pages": [
-  {
-   "u": "https://pokerdb.thehendonmob.com/festival.php?a=l&y=2027&m=all&c=",
-   "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": 403,
-   "why": "응답 403",
-   "by": "글",
-   "id": "hendonmob",
-   "role": "list",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
-  },
-  {
-   "u": "https://pokerdb.thehendonmob.com/festival.php?a=l&y=2026&m=12&c=",
-   "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": 403,
-   "why": "응답 403",
-   "by": "글",
-   "id": "hendonmob",
-   "role": "list",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
-  },
   {
    "u": "https://somuchpoker.com/events-calendar",
    "how": "auto",
@@ -46,17 +18,35 @@
    "best": 154
   },
   {
-   "u": "https://somuchpoker.com/sitemap.xml",
-   "how": "sitemap",
+   "u": "https://somuchpoker.com/poker-calendar/2027",
+   "how": "auto",
    "ok": true,
-   "n": 8206,
+   "n": 69,
    "st": 200,
+   "title": "Poker Calendar | Somuchpoker",
+   "text": 5733,
    "why": "",
+   "by": "글",
    "id": "somuchpoker",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 8206
+   "best": 69
+  },
+  {
+   "u": "https://somuchpoker.com/sitemap.xml",
+   "how": "pages",
+   "ok": true,
+   "n": 1674,
+   "st": 200,
+   "why": "",
+   "opened": 71,
+   "wait": 0,
+   "id": "somuchpoker",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 8041
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -72,77 +62,52 @@
    "best": 80
   },
   {
-   "u": "https://asiapokerhub.com/",
-   "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": 429,
-   "why": "응답 429",
-   "by": "글",
-   "id": "asiapokerhub",
-   "role": "list",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
-  },
-  {
-   "u": "https://asiapokerhub.com/sitemap.xml",
-   "how": "sitemap",
-   "ok": false,
-   "n": 0,
-   "st": 429,
-   "why": "응답 429",
-   "id": "asiapokerhub",
-   "role": "list",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
-  },
-  {
-   "u": "https://player.pokerasiamanager.com/tournaments",
-   "how": "auto",
+   "u": "https://player.pokerasiamanager.com/en/tournaments",
+   "how": "js",
    "ok": true,
-   "n": 3,
+   "n": 44,
    "st": 200,
    "title": "PokerAsia Manager",
-   "text": 989,
+   "text": 6339,
    "why": "",
-   "by": "글+화면",
+   "by": "화면",
    "id": "pokerasiamanager",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 3
+   "best": 44
   },
   {
-   "u": "https://www.bluffcatch.com/en",
+   "u": "https://www.holdemmaster.com/tournaments",
    "how": "auto",
    "ok": true,
-   "n": 8,
+   "n": 179,
    "st": 200,
-   "title": "Bluff&Catch | Asia-Pacific Poker News & Tournament",
-   "text": 9913,
+   "title": "⚡ 홀덤 대회 일정 2026 — 국내외 공식 일정표 | 홀덤마스터",
+   "text": 29217,
    "why": "",
-   "by": "글+화면",
-   "id": "bluffcatch",
+   "by": "글",
+   "id": "holdemmaster",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 8
+   "best": 179
   },
   {
-   "u": "https://www.pokeratlas.com/poker-tournament-series",
+   "u": "https://www.holdemmaster.com/ja/tournaments",
    "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": 403,
-   "why": "응답 403",
+   "ok": true,
+   "n": 162,
+   "st": 200,
+   "title": "【2026年最新】ポーカー大会スケジュール｜国内・海外の日程一覧｜ホールデムマスター",
+   "text": 23393,
+   "why": "",
    "by": "글",
-   "id": "pokeratlas",
+   "id": "holdemmaster",
    "role": "list",
    "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
+   "lastOk": "2026-12-23",
+   "best": 162
   },
   {
    "u": "https://holdemlens.com/events/",
@@ -151,9 +116,9 @@
    "n": 2,
    "st": 200,
    "title": "2026 홀덤 대회 일정 정리 — 참가비·합법 기준·블라인드 구조표 계산기 | 홀덤렌즈",
-   "text": 8083,
+   "text": 7611,
    "why": "",
-   "by": "글+화면",
+   "by": "글",
    "id": "holdemlens",
    "role": "list",
    "checked": "2026-12-23",
@@ -161,23 +126,87 @@
    "best": 2
   },
   {
-   "u": "https://www.wsop.com/schedule/",
+   "u": "https://www.bluffcatch.com/home",
    "how": "auto",
    "ok": true,
-   "n": 12,
+   "n": 9,
    "st": 200,
-   "title": "WSOP Tournament Schedule | Upcoming WSOP Events | WSOP.com",
-   "text": 3372,
+   "title": "Bluff&Catch | Asia-Pacific Poker News & Tournament",
+   "text": 9098,
    "why": "",
-   "by": "글",
-   "id": "wsop",
-   "role": "official",
+   "by": "글+화면",
+   "id": "bluffcatch",
+   "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 12
+   "best": 9
   },
   {
-   "u": "https://www.wsop.com/circuit/",
+   "u": "https://pokerroute.app/",
+   "how": "auto",
+   "ok": true,
+   "n": 36,
+   "st": 200,
+   "title": "ポーカー大会・トーナメントのスケジュール 2026〜2027｜日程・会場・参加費 | ポーカールート",
+   "text": 5734,
+   "why": "",
+   "by": "글",
+   "id": "pokerroute",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 36
+  },
+  {
+   "u": "https://light-three.com/pokerevent/",
+   "how": "auto",
+   "ok": true,
+   "n": 52,
+   "st": 200,
+   "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
+   "text": 17289,
+   "why": "",
+   "by": "글",
+   "id": "lightthree",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 52
+  },
+  {
+   "u": "https://light-three.com/pokerevent-world-japan/",
+   "how": "auto",
+   "ok": true,
+   "n": 77,
+   "st": 200,
+   "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
+   "text": 48094,
+   "why": "",
+   "by": "글",
+   "id": "lightthree",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 77
+  },
+  {
+   "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
+   "how": "auto",
+   "ok": true,
+   "n": 16,
+   "st": 200,
+   "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
+   "text": 8878,
+   "why": "",
+   "by": "글",
+   "id": "pokernews-cal",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 16
+  },
+  {
+   "u": "https://www.wsop.com/schedule/",
    "how": "auto",
    "ok": true,
    "n": 12,
@@ -199,6 +228,8 @@
    "n": 685,
    "st": 200,
    "why": "",
+   "opened": 25,
+   "wait": 20,
    "id": "wsop",
    "role": "official",
    "checked": "2026-12-23",
@@ -206,18 +237,20 @@
    "best": 685
   },
   {
-   "u": "https://www.worldpokertour.com/schedule/",
+   "u": "https://www.worldpokertour.com/event/schedule",
    "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": 404,
-   "why": "응답 404",
-   "by": "글+화면",
+   "ok": true,
+   "n": 11,
+   "st": 200,
+   "title": "Event Schedule - World Poker Tour",
+   "text": 2803,
+   "why": "",
+   "by": "글",
    "id": "wpt",
    "role": "official",
    "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
+   "lastOk": "2026-12-23",
+   "best": 11
   },
   {
    "u": "https://www.worldpokertour.com/sitemap.xml",
@@ -226,6 +259,8 @@
    "n": 965,
    "st": 200,
    "why": "",
+   "opened": 5,
+   "wait": 0,
    "id": "wpt",
    "role": "official",
    "checked": "2026-12-23",
@@ -249,17 +284,51 @@
    "best": 8
   },
   {
+   "u": "https://www.pokerstarslive.com/ept/",
+   "how": "auto",
+   "ok": true,
+   "n": 5,
+   "st": 200,
+   "title": "European Poker Tour - EPT - Live Poker Tournaments",
+   "text": 923,
+   "why": "",
+   "by": "글",
+   "id": "pokerstarslive",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 5
+  },
+  {
    "u": "https://www.pokerstarslive.com/sitemap.xml",
    "how": "sitemap",
    "ok": true,
    "n": 120,
    "st": 200,
    "why": "",
+   "opened": 10,
+   "wait": 0,
    "id": "pokerstarslive",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
    "best": 120
+  },
+  {
+   "u": "https://www.pokerstarslive.com/appt/",
+   "how": "auto",
+   "ok": true,
+   "n": 9,
+   "st": 200,
+   "title": "Asia Pacific Poker Tour - APPT - Live Poker Tournaments",
+   "text": 1513,
+   "why": "",
+   "by": "글",
+   "id": "appt",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 9
   },
   {
    "u": "https://www.theasianpokertour.com/series",
@@ -281,115 +350,30 @@
    "u": "https://www.theasianpokertour.com/sitemap.xml",
    "how": "sitemap",
    "ok": true,
-   "n": 2296,
+   "n": 638,
    "st": 200,
    "why": "",
    "id": "apt",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 2296
+   "best": 2250
   },
   {
-   "u": "https://tritonpokerseries.com/",
+   "u": "https://tritonpokerseries.com/en-US/events",
    "how": "auto",
    "ok": true,
-   "n": 0,
+   "n": 3,
    "st": 200,
-   "title": "The World’s Premier High-Stakes Poker Tournament | Triton Poker Series",
-   "text": 1614,
-   "why": "열리지만 대회 날짜를 찾지 못함",
-   "by": "글+화면",
-   "hints": [
-    [
-     "",
-     "https://tritonpokerseries.com/"
-    ],
-    [
-     "Schedule",
-     "https://tritonpokerseries.com/events"
-    ],
-    [
-     "Invitational",
-     "https://tritonpokerseries.com/events/invitational"
-    ],
-    [
-     "Tournament Rules",
-     "https://tritonpokerseries.com/rules"
-    ],
-    [
-     "Headlines",
-     "https://tritonpokerseries.com/news/headlines"
-    ],
-    [
-     "The Triton Times",
-     "https://tritonpokerseries.com/news/TheTritonTimes"
-    ],
-    [
-     "Brand Partnership",
-     "https://tritonpokerseries.com/partners/brand-partnership"
-    ],
-    [
-     "Fast Channel",
-     "https://tritonpokerseries.com/partners/fast-channel"
-    ],
-    [
-     "Our Story",
-     "https://tritonpokerseries.com/about/our-story"
-    ],
-    [
-     "Impact",
-     "https://tritonpokerseries.com/about/impact"
-    ],
-    [
-     "Careers",
-     "https://tritonpokerseries.com/about/careers"
-    ],
-    [
-     "Read More",
-     "https://tritonpokerseries.com/news/headlines/two-familiar-favorites-and-a-mystery-new-location-as-triton-reveals-2027-schedule"
-    ],
-    [
-     "N.Cyprus S5 November 30, 2026 BEN TOLLERENE HITS SIX WITH LA",
-     "https://tritonpokerseries.com/news/headlines/ben-tollerene-hits-six-with-last-gasp-turbo-plo-win"
-    ],
-    [
-     "N.Cyprus S5 November 30, 2026 LASZLO BUJTAS ENDS LONG WAIT F",
-     "https://tritonpokerseries.com/news/headlines/laszlo-bujtas-ends-long-wait-for-plo-crown-with-final-day-win-in-cyprus"
-    ]
-   ],
-   "id": "triton",
-   "role": "official",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
-  },
-  {
-   "u": "https://tritonpokerseries.com/schedule",
-   "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": 502,
-   "why": "응답 502",
+   "title": "Triton - Events | Triton Poker Series",
+   "text": 2180,
+   "why": "",
    "by": "글+화면",
    "id": "triton",
    "role": "official",
    "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
-  },
-  {
-   "u": "https://tritonpokerseries.com/sitemap.xml",
-   "how": "sitemap",
-   "ok": false,
-   "n": 0,
-   "st": 404,
-   "why": "응답 404",
-   "id": "triton",
-   "role": "official",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
+   "lastOk": "2026-12-23",
+   "best": 3
   },
   {
    "u": "https://www.pgt.com/schedule",
@@ -408,49 +392,28 @@
    "best": 19
   },
   {
-   "u": "https://acepokerleague.com/event/",
-   "how": "auto",
+   "u": "https://acepokerleague.com/series/",
+   "how": "js",
    "ok": true,
-   "n": 0,
+   "n": 17,
    "st": 200,
-   "title": "Event Ace Poker League",
-   "text": 367,
-   "why": "열리지만 대회 날짜를 찾지 못함",
-   "by": "글+화면",
-   "hints": [
-    [
-     "Event",
-     "https://acepokerleague.com/series/"
-    ],
-    [
-     "Gallery",
-     "https://acepokerleague.com/event_photo_list/"
-    ],
-    [
-     "English",
-     "https://acepokerleague.com/event/"
-    ],
-    [
-     "Chinese",
-     "https://acepokerleague.com/zh/event/"
-    ],
-    [
-     "Korean",
-     "https://acepokerleague.com/ko/event/"
-    ],
-    [
-     "APL Tournament Rules",
-     "https://acepokerleague.com/apl-tda/"
-    ],
-    [
-     "KO",
-     "https://acepokerleague.com/ko/event/"
-    ],
-    [
-     "ZH",
-     "https://acepokerleague.com/zh/event/"
-    ]
-   ],
+   "title": "Series Ace Poker League",
+   "text": 1912,
+   "why": "",
+   "by": "화면",
+   "id": "apl",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 17
+  },
+  {
+   "u": "https://acepokerleague.com/ko/event/?series_id={n}",
+   "how": "probe",
+   "ok": false,
+   "n": 0,
+   "last": 32,
+   "why": "번호를 바꿔 봐도 대회가 안 나옴",
    "id": "apl",
    "role": "official",
    "checked": "2026-12-23",
@@ -459,81 +422,64 @@
   },
   {
    "u": "https://acepokerleague.com/",
-   "how": "auto",
+   "how": "posts",
    "ok": true,
-   "n": 0,
+   "n": 5,
    "st": 200,
    "title": "APL (에이피엘) - Ace Poker League",
    "text": 1113,
-   "why": "열리지만 대회 날짜를 찾지 못함",
+   "why": "",
    "by": "글+화면",
-   "hints": [
-    [
-     "Event",
-     "https://acepokerleague.com/series/"
-    ],
-    [
-     "Gallery",
-     "https://acepokerleague.com/event_photo_list/"
-    ],
-    [
-     "View Details",
-     "https://acepokerleague.com/event/?series_id=32"
-    ],
-    [
-     "View Details",
-     "https://acepokerleague.com/event/?series_id=31"
-    ],
-    [
-     "",
-     "https://acepokerleague.com/apl-winter-series-2026-winter-prelims-circuit-i/"
-    ],
-    [
-     "APL WINTER SERIES 2026 — WINTER PRELIMS CIRCUIT I",
-     "https://acepokerleague.com/apl-winter-series-2026-winter-prelims-circuit-i/"
-    ],
-    [
-     "",
-     "https://acepokerleague.com/apl-seoul-returns-korea-schedule-officially-confirmed/"
-    ],
-    [
-     "APL SEOUL Returns! Korea Schedule Officially Confirmed",
-     "https://acepokerleague.com/apl-seoul-returns-korea-schedule-officially-confirmed/"
-    ],
-    [
-     "",
-     "https://acepokerleague.com/18-apl-jeju-main-event-advancers-list/"
-    ],
-    [
-     "#18 APL Jeju Main Event – Advancers List",
-     "https://acepokerleague.com/18-apl-jeju-main-event-advancers-list/"
-    ],
-    [
-     "APL Tournament Rules",
-     "https://acepokerleague.com/apl-tda/"
-    ]
-   ],
    "id": "apl",
    "role": "official",
    "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
+   "lastOk": "2026-12-23",
+   "best": 5
   },
   {
-   "u": "https://wpl.winjoygame.com/",
-   "how": "auto",
+   "u": "https://wpl.winjoygame.com/News",
+   "how": "posts",
    "ok": true,
-   "n": 1,
+   "n": 10,
    "st": 200,
-   "title": "대한민국 대표 홀덤 게임 - WPL",
-   "text": 1792,
+   "title": "윈조이 홀덤 게임 뉴스(소식) - WPL",
+   "text": 1902,
    "why": "",
    "by": "글",
    "id": "wpl",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
+   "best": 10
+  },
+  {
+   "u": "https://wpl.winjoygame.com/holdem-masters-{n}",
+   "how": "probe",
+   "ok": true,
+   "n": 1,
+   "last": 10,
+   "why": "",
+   "id": "wpl",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
    "best": 1
+  },
+  {
+   "u": "https://hangamepokertour.com/",
+   "how": "auto",
+   "ok": true,
+   "n": 7,
+   "st": 200,
+   "title": "HPT - 한게임 포커 투어 공식 사이트",
+   "text": 1087,
+   "why": "",
+   "by": "글+화면",
+   "id": "hpt",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 7
   },
   {
    "u": "https://hangamepokertour.com/static/event/hpt/pc",
@@ -553,62 +499,139 @@
   },
   {
    "u": "https://runnerpoker.com/ko/notice",
+   "how": "posts",
+   "ok": true,
+   "n": 10,
+   "st": 200,
+   "title": "공지사항 | 러너포커",
+   "text": 2837,
+   "why": "",
+   "by": "글+화면",
+   "id": "runner1",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 10
+  },
+  {
+   "u": "https://www.pmang.com/notice",
+   "how": "posts",
+   "ok": true,
+   "n": 15,
+   "st": 200,
+   "title": "피망 - 대한민국 No.1 게임포털 피망!",
+   "text": 1929,
+   "why": "",
+   "by": "글+화면",
+   "id": "pmang",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 15
+  },
+  {
+   "u": "https://www.kpcpoker.com/",
+   "how": "links",
+   "ok": true,
+   "n": 1,
+   "st": 200,
+   "title": "KPC Poker",
+   "text": 336,
+   "why": "",
+   "by": "화면",
+   "opened": 1,
+   "wait": 0,
+   "links": 1,
+   "id": "kpc",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 1
+  },
+  {
+   "u": "https://playreddragon.com/series-schedule.html",
    "how": "auto",
    "ok": true,
    "n": 0,
    "st": 200,
-   "title": "공지사항 | 러너포커",
-   "text": 2837,
+   "title": "Jeju Poker Festival Event Schedule",
+   "text": 1664,
    "why": "열리지만 대회 날짜를 찾지 못함",
    "by": "글+화면",
    "hints": [
     [
-     "이벤트",
-     "https://runnerpoker.com/ko/event"
+     "Poker Tour",
+     "https://playreddragon.com/poker-tour.html"
     ],
     [
-     "토너먼트",
-     "https://runnerpoker.com/ko/tournaments"
+     "Series Schedule",
+     "https://playreddragon.com/series-schedule.html"
     ],
     [
-     "토너먼트 일정",
-     "https://runnerpoker.com/ko/tournaments"
+     "About Red Dragon",
+     "https://playreddragon.com/about-red-dragon-poker-tour.html"
     ],
     [
-     "웹상점 EVENT",
-     "https://runnerpoker.com/ko/store"
+     "",
+     "https://playreddragon.com/pdf/EN-Taiwan-Schedule.pdf"
     ],
     [
-     "공지사항 [공지] 레이크 프리 연장 및 온라인 토너먼트 편성 확장 안내 러너포커어드민 2026-12-16",
-     "https://runnerpoker.com/ko/notice/694"
+     "",
+     "https://playreddragon.com/RDPT/jeju-poker-festival-2026.html"
     ],
     [
-     "공지사항 [공지] 러너원 시즌2 총상금 20억 GTD! 본 대회 일정과 새틀라이트 안내 러너포커어드민 202",
-     "https://runnerpoker.com/ko/notice/630"
+     "",
+     "https://playreddragon.com/jeju-poker-fest-series-schedule-2024.html"
+    ],
+    [
+     "SOCIAL EVENT",
+     "https://playreddragon.com/social-event.html"
+    ],
+    [
+     "",
+     "https://playreddragon.com/social-event.html"
     ]
    ],
-   "id": "runner1",
+   "id": "rdpt",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "",
    "best": 0
   },
   {
-   "u": "https://www.pmang.com/notice",
-   "how": "auto",
+   "u": "https://aspt.world/en/events/",
+   "how": "links",
    "ok": true,
-   "n": 0,
+   "n": 7,
    "st": 200,
-   "title": "피망 - 대한민국 No.1 게임포털 피망!",
-   "text": 1929,
-   "why": "열리지만 대회 날짜를 찾지 못함",
-   "by": "글+화면",
-   "hints": [],
-   "id": "pmang",
+   "title": "All Series | ASPT",
+   "text": 1413,
+   "why": "",
+   "by": "글",
+   "opened": 7,
+   "wait": 0,
+   "links": 7,
+   "id": "aspt",
    "role": "official",
    "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
+   "lastOk": "2026-12-23",
+   "best": 7
+  },
+  {
+   "u": "https://godsofpoker.com/series",
+   "how": "auto",
+   "ok": true,
+   "n": 8,
+   "st": 200,
+   "title": "Tournaments - Gods of Poker",
+   "text": 1047,
+   "why": "",
+   "by": "글",
+   "id": "gop",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 8
   },
   {
    "u": "https://infinitypoker.co/",
@@ -627,154 +650,103 @@
    "best": 2
   },
   {
-   "u": "https://pokerdream.live/",
-   "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": null,
-   "why": "주소 없음",
-   "by": "글+화면",
-   "id": "pokerdream",
-   "role": "official",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
-  },
-  {
-   "u": "https://japanopenpoker.com/",
+   "u": "https://japanopenpoker.com/events/",
    "how": "auto",
    "ok": true,
-   "n": 4,
+   "n": 54,
    "st": 200,
-   "title": "Japan Open Poker Tour",
-   "text": 1858,
+   "title": "Events - Japan Open Poker Tour",
+   "text": 6624,
    "why": "",
    "by": "글",
    "id": "jopt",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 4
+   "best": 54
   },
   {
-   "u": "https://www.irishpokeropen.com/",
+   "u": "https://nippon-series.jp/",
    "how": "auto",
    "ok": true,
-   "n": 0,
+   "n": 15,
    "st": 200,
-   "title": "Home - Irish Poker Open",
-   "text": 2886,
-   "why": "열리지만 대회 날짜를 찾지 못함",
-   "by": "글+화면",
-   "hints": [
-    [
-     "Schedule",
-     "https://irishpokeropen.com/schedule/"
-    ],
-    [
-     "Full Schedule 2027",
-     "https://irishpokeropen.com/schedule/"
-    ],
-    [
-     "Irish Poker Open Dublin 2027 Schedules, Structure and Live U",
-     "https://irishpokeropen.com/schedule/"
-    ],
-    [
-     "16 December 2026 By Melvin Schroen Join the Irish Open Commu",
-     "https://irishpokeropen.com/blog/2026/12/16/join-the-irish-open-community-on-quintace-free-events-prizes-and-poker-training/"
-    ],
-    [
-     "14 December 2026 By Melvin Schroen Exciting new events, hits",
-     "https://irishpokeropen.com/blog/2026/12/14/schedule-line-up-irish-open-2027/"
-    ],
-    [
-     "Past Events",
-     "https://irishpokeropen.com/schedule/"
-    ]
-   ],
-   "id": "irish",
+   "title": "NIPPON SERIES | ポーカー全国大会",
+   "text": 2152,
+   "why": "",
+   "by": "글",
+   "id": "nippon",
    "role": "official",
    "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
+   "lastOk": "2026-12-23",
+   "best": 15
   },
   {
-   "u": "https://meritpoker.com/",
+   "u": "https://metrocardclub.com/big-events/",
    "how": "auto",
    "ok": true,
-   "n": 0,
+   "n": 7,
    "st": 200,
-   "title": "Merit Poker | The Real Poker Experience",
-   "text": 3321,
-   "why": "열리지만 대회 날짜를 찾지 못함",
-   "by": "글+화면",
-   "hints": [
-    [
-     "Tournaments",
-     "https://meritpoker.com/tournaments/"
-    ],
-    [
-     "Tournaments Calendar",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "MPP Series 2026",
-     "https://meritpoker.com/event/mpp-17-27-sep/mpp-series-2026/"
-    ],
-    [
-     "Noir Series 2026",
-     "https://meritpoker.com/event/noir-series-27-jul-6-aug/noir-series-results/"
-    ],
-    [
-     "Carmen Series 2026",
-     "https://meritpoker.com/event/merit-poker-classic-27-7/carmen-series-results/"
-    ],
-    [
-     "Montenegro Championship 2026",
-     "https://meritpoker.com/event/montenegro-championship-13-25-jan/montenegro-championship-results/"
-    ],
-    [
-     "More Information More Information",
-     "https://meritpoker.com/event/western-series-11-22-january/"
-    ],
-    [
-     "Our Tournaments Our Tournaments",
-     "https://meritpoker.com/tournaments/"
-    ],
-    [
-     "Chris Nguyen Wins $3.41 Million and Triton Main Event Title ",
-     "https://meritpoker.com/triton-shrs/chris-nguyen-wins-triton-main-event-north-cyprus-2026/"
-    ],
-    [
-     "November 26, 2026",
-     "https://meritpoker.com/triton-shrs/chris-nguyen-wins-triton-main-event-north-cyprus-2026/"
-    ],
-    [
-     "TOURNAMENTS",
-     "https://meritpoker.com/tournaments/"
-    ]
-   ],
+   "title": "Big Events – Metro Card Club",
+   "text": 1073,
+   "why": "",
+   "by": "글",
+   "id": "metro",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 7
+  },
+  {
+   "u": "https://meritpoker.com/tournament-calendar/",
+   "how": "auto",
+   "ok": true,
+   "n": 18,
+   "st": 200,
+   "title": "Tournament Calendar - Merit Poker",
+   "text": 11351,
+   "why": "",
+   "by": "글",
    "id": "meritpoker",
    "role": "official",
    "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
+   "lastOk": "2026-12-23",
+   "best": 18
   },
   {
-   "u": "https://www.kings-resort.com/",
+   "u": "https://www.kings-resort.com/poker",
    "how": "auto",
    "ok": true,
-   "n": 3,
+   "n": 9,
    "st": 200,
-   "title": "King's Resort Be the King at King's",
-   "text": 5534,
+   "title": "King's Resort Biggest Poker Room in Europe | King's",
+   "text": 2758,
    "why": "",
    "by": "글",
    "id": "kings",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 3
+   "best": 9
+  },
+  {
+   "u": "https://www.thefestival.com/",
+   "how": "links",
+   "ok": true,
+   "n": 9,
+   "st": 200,
+   "title": "The Festival Series | Poker, Blackjack, Roulette & Sports Betting",
+   "text": 8359,
+   "why": "",
+   "by": "글",
+   "opened": 12,
+   "wait": 0,
+   "links": 12,
+   "id": "thefestival",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 9
   },
   {
    "u": "https://www.battleofmalta.com/",
@@ -793,20 +765,6 @@
    "best": 2
   },
   {
-   "u": "https://www.gukpt.com/",
-   "how": "auto",
-   "ok": false,
-   "n": 0,
-   "st": null,
-   "why": "응답 없음",
-   "by": "글+화면",
-   "id": "gukpt",
-   "role": "official",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
-  },
-  {
    "u": "https://www.pokernews.com/rss.php",
    "how": "rss",
    "ok": true,
@@ -818,19 +776,6 @@
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
    "best": 20
-  },
-  {
-   "u": "https://www.poker.org/feed/",
-   "how": "rss",
-   "ok": false,
-   "n": 0,
-   "st": 404,
-   "why": "응답 404",
-   "id": "pokerorg",
-   "role": "news",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
   },
   {
    "u": "https://www.cardplayer.com/poker-news.rss",
@@ -866,6 +811,19 @@
    "st": 200,
    "why": "",
    "id": "iag",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 10
+  },
+  {
+   "u": "https://www.ggrasia.com/feed/",
+   "how": "rss",
+   "ok": true,
+   "n": 10,
+   "st": 200,
+   "why": "",
+   "id": "ggrasia",
    "role": "news",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
