@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 03:06:06+09:00",
+ "at": "2026-12-23 03:11:51+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -15,7 +15,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 141
+   "best": 139
   },
   {
    "u": "https://somuchpoker.com/poker-calendar/2027",
@@ -31,7 +31,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 61
+   "best": 59
   },
   {
    "u": "https://somuchpoker.com/sitemap.xml",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 7415
+   "best": 7266
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -123,7 +123,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 9
+   "best": 8
   },
   {
    "u": "https://pubfelt.com/",
@@ -169,80 +169,6 @@
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
    "best": 12
-  },
-  {
-   "u": "https://mypokertrips.com/",
-   "how": "auto",
-   "ok": true,
-   "n": 0,
-   "st": 200,
-   "title": "마이포커트립스 - 전 세계 포커 대회 일정",
-   "text": 4977,
-   "why": "열리지만 대회 날짜를 찾지 못함",
-   "by": "글+화면",
-   "hints": [
-    [
-     "시리즈",
-     "https://mypokertrips.com/series"
-    ],
-    [
-     "전체 49",
-     "https://mypokertrips.com/schedule"
-    ],
-    [
-     "서울 제10회 홀덤 마스터스",
-     "https://mypokertrips.com/series/wpl-holdem-masters-10"
-    ],
-    [
-     "제주 2027 SUPER CUP IN JEJU",
-     "https://mypokertrips.com/series/2027-super-cup-in-jeju"
-    ],
-    [
-     "제주 APT Jeju Classic 2027",
-     "https://mypokertrips.com/series/apt-jeju-classic-2027-2027-01-22"
-    ],
-    [
-     "제주 Triton ONE Jeju 2027",
-     "https://mypokertrips.com/series/triton-api-triton-one-jeju-2027"
-    ],
-    [
-     "국내 APPT Korea 2027",
-     "https://mypokertrips.com/series/appt-korea-2027-2027-04-01"
-    ],
-    [
-     "인천 APT Incheon 2027",
-     "https://mypokertrips.com/series/apt-incheon-2027-2027-08-11"
-    ],
-    [
-     "제주 APT Jeju 2027",
-     "https://mypokertrips.com/series/apt-jeju-2027-2027-10-01"
-    ],
-    [
-     "서울 제10회 홀덤 마스터스",
-     "https://mypokertrips.com/series/pokerlife-wpl-10th-the-holdem-masters"
-    ],
-    [
-     "서울 Fullpot Poker X APS Championship III",
-     "https://mypokertrips.com/series/pokerlife-fullpot-poker-x-aps-championship-2027-01-15"
-    ],
-    [
-     "서울 2027 HPT Premium 7th",
-     "https://mypokertrips.com/series/hangame-hpt-7"
-    ],
-    [
-     "제주 Triton SHRS Jeju S6",
-     "https://mypokertrips.com/series/triton-api-triton-shrs-jeju-s6"
-    ],
-    [
-     "제주 [CANCELLED] The Olympus Return – GOP Jeju 2026",
-     "https://mypokertrips.com/series/the-olympus-return-gop-jeju-2026-12-14-12-23"
-    ]
-   ],
-   "id": "mypokertrips",
-   "role": "list",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
   },
   {
    "u": "https://holdemlens.com/events/",
@@ -338,7 +264,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 17
+   "best": 16
   },
   {
    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
@@ -347,7 +273,7 @@
    "n": 16,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 8863,
+   "text": 8878,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
@@ -506,7 +432,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 2073
+   "best": 2031
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -555,19 +481,6 @@
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
    "best": 17
-  },
-  {
-   "u": "https://acepokerleague.com/ko/event/?series_id={n}",
-   "how": "probe",
-   "ok": false,
-   "n": 0,
-   "last": 32,
-   "why": "번호를 바꿔 봐도 대회가 안 나옴",
-   "id": "apl",
-   "role": "official",
-   "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
   },
   {
    "u": "https://acepokerleague.com/",
@@ -883,6 +796,22 @@
    "best": 54
   },
   {
+   "u": "https://spadie.japanopenpoker.com/",
+   "how": "js",
+   "ok": true,
+   "n": 2,
+   "st": 200,
+   "title": "HOME - SPADIE POKER LEAGUE",
+   "text": 464,
+   "why": "",
+   "by": "화면",
+   "id": "spadie",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 2
+  },
+  {
    "u": "https://nippon-series.jp/",
    "how": "auto",
    "ok": true,
@@ -1008,6 +937,22 @@
    "why": "",
    "by": "글",
    "id": "bom",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 2
+  },
+  {
+   "u": "https://www.dublinpokerfestival.com/",
+   "how": "auto",
+   "ok": true,
+   "n": 2,
+   "st": 200,
+   "title": "Dublin Poker Festival",
+   "text": 3151,
+   "why": "",
+   "by": "글",
+   "id": "dublin",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",

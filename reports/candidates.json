@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 03:06:06+09:00",
- "known": 98,
+ "at": "2026-12-23 03:11:51+09:00",
+ "known": 114,
  "new": [
   {
    "key": "2027-01-10-2027-super-cup-in-jeju",
@@ -113,54 +113,6 @@
    "tier": 1
   },
   {
-   "key": "2027-02-26-go-utsunomiya",
-   "title": "GO UTSUNOMIYA",
-   "start": "2027-02-26",
-   "end": "2027-02-28",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "nippon"
-   ],
-   "sources": [
-    "lightthree",
-    "nippon",
-    "pokerroute"
-   ],
-   "links": [
-    "https://nippon-series.jp/event-go-utsunomiya.html",
-    "https://pokerroute.app/events/nippon-series-go-utsunomiya-2027",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": true,
-   "days": 3,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2026-12-18-cpg-masters-2026-sanya-jw-marriott-sanya-dadonghai-bay",
-   "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-   "start": "2026-12-18",
-   "end": "2026-12-24",
-   "country": "중국",
-   "region": "AS",
-   "series": [
-    "cpg"
-   ],
-   "sources": [
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026",
-    "https://player.pokerasiamanager.com/en/tournament/266"
-   ],
-   "official": false,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2026-12-25-lfes-poker-tournament-2026",
    "title": "LFES POKER TOURNAMENT 2026",
    "start": "2026-12-25",
@@ -220,28 +172,6 @@
    ],
    "official": false,
    "days": 6,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-04-metro-million-showdown",
-   "title": "Metro Million Showdown",
-   "start": "2027-01-04",
-   "end": "2027-01-10",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "mpt"
-   ],
-   "sources": [
-    "lightthree",
-    "metro"
-   ],
-   "links": [
-    "https://metrocardclub.com/big-events/"
-   ],
-   "official": true,
-   "days": 7,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -331,28 +261,6 @@
    "tier": 1
   },
   {
-   "key": "2027-02-04-spadie-fukuoka-2nd",
-   "title": "SPADIE FUKUOKA 2nd",
-   "start": "2027-02-04",
-   "end": "2027-02-07",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/spadie-fukuoka-2027",
-    "https://light-three.com/pokerevent/",
-    "https://pokerguild.jp/spadie/"
-   ],
-   "official": false,
-   "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-02-11-xpt-yamaguchi-3rd",
    "title": "XPT -YAMAGUCHI- 3rd",
    "start": "2027-02-11",
@@ -370,28 +278,6 @@
    ],
    "official": false,
    "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-17-philippine-poker-tournament",
-   "title": "Philippine Poker Tournament",
-   "start": "2027-02-17",
-   "end": "2027-02-21",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "ppt"
-   ],
-   "sources": [
-    "lightthree",
-    "metro"
-   ],
-   "links": [
-    "https://metrocardclub.com/big-events/"
-   ],
-   "official": true,
-   "days": 5,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -441,28 +327,6 @@
    "tier": 1
   },
   {
-   "key": "2027-03-18-spadie-poker-league-tokyo-44th",
-   "title": "SPADIE POKER LEAGUE TOKYO 44th",
-   "start": "2027-03-18",
-   "end": "2027-03-22",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/spadie-poker-league-tokyo-44th",
-    "https://light-three.com/pokerevent/",
-    "https://pokerguild.jp/spadie/spadie-poker-league/"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-03-19-fst6-0",
    "title": "FST6.0",
    "start": "2027-03-19",
@@ -480,48 +344,6 @@
    ],
    "official": false,
    "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-07-metro-summer-event",
-   "title": "Metro Summer Event",
-   "start": "2027-04-07",
-   "end": "2027-04-12",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "mpt"
-   ],
-   "sources": [
-    "lightthree",
-    "metro"
-   ],
-   "links": [
-    "https://metrocardclub.com/big-events/"
-   ],
-   "official": true,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-06-16-metro-walk-to-a-million",
-   "title": "Metro Walk to a Million",
-   "start": "2027-06-16",
-   "end": "2027-06-21",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "metro"
-   ],
-   "links": [
-    "https://metrocardclub.com/big-events/"
-   ],
-   "official": true,
-   "days": 6,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -587,26 +409,6 @@
    "tier": 1
   },
   {
-   "key": "2027-02-10-spadie-osaka-4th",
-   "title": "SPADIE OSAKA 4th",
-   "start": "2027-02-10",
-   "end": "2027-02-14",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/pokerevent/",
-    "https://pokerguild.jp/spadie/"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-03-05-spt-final-2026",
    "title": "SPT Final 2026",
    "start": "2027-03-05",
@@ -622,90 +424,6 @@
    ],
    "official": false,
    "days": 2,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-08-metro-million-showdown",
-   "title": "Metro Million Showdown",
-   "start": "2027-03-08",
-   "end": "2027-03-14",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "mpt"
-   ],
-   "sources": [
-    "metro"
-   ],
-   "links": [
-    "https://metrocardclub.com/big-events/"
-   ],
-   "official": true,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-05-26-sigma-poker-tour-manila-2027",
-   "title": "SiGMA Poker Tour Manila 2027",
-   "start": "2027-05-26",
-   "end": "2027-06-01",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "sigma"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-05-26-ajpc-samurai-circuit-taipei-2027",
-   "title": "AJPC SAMURAI CIRCUIT TAIPEI 2027",
-   "start": "2027-05-26",
-   "end": "2027-05-30",
-   "country": "대만",
-   "region": "AS",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://samurai.ajpc.jp/"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-07-15-asia-millions-super-circuit",
-   "title": "Asia Millions Super Circuit",
-   "start": "2027-07-15",
-   "end": "2027-07-26",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "asiam"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 12,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -727,48 +445,6 @@
    ],
    "official": false,
    "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-10-12-asia-millions-annual-championship",
-   "title": "Asia Millions Annual Championship",
-   "start": "2027-10-12",
-   "end": "2027-10-25",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "asiam"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 14,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-10-27-ola-poker-tour-2027-taipei",
-   "title": "OLA POKER TOUR 2027 TAIPEI",
-   "start": "2027-10-27",
-   "end": "2027-11-01",
-   "country": "대만",
-   "region": "AS",
-   "series": [
-    "ola"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://jp.olapokertour.com/series/ola-poker-tour-2027-taipei/"
-   ],
-   "official": false,
-   "days": 6,
    "first": "2026-12-23",
    "tier": 1
   },
