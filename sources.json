@@ -1,0 +1,423 @@
+[
+ {
+  "id": "hendonmob",
+  "name": "The Hendon Mob",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://pokerdb.thehendonmob.com/festival.php?a=l&y=2027&m=all&c=",
+    "min": 20
+   },
+   {
+    "u": "https://pokerdb.thehendonmob.com/festival.php?a=l&y=2026&m=12&c="
+   }
+  ]
+ },
+ {
+  "id": "somuchpoker",
+  "name": "SoMuchPoker 일정",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://somuchpoker.com/events-calendar",
+    "min": 5
+   },
+   {
+    "u": "https://somuchpoker.com/sitemap.xml",
+    "how": "sitemap",
+    "only": "events-calendar",
+    "sub": "event|calendar|page"
+   },
+   {
+    "u": "https://somuchpoker.com/feed",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "asiapokerhub",
+  "name": "Asia Poker Hub",
+  "role": "list",
+  "where": "",
+  "watch": [
+   {
+    "u": "https://asiapokerhub.com/",
+    "min": 5
+   },
+   {
+    "u": "https://asiapokerhub.com/sitemap.xml",
+    "how": "sitemap"
+   }
+  ]
+ },
+ {
+  "id": "pokerasiamanager",
+  "name": "PokerAsia Manager",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://player.pokerasiamanager.com/tournaments",
+    "min": 5
+   }
+  ]
+ },
+ {
+  "id": "bluffcatch",
+  "name": "Bluff & Catch",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://www.bluffcatch.com/en",
+    "min": 3
+   }
+  ]
+ },
+ {
+  "id": "pokeratlas",
+  "name": "PokerAtlas(미국·캐나다)",
+  "role": "list",
+  "where": "USA",
+  "watch": [
+   {
+    "u": "https://www.pokeratlas.com/poker-tournament-series",
+    "min": 5
+   }
+  ]
+ },
+ {
+  "id": "holdemlens",
+  "name": "홀덤렌즈",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://holdemlens.com/events/",
+    "min": 3
+   }
+  ]
+ },
+ {
+  "id": "wsop",
+  "name": "WSOP",
+  "role": "official",
+  "watch": [
+   {
+    "u": "https://www.wsop.com/schedule/",
+    "min": 5
+   },
+   {
+    "u": "https://www.wsop.com/circuit/",
+    "min": 5
+   },
+   {
+    "u": "https://www.wsop.com/sitemap.xml",
+    "how": "sitemap",
+    "only": "/tournaments/"
+   }
+  ]
+ },
+ {
+  "id": "wpt",
+  "name": "WPT",
+  "role": "official",
+  "watch": [
+   {
+    "u": "https://www.worldpokertour.com/schedule/",
+    "min": 5
+   },
+   {
+    "u": "https://www.worldpokertour.com/sitemap.xml",
+    "how": "sitemap",
+    "only": "/event/",
+    "sub": "event|page"
+   }
+  ]
+ },
+ {
+  "id": "pokerstarslive",
+  "name": "PokerStars Live",
+  "role": "official",
+  "watch": [
+   {
+    "u": "https://www.pokerstarslive.com/",
+    "min": 3
+   },
+   {
+    "u": "https://www.pokerstarslive.com/sitemap.xml",
+    "how": "sitemap"
+   }
+  ]
+ },
+ {
+  "id": "apt",
+  "name": "APT",
+  "role": "official",
+  "watch": [
+   {
+    "u": "https://www.theasianpokertour.com/series",
+    "min": 3
+   },
+   {
+    "u": "https://www.theasianpokertour.com/sitemap.xml",
+    "how": "sitemap",
+    "only": "/series/|/news/"
+   }
+  ]
+ },
+ {
+  "id": "triton",
+  "name": "Triton",
+  "role": "official",
+  "watch": [
+   {
+    "u": "https://tritonpokerseries.com/",
+    "min": 1
+   },
+   {
+    "u": "https://tritonpokerseries.com/schedule",
+    "min": 1
+   },
+   {
+    "u": "https://tritonpokerseries.com/sitemap.xml",
+    "how": "sitemap",
+    "only": "/news/|/events?/"
+   }
+  ]
+ },
+ {
+  "id": "pgt",
+  "name": "PokerGO Tour",
+  "role": "official",
+  "where": "Las Vegas",
+  "watch": [
+   {
+    "u": "https://www.pgt.com/schedule",
+    "min": 3
+   }
+  ]
+ },
+ {
+  "id": "apl",
+  "name": "Ace Poker League",
+  "role": "official",
+  "where": "Seoul, Korea",
+  "watch": [
+   {
+    "u": "https://acepokerleague.com/event/",
+    "min": 1
+   },
+   {
+    "u": "https://acepokerleague.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "wpl",
+  "name": "WPL",
+  "role": "official",
+  "where": "Seoul, Korea",
+  "watch": [
+   {
+    "u": "https://wpl.winjoygame.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "hpt",
+  "name": "HPT",
+  "role": "official",
+  "where": "Seoul, Korea",
+  "watch": [
+   {
+    "u": "https://hangamepokertour.com/static/event/hpt/pc",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "runner1",
+  "name": "러너포커",
+  "role": "official",
+  "where": "Seoul, Korea",
+  "watch": [
+   {
+    "u": "https://runnerpoker.com/ko/notice",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "pmang",
+  "name": "피망",
+  "role": "official",
+  "where": "Korea",
+  "watch": [
+   {
+    "u": "https://www.pmang.com/notice",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "infip",
+  "name": "Infinity Poker",
+  "role": "official",
+  "where": "Incheon, Korea",
+  "watch": [
+   {
+    "u": "https://infinitypoker.co/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "pokerdream",
+  "name": "Poker Dream",
+  "role": "official",
+  "watch": [
+   {
+    "u": "https://pokerdream.live/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "jopt",
+  "name": "JOPT",
+  "role": "official",
+  "where": "Japan",
+  "watch": [
+   {
+    "u": "https://japanopenpoker.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "irish",
+  "name": "Irish Poker Open",
+  "role": "official",
+  "where": "Dublin, Ireland",
+  "watch": [
+   {
+    "u": "https://www.irishpokeropen.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "meritpoker",
+  "name": "Merit Poker",
+  "role": "official",
+  "where": "Cyprus",
+  "watch": [
+   {
+    "u": "https://meritpoker.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "kings",
+  "name": "King's Resort",
+  "role": "official",
+  "where": "Rozvadov, Czech",
+  "watch": [
+   {
+    "u": "https://www.kings-resort.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "bom",
+  "name": "Battle of Malta",
+  "role": "official",
+  "where": "Malta",
+  "watch": [
+   {
+    "u": "https://www.battleofmalta.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "gukpt",
+  "name": "GUKPT",
+  "role": "official",
+  "where": "UK",
+  "watch": [
+   {
+    "u": "https://www.gukpt.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "pokernews",
+  "name": "PokerNews",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.pokernews.com/rss.php",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "pokerorg",
+  "name": "Poker.org",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.poker.org/feed/",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "cardplayer",
+  "name": "Card Player",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.cardplayer.com/poker-news.rss",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "agbrief",
+  "name": "Asia Gaming Brief",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://agbrief.com/feed/",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "iag",
+  "name": "Inside Asian Gaming",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.asgam.com/feed/",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "gametoc",
+  "name": "게임톡",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.gametoc.co.kr/rss/allArticle.xml",
+    "how": "rss"
+   }
+  ]
+ }
+]

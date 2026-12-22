@@ -1,0 +1,376 @@
+[
+ {
+  "id": "wsop",
+  "name": "World Series of Poker",
+  "aliases": [
+   "wsop",
+   "wsopc",
+   "wsope",
+   "wsop circuit",
+   "월드 시리즈 오브 포커"
+  ],
+  "tour": "WSOP",
+  "region": "WW",
+  "official": "https://www.wsop.com/",
+  "schedule": "https://www.wsop.com/schedule/",
+  "big": true
+ },
+ {
+  "id": "wpt",
+  "name": "World Poker Tour",
+  "aliases": [
+   "wpt",
+   "wpt prime",
+   "월드 포커 투어"
+  ],
+  "tour": "WPT",
+  "region": "WW",
+  "official": "https://www.worldpokertour.com/",
+  "schedule": "https://www.worldpokertour.com/schedule/",
+  "big": true
+ },
+ {
+  "id": "ept",
+  "name": "European Poker Tour",
+  "aliases": [
+   "ept",
+   "pokerstars open",
+   "pokerstars live",
+   "eureka poker tour",
+   "유러피언 포커 투어"
+  ],
+  "tour": "EPT",
+  "region": "WW",
+  "official": "https://www.pokerstarslive.com/",
+  "schedule": "https://www.pokerstarslive.com/",
+  "big": true
+ },
+ {
+  "id": "apt",
+  "name": "Asian Poker Tour",
+  "aliases": [
+   "apt",
+   "아시안 포커 투어"
+  ],
+  "tour": "APT",
+  "region": "AS",
+  "official": "https://www.theasianpokertour.com/",
+  "schedule": "https://www.theasianpokertour.com/series",
+  "big": true
+ },
+ {
+  "id": "triton",
+  "name": "Triton Poker Series",
+  "aliases": [
+   "triton",
+   "트리톤"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://tritonpokerseries.com/",
+  "big": true
+ },
+ {
+  "id": "irish",
+  "name": "Irish Poker Open",
+  "aliases": [
+   "irish poker open",
+   "irish open"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://www.irishpokeropen.com/",
+  "big": true
+ },
+ {
+  "id": "pgt",
+  "name": "PokerGO Tour",
+  "aliases": [
+   "pokergo tour",
+   "pgt",
+   "us poker open",
+   "super high roller bowl",
+   "poker masters"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://www.pgt.com/",
+  "schedule": "https://www.pgt.com/schedule",
+  "big": true
+ },
+ {
+  "id": "infip",
+  "name": "Infinity Poker",
+  "aliases": [
+   "infinity poker",
+   "infip"
+  ],
+  "tour": "ETC",
+  "region": "AS",
+  "official": "https://infinitypoker.co/"
+ },
+ {
+  "id": "aspt",
+  "name": "Asia Series Poker Tour",
+  "aliases": [
+   "aspt",
+   "asia series poker tour"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "kpc",
+  "name": "KPC Poker Series",
+  "aliases": [
+   "kpc"
+  ],
+  "tour": "KR",
+  "region": "AS"
+ },
+ {
+  "id": "apl",
+  "name": "Ace Poker League",
+  "aliases": [
+   "apl seoul",
+   "apl winter",
+   "apl summer",
+   "apl spring",
+   "ace poker league",
+   "에이스 포커 리그",
+   "apl korea"
+  ],
+  "tour": "KR",
+  "region": "KR",
+  "official": "https://acepokerleague.com/",
+  "schedule": "https://acepokerleague.com/event/"
+ },
+ {
+  "id": "wpl",
+  "name": "WPL 홀덤 마스터스",
+  "aliases": [
+   "wpl",
+   "홀덤 마스터스"
+  ],
+  "tour": "KR",
+  "region": "KR",
+  "official": "https://wpl.winjoygame.com/"
+ },
+ {
+  "id": "hpt",
+  "name": "HPT 한게임 포커 투어",
+  "aliases": [
+   "hpt",
+   "한게임 포커 투어"
+  ],
+  "tour": "KR",
+  "region": "KR",
+  "official": "https://hangamepokertour.com/static/event/hpt/pc"
+ },
+ {
+  "id": "runner1",
+  "name": "R1 러너원 포커 시리즈",
+  "aliases": [
+   "runner one",
+   "러너원"
+  ],
+  "tour": "KR",
+  "region": "KR",
+  "official": "https://runnerpoker.com/",
+  "schedule": "https://runnerpoker.com/ko/notice"
+ },
+ {
+  "id": "pfgt",
+  "name": "PFGT",
+  "aliases": [
+   "pfgt",
+   "쇼다운 홀덤 champions league"
+  ],
+  "tour": "KR",
+  "region": "KR",
+  "official": "https://www.pmang.com/"
+ },
+ {
+  "id": "pokerdream",
+  "name": "Poker Dream",
+  "aliases": [
+   "poker dream",
+   "포커 드림"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "rdpt",
+  "name": "Red Dragon Poker Tour",
+  "aliases": [
+   "rdpt",
+   "red dragon"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "gop",
+  "name": "Gods of Poker",
+  "aliases": [
+   "gods of poker",
+   "gop"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "tmt",
+  "name": "Taiwan Millions Tournament",
+  "aliases": [
+   "taiwan millions",
+   "tmt"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "jopt",
+  "name": "Japan Open Poker Tour",
+  "aliases": [
+   "jopt",
+   "japan open poker tour"
+  ],
+  "tour": "ETC",
+  "region": "AS",
+  "official": "https://japanopenpoker.com/"
+ },
+ {
+  "id": "usop",
+  "name": "U Series of Poker",
+  "aliases": [
+   "usop",
+   "u series of poker"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "manila",
+  "name": "PokerStars Live Manila",
+  "aliases": [
+   "manila megastack",
+   "megastack",
+   "appt"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "qpc",
+  "name": "Quads Poker Championship",
+  "aliases": [
+   "quads poker championship",
+   "qpc"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "glpc",
+  "name": "Grand Loyal Poker Championship",
+  "aliases": [
+   "grand loyal",
+   "glpc"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ },
+ {
+  "id": "thefestival",
+  "name": "The Festival Series",
+  "aliases": [
+   "the festival in",
+   "the festival series"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://www.thefestival.com/"
+ },
+ {
+  "id": "bom",
+  "name": "Battle of Malta",
+  "aliases": [
+   "battle of malta"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://www.battleofmalta.com/"
+ },
+ {
+  "id": "merit",
+  "name": "Merit Poker",
+  "aliases": [
+   "merit poker"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://meritpoker.com/"
+ },
+ {
+  "id": "kings",
+  "name": "King's Resort",
+  "aliases": [
+   "king's resort",
+   "kings resort"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://www.kings-resort.com/"
+ },
+ {
+  "id": "gukpt",
+  "name": "Grosvenor UK Poker Tour",
+  "aliases": [
+   "gukpt",
+   "goliath"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://www.gukpt.com/"
+ },
+ {
+  "id": "unibet",
+  "name": "Unibet Poker Series",
+  "aliases": [
+   "unibet open",
+   "unibet poker series"
+  ],
+  "tour": "ETC",
+  "region": "WW"
+ },
+ {
+  "id": "mspt",
+  "name": "Mid-States Poker Tour",
+  "aliases": [
+   "mspt"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://msptpoker.com/"
+ },
+ {
+  "id": "bsop",
+  "name": "Brazilian Series of Poker",
+  "aliases": [
+   "bsop"
+  ],
+  "tour": "ETC",
+  "region": "WW"
+ },
+ {
+  "id": "aussie",
+  "name": "Aussie Millions",
+  "aliases": [
+   "aussie millions"
+  ],
+  "tour": "ETC",
+  "region": "AS"
+ }
+]

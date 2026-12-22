@@ -1,0 +1,43 @@
+# 매일 새벽: 감시 목록의 사이트에서 새 대회를 찾고, 앱에 실린 연결을 모두 열어 본 뒤, 통과한 것만 events.json 으로 올린다.
+# 사이트에는 누구인지 밝히고(PokerIlgiBot) robots.txt 를 지키며 천천히 읽는다. 이 저장소 밖에는 아무것도 쓰지 않는다.
+name: 대회 찾기와 연결 검수
+on:
+  schedule:
+    - cron: "17 18 * * *"          # 한국 시간 03:17
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/**", "sources.json", "series.json", ".github/workflows/daily.yml", "state/run-request.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: poker-note-data
+  cancel-in-progress: false
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 준비
+        run: pip install -q "requests>=2.32,<3" "beautifulsoup4>=4.12,<5" "lxml>=5,<7" "playwright>=1.49,<2"
+      - name: 프로그램 스스로 시험
+        run: python tests/test_dates.py && python tests/test_extract.py
+      - name: 새 대회 찾기
+        run: python tools/watch.py
+        continue-on-error: true
+      - name: 연결 검수
+        run: python tools/links.py
+      - name: 통과한 것만 올리기
+        run: python tools/publish.py --dry      # 처음에는 시험으로만 돌린다
+        continue-on-error: true
+      - name: 결과 저장
+        run: |
+          git config user.name "poker-note-bot"; git config user.email "poker-note-bot@users.noreply.github.com"
+          git add events.json reports state
+          git diff --cached --quiet && exit 0
+          git commit -q -m "대회 찾기와 연결 검수 $(TZ=Asia/Seoul date +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
