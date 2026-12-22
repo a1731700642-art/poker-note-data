@@ -142,15 +142,19 @@
   "id": "apl",
   "name": "Ace Poker League",
   "aliases": [
-   "apl seoul",
-   "apl winter",
-   "apl summer",
-   "apl spring",
    "ace poker league",
-   "에이스 포커 리그",
+   "apl jeju",
    "apl korea",
+   "apl osaka",
+   "apl seoul",
+   "apl spring",
+   "apl summer",
+   "apl taipei",
+   "apl winter",
+   "apl 서울",
    "apl 제주",
-   "apl jeju"
+   "apl 타이베이",
+   "에이스 포커 리그"
   ],
   "tour": "KR",
   "region": "KR",
@@ -419,7 +423,9 @@
   "id": "nippon",
   "name": "NIPPON SERIES",
   "aliases": [
-   "nippon series"
+   "nippon series",
+   "go by nippon",
+   "go utsunomiya"
   ],
   "tour": "ETC",
   "region": "AS",
@@ -471,7 +477,8 @@
    "ola poker tour"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://jp.olapokertour.com/"
  },
  {
   "id": "jpf",
@@ -547,30 +554,38 @@
   "name": "Metro Card Club",
   "aliases": [
    "metro million showdown",
-   "metro summer event"
+   "metro summer event",
+   "metro walk to a million",
+   "metro christmas special",
+   "메트로 밀리언"
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://metrocardclub.com/"
+  "official": "https://metrocardclub.com/",
+  "schedule": "https://metrocardclub.com/big-events/"
  },
  {
   "id": "ppt",
   "name": "Philippine Poker Tournament",
   "aliases": [
    "philippine poker tournament",
-   "philippine poker tour"
+   "필리핀 포커 토너먼트"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://metrocardclub.com/",
+  "schedule": "https://metrocardclub.com/big-events/"
  },
  {
   "id": "dublin",
   "name": "Dublin Poker Festival",
   "aliases": [
-   "dublin poker festival"
+   "dublin poker festival",
+   "더블린 포커 페스티벌"
   ],
   "tour": "ETC",
-  "region": "WW"
+  "region": "WW",
+  "official": "https://www.dublinpokerfestival.com/"
  },
  {
   "id": "pps",
@@ -653,5 +668,26 @@
   "tour": "ETC",
   "region": "WW",
   "official": "https://rungood.com/"
+ },
+ {
+  "id": "spadie",
+  "name": "SPADIE",
+  "aliases": [
+   "spadie",
+   "스페이디"
+  ],
+  "tour": "ETC",
+  "region": "AS",
+  "official": "https://spadie.japanopenpoker.com/"
+ },
+ {
+  "id": "dps",
+  "name": "Diamond Poker Series",
+  "aliases": [
+   "diamond poker series",
+   "다이아몬드 포커 시리즈"
+  ],
+  "tour": "ETC",
+  "region": "WW"
  }
 ]

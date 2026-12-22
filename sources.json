@@ -87,10 +87,6 @@
     "u": "https://mypokertrips.com/korea",
     "min": 3,
     "where": "Korea"
-   },
-   {
-    "u": "https://mypokertrips.com/",
-    "min": 3
    }
   ]
  },
@@ -286,11 +282,6 @@
     "u": "https://acepokerleague.com/series/",
     "how": "js",
     "min": 1
-   },
-   {
-    "u": "https://acepokerleague.com/ko/event/?series_id={n}",
-    "how": "probe",
-    "from": 32
    },
    {
     "u": "https://acepokerleague.com/",
@@ -511,6 +502,20 @@
   ]
  },
  {
+  "id": "spadie",
+  "name": "SPADIE",
+  "role": "official",
+  "where": "Japan",
+  "series": "spadie",
+  "watch": [
+   {
+    "u": "https://spadie.japanopenpoker.com/",
+    "how": "js",
+    "min": 1
+   }
+  ]
+ },
+ {
   "id": "nippon",
   "name": "NIPPON SERIES",
   "role": "official",
@@ -608,6 +613,19 @@
   "watch": [
    {
     "u": "https://www.battleofmalta.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "dublin",
+  "name": "Dublin Poker Festival",
+  "role": "official",
+  "where": "Dublin, Ireland",
+  "series": "dublin",
+  "watch": [
+   {
+    "u": "https://www.dublinpokerfestival.com/",
     "min": 1
    }
   ]
