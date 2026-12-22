@@ -1,0 +1,29 @@
+# explore.txt 에 적은 사이트를 열어 보고, 대회 일정이 읽히는지와 일정으로 가는 링크를 reports/explore.json 에 적는다(새 자료처를 등록하기 전에 쓴다)
+name: 새 자료처 들여다보기
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["explore.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: poker-note-explore
+  cancel-in-progress: true
+jobs:
+  explore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q "requests>=2.32,<3" "beautifulsoup4>=4.12,<5" "lxml>=5,<7" "playwright>=1.49,<2"
+      - run: python tools/explore.py
+      - name: 결과 저장
+        run: |
+          git config user.name "poker-note-bot"; git config user.email "poker-note-bot@users.noreply.github.com"
+          git add reports/explore.json; git diff --cached --quiet && exit 0
+          git commit -q -m "자료처 들여다보기 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1

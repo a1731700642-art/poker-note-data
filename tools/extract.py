@@ -6,7 +6,7 @@ import re
 from urllib.parse import urljoin
 
 from common import clean, place, soup
-from dates import find_ranges
+from dates import find_ranges  # noqa: F401 (다른 파일이 X.find_ranges 로 쓴다)
 
 QUICK = re.compile(r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d|\d\s*(?:st|nd|rd|th)?\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)|\d{1,2}\s?[月월]|20\d\d\s?[.\-/年년]|\d{1,2}[./]\d{1,2}", re.I)
 DULL = re.compile(r"^(?:more( info(rmation)?)?|read more|view( all| event| details| more)?|details?|learn more|add to calendar|buy (now|tickets?)|register( now)?|book( now)?|upcoming|ongoing|live|schedule|events?|festivals?|tournaments?|see (all|more)|info|here|link|results?|home|news|순위|결과|자세히( 보기)?|더 ?보기|일정|신청(하기)?|예약|바로가기|공지(사항)?|대회 ?일정|詳細|もっと見る|開催中|予定|festival dates?:?|dates?:?|when:?|where:?|date|기간|장소|날짜|미정|예정|진행 ?중|종료|tba|n/?a)$", re.I)
@@ -21,9 +21,11 @@ def iso(s):
     if isinstance(s, (int, float)) and 1.6e12 < s < 2.2e12: return dt.datetime.fromtimestamp(s / 1000, dt.timezone.utc).date()
     return None
 
-def item(title, s, e, link="", ctx="", where=""):
-    title = clean(title, 140); pl = place(where or ctx) if (where or ctx) else ("", "")
-    if not pl[0]: pl = place(title)
+PRE = re.compile(r"^(?:ongoing|upcoming|live now|live|new|featured|next|registration open|開催中|開催予定|進行中|진행 ?중|예정|접수 ?중)\s*[:·|\-–]?\s+(?=\S)", re.I)
+def item(title, s, e, link="", ctx="", where="", base=""):
+    title = PRE.sub("", clean(title, 140)); pl = ("", "")
+    for t in (title, where, ctx, base):
+        if t and not pl[0]: pl = place(t)
     return {"title": title, "start": str(s), "end": str(e), "country": pl[0], "region": pl[1], "link": link if str(link).startswith("http") else "", "ctx": clean(ctx, 200)}
 
 def words(v):
@@ -43,6 +45,7 @@ NK = ("name", "title", "eventname", "event_name", "festivalname", "festival_name
 PK = ("location", "venue", "place", "country", "city", "address", "region", "casino", "countryname", "country_name", "cityname", "area")
 LK = ("url", "link", "href", "permalink", "website", "slug", "path")
 
+WHERE = [""]   # 자료처의 기본 장소(JSON 안에 장소가 없을 때)
 def from_json(obj, base, out=None, depth=0):
     out = [] if out is None else out
     if depth > 14 or len(out) > 800: return out
@@ -57,7 +60,7 @@ def from_json(obj, base, out=None, depth=0):
             wh = " ".join(json.dumps(obj[low[k]], ensure_ascii=False)[:300] for k in PK if k in low)
             u = next((words(obj[low[k]]) for k in LK if k in low and words(obj[low[k]])), "")
             u = u if u.startswith("http") else urljoin(base, u) if u.startswith("/") else ""
-            if s <= e and (e - s).days <= 100: out.append(item(nm, s, e, u or base, nm + " " + wh, wh))
+            if s <= e and (e - s).days <= 100: out.append(item(nm, s, e, u or base, nm + " " + wh, wh, WHERE[0]))
         for v in obj.values():
             if isinstance(v, (dict, list)): from_json(v, base, out, depth + 1)
     return out
@@ -66,7 +69,8 @@ def title_in(card, rng_texts):
     """칸 안에서 대회 이름을 고른다: 제목 태그 → 이름처럼 보이는 칸 → 링크 글 → 굵은 글 → 첫 줄"""
     def ok(t):
         t = clean(t, 160)
-        for r in rng_texts: t = t.replace(r, " ")
+        for r in rng_texts:
+            if r.strip(): t = t.replace(r, " ")
         t = re.sub(r"\b(20\d\d)\b\s*$", r"\1", re.sub(r"\s+", " ", t)).strip(" -–—·|,:~•▶►[]()")
         if len(re.sub(r"[^A-Za-z가-힣ぁ-んァ-ン一-龥]", "", t)) < 3 or DULL.match(t): return ""
         if find_ranges(t) and len(t) < 40: return ""
@@ -80,6 +84,14 @@ def title_in(card, rng_texts):
         if t and len(t) <= 140: return t
     return ""
 
+def ranges(t, today, year):
+    """기간 찾기. 기간에 해가 없는데 같은 칸에 해가 하나만 적혀 있으면 그 해로 읽는다"""
+    r = find_ranges(t, today, year)
+    if r and year is None:
+        ys = {int(y) for y in re.findall(r"(?<!\d)(20[12]\d)(?!\d)", t)}
+        if len(ys) == 1 and any(a.year not in ys and b.year not in ys for a, b, *_ in r): r = find_ranges(t, today, ys.pop())
+    return r
+
 def from_blocks(html, base, today=None, year=None, where=""):
     s = soup(html); out, used = [], set()
     for t in s(["script", "style", "noscript", "svg", "template", "iframe"]): t.decompose()
@@ -87,23 +99,25 @@ def from_blocks(html, base, today=None, year=None, where=""):
     for x in s.find_all(BLOCKS):
         t = x.get_text(" ", strip=True)
         if len(t) > 700 or len(t) < 6 or not QUICK.search(t): continue
-        r = find_ranges(t, today, year)
+        r = ranges(t, today, year)
         if r: marks[id(x)] = (x, r, t)
     for i, (x, r, t) in list(marks.items()):
         if len(r) != 1: continue
         if any(id(c) in marks for c in x.find_all(BLOCKS)): continue          # 가장 안쪽 칸에서 시작한다
-        card, ct = x, t
+        card, ct, rt = x, t, t                                                 # rt: r 의 위치가 가리키는 글
         for p in x.parents:                                                    # 다른 대회가 섞이기 전까지 바깥으로 넓힌다
             if p is None or p.name in ("body", "html", "[document]", "main"): break
             pt = p.get_text(" ", strip=True)
             if len(pt) > 700: break
-            pr = marks[id(p)][1] if id(p) in marks else find_ranges(pt, today, year)
+            pr = marks[id(p)][1] if id(p) in marks else ranges(pt, today, year)
             if len({(a[0], a[1]) for a in pr}) > 1: break
+            if {(a[0], a[1]) for a in pr} != {(a[0], a[1]) for a in r}:           # 넓혔더니 해가 정해져 날짜가 바뀌면 그쪽을 믿는다
+                if pr: r, rt = pr, pt
             card, ct = p, pt
         k = (id(card))
         if k in used: continue
         used.add(k); a, b, m0, m1 = r[0]
-        name = title_in(card, [t[m0:m1]])
+        name = title_in(card, [rt[m0:m1]])
         if not name:                                                           # 칸 안에 이름이 없으면 바로 앞 제목
             h = card.find_previous(["h1", "h2", "h3", "h4", "h5"])
             name = clean(h.get_text(" ", strip=True), 140) if h else ""
@@ -113,17 +127,27 @@ def from_blocks(html, base, today=None, year=None, where=""):
             h = q.get("href", "")
             if h and not h.startswith(("#", "javascript", "mailto", "tel")): link = urljoin(base, h); break
         alts = " ".join(im.get("alt", "") + " " + im.get("title", "") for im in card.select("img[alt],img[title],i[title],span[title]"))[:200]
-        out.append(item(name, a, b, link or base, ct, (ct + " " + alts + " " + where)))
+        out.append(item(name, a, b, link or base, ct, ct + " " + alts, where))
     return out
 
 def from_html(html, base, today=None, year=None, where=""):
-    out = []; s = soup(html)
+    out = []; s = soup(html); WHERE[0] = where
     for t in s.find_all("script"):
         ty = (t.get("type") or "").lower(); tx = t.string or t.get_text() or ""
         if "json" not in ty or len(tx) > 6_000_000: continue
         try: out += from_json(json.loads(tx), base)
         except ValueError: pass
     out += from_blocks(html, base, today, year, where)
+    return out
+
+def anchors(html, base):
+    """페이지의 링크 목록 [(글, 주소)]"""
+    out, seen = [], set()
+    for a in soup(html).select("a[href]"):
+        h = a.get("href", ""); t = clean(a.get_text(" ", strip=True) or a.get("title") or a.get("aria-label") or "", 160)
+        if not h or h.startswith(("#", "javascript", "mailto", "tel")): continue
+        u = urljoin(base, h)
+        if u.startswith("http") and (u, t) not in seen: seen.add((u, t)); out.append((t, u))
     return out
 
 def from_rss(xml):
@@ -136,6 +160,11 @@ def from_rss(xml):
     return out
 
 def from_sitemap(xml):
-    from bs4 import BeautifulSoup
-    s = BeautifulSoup(xml, "xml")
-    return [x.get_text(strip=True) for x in s.select("sitemap > loc")], [(x.find("loc").get_text(strip=True), x.find("lastmod").get_text(strip=True)[:10] if x.find("lastmod") else "") for x in s.find_all("url") if x.find("loc")]
+    """사이트맵은 수만 줄일 수 있어 글자만 훑는다"""
+    import html
+    def loc(b): m = re.search(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+)", b); return html.unescape(m[1]) if m else ""
+    subs = [loc(b) for b in re.findall(r"<sitemap[ >].*?</sitemap>", xml, re.S)]; urls = []
+    for b in re.findall(r"<url[ >].*?</url>", xml, re.S):
+        m = re.search(r"<lastmod>\s*(?:<!\[CDATA\[)?\s*(\d{4}-\d\d-\d\d)", b); u = loc(b)
+        if u: urls.append((u, m[1] if m else ""))
+    return [x for x in subs if x], urls
