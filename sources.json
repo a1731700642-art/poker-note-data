@@ -600,6 +600,19 @@
   ]
  },
  {
+  "id": "auleague",
+  "name": "Australian Poker League",
+  "role": "official",
+  "where": "Australia",
+  "series": "auleague",
+  "watch": [
+   {
+    "u": "https://www.playapl.com/news/2027-apl-poker-calendar",
+    "min": 2
+   }
+  ]
+ },
+ {
   "id": "metro",
   "name": "Metro Card Club(필리핀)",
   "role": "official",
