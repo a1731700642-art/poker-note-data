@@ -30,6 +30,10 @@ NOTPOKER = re.compile(r"backgammon|blackjack|baccarat|slot|바카라|블랙잭|�
 HINT = re.compile(r"schedule|calendar|event|tournament|festival|series|tour|일정|대회|토너먼트|스케줄|スケジュール|大会", re.I)
 SITE = re.compile(r"\s*[|\-–—:·]\s*(?:wsop\.com|world poker tour|asian poker tour|pokerstars[^|]*|european poker tour|official[^|]*|home)\s*$", re.I)
 
+def next_year(z):
+    try: return z.replace(year=z.year + 1)
+    except ValueError: return z + dt.timedelta(days=365)      # 2월 29일
+
 class Reader:
     def __init__(self, br): self.br, self.opened, self.hints = br, C.load("state/opened.json", {}) or {}, {}
     def page(self, u, st, how="auto", need=lambda items: bool(items), src=None, w=None):
@@ -184,7 +188,10 @@ def main():
     lim = today + dt.timedelta(days=560); groups = []; dump = []
     for x in raw:
         a, b = M.d(x["start"]), M.d(x["end"])
-        if not a or not b or b < today or a > lim or (b - a).days > 75: continue
+        if not a or not b: continue
+        ty = {int(y) for y in re.findall(r"(?<!\d)(20[2-3]\d)(?!\d)", x["title"])}                             # 이름은 'JOPT 2028 #01' 인데 해가 안 적힌 12/30~1/10 을 올해로 읽은 경우
+        if len(ty) == 1 and b.year + 1 in ty: a, b = next_year(a), next_year(b); x = {**x, "start": str(a), "end": str(b)}
+        if b < today or a > lim or (b - a).days > 75: continue
         p = M.prep(x)
         if x["ser"]: p["b"].add(x["ser"])
         dump.append([x["src"], x["title"], x["start"], x["end"], x["country"], x["link"]]); hit = None

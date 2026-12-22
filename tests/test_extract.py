@@ -1,5 +1,6 @@
 import datetime as dt, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+import extract as X
 from extract import from_html, from_rss, from_sitemap
 T = dt.date(2026, 12, 23); bad = 0
 def chk(n, c, x=""):
@@ -34,4 +35,9 @@ F = """<html><body><h3>JOPT 2027 Grand Final</h3><ul><li><strong>開催場所</s
 <div class="ev"><p>Feb 25, 2027</p><p>- Mar 7, 2027</p><p>Triton ONE Jeju</p></div></body></html>"""
 r = from_html(F, "https://g.example.com/", T); t = {x["title"]: x for x in r}
 chk("이름표 줄은 위 제목이 이름", t.get("JOPT 2027 Grand Final", {}).get("end") == "2027-05-09", r); chk("날짜만 있는 글은 이름이 아님", t.get("Triton ONE Jeju", {}).get("start") == "2027-02-25", r)
+G = """<html><body><h2>마지막 갱신</h2><p>12월 21일 ~ 12월 27일</p><h3>12월 셋째 주부터, 구로·시흥·광진</h3><p>12월 23일 ~ 27일</p><p>1월 28일~31일 에 있다.</p><h3>제7회 HPT 본선</h3><p>2027년 1월 28일~31일</p></body></html>"""
+r = from_html(G, "https://p.example.com/", T); chk("안내 말은 이름이 아님", [x["title"] for x in r] == ["제7회 HPT 본선"], r)
+H = """<html><body><h3>【12.27】 FINAL CUP 釜山・ソウル</h3><p>開催地 釜山</p><h3>【2027.01.02～01.13】 KPC Jeju 2027</h3><p>開催日程 2027.01.02(土)～01.13(水)</p><h3>まとめ｜大会を選ぶときは</h3><p>2027.02.25～03.20</p></body></html>"""
+X.HEADS[0] = True; r = from_html(H, "https://l.example.com/", T); X.HEADS[0] = False; t = {x["title"]: x for x in r}
+chk("소제목의 하루 날짜", t.get("FINAL CUP 釜山・ソウル", {}).get("start") == "2026-12-27" and t["FINAL CUP 釜山・ソウル"]["end"] == "2026-12-27", r); chk("소제목의 기간", t.get("KPC Jeju 2027", {}).get("end") == "2027-01-13" and len(t) == 2, r)
 print("뽑기 시험:", "모두 통과" if not bad else f"{bad}건 틀림"); sys.exit(1 if bad else 0)

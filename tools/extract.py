@@ -9,11 +9,12 @@ from common import clean, place, soup
 from dates import DM, KMD, MD, YMD, find_ranges  # noqa: F401 (다른 파일이 X.find_ranges 로 쓴다)
 
 QUICK = re.compile(r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d|\d\s*(?:st|nd|rd|th)?\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)|\d{1,2}\s?[月월]|20\d\d\s?[.\-/年년]|\d{1,2}[./]\d{1,2}", re.I)
-DULL = re.compile(r"^(?:more( info(rmation)?)?|read more|view( all| event| details| more)?|details?|learn more|add to calendar|buy (now|tickets?)|register( now)?|book( now)?|upcoming|ongoing|live|schedule|events?|festivals?|tournaments?|see (all|more)|info|here|link|results?|home|news|순위|결과|자세히( 보기)?|더 ?보기|일정|신청(하기)?|예약|바로가기|공지(사항)?|대회 ?일정|詳細|もっと見る|開催中|予定|festival dates?:?|dates?:?|when:?|where:?|date|기간|장소|날짜|미정|예정|開催(?:場所|日程|日時|期間|日|地)|会場|場所|日程|日時|期間|venue|location|진행 ?중|종료|tba|n/?a|公式サイト.*|公式.{0,4}|詳細はこちら.*|こちら.{0,3}|official (?:web)?(?:site|page).{0,4}|공식 ?(?:사이트|홈페이지|페이지).{0,6}|visit website|website|all series|full schedule|main event|메인 ?이벤트|event schedule|schedule & results)$", re.I)
+DULL = re.compile(r"^(?:more( info(rmation)?)?|read more|view( all| event| details| more)?|details?|learn more|add to calendar|buy (now|tickets?)|register( now)?|book( now)?|upcoming|ongoing|live|schedule|events?|festivals?|tournaments?|see (all|more)|info|here|link|results?|home|news|순위|결과|자세히( 보기)?|더 ?보기|일정|신청(하기)?|예약|바로가기|공지(사항)?|대회 ?일정|詳細|もっと見る|開催中|予定|festival dates?:?|dates?:?|when:?|where:?|date|기간|장소|날짜|미정|예정|開催(?:場所|日程|日時|期間|日|地)|会場|場所|日程|日時|期間|venue|location|진행 ?중|종료|tba|n/?a|公式サイト.*|公式.{0,4}|詳細はこちら.*|こちら.{0,3}|official (?:web)?(?:site|page).{0,4}|공식 ?(?:사이트|홈페이지|페이지).{0,6}|visit website|website|all series|full schedule|main event|메인 ?이벤트|event schedule|schedule & results|마지막 갱신.{0,20}|최근 갱신.{0,20}|last updated.{0,30}|register as .{0,20}|log ?in|sign ?in)$", re.I)
 LABEL = re.compile(r"^(?:[■●・▶◆🗓📅\-*]\s*)?(?:開催)?(?:予定)?(?:日程|日時|期間|場所|会場|開催日|開催地)|^(?:대회 ?)?(?:일정|기간|일시|날짜|장소)\b|^(?:festival )?dates?\b|^when\b", re.I)
 ONEDATE = re.compile("|".join("(?:" + re.sub(r"[?]P<[a-z]>", "", x) + ")" for x in (MD, DM, YMD, KMD)), re.I)   # 날짜 하나
 MONEYISH = re.compile(r"\b(?:gtd|guaranteed|usd|krw|twd|eur|php|vnd|jpy|cny|hkd|million|billion|total|prize|buy-?in|events?|entries)\b|총상금|보장|억|만|원|円|保証|総額", re.I)      # "1,900,000,000 GTD" 는 이름이 아니다
-FRAG = re.compile(r"[、。]$|日間に|連休|エントリー$|円?保証$|できる$|共催$|(?:は|が|を|に)、?$|入賞|開催(?:され|します|決定)|합니다|입니다|에서$|부터[,，]?|까지는|열린다|열리고|별도 신청|신청 없|매일 \d+회|앞으로|^\d{1,2}월|^[월화수목금토일]\)|\(일\)에는|요일$|^이번 (?:주|달)$|대회 일정$|まとめ|開催予定|公式.{0,12}こちら|の開催日程")        # 문장 토막도 이름이 아니다
+FRAG = re.compile(r"[、。]$|日間に|連休|エントリー$|円?保証$|できる$|共催$|(?:は|が|を|に)、?$|入賞|開催(?:され|します|決定)|합니다|입니다|에서$|부터[,，]?|까지는|열린다|열리고|별도 신청|신청 없|매일 \d+회|앞으로|^\d{1,2}월|^[월화수목금토일]\)|\(일\)에는|요일$|^이번 (?:주|달)$|대회 일정$|まとめ|開催予定|公式.{0,12}こちら|の開催日程|日間$|にまたがる|をまたぐ|^(?:에|에서|은|는|이|가|을|를|와|과|로|으로|의)\s|있다[.]?$|한다[.]?$|된다[.]?$|이다[.]?$|\d{1,2}월 [첫둘셋넷다]\S* ?(?:째)? ?주")        # 문장 토막도 이름이 아니다
+HEADDAY = re.compile(r"^\s*[【\[(（]\s*(?:(20\d\d)\s?[./年]\s?)?(\d{1,2})\s?[./月]\s?(\d{1,2})\s?日?\s*(?:[（(][^）)]{1,3}[）)])?\s*[】\])）]\s*(\S.*)$")      # 【12.27】 대회 이름
 HEADS = [False]   # 글 가운데 대회마다 소제목이 있는 페이지: 소제목을 이름으로 쓰고 그 아래에서 가장 긴 기간을 고른다
 BLOCKS = ("li", "tr", "article", "section", "div", "p", "td", "a", "dl", "dd", "h1", "h2", "h3", "h4", "h5", "h6", "span", "figure", "button", "time", "strong", "b", "em")
 
@@ -127,7 +128,8 @@ def from_blocks(html, base, today=None, year=None, where=""):
         if not name:                                                           # 칸 안에 이름이 없으면 바로 앞 제목
             h = card.find_previous(["h2", "h3", "h4"] if HEADS[0] else ["h1", "h2", "h3", "h4", "h5"])
             name = clean(h.get_text(" ", strip=True), 140) if h else ""
-        if not name or (HEADS[0] and (FRAG.search(name) or DULL.match(name))): continue
+        if not name or FRAG.search(name) or DULL.match(name): continue
+        if HEADS[0] and HEADDAY.match(name): continue                          # 하루짜리로 적힌 소제목: 아래에서 그 날짜로 넣는다
         link = ""
         for q in ([card] if card.name == "a" else []) + card.select("a[href]") + [pp for pp in card.parents if pp.name == "a"][:1]:
             h = q.get("href", "")
@@ -136,7 +138,14 @@ def from_blocks(html, base, today=None, year=None, where=""):
         out.append(item(name, a, b, link or base, ct, ct + " " + alts, where))
     if HEADS[0]:
         for h in s.select("h2,h3,h4"):
-            t = clean(h.get_text(" ", strip=True), 160); r = find_ranges(t, today, year)
+            t = clean(h.get_text(" ", strip=True), 160); r = find_ranges(t, today, year); one = HEADDAY.match(t)
+            if one and not r and not FRAG.search(one[4]):
+                now = today or dt.date.today(); y = int(one[1] or year or now.year)
+                try:
+                    d1 = dt.date(y, int(one[2]), int(one[3]))
+                    if not one[1] and not year and d1 < now - dt.timedelta(days=75): d1 = d1.replace(year=y + 1)
+                    out.append(item(one[4], d1, d1, base, one[4], one[4], where))
+                except ValueError: pass
             if len(r) == 1 and (r[0][1] - r[0][0]).days >= 1:
                 n = re.sub(r"^[\s】\])）:：|-]+|[\s【\[(（:：|-]+$", "", (t[:r[0][2]] + " " + t[r[0][3]:]).replace("【】", " ").replace("【 】", " ").strip())
                 if len(n) >= 5: out = [x for x in out if x["title"] != t]; out.append(item(n, r[0][0], r[0][1], base, n, n, where))
