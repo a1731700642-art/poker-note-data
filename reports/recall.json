@@ -1,25 +1,18 @@
 {
- "at": "2026-12-23 06:21:42+09:00",
- "tested": 114,
- "found": 114,
- "lost": [],
+ "at": "2026-12-23 06:30:31+09:00",
+ "tested": 127,
+ "found": 122,
+ "lost": [
+  "wpt-cambodia-2027",
+  "wpt-seminole-showdown-2027",
+  "wsopc-horseshoe-tunica-2027-01",
+  "wsop-super-circuit-latam-2027",
+  "wpt-lapc-2027"
+ ],
  "unseen": [
-  "the-festival-bratislava-2027",
   "kr-r1-runner-one-s2-2027",
-  "ajpc-busan-2027-02",
   "bsop-sao-paulo-2027-03",
-  "pps-6-incheon-2027",
-  "ajpc-incheon-2027-04",
-  "ajpc-taipei-2027",
-  "sigma-poker-tour-manila-2027",
-  "the-festival-rozvadov-2027",
-  "asia-millions-super-circuit-2027",
   "bsop-sao-paulo-2027-07",
-  "ajpc-incheon-2027-08",
-  "the-festival-malta-2027",
-  "asia-millions-championship-2027",
-  "bsop-sao-paulo-2027-11",
-  "the-festival-tallinn-2027",
-  "ajpc-incheon-2027-12"
+  "bsop-sao-paulo-2027-11"
  ]
 }

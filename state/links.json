@@ -3,14 +3,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "제9회 홀덤 마스터스",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-wpl-holdem-masters-9-2026": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -18,14 +19,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WPT World Championship at Wynn Las Vegas - World Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wpt-world-championship-2026": [
     1.0,
-    "other"
+    "other",
+    true
    ]
   }
  },
@@ -33,14 +35,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "EPT Prague 2026 Schedule: Dates, Buy-Ins & Qualifiers | PokerNews",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ept-prague-2026": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -48,18 +51,20 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Tournament Schedule | Upcoming WSOP Events | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsop-paradise-2026": [
     0.67,
-    "other"
+    "other",
+    true
    ],
    "wsop-2027": [
     0.0,
-    "none"
+    "none",
+    false
    ]
   }
  },
@@ -67,14 +72,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Paradise 2026: Solana, Schedule & What We Know | PokerNews",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsop-paradise-2026": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -82,14 +88,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "[안내] R1 정식 새틀라이트 개막과 참가 방법 | 공지사항 | 러너포커",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-r1-runner-one-2026": [
     0.75,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -97,14 +104,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "러너포커, 총상금 11억 원 ‘R1’ 온라인 예선 진행…오프라인 무대 도전 기회 제공 - 스포츠경향",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-r1-runner-one-2026": [
     0.75,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -112,14 +120,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "윈조이 홀덤 게임 뉴스(소식) - WPL",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-wpl-holdem-masters-10-2026": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -127,14 +136,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "제10회 홀덤 마스터스",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-wpl-holdem-masters-10-2026": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -142,14 +152,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Event Ace Poker League",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-apl-winter-games-2026": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -157,14 +168,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Horseshoe Las Vegas | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-horseshoe-las-vegas-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -187,14 +199,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Special Event: WPT Prime Taiwan - World Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wpt-prime-taiwan-2027-01": [
     1.0,
-    "match"
+    "match",
+    false
    ]
   }
  },
@@ -202,14 +215,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Lyon | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-lyon-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -217,14 +231,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Choctaw Durant | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-choctaw-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -232,14 +247,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Deerfoot Inn & Casino | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-deerfoot-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -247,14 +263,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "PokerStars Open Campione – PokerStars Open",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ps-open-campione-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -262,14 +279,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WPT Cambodia Championship - World Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wpt-cambodia-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -277,14 +295,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WPT Seminole Hard Rock Poker Showdown Championship - World Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wpt-seminole-showdown-2027": [
     1.0,
-    "match"
+    "match",
+    false
    ]
   }
  },
@@ -292,14 +311,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Caesars Virginia | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-caesars-virginia-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -307,14 +327,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Es Saadi Marrakech Resort | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-marrakech-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -322,14 +343,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Thunder Valley | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-thunder-valley-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -337,14 +359,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Horseshoe Tunica | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-horseshoe-tunica-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -352,14 +375,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APT Jeju Classic, South Korea 2027 | Asian Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "apt-jeju-classic-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -367,14 +391,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Super Circuit LATAM | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsop-super-circuit-latam-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -382,14 +407,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "HPT 7회 총상금 18억 GTD",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-hpt-7-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -397,7 +423,7 @@
   "state": "robots",
   "why": "사이트가 로봇의 읽기를 막아 두어 확인 못 함",
   "st": null,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "",
   "lastOk": "",
   "bad": 0,
@@ -407,14 +433,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "한게임 로얄홀덤 앱 - App Store",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-hpt-7-2027": [
     1.0,
-    "none"
+    "none",
+    false
    ]
   }
  },
@@ -422,14 +449,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Harrah's Pompano Beach | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-pompano-beach-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -437,14 +465,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Circuit - Card Casino | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsopc-bratislava-2027-02": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -452,14 +481,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "European Poker Tour – EPT Paris",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ept-paris-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -467,14 +497,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "[공지] 러너원 시즌2 총상금 20억 GTD! 본 대회 일정과 새틀라이트 안내 | 공지사항 | 러너포커",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-r1-runner-one-s2-2027": [
     0.75,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -482,14 +513,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "다운로드 | 러너포커",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-r1-runner-one-s2-2027": [
     0.5,
-    "none"
+    "none",
+    false
    ]
   }
  },
@@ -497,18 +529,20 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "TWO FAMILIAR FAVORITES AND A MYSTERY NEW LOCATION AS TRITON REVEALS 2027 SCHEDULE | Triton Poker Series",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "triton-jeju-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ],
    "triton-montenegro-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -516,14 +550,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WPT LAPC Championship - World Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wpt-lapc-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -531,14 +566,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Infinity Poker - Incheon & Manila 2027",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "infinity-poker-incheon-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -546,14 +582,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Infinity Poker Incheon 2027 With KRW 800 Million Guaranteed",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "infinity-poker-incheon-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -561,14 +598,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Irish Open",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "irish-open-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -576,14 +614,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Save the Dates: 2027 Irish Poker Open Runs March 18-29 in Dublin | PokerNews",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "irish-open-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -591,14 +630,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "2027 WSOP Europe | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsop-europe-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -606,14 +646,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APT Taipei, Taiwan 2027 | Asian Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "apt-taipei-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -621,14 +662,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "EPT Monte-Carlo",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ept-monte-carlo-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -636,14 +678,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "PokerStars Open Namur – PokerStars Open",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ps-open-namur-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -651,14 +694,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APT Incheon, South Korea 2027 | Asian Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "apt-incheon-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -666,14 +710,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WPT Prime Taiwan Returns to CTP in January 2027",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wpt-taiwan-2027-08": [
     0.33,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -696,14 +741,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "PokerStars Reveals 2027 EPT Schedule & New €5,000 Main Buy-In | PokerNews",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ept-prague-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -711,14 +757,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APT Jeju, South Korea 2027 | Asian Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "apt-jeju-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -726,14 +773,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APT Championship, Taipei 2027 | Asian Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "apt-championship-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -741,14 +789,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Asian Poker Tour Unveils 2027 Schedule | Asian Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "apt-championship-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -756,14 +805,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "피망 - 대한민국 No.1 게임포털 피망!",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-pfgt-pmang-cl-2026": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -771,7 +821,7 @@
   "state": "robots",
   "why": "사이트가 로봇의 읽기를 막아 두어 확인 못 함",
   "st": null,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "",
   "lastOk": "",
   "bad": 0,
@@ -781,14 +831,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "피망 쇼다운 홀덤 : 텍사스 홀덤, 포커, 토너먼트 앱 - App Store",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-pfgt-pmang-cl-2026": [
     0.29,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -796,14 +847,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "2027 World Series of Poker | PokerNews",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wsop-2027": [
     0.0,
-    "none"
+    "none",
+    false
    ]
   }
  },
@@ -811,7 +863,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP | The Official Site for Poker News, Schedules & Stats | WSOP.com",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -821,7 +873,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "World Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -841,7 +893,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Live Poker International Tournaments – PokerStars™ Live",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -851,7 +903,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Asian Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -861,7 +913,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Series | Asian Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -871,7 +923,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "The World’s Premier High-Stakes Poker Tournament | Triton Poker Series",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -891,7 +943,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "PGT.com - Official Site of the PokerGO Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -901,14 +953,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "PokerGO Tour Schedule | PGT",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "pokergo-cup-2027": [
     1.0,
-    "match"
+    "match",
+    false
    ]
   }
  },
@@ -916,22 +969,25 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APL (에이피엘) - Ace Poker League",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "apl-jeju-2027": [
     0.5,
-    "none"
+    "none",
+    false
    ],
    "apl-seoul-2027": [
     0.5,
-    "none"
+    "none",
+    false
    ],
    "apl-taipei-2027": [
     0.33,
-    "none"
+    "none",
+    false
    ]
   }
  },
@@ -939,7 +995,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Event Ace Poker League",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -949,7 +1005,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "대한민국 대표 홀덤 게임 - WPL",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -959,7 +1015,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "러너포커 | 모바일 홀덤·온라인 포커·토너먼트",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -969,7 +1025,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "공지사항 | 러너포커",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -989,7 +1045,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Japan Open Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -999,7 +1055,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "The Festival Series | Poker, Blackjack, Roulette & Sports Betting",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1009,7 +1065,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Home - Battle Of Malta",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1019,7 +1075,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Merit Poker | The Real Poker Experience",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1029,7 +1085,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "King's Resort Be the King at King's",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1049,7 +1105,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1059,7 +1115,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Event Schedule - World Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1069,7 +1125,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "European Poker Tour - EPT - Live Poker Tournaments",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1079,7 +1135,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Triton - Events | Triton Poker Series",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1089,7 +1145,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Home - Irish Poker Open",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1099,7 +1155,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "ASIA SERIES POKER TOUR | ASPT Official Site",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1109,7 +1165,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "All Series | ASPT",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1119,7 +1175,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "KPC Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1129,7 +1185,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "윈조이 홀덤 게임 뉴스(소식) - WPL",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1139,7 +1195,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Red Dragon Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1149,7 +1205,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Jeju Poker Festival Event Schedule",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1159,7 +1215,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Gods of Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1169,7 +1225,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Tournaments - Gods of Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1179,42 +1235,50 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Events - Japan Open Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "jopt-2027-osaka-01": [
     0.75,
-    "match"
+    "match",
+    true
    ],
    "jopt-2027-grand-final": [
     0.5,
-    "match"
+    "match",
+    true
    ],
    "jopt-2027-fukuoka-01": [
     0.75,
-    "match"
+    "match",
+    true
    ],
    "jopt-2027-tokyo-02": [
     0.67,
-    "match"
+    "match",
+    true
    ],
    "jopt-2027-osaka-02": [
     0.75,
-    "match"
+    "match",
+    true
    ],
    "jopt-2027-tokyo-03": [
     0.67,
-    "match"
+    "match",
+    true
    ],
    "jopt-2027-fukuoka-02": [
     0.75,
-    "match"
+    "match",
+    true
    ],
    "jopt-2028-tokyo-01": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1222,7 +1286,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Home | U Series Of Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1232,22 +1296,25 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Asia Pacific Poker Tour - APPT - Live Poker Tournaments",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "manila-super-series-25-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ],
    "manila-megastack-26-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ],
    "okada-manila-millions-2027": [
     0.25,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1255,7 +1322,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Unibet Open – The Most Exciting Poker Tournament in Europe",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1265,7 +1332,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "BSOP - Campeonato Brasileiro de Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1275,7 +1342,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "NIPPON SERIES | ポーカー全国大会",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1285,7 +1352,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Metro Card Club – The Biggest and Best Card Room in the Country",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1295,7 +1362,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "개인정보처리방침 | 포커일기",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1305,7 +1372,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "이용약관 | 포커일기",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1315,7 +1382,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "HPT - 한게임 포커 투어 공식 사이트",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1325,7 +1392,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "KPHF",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1335,7 +1402,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "KPHF 대회 시리즈",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1345,26 +1412,30 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Tournament Calendar - Merit Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "merit-western-2027-01": [
     0.5,
-    "match"
+    "match",
+    true
    ],
    "merit-carmen-2027-03": [
     0.5,
-    "match"
+    "match",
+    true
    ],
    "wsop-merit-cyprus-2027-05": [
     0.4,
-    "match"
+    "match",
+    true
    ],
    "merit-classic-2027-09": [
     0.33,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1372,30 +1443,35 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "AJPC SAMURAI CIRCUIT",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ajpc-busan-2027-02": [
     0.5,
-    "other"
+    "other",
+    true
    ],
    "ajpc-incheon-2027-04": [
     0.6,
-    "other"
+    "other",
+    true
    ],
    "ajpc-taipei-2027": [
     0.5,
-    "other"
+    "other",
+    true
    ],
    "ajpc-incheon-2027-08": [
     0.6,
-    "other"
+    "other",
+    true
    ],
    "ajpc-incheon-2027-12": [
     0.67,
-    "other"
+    "other",
+    true
    ]
   }
  },
@@ -1403,14 +1479,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "PARADISE CITY POKER SERIES",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "pps-6-incheon-2027": [
     0.33,
-    "other"
+    "other",
+    false
    ]
   }
  },
@@ -1418,18 +1495,20 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Poker Dream - Dream The Impossible",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "poker-dream-27-sri-lanka-2027": [
     0.67,
-    "match"
+    "match",
+    true
    ],
    "poker-dream-28-malaysia-2027": [
     0.6,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1437,26 +1516,30 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "하노이 포커 클럽 | Quads Poker Club",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "qpc-spring-2027": [
     0.67,
-    "other"
+    "other",
+    false
    ],
    "qpc-summer-2027": [
     0.67,
-    "other"
+    "other",
+    false
    ],
    "qpc-autumn-2027": [
     0.67,
-    "other"
+    "other",
+    false
    ],
    "qpc-winter-2027": [
     0.67,
-    "match"
+    "match",
+    false
    ]
   }
  },
@@ -1464,7 +1547,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APOKERSERIES",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -1474,14 +1557,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "PFGT X 피망 쇼다운 홀덤 챔피언스 리그(DAY-1) | KPHF",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-pfgt-pmang-cl-2026": [
     0.71,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1505,14 +1589,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "KPC Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-kpc-jeju-2027-01": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1520,14 +1605,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Center-P Poker Master Season 5 / CPM | 2027.01.03 - 2027.01.14",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "center-p-poker-master-5-2027": [
     0.25,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1550,14 +1636,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "888LIVE Madrid 2027: Full Poker Schedule and Preview | PokerNews",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "live888-madrid-2027": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1581,14 +1668,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Poker Dream 27 Sri Lanka / PD | 2027.01.11 - 2027.01.17",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "poker-dream-27-sri-lanka-2027": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1596,14 +1684,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Taiwan Millions Tournament 21 | CTP",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "tmt-21-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1611,14 +1700,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APOKERSERIES",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-aps-fulpot-3-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1626,14 +1716,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Battle of Malta | Barcelona Edition 2027 | Full Poker Schedule",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "battle-of-malta-barcelona-2027": [
     0.43,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1641,14 +1732,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "ASPT KOREA 2027 | ASPT",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "aspt-korea-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1656,26 +1748,30 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "BSOP - Próximas etapas",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "bsop-summer-2027": [
     0.6,
-    "none"
+    "none",
+    true
    ],
    "bsop-sao-paulo-2027-03": [
     0.5,
-    "none"
+    "none",
+    true
    ],
    "bsop-sao-paulo-2027-07": [
     0.5,
-    "none"
+    "none",
+    true
    ],
    "bsop-sao-paulo-2027-11": [
     0.6,
-    "none"
+    "none",
+    true
    ]
   }
  },
@@ -1683,14 +1779,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Manila Super Series 25 / PSLIVE | 2027.01.22 - 2027.01.31",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "manila-super-series-25-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1698,14 +1795,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "The Festival Bratislava 2027 - The Festival",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "the-festival-bratislava-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1713,14 +1811,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Taipei 2027 - Gods of Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "gop-taipei-2027": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1728,14 +1827,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Grand Loyal Poker Championship VII 2027 / GLPC | 2027.02.13 - 2027.02.23",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "grand-loyal-7-2027": [
     0.4,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1743,14 +1843,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Poker Dream 29 Taiwan 2027 / PD | 2027.02.19 - 2027.03.01",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "poker-dream-29-taiwan-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1758,22 +1859,25 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "PokerStars LIVE Manila 2027: First-Half Schedule and APPT Events",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "manila-megastack-26-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ],
    "ps-live-manila-special-2027": [
     0.33,
-    "match"
+    "match",
+    true
    ],
    "okada-manila-millions-2027": [
     0.25,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1796,14 +1900,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "RDPT Taiwan 2027 / RDPT | 2027.02.27 - 2027.03.07",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "rdpt-taiwan-2027": [
     0.25,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1811,26 +1916,30 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "QPC 2027 Festival Dates and Venue",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "qpc-spring-2027": [
     0.33,
-    "match"
+    "match",
+    true
    ],
    "qpc-summer-2027": [
     0.33,
-    "match"
+    "match",
+    true
    ],
    "qpc-autumn-2027": [
     0.33,
-    "match"
+    "match",
+    true
    ],
    "qpc-winter-2027": [
     0.33,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1838,14 +1947,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "RPT Championship VI / RPT | 2027.03.17 - 2027.03.28",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "rpt-championship-6-2027": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1853,14 +1963,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APPT Korea 2027 / APPT | 2027.04.01 - 2027.04.12",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "appt-korea-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1868,14 +1979,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Asia Millions Circuit / AMSP | 2027.04.01 - 2027.04.12",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "asia-millions-circuit-2027-04": [
     0.2,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1883,14 +1995,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Aussie Millions Poker Championship Returns in April 2027",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "aussie-millions-2027": [
     0.33,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1898,38 +2011,45 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Poker Calendar | Somuchpoker",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "center-p-poker-master-6-2027": [
     0.25,
-    "other"
+    "other",
+    true
    ],
    "grand-loyal-8-2027": [
     0.2,
-    "other"
+    "other",
+    true
    ],
    "center-p-poker-master-7-2027": [
     0.25,
-    "other"
+    "other",
+    true
    ],
    "grand-loyal-9-2027": [
     0.2,
-    "other"
+    "other",
+    true
    ],
    "center-p-poker-master-8-2027": [
     0.25,
-    "other"
+    "other",
+    true
    ],
    "grand-loyal-10-2027": [
     0.33,
-    "other"
+    "other",
+    true
    ],
    "rpt-grand-final-2-2027": [
     0.17,
-    "other"
+    "other",
+    true
    ]
   }
  },
@@ -1937,39 +2057,47 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "RPT Championship VII / RPT | 2027.06.02 - 2027.06.13",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "rpt-championship-7-2027": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
  "https://www.thefestival.com/the-festival-series-rozvadov-2027": {
-  "state": "down",
-  "why": "응답 504",
-  "st": 504,
-  "at": "2026-12-23 06:22:39+09:00",
-  "title": "thefestival.com | 504: Gateway time-out",
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 06:27:03+09:00",
+  "title": "The Festival Rozvadov 2027 - The Festival",
   "lastOk": "2026-12-23",
-  "bad": 1,
-  "about": {}
+  "bad": 0,
+  "about": {
+   "the-festival-rozvadov-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
  },
  "https://somuchpoker.com/events-calendar/appt/2027/appt-manila-2027": {
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APPT Manila 2027 / APPT | 2027.07.26 - 2027.08.09",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "appt-manila-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1977,14 +2105,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "EPT Barcelona",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ept-barcelona-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -1992,14 +2121,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Infinity Poker Manila 2027 - 20 – 29 August 2027 | Infinity Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "infinity-poker-manila-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2007,14 +2137,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "RPT Championship VIII / RPT | 2027.09.04 - 2027.09.15",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "rpt-championship-8-2027": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2022,7 +2153,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 06:22:39+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "The Festival Malta 2027 - The Festival",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -2038,14 +2169,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "European Poker Tour - EPT Malta",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ept-malta-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2053,7 +2185,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 06:22:39+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "The Festival Tallinn 2027 - The Festival",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -2069,14 +2201,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "2026 RGPS Golden Expedition Japan | PokerNews",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "rgps-japan-2026-12": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2084,7 +2217,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Home of the RunGood Poker Series and RunGoodGear Clothing.",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -2094,14 +2227,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "CPG Masters 2026 / CPG | 2026.12.18 - 2026.12.24",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "cpg-masters-sanya-2026": [
     0.6,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2109,14 +2243,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Players Guide 2027 Tokyo #01",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "jopt-2027-tokyo-01": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2124,30 +2259,35 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Big Events – Metro Card Club",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "metro-million-showdown-2027-01": [
     0.4,
-    "match"
+    "match",
+    true
    ],
    "ppt-manila-2027-02": [
     0.33,
-    "match"
+    "match",
+    true
    ],
    "metro-million-showdown-2027-03": [
     0.4,
-    "match"
+    "match",
+    true
    ],
    "metro-summer-event-2027": [
     0.33,
-    "match"
+    "match",
+    true
    ],
    "metro-walk-to-a-million-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2155,14 +2295,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "NIPPON SERIES TOKYO 2027 | NIPPON SERIES",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "nippon-series-tokyo-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2170,22 +2311,25 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "HOME - SPADIE POKER LEAGUE",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "spadie-fukuoka-2-2027": [
     0.25,
-    "other"
+    "other",
+    true
    ],
    "spadie-osaka-4-2027": [
     0.75,
-    "match"
+    "match",
+    true
    ],
    "spadie-tokyo-44-2027": [
     0.75,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2193,14 +2337,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Dublin Poker Festival",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "dublin-poker-festival-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2208,14 +2353,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "GO by NIPPON SERIES 宇都宮 2027 | NIPPON SERIES",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "nippon-go-utsunomiya-2027": [
     0.75,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2248,14 +2394,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Super Cup 8 Jeju 2027 / SC | 2027.01.10 - 2027.01.17",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "kr-super-cup-8-jeju-2027": [
     1.0,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2279,14 +2426,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Pot-Limit Omaha Series | Batumi 2027 | Diamond Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "diamond-poker-series-batumi-2027": [
     0.6,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2294,14 +2442,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "OLA Poker Tour | OLA POKER TOUR 2027 BRATISLAVA",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ola-bratislava-2027": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2309,14 +2458,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "OLA Poker Tour | OLA POKER TOUR 2027 TAIPEI",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "ola-taipei-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2324,7 +2474,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "OLA Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -2334,7 +2484,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "OLA Poker Tour | Series",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -2344,14 +2494,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Las Vegas Poker Room | Poker Tournaments & Cash Games | Wynn Las Vegas",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "wynn-signature-series-2027-01": [
     0.67,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2359,14 +2510,15 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Australian Poker Tour",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "australian-poker-tour-melbourne-2027-01": [
     0.5,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2374,22 +2526,25 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "APT Tournament Schedule",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "australian-poker-tour-adelaide-2027-02": [
     0.0,
-    "none"
+    "none",
+    false
    ],
    "australian-poker-tour-sydney-2027-03": [
     0.0,
-    "none"
+    "none",
+    false
    ],
    "australian-poker-tour-melbourne-2027-04": [
     0.17,
-    "none"
+    "none",
+    false
    ]
   }
  },
@@ -2397,26 +2552,30 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Grand Loyal",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "grand-loyal-7-2027": [
     0.2,
-    "other"
+    "other",
+    false
    ],
    "grand-loyal-8-2027": [
     0.2,
-    "match"
+    "match",
+    false
    ],
    "grand-loyal-9-2027": [
     0.2,
-    "other"
+    "other",
+    false
    ],
    "grand-loyal-10-2027": [
     0.5,
-    "other"
+    "other",
+    false
    ]
   }
  },
@@ -2424,7 +2583,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Australian Poker League",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -2434,7 +2593,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Grand Loyal",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -2444,26 +2603,30 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 04:12:24+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Your 2027 APL Poker Calendar Starts Here! ♠️",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {
    "aplpt-queensland-2027-01": [
     0.6,
-    "match"
+    "match",
+    true
    ],
    "apl600-sydney-2027-01": [
     0.5,
-    "match"
+    "match",
+    true
    ],
    "apl-million-sydney-2027": [
     0.5,
-    "match"
+    "match",
+    true
    ],
    "apl600-gold-coast-2027-05": [
     0.6,
-    "match"
+    "match",
+    true
    ]
   }
  },
@@ -2471,7 +2634,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 06:22:39+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "WSOP Europe 2027 Returns to Prague With €5,000 Main Event",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -2487,7 +2650,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 06:22:39+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Homepage | CTP",
   "lastOk": "2026-12-23",
   "bad": 0,
@@ -2497,7 +2660,7 @@
   "state": "ok",
   "why": "",
   "st": 200,
-  "at": "2026-12-23 06:22:39+09:00",
+  "at": "2026-12-23 06:27:03+09:00",
   "title": "Festivals | CTP",
   "lastOk": "2026-12-23",
   "bad": 0,
