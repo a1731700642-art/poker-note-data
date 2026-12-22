@@ -2246,5 +2246,101 @@
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
+ },
+ "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:22:30+09:00",
+  "title": "Super Cup 8 Jeju 2027 / SC | 2027.01.10 - 2027.01.17",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "kr-super-cup-8-jeju-2027": [
+    1.0,
+    "match"
+   ]
+  }
+ },
+ "https://www.wynnpoker.com/": {
+  "state": "moved",
+  "why": "주소가 바뀜",
+  "st": 200,
+  "at": "2026-12-23 03:22:30+09:00",
+  "title": "Las Vegas Poker Room | Poker Tournaments & Cash Games | Wynn Las Vegas",
+  "final": "https://www.wynnlasvegas.com/casino/poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "wynn-signature-series-2027-01": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://diamondpokerseries.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:22:30+09:00",
+  "title": "Pot-Limit Omaha Series | Batumi 2027 | Diamond Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "diamond-poker-series-batumi-2027": [
+    0.6,
+    "match"
+   ]
+  }
+ },
+ "https://olapokertour.com/series/ola-poker-tour-2027-bratislava/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:22:30+09:00",
+  "title": "OLA Poker Tour | OLA POKER TOUR 2027 BRATISLAVA",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "ola-bratislava-2027": [
+    0.67,
+    "match"
+   ]
+  }
+ },
+ "https://olapokertour.com/series/ola-poker-tour-2027-taipei/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:22:30+09:00",
+  "title": "OLA Poker Tour | OLA POKER TOUR 2027 TAIPEI",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "ola-taipei-2027": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://olapokertour.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:22:30+09:00",
+  "title": "OLA Poker Tour",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://olapokertour.com/series/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:22:30+09:00",
+  "title": "OLA Poker Tour | Series",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
  }
 }

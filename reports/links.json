@@ -1,10 +1,23 @@
 {
- "at": "2026-12-23 03:11:52+09:00",
+ "at": "2026-12-23 03:22:30+09:00",
  "count": {
-  "ok": 144,
-  "robots": 2
+  "ok": 148,
+  "robots": 2,
+  "moved": 1
  },
- "problems": [],
+ "problems": [
+  {
+   "u": "https://www.wynnpoker.com/",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://www.wynnlasvegas.com/casino/poker",
+   "bad": 0,
+   "lastOk": "2026-12-23",
+   "events": [
+    "wynn-signature-series-2027-01"
+   ]
+  }
+ ],
  "unseen": [
   {
    "u": "https://play.google.com/store/search?q=%ED%94%BC%EB%A7%9D%20%EC%87%BC%EB%8B%A4%EC%9A%B4%20%ED%99%80%EB%8D%A4&c=apps",
