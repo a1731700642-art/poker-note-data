@@ -1,10 +1,9 @@
 {
- "at": "2026-12-23 02:48:36+09:00",
+ "at": "2026-12-23 02:52:58+09:00",
  "count": {
-  "ok": 131,
+  "ok": 135,
   "robots": 2,
-  "moved": 2,
-  "gone": 2
+  "moved": 2
  },
  "problems": [
   {
@@ -28,27 +27,6 @@
    "events": [
     "nippon-series-tokyo-2027"
    ]
-  },
-  {
-   "u": "https://www.poker-dream.com/en",
-   "state": "gone",
-   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
-   "final": "",
-   "bad": 1,
-   "lastOk": "",
-   "events": [
-    "poker-dream-27-sri-lanka-2027",
-    "poker-dream-28-malaysia-2027"
-   ]
-  },
-  {
-   "u": "https://aspt.world/en/",
-   "state": "gone",
-   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
-   "final": "",
-   "bad": 1,
-   "lastOk": "",
-   "events": []
   }
  ],
  "unseen": [

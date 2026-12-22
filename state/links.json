@@ -1082,13 +1082,13 @@
   "about": {}
  },
  "https://aspt.world/en/": {
-  "state": "gone",
-  "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
+  "state": "ok",
+  "why": "",
   "st": 200,
-  "at": "2026-12-23 02:48:36+09:00",
+  "at": "2026-12-23 02:52:58+09:00",
   "title": "ASIA SERIES POKER TOUR | ASPT Official Site",
-  "lastOk": "",
-  "bad": 1,
+  "lastOk": "2026-12-23",
+  "bad": 0,
   "about": {}
  },
  "https://aspt.world/en/events/": {
@@ -1312,14 +1312,23 @@
   "about": {}
  },
  "https://www.poker-dream.com/en": {
-  "state": "gone",
-  "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
+  "state": "ok",
+  "why": "",
   "st": 200,
-  "at": "2026-12-23 02:48:36+09:00",
+  "at": "2026-12-23 02:52:58+09:00",
   "title": "Poker Dream - Dream The Impossible",
-  "lastOk": "",
-  "bad": 1,
-  "about": {}
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "poker-dream-27-sri-lanka-2027": [
+    0.67,
+    "match"
+   ],
+   "poker-dream-28-malaysia-2027": [
+    0.6,
+    "match"
+   ]
+  }
  },
  "https://quadspoker.vn/": {
   "state": "ok",
@@ -1938,5 +1947,30 @@
     "match"
    ]
   }
+ },
+ "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:52:58+09:00",
+  "title": "2026 RGPS Golden Expedition Japan | PokerNews",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "rgps-japan-2026-12": [
+    0.5,
+    "match"
+   ]
+  }
+ },
+ "https://rungood.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:52:58+09:00",
+  "title": "Home of the RunGood Poker Series and RunGoodGear Clothing.",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
  }
 }
