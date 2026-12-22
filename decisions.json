@@ -69,6 +69,13 @@
   "start": "2027-01-08",
   "why": "학생 대상 대회"
  },
+ "2027-01-10-2027-super-cup-in-jeju": {
+  "do": "add",
+  "on": "2026-12-23",
+  "title": "2027 SUPER CUP IN JEJU",
+  "start": "2027-01-10",
+  "id": "kr-super-cup-8-jeju-2027"
+ },
  "2027-01-18-battle-of-malta-heads-to-spain-barcelona-edition-2027-full-s": {
   "do": "dup",
   "on": "2026-12-23",

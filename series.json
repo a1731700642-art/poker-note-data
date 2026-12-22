@@ -433,12 +433,14 @@
  },
  {
   "id": "supercup",
-  "name": "Super Cup",
+  "name": "SUPER CUP",
   "aliases": [
-   "super cup"
+   "super cup",
+   "슈퍼컵"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "unless": "kite|카이트|보딩|saudi|league|리그|축구|football|soccer|배구|농구"
  },
  {
   "id": "cpm",
@@ -474,11 +476,13 @@
   "id": "ola",
   "name": "OLA Poker Tour",
   "aliases": [
-   "ola poker tour"
+   "ola poker tour",
+   "ola 포커 투어"
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://jp.olapokertour.com/"
+  "official": "https://olapokertour.com/",
+  "schedule": "https://olapokertour.com/series/"
  },
  {
   "id": "jpf",
@@ -685,9 +689,25 @@
   "name": "Diamond Poker Series",
   "aliases": [
    "diamond poker series",
-   "다이아몬드 포커 시리즈"
+   "다이아몬드 포커 시리즈",
+   "plo grand slam"
   ],
   "tour": "ETC",
-  "region": "WW"
+  "region": "WW",
+  "official": "https://diamondpokerseries.com/"
+ },
+ {
+  "id": "wynn",
+  "name": "Wynn Las Vegas",
+  "aliases": [
+   "wynn signature",
+   "wynn millions",
+   "wynn summer classic",
+   "wynn fall classic",
+   "윈 시그니처"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://www.wynnpoker.com/"
  }
 ]

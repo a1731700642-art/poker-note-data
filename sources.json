@@ -429,7 +429,7 @@
   "series": "ola",
   "watch": [
    {
-    "u": "https://jp.olapokertour.com/series/",
+    "u": "https://olapokertour.com/series/",
     "min": 1
    }
   ]
@@ -633,6 +633,18 @@
   "watch": [
    {
     "u": "https://www.battleofmalta.com/",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "dps",
+  "name": "Diamond Poker Series",
+  "role": "official",
+  "series": "dps",
+  "watch": [
+   {
+    "u": "https://diamondpokerseries.com/",
     "min": 1
    }
   ]
