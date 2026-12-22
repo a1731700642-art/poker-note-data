@@ -1,27 +1,11 @@
 {
- "at": "2026-12-23 06:52:34+09:00",
+ "at": "2026-12-23 07:07:38+09:00",
  "count": {
-  "ok": 139,
+  "ok": 147,
   "blocked": 15,
-  "robots": 2,
-  "down": 2
+  "robots": 2
  },
  "problems": [
-  {
-   "u": "https://metrocardclub.com/big-events/",
-   "state": "down",
-   "why": "응답 없음",
-   "final": "",
-   "bad": 1,
-   "lastOk": "2026-12-23",
-   "events": [
-    "metro-million-showdown-2027-01",
-    "ppt-manila-2027-02",
-    "metro-million-showdown-2027-03",
-    "metro-summer-event-2027",
-    "metro-walk-to-a-million-2027"
-   ]
-  },
   {
    "u": "https://meritpoker.com/tournament-calendar/",
    "state": "check",
@@ -66,15 +50,6 @@
     "pps-6-incheon-2027"
    ],
    "start": "2027-03-18"
-  },
-  {
-   "u": "https://metrocardclub.com/",
-   "state": "down",
-   "why": "응답 없음",
-   "final": "",
-   "bad": 1,
-   "lastOk": "2026-12-23",
-   "events": []
   }
  ],
  "unseen": [

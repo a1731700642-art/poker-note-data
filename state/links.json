@@ -1349,13 +1349,13 @@
   "about": {}
  },
  "https://metrocardclub.com/": {
-  "state": "down",
-  "why": "응답 없음",
-  "st": null,
-  "at": "2026-12-23 06:52:34+09:00",
-  "title": "",
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 07:07:38+09:00",
+  "title": "Metro Card Club – The Biggest and Best Card Room in the Country",
   "lastOk": "2026-12-23",
-  "bad": 1,
+  "bad": 0,
   "about": {}
  },
  "https://a1731700642-art.github.io/poker-note-data/privacy.html": {
@@ -2256,14 +2256,40 @@
   }
  },
  "https://metrocardclub.com/big-events/": {
-  "state": "down",
-  "why": "응답 없음",
-  "st": null,
-  "at": "2026-12-23 06:52:34+09:00",
-  "title": "",
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 07:07:38+09:00",
+  "title": "Big Events – Metro Card Club",
   "lastOk": "2026-12-23",
-  "bad": 1,
-  "about": {}
+  "bad": 0,
+  "about": {
+   "metro-million-showdown-2027-01": [
+    0.4,
+    "match",
+    true
+   ],
+   "ppt-manila-2027-02": [
+    0.33,
+    "match",
+    true
+   ],
+   "metro-million-showdown-2027-03": [
+    0.4,
+    "match",
+    true
+   ],
+   "metro-summer-event-2027": [
+    0.33,
+    "match",
+    true
+   ],
+   "metro-walk-to-a-million-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
  },
  "https://nippon-series.jp/event-nippon-series-tokyo-2027": {
   "state": "ok",
@@ -2639,5 +2665,101 @@
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
+ },
+ "https://www.kings-resort.com/poker/festival/epm-euro-poker-million-3million-301": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 07:07:38+09:00",
+  "title": "King's Resort EPM Euro Poker Million €3Million",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "euro-poker-million-2027-01": [
+    0.33,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1788000-2027-borgata-winter-open": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 07:07:38+09:00",
+  "title": "2027 Borgata Winter Open Schedule (Jan 6, '27 - Jan 21, '27) - Poker Tournaments",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "borgata-winter-open-2027": [
+    0.2,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1776886-2027-the-heater-series": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 07:07:38+09:00",
+  "title": "2027 The Heater Series Schedule (Jan 6, '27 - Jan 18, '27) - Poker Tournaments",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "heater-series-biloxi-2027": [
+    0.25,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 07:07:38+09:00",
+  "title": "2027 PlayLive Melbourne Millions Schedule (Jan 20, '27 - Feb 9, '27) - Poker Tournaments",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "playlive-melbourne-millions-2027": [
+    0.33,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 07:07:38+09:00",
+  "title": "2027 PGT Mixed Games Festival Schedule (Feb 1, '27 - Feb 10, '27) - Poker Tournaments",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "pgt-mixed-games-festival-2027": [
+    0.6,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 07:07:38+09:00",
+  "title": "2027 Wynn Millions Schedule (Feb 15, '27 - Mar 21, '27) - Poker Tournaments",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "wynn-millions-2027": [
+    0.33,
+    "match",
+    true
+   ]
+  }
  }
 }
