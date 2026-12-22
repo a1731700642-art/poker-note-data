@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 03:11:51+09:00",
+ "at": "2026-12-23 03:24:19+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 7266
+   "best": 7120
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -123,23 +123,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 8
-  },
-  {
-   "u": "https://pubfelt.com/",
-   "how": "auto",
-   "ok": true,
-   "n": 8,
-   "st": 200,
-   "title": "홀덤펍 지도·대회 장소와 이번 주 일정 | 펍펠트",
-   "text": 5303,
-   "why": "",
-   "by": "글",
-   "id": "pubfelt",
-   "role": "list",
-   "checked": "2026-12-23",
-   "lastOk": "2026-12-23",
-   "best": 8
+   "best": 7
   },
   {
    "u": "https://pubfelt.com/events/feed.xml",
@@ -190,17 +174,17 @@
    "u": "https://www.bluffcatch.com/home",
    "how": "auto",
    "ok": true,
-   "n": 10,
+   "n": 9,
    "st": 200,
    "title": "Bluff&Catch | Asia-Pacific Poker News & Tournament",
-   "text": 9138,
+   "text": 9098,
    "why": "",
    "by": "글+화면",
    "id": "bluffcatch",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 10
+   "best": 9
   },
   {
    "u": "https://pokerroute.app/",
@@ -221,50 +205,44 @@
   {
    "u": "https://light-three.com/pokerevent/",
    "how": "auto",
-   "ok": true,
-   "n": 52,
-   "st": 200,
-   "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-   "text": 17289,
-   "why": "",
-   "by": "글",
+   "ok": false,
+   "n": 0,
+   "st": null,
+   "why": "응답 없음",
+   "by": "글+화면",
    "id": "lightthree",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 52
+   "best": 50
   },
   {
    "u": "https://light-three.com/pokerevent-world-japan/",
    "how": "auto",
-   "ok": true,
-   "n": 77,
-   "st": 200,
-   "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
-   "text": 48094,
-   "why": "",
-   "by": "글",
+   "ok": false,
+   "n": 0,
+   "st": null,
+   "why": "연결 안 됨",
+   "by": "글+화면",
    "id": "lightthree",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 77
+   "best": 75
   },
   {
    "u": "https://light-three.com/korea-poker-event/",
    "how": "auto",
-   "ok": true,
-   "n": 16,
-   "st": 200,
-   "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-   "text": 16921,
-   "why": "",
-   "by": "글",
+   "ok": false,
+   "n": 0,
+   "st": null,
+   "why": "연결 안 됨",
+   "by": "글+화면",
    "id": "lightthree",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 16
+   "best": 15
   },
   {
    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
@@ -273,7 +251,7 @@
    "n": 16,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 8878,
+   "text": 8991,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
@@ -432,7 +410,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 2031
+   "best": 1990
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -465,6 +443,22 @@
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
    "best": 19
+  },
+  {
+   "u": "https://www.wynnpoker.com/",
+   "how": "auto",
+   "ok": true,
+   "n": 4,
+   "st": 200,
+   "title": "Las Vegas Poker Room | Poker Tournaments & Cash Games | Wynn Las Vegas",
+   "text": 3440,
+   "why": "",
+   "by": "글",
+   "id": "wynn",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 4
   },
   {
    "u": "https://acepokerleague.com/series/",
@@ -659,6 +653,22 @@
    "best": 1
   },
   {
+   "u": "https://jp.olapokertour.com/series/",
+   "how": "auto",
+   "ok": true,
+   "n": 6,
+   "st": 200,
+   "title": "OLA Poker Tour | シリーズ",
+   "text": 722,
+   "why": "",
+   "by": "글",
+   "id": "ola",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 6
+  },
+  {
    "u": "https://samurai.ajpc.jp/",
    "how": "auto",
    "ok": true,
@@ -678,39 +688,17 @@
    "u": "https://mpj-portal.jp/pps/",
    "how": "auto",
    "ok": true,
-   "n": 0,
+   "n": 5,
    "st": 200,
    "title": "PARADISE CITY POKER SERIES",
    "text": 939,
-   "why": "열리지만 대회 날짜를 찾지 못함",
-   "by": "글+화면",
-   "hints": [
-    [
-     "Schedule",
-     "https://mpj-portal.jp/pps/schedule.html?s=5"
-    ],
-    [
-     "Schedule",
-     "https://mpj-portal.jp/pps/schedule.html?s=4"
-    ],
-    [
-     "Schedule",
-     "https://mpj-portal.jp/pps/schedule.html?s=3"
-    ],
-    [
-     "Schedule",
-     "https://mpj-portal.jp/pps/schedule.html?s=2"
-    ],
-    [
-     "Schedule",
-     "https://mpj-portal.jp/pps/schedule.html?s=1"
-    ]
-   ],
+   "why": "",
+   "by": "글",
    "id": "pps",
    "role": "official",
    "checked": "2026-12-23",
-   "lastOk": "",
-   "best": 0
+   "lastOk": "2026-12-23",
+   "best": 5
   },
   {
    "u": "https://ctpclub.app/en/festivals",

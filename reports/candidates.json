@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 03:11:51+09:00",
- "known": 114,
+ "at": "2026-12-23 03:24:19+09:00",
+ "known": 107,
  "new": [
   {
    "key": "2027-01-10-2027-super-cup-in-jeju",
@@ -28,28 +28,9 @@
    "tier": 0
   },
   {
-   "key": "2026-11-08-orca-winter-series-2026",
-   "title": "ORCA WINTER SERIES 2026",
-   "start": "2026-11-08",
-   "end": "2026-12-27",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "official": false,
-   "days": 50,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2026-12-20-jopt-2027-tokyo-01-한국-day1-구로-g-stadium-서울",
-   "title": "JOPT 2027 Tokyo #01 한국 DAY1 구로 G-STADIUM 서울",
-   "start": "2026-12-20",
+   "key": "2027-01-02-jopt-2027-tokyo-01-메인-이벤트-한국-day1",
+   "title": "JOPT 2027 Tokyo #01 메인 이벤트 한국 DAY1",
+   "start": "2027-01-02",
    "end": "2027-01-03",
    "country": "한국",
    "region": "KR",
@@ -60,52 +41,28 @@
     "pubfelt"
    ],
    "links": [
-    "https://pubfelt.com/event/jopt-tokyo-01-kr/",
     "https://pubfelt.com/event/"
    ],
    "official": false,
-   "days": 15,
+   "days": 2,
    "first": "2026-12-23",
    "tier": 0
   },
   {
-   "key": "2026-12-21-주최-측-공식-페이지-기준",
-   "title": "주최 측 공식 페이지 기준",
-   "start": "2026-12-21",
-   "end": "2026-12-27",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "pubfelt"
-   ],
-   "links": [
-    "https://pubfelt.com/"
-   ],
-   "official": false,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2026-12-12-qpc-winter-2026",
-   "title": "QPC Winter 2026",
-   "start": "2026-12-12",
-   "end": "2026-12-23",
+   "key": "2027-01-03-aps-vietnam-시즌2-총-상금-40억-gtd",
+   "title": "APS VIETNAM 시즌2 총 상금 40억 GTD",
+   "start": "2027-01-03",
+   "end": "2027-01-14",
    "country": "베트남",
    "region": "AS",
    "series": [
-    "qpc"
+    "aps"
    ],
    "sources": [
-    "pokerasiamanager",
-    "qpc",
-    "somuchpoker"
+    "aps"
    ],
    "links": [
-    "https://quadspoker.vn/ko/series/qpc-winter-2026",
-    "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026",
-    "https://player.pokerasiamanager.com/en/tournament/173"
+    "https://www.apokerseries.com/index.php"
    ],
    "official": true,
    "days": 12,
@@ -113,103 +70,17 @@
    "tier": 1
   },
   {
-   "key": "2026-12-25-lfes-poker-tournament-2026",
-   "title": "LFES POKER TOURNAMENT 2026",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/lfes-2026-12",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 3,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2026-12-26-i-love-poker-2026-12",
-   "title": "I LOVE POKER 2026.12",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/i-love-poker-2026-12",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 9,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2026-12-29-ポ-カ-戦国乱世-天下布武-by-p1-circuit",
-   "title": "ポーカー戦国乱世 天下布武 by P1 CIRCUIT",
-   "start": "2026-12-29",
-   "end": "2027-01-03",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/p1-circuit-nagoya-2026-12",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-07-ost-2027-1",
-   "title": "OST 2027.1",
-   "start": "2027-01-07",
-   "end": "2027-01-11",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/ost-2027-01",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-22-fst-in-kitakyushu",
-   "title": "FST in KITAKYUSHU",
+   "key": "2027-01-22-fst-kitakyushu",
+   "title": "FST KITAKYUSHU",
    "start": "2027-01-22",
    "end": "2027-01-24",
    "country": "일본",
    "region": "AS",
    "series": [],
    "sources": [
-    "lightthree",
     "pokerroute"
    ],
    "links": [
-    "https://light-three.com/pokerevent/",
     "https://pokerroute.app/events/fst-kitakyushu-2027"
    ],
    "official": false,
@@ -218,19 +89,17 @@
    "tier": 1
   },
   {
-   "key": "2027-02-03-amateras-invitation-amateras-season2",
-   "title": "AMATERAS INVITATION／AMATERAS Season2",
+   "key": "2027-02-03-amateras-invitation-2027",
+   "title": "AMATERAS INVITATION 2027",
    "start": "2027-02-03",
    "end": "2027-02-07",
    "country": "일본",
    "region": "AS",
    "series": [],
    "sources": [
-    "lightthree",
     "pokerroute"
    ],
    "links": [
-    "https://light-three.com/pokerevent/",
     "https://pokerroute.app/events/amateras-invitation-2027",
     "https://pokerroute.app/events/amateras-season2-2027"
    ],
@@ -240,273 +109,20 @@
    "tier": 1
   },
   {
-   "key": "2027-02-03-wolf-series-of-poker-2027-01",
-   "title": "WOLF SERIES of POKER 2027 #01",
-   "start": "2027-02-03",
-   "end": "2027-02-07",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/wolf-series-of-poker-2027-01",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-11-xpt-yamaguchi-3rd",
-   "title": "XPT -YAMAGUCHI- 3rd",
-   "start": "2027-02-11",
-   "end": "2027-02-14",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/xpt-yamaguchi-2027",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-19-戦国ポ-カ-ツア-2027-春の陣",
-   "title": "戦国ポーカーツアー 2027 -春の陣",
-   "start": "2027-02-19",
-   "end": "2027-02-23",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://light-three.com/pokerevent/",
-    "https://sengoku-poker.netlify.app/",
-    "https://pokerroute.app/events/sengoku-poker-tour-2027-spring"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-24-qpc-spring-2027",
-   "title": "QPC Spring 2027",
-   "start": "2027-02-24",
-   "end": "2027-03-07",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "qpc"
-   ],
-   "sources": [
-    "lightthree",
-    "pokerasiamanager"
-   ],
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/186",
-    "https://quadspoker.vn/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-19-fst6-0",
-   "title": "FST6.0",
-   "start": "2027-03-19",
-   "end": "2027-03-22",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/fst-6-0",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2026-12-22-wpt-warm-up",
-   "title": "WPT Warm Up",
-   "start": "2026-12-22",
-   "end": "2026-12-27",
-   "country": "대만",
-   "region": "AS",
-   "series": [
-    "wpt"
-   ],
-   "sources": [
-    "ctp"
-   ],
-   "links": [
-    "https://media.ctpclub.app/WPT2026前哨 (1).jpg"
-   ],
-   "official": true,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-08-spt-u-30-学生ポ-カ-選手権-2026-winter",
-   "title": "SPT × U-30 学生ポーカー選手権 2026 WINTER",
-   "start": "2027-01-08",
-   "end": "2027-01-11",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-28-jopt-2027-sapporo-01",
-   "title": "JOPT 2027 Sapporo #01",
-   "start": "2027-01-28",
-   "end": "2027-01-31",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "pokerasiamanager"
-   ],
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/272"
-   ],
-   "official": false,
-   "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-05-spt-final-2026",
-   "title": "SPT Final 2026",
-   "start": "2027-03-05",
-   "end": "2027-03-06",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 2,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-08-31-qpc-autumn-2027",
-   "title": "QPC Autumn 2027",
-   "start": "2027-08-31",
-   "end": "2027-09-11",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "qpc"
-   ],
-   "sources": [
-    "pokerasiamanager"
-   ],
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/184"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-12-30-asia-millions-high-roller-series",
-   "title": "Asia Millions High Roller Series",
-   "start": "2027-12-30",
-   "end": "2028-01-10",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "asiam"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-18-battle-of-malta-heads-to-spain-barcelona-edition-2027-full-s",
-   "title": "Battle of Malta Heads to Spain: Barcelona Edition 2027 (Full Schedule",
-   "start": "2027-01-18",
-   "end": "2027-01-24",
-   "country": "몰타",
+   "key": "2027-04-19-ola-poker-tour-2027-bratislava",
+   "title": "OLA POKER TOUR 2027 BRATISLAVA",
+   "start": "2027-04-19",
+   "end": "2027-04-26",
+   "country": "슬로바키아",
    "region": "WW",
    "series": [
-    "bom"
+    "ola"
    ],
    "sources": [
-    "bom",
-    "pokernews-cal"
+    "ola"
    ],
    "links": [
-    "https://battleofmalta.com/battle-of-malta-news/2026/12/battle-of-malta-heads-to-spain-barcelona-edition-2027-full-schedule.html",
-    "https://www.pokernews.com/tours/battle-of-malta/2027-battle-of-malta-barcelona/"
-   ],
-   "official": true,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-01-23-onyx-hrs",
-   "title": "ONYX HRS",
-   "start": "2027-01-23",
-   "end": "2027-01-30",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
+    "https://jp.olapokertour.com/series/ola-poker-tour-2027-bratislava/"
    ],
    "official": true,
    "days": 8,
@@ -514,31 +130,7 @@
    "tier": 2
   }
  ],
- "moved": [
-  {
-   "key": "2027-07-02-rpt-championship-vii",
-   "title": "RPT Championship VII",
-   "start": "2027-07-02",
-   "end": "2027-07-13",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "rpt"
-   ],
-   "sources": [
-    "pokerasiamanager"
-   ],
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/256"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "ours": [
-    "rpt-championship-7-2027"
-   ]
-  }
- ],
+ "moved": [],
  "lost": [],
  "local": [
   {
@@ -646,6 +238,26 @@
    ],
    "official": true,
    "days": 1,
+   "first": "2026-12-23",
+   "tier": 3
+  },
+  {
+   "key": "2027-01-11-wynn-signature-series",
+   "title": "Wynn Signature Series",
+   "start": "2027-01-11",
+   "end": "2027-01-24",
+   "country": "미국",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "wynn"
+   ],
+   "links": [
+    "https://www.wynnlasvegas.com/casino/poker",
+    "https://cdn.wynnresorts.com/image/upload/v1753296112/visitwynn_pdfs_files/Poker/Wynn%20Signature%20Series/Wynn_Signature_Series_Schedule.pdf"
+   ],
+   "official": true,
+   "days": 14,
    "first": "2026-12-23",
    "tier": 3
   },

@@ -1,21 +1,6 @@
 {
- "at": "2026-12-23 03:11:52+09:00",
+ "at": "2026-12-23 03:24:28+09:00",
  "facts": {
-  "2027-07-02-rpt-championship-vii": {
-   "at": "2026-12-23",
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/256"
-   ],
-   "pages": [
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/256",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
   "2027-01-10-2027-super-cup-in-jeju": {
    "at": "2026-12-23",
    "links": [
@@ -73,55 +58,12 @@
     }
    ]
   },
-  "2026-11-08-orca-winter-series-2026": {
+  "2027-01-02-jopt-2027-tokyo-01-메인-이벤트-한국-day1": {
    "at": "2026-12-23",
    "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/korea-poker-event/",
-     "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-     "when": [
-      "2026-11-08~2026-12-27",
-      "2026-12-23~2026-12-27",
-      "2027-01-02~2027-01-13",
-      "2027-01-22~2027-01-31"
-     ],
-     "venue": [
-      "、参加費とともに紹介します。 スクロールできます 開催日程 大会名 開催場所 11.08～12.27 ORCA WINTER SERIES",
-      "未公表 2027.03.05～03.14 Infinity Poker Incheon 2027 仁川・Paradise City 2027",
-      "Sejong University Gwanggaeto Hall",
-      "Casino Jeju Shinhwa World"
-     ],
-     "money": [
-      "公式サイトはこちら▷ UAEを拠点とするInfinity Pokerが、初のシリーズを仁川で開きます。全114トーナメントのうち、参加費約54,000円(45万ウォン)のMini Mainは約1,800万円保証です。 各フラ"
-     ]
-    }
-   ]
-  },
-  "2026-12-20-jopt-2027-tokyo-01-한국-day1-구로-g-stadium-서울": {
-   "at": "2026-12-23",
-   "links": [
-    "https://pubfelt.com/event/jopt-tokyo-01-kr/",
     "https://pubfelt.com/event/"
    ],
    "pages": [
-    {
-     "u": "https://pubfelt.com/event/jopt-tokyo-01-kr/",
-     "title": "JOPT 2027 Tokyo #01 한국 DAY1 장소·일정 | 펍펠트",
-     "when": [
-      "2026-11-04~2026-12-19",
-      "2026-12-05~2026-12-13",
-      "2027-02-25~2027-03-07",
-      "2026-12-07~2027-01-03"
-     ],
-     "venue": [
-      "·일정",
-      "G-STADIUM 서울 · 서울시 구로구 구로중앙로 134, 3층 주최·운영 JOPT(재팬 오픈 포커 투어) · 한국 DAY1"
-     ],
-     "money": []
-    },
     {
      "u": "https://pubfelt.com/event/",
      "title": "12월~1월 국내 오프라인 홀덤 대회 장소·일정 정리 | 펍펠트",
@@ -139,330 +81,37 @@
     }
    ]
   },
-  "2026-12-21-주최-측-공식-페이지-기준": {
+  "2027-01-03-aps-vietnam-시즌2-총-상금-40억-gtd": {
    "at": "2026-12-23",
    "links": [
-    "https://pubfelt.com/"
+    "https://www.apokerseries.com/index.php"
    ],
    "pages": [
     {
-     "u": "https://pubfelt.com/",
-     "title": "홀덤펍 지도·대회 장소와 이번 주 일정 | 펍펠트",
+     "u": "https://www.apokerseries.com/index.php",
+     "title": "APOKERSERIES",
      "when": [
-      "2026-12-21~2026-12-27",
-      "2026-12-23~2026-12-27",
-      "2026-12-13~2026-12-28",
-      "2026-12-07~2027-01-03"
+      "2027-01-15~2027-01-17",
+      "2027-01-03~2027-01-14",
+      "2026-10-30~2026-11-01",
+      "2026-09-24~2026-10-05"
      ],
-     "venue": [
-      "와 이번 주 일정",
-      "·일정 정리 국내 오프라인 홀덤 대회 6 개를 다음 일정이 가까운 순서로 놓았다. 날짜와 장소는 각 주최 측 공식 페이지를 다"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2026-12-12-qpc-winter-2026": {
-   "at": "2026-12-23",
-   "links": [
-    "https://quadspoker.vn/ko/series/qpc-winter-2026",
-    "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026",
-    "https://player.pokerasiamanager.com/en/tournament/173"
-   ],
-   "pages": [
-    {
-     "u": "https://quadspoker.vn/ko/series/qpc-winter-2026",
-     "title": "QPC Winter 2026 | Quads Poker Club",
-     "when": [
-      "2026-12-12~2026-12-23"
-     ],
-     "venue": [
-      "Quads Poker Club"
-     ],
-     "money": [
-      "ck Off Event 100 바이인 đ 800K GTD 티켓 5장 등록 마감 마감 21:30 종료 #6 Evening Storm 8-Max - 20% ITM Nguyễn Xuân Tân 우승자 109",
-      "ck Off Event 97 바이인 đ 800K GTD 티켓 5장 등록 마감 마감 21:30 종료 #12 Evening Storm 8-Max - 20% ITM Nguyễn Quốc Hưng 우승자 11",
-      "0 / 328 ( 2280 ) 바이인 đ 6.6M GTD đ 8B 등록 마감 마감 21:30 종료 #18 Evening Storm 8-Max - 20% ITM Wang Qiang 우승자 85 바이인 đ",
-      "e To QPC Cup 60 바이인 đ 2.5M GTD 티켓 3장 등록 마감 마감 21:30 종료 #25 Evening Storm 8-Max - 20% ITM Seo Jisung 우승자 120 바이인 ",
-      "o Main Event 44 바이인 đ 3.6M GTD 티켓 3장 등록 마감 마감 21:30 종료 #36 Evening Storm 8-Max - 20% ITM Nguyễn Đức Dương 우승자 11",
-      "o Main Event 73 바이인 đ 3.6M GTD 티켓 3장 등록 마감 마감 21:30 종료 #43 Evening Storm 8-Max - 20% ITM Đoàn Hà Chi 우승자 140 바이인",
-      "o Main Event 72 바이인 đ 3.6M GTD 티켓 3장 등록 마감 마감 21:30 종료 #49 Evening Storm 8-Max - 20% ITM Lê Văn Thăng 우승자 179 바이"
-     ]
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026",
-     "title": "QPC Winter 2026 / QPC | 2026.12.12 - 2026.12.23",
-     "when": [
-      "2026-12-12~2026-12-23",
-      "2026-12-18~2026-12-19",
-      "2026-12-12~2026-12-23",
-      "2026-12-18~2026-12-20"
-     ],
-     "venue": [
-      "& Player Information Quads Hanoi Poker Club is at Level 2, R6, Royal C",
-      "guide . The club’s event page states that it accepts VND only; other c",
-      "Quads Hanoi Poker Club",
-      "Information Quads Hanoi Poker Club"
-     ],
-     "money": [
-      "QPC Winter 2026 / QPC | 2026.12.12 - 2026.12.23 Total Prize Pool $4,585,935 GTD: 104.35B VND Number of Events 10",
-      "140 million for the Superstar Challenge. The Main Event is listed at VND 33 million total with a VND 25 billion ",
-      "t Dec 18-22 VND 33M total VND 25B Super High Roller - Prestige Dec 18-19 VND 109M VND 3B Mini Main Event Dec 21-",
-      "tration deadlines. Main Event Details The official event page lists a VND 33 million Main Event buy-in, while th",
-      "Circuit, Fangwei Zuo won the Main Event from a 1,583-entry field for VND 2,434,700,000; read the SMP QPC Circuit",
-      "e QPC Winter 2026 Main Event buy-in and guarantee? The schedule lists VND 33 million total (VND 30 million + VND",
-      "Hanoi QPC Winter 2026 closes its debut season in Hanoi with a record VND 25 billion guaranteed Main Event. Disco"
-     ]
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/173",
-     "title": "PokerAsia Manager",
-     "when": [],
      "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2026-12-25-lfes-poker-tournament-2026": {
-   "at": "2026-12-23",
-   "links": [
-    "https://pokerroute.app/events/lfes-2026-12",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://pokerroute.app/events/lfes-2026-12",
-     "title": "LFES POKER TOURNAMENT 2026｜福岡・12/25〜12/27のポーカー大会日程 | ポーカールート",
-     "when": [
-      "2026-12-25~2026-12-27",
-      "2026-12-25~2026-12-27"
-     ],
-     "venue": [
-      "のDay1は12/25〜26の4回、Day2は12/27。福岡市内の店舗Day1もある。 LFES Championship（12/27）は",
-      "/ ACCESS LFES POKER TOURNAMENT 2026 の会場・アクセス 南近代ビル 福岡県 公式の大会情報を見る 大会運営"
-     ],
      "money": [
-      "LFES Championship（12/27）はチケット1枚で参加できる。12/25夜のCHRISTMAS FREEROLLは再エントリー¥3,000、優勝賞金100万円予定。High Rollerやタッグ戦、レディース限",
-      "& BadugiとPLO Festivalは、開始時刻が未定。 サイドの参加費は公式で「詳細準備中」。エントリー時に別途ドリンクチケット（¥1,000）が必要。メインのチケットでの参加には施設利用料5,000円がかかり、別途"
-     ]
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2026-12-25~2026-12-27",
-      "2027-01-07~2027-01-11",
-      "2027-01-08~2027-01-11",
-      "2027-01-09~2027-01-11"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
+      "S X FULPOT CHAMPIONSHIP 시즌3 2027.01.15 - 2027.01.17 서울 뉴스톤아레나 강남 총 상금 5.3억원 / 메인이벤트 4억원 예정 APS VIETNAM 시즌2 총 상금 ",
+      "27.01.03 - 2027.01.14 베트남 하노이 센터포인트 대회장 APS X CPM 총상금 40억원 / 메인이벤트 상금 10억원 지난 대회 APS X FULPOT CHAMPIONSHIP 시즌2 2",
+      "스톤아레나 총상금 5억원 GTD 메인이벤트 / 팀매치 / 클라이맥스 지난 대회 APS X CPM 베트남 하노이 개최 총 상금 40억원GTD 2026.09.24 - 2026.10.05 베트남 하노이 센터",
+      "2.10 APS타이틀스폰서 미투온 카카오게임즈와 인수합병 2026.12.08 APS VIETNAM 두번째 시리즈 개최 총상금 40억원 ABOUT APS APS HISTORY 도전과 열정으로 이어온 AP"
      ]
     }
    ]
   },
-  "2026-12-26-i-love-poker-2026-12": {
+  "2027-01-22-fst-kitakyushu": {
    "at": "2026-12-23",
    "links": [
-    "https://pokerroute.app/events/i-love-poker-2026-12",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://pokerroute.app/events/i-love-poker-2026-12",
-     "title": "I LOVE POKER 2026.12｜大阪・12/26〜2027/1/3のポーカー大会日程 | ポーカールート",
-     "when": [
-      "2026-12-26~2027-01-03",
-      "2026-12-26~2027-01-03"
-     ],
-     "venue": [
-      "で Day1（A・B・C・D・E *AFTER R5→DAY2） 参加費 ¥9,000 日程・イベントを見る PAYMENT I LOVE",
-      "/ ACCESS I LOVE POKER 2026.12 の会場・アクセス なんばヒップス5F Dijest 大阪府大阪市中央区難波1-8"
-     ],
-     "money": [
-      "2026.12 の参加方法・参加費（Main Event） 会場で Day1（A・B・C・D・E *AFTER R5→DAY2） 参加費 ¥9,000 日程・イベントを見る PAYMENT I LOVE POKER 2026",
-      "ELLITE TO #2 OPENING MAIN EVENT DAY1 A（10 PAIRS 通過） START 10:00 ENTRY ¥0 Re¥1,000 REG CLOSE 12:40 STACK 20,000 1",
-      "ELLITE TO #2 OPENING MAIN EVENT DAY1 A（10 PAIRS 通過） START 10:00 ENTRY ¥0 Re¥1,000 REG CLOSE 12:40 STACK 20,000 #",
-      "NG MAIN EVENT DAY1 A 【25MIN】 #02 OPENING MAIN EVENT START 12:00 ENTRY ¥7,000 REG CLOSE 17:30 STACK 50,000 #03 FR",
-      "NG MAIN EVENT DAY1 B 【20MIN】 #02 OPENING MAIN EVENT START 17:30 ENTRY ¥7,000 REG CLOSE 22:00 STACK 50,000 #05 HI",
-      "EVENT DAY1 C *AFTER R6→DAY2 #02 OPENING MAIN EVENT START 10:00 ENTRY ¥7,000 REG CLOSE 12:40 STACK 50,000 #11 I♡P",
-      "PENING MAIN EVENT DAY2 FINAL #02 OPENING MAIN EVENT START 13:00 ENTRY ¥2,000 REG CLOSE 確認中 STACK 確認中 #12 I♡DEEP "
-     ]
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2026-12-25~2026-12-27",
-      "2027-01-07~2027-01-11",
-      "2027-01-08~2027-01-11",
-      "2027-01-09~2027-01-11"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2026-12-29-ポ-カ-戦国乱世-天下布武-by-p1-circuit": {
-   "at": "2026-12-23",
-   "links": [
-    "https://pokerroute.app/events/p1-circuit-nagoya-2026-12",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://pokerroute.app/events/p1-circuit-nagoya-2026-12",
-     "title": "ポーカー戦国乱世 天下布武 by P1 CIRCUIT｜愛知・2026/12/29〜2027/1/3のポーカー大会日程 | ポーカールート",
-     "when": [
-      "2026-12-29~2027-01-03",
-      "2026-12-29~2027-01-03",
-      "2026-12-29~2027-01-03"
-     ],
-     "venue": [
-      "は中日ビル 中日ホール。 大会の説明をすべて読む 「ポーカー戦国乱世 天下布武 by P1 CIRCUIT」は、2026年12月29日から2",
-      "/ ACCESS ポーカー戦国乱世 天下布武 by P1 CIRCUIT の会場・アクセス 中日ビル 中日ホール 愛知県名古屋市中区栄4-1"
-     ],
-     "money": [
-      "ay1-A（12/29）・Day1-B（12/30）を経て、12/31の16:30にFinal Day。 Mainはチケット2枚または3枚＋5,000円、桶狭間の戦い -MINI MAIN EVENT-と#33 天王山の一戦",
-      "下布武 by P1 CIRCUIT の参加方法・参加費（Main Event） メインイベントの参加費 公式の表記 チケット2枚または3枚＋¥5,000 日程・イベントを見る PAYMENT ポーカー戦国乱世 天下布武 by",
-      "AIN EVENT-｜Day 1A #01 天下布武 -MAIN EVENT- START 15:00 ENTRY チケット2枚または3枚＋¥5,000 CLOSE 18:40 STACK 確認中 LEVEL 25分 #04",
-      "N EVENT-｜Day 1A #02 桶狭間の戦い -MINI MAIN EVENT- START 20:00 ENTRY チケット1枚＋¥3,000 CLOSE 22:15 STACK 15,000 LEVEL 20 /",
-      "AIN EVENT-｜Day 1B #01 天下布武 -MAIN EVENT- START 11:30 ENTRY チケット2枚または3枚＋¥5,000 CLOSE 15:10 STACK 確認中 LEVEL 25分 #10",
-      "N EVENT-｜Day 1B #02 桶狭間の戦い -MINI MAIN EVENT- START 20:00 ENTRY チケット1枚＋¥3,000 CLOSE 22:15 STACK 15,000 LEVEL 20 /",
-      "AIN EVENT-｜Day 1C #01 天下布武 -MAIN EVENT- START 12:00 ENTRY チケット2枚または3枚＋¥5,000 CLOSE 15:40 STACK 確認中 LEVEL 25分 #16"
-     ]
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2026-12-25~2026-12-27",
-      "2027-01-07~2027-01-11",
-      "2027-01-08~2027-01-11",
-      "2027-01-09~2027-01-11"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-01-07-ost-2027-1": {
-   "at": "2026-12-23",
-   "links": [
-    "https://pokerroute.app/events/ost-2027-01",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://pokerroute.app/events/ost-2027-01",
-     "title": "OST 2027.1｜大阪・1/7〜1/11のポーカー大会日程 | ポーカールート",
-     "when": [
-      "2027-01-07~2027-01-11",
-      "2027-01-07~2027-01-11",
-      "2027-01-07~2027-01-11",
-      "2027-01-07~2027-01-11"
-     ],
-     "venue": [
-      "で、参加費5,000円のMain Event行きサテライトも開かれる。 1月7日には、64名限定のHeads-up tournament（参",
-      "で Day1（A・B・C・D・E*After R5→Day2） 参加費 ¥40,000 日程・イベントを見る PAYMENT OST 202"
-     ],
-     "money": [
-      "。1月7日(木)から11日(月・祝)までの5日間、大阪・なんばのなんばHIPS 5F DIJESTで開かれる。 Main Eventは参加費40,000円、60,000点スタート。Day1は1月7日のAから10日のEまで5回",
-      "参加費5,000円のMain Event行きサテライトも開かれる。 1月7日には、64名限定のHeads-up tournament（参加費50,000円、公式XのDMで1月5日までに申込、定員に達し次第締切）と、10月のO",
-      "並ぶ。Main EventのDay2・Day3と、Dark Hero・Mystery BountyのDay2は、公式の日程表のENTRY欄に4,000円と書かれている。 賞金、ストラクチャー、利用アプリは未確認。最新の案内は",
-      "ST 2027.1 の参加方法・参加費（Main Event） 会場で Day1（A・B・C・D・E*After R5→Day2） 参加費 ¥40,000 日程・イベントを見る PAYMENT OST 2027.1 の支払方",
-      "40 STACK 15,000 #04 【EC64】Heads-up tournament ※事前予約 START 13:00 ENTRY ¥50,000 REG CLOSE 13:00 STACK 30,000 Main ",
-      "CLOSE 14:40 STACK 15,000 #14 全国SuperLeague 個人最強決定戦 START 12:30 ENTRY ¥30,000 REG CLOSE 18:00 STACK 50,000 Main E",
-      "11:20 STACK 5,000 Main Event Day1-C #05 Main Event START 11:00 ENTRY ¥40,000 REG CLOSE 18:00 STACK 60,000 Satell"
-     ]
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2026-12-25~2026-12-27",
-      "2027-01-07~2027-01-11",
-      "2027-01-08~2027-01-11",
-      "2027-01-09~2027-01-11"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-01-22-fst-in-kitakyushu": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/pokerevent/",
     "https://pokerroute.app/events/fst-kitakyushu-2027"
    ],
    "pages": [
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-01-07~2027-01-11",
-      "2027-01-08~2027-01-11",
-      "2027-01-09~2027-01-11",
-      "2027-01-22~2027-01-24"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    },
     {
      "u": "https://pokerroute.app/events/fst-kitakyushu-2027",
      "title": "FST KITAKYUSHU｜福岡・2027/1/22〜1/24のポーカー大会日程 | ポーカールート",
@@ -478,37 +127,13 @@
     }
    ]
   },
-  "2027-02-03-amateras-invitation-amateras-season2": {
+  "2027-02-03-amateras-invitation-2027": {
    "at": "2026-12-23",
    "links": [
-    "https://light-three.com/pokerevent/",
     "https://pokerroute.app/events/amateras-invitation-2027",
     "https://pokerroute.app/events/amateras-season2-2027"
    ],
    "pages": [
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-01-09~2027-01-11",
-      "2027-01-22~2027-01-24",
-      "2027-02-03~2027-02-07",
-      "2027-02-03~2027-02-07"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    },
     {
      "u": "https://pokerroute.app/events/amateras-invitation-2027",
      "title": "AMATERAS INVITATION 2027｜東京・2/3〜2/7のポーカー大会日程 | ポーカールート",
@@ -540,400 +165,23 @@
     }
    ]
   },
-  "2027-02-03-wolf-series-of-poker-2027-01": {
+  "2027-04-19-ola-poker-tour-2027-bratislava": {
    "at": "2026-12-23",
    "links": [
-    "https://pokerroute.app/events/wolf-series-of-poker-2027-01",
-    "https://light-three.com/pokerevent/"
+    "https://jp.olapokertour.com/series/ola-poker-tour-2027-bratislava/"
    ],
    "pages": [
     {
-     "u": "https://pokerroute.app/events/wolf-series-of-poker-2027-01",
-     "title": "WOLF SERIES of POKER 2027 #01｜大阪・2/3〜2/7のポーカー大会日程 | ポーカールート",
+     "u": "https://jp.olapokertour.com/series/ola-poker-tour-2027-bratislava/",
+     "title": "OLA Poker Tour | OLA POKER TOUR 2027 BRATISLAVA",
      "when": [
-      "2027-02-03~2027-02-07",
-      "2027-02-03~2027-02-07",
-      "2027-02-03~2027-02-07",
-      "2027-02-03~2027-02-07"
+      "2027-04-19~2027-04-26",
+      "2027-04-19~2027-04-26"
      ],
      "venue": [
-      "に開かれるWOLF SERIES of POKERの2027年最初の開催。公式Xで2026年12月7日に日程の正式決定が告知された。 会期は",
-      "は公式Xのプロフィールの表記で大阪・心斎橋の歌留多（大阪市中央区心斎橋筋1-5-7 グルメセーナビル4F）。 公式Xのプロフィールでは、公式"
+      "Banco Casino Bratislava 連絡先 +421 252 624 378 住所 Hodžovo námestie 2 LEG",
+      "Banco Casino"
      ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-01-07~2027-01-11",
-      "2027-01-08~2027-01-11",
-      "2027-01-09~2027-01-11",
-      "2027-01-22~2027-01-24"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-02-11-xpt-yamaguchi-3rd": {
-   "at": "2026-12-23",
-   "links": [
-    "https://pokerroute.app/events/xpt-yamaguchi-2027",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://pokerroute.app/events/xpt-yamaguchi-2027",
-     "title": "XPT -YAMAGUCHI- 3rd｜山口・2027/2/11〜2/14のポーカー大会日程 | ポーカールート",
-     "when": [
-      "2027-02-11~2027-02-14",
-      "2027-02-11~2027-02-14",
-      "2027-02-11~2027-02-14",
-      "2027-02-11~2027-02-14"
-     ],
-     "venue": [
-      "は山口県の岩国国際観光ホテル。 大会の説明をすべて読む XPT -YAMAGUCHI- 3rdは、\"X\" POKER TOURの山口開催の3",
-      "は山口県の岩国国際観光ホテルで、公式Xのプロフィールに会場名と地図へのリンクが載っている。 会場の住所はこのページではまだ確認できていない。"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-02-03~2027-02-07",
-      "2027-02-04~2027-02-07",
-      "2027-02-10~2027-02-14",
-      "2027-02-11~2027-02-14"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-02-19-戦国ポ-カ-ツア-2027-春の陣": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/pokerevent/",
-    "https://sengoku-poker.netlify.app/",
-    "https://pokerroute.app/events/sengoku-poker-tour-2027-spring"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-02-04~2027-02-07",
-      "2027-02-10~2027-02-14",
-      "2027-02-11~2027-02-14",
-      "2027-02-19~2027-02-23"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    },
-    {
-     "u": "https://sengoku-poker.netlify.app/",
-     "title": "戦国ポーカーツアー",
-     "when": [],
-     "venue": [
-      "で当日中の契約のお手続きが必要です。詳しくはJOPTウェブページ「プライズ（選手契約）について」をご覧ください。 予め決められた為替レートで"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://pokerroute.app/events/sengoku-poker-tour-2027-spring",
-     "title": "戦国ポーカーツアー2027 -春の陣-｜東京・2/19〜2/23のポーカー大会日程 | ポーカールート",
-     "when": [
-      "2027-02-19~2027-02-23",
-      "2027-02-19~2027-02-23",
-      "2027-02-19~2027-02-23",
-      "2027-02-19~2027-02-23"
-     ],
-     "venue": [
-      "は東京都のベルサール新宿グランド。 大会の説明をすべて読む 戦国ポーカーツアーは「もしも戦国時代にポーカーがあったら」をコンセプトにしたポー",
-      "は2026年の秋の陣と同じ東京都のベルサール新宿グランド。 公式Xのプロフィールには大会の写真（flickr）とPlayers Pageへの"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-02-24-qpc-spring-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/186",
-    "https://quadspoker.vn/"
-   ],
-   "pages": [
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/186",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://quadspoker.vn/",
-     "title": "하노이 포커 클럽 | Quads Poker Club",
-     "when": [
-      "2026-12-12~2026-12-23",
-      "2026-10-12~2026-10-21",
-      "2026-08-09~2026-08-19",
-      "2026-06-17~2026-06-29"
-     ],
-     "venue": [
-      "Quads Poker Club"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-03-19-fst6-0": {
-   "at": "2026-12-23",
-   "links": [
-    "https://pokerroute.app/events/fst-6-0",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://pokerroute.app/events/fst-6-0",
-     "title": "FST6.0｜福岡・2027/3/19〜3/22のポーカー大会日程 | ポーカールート",
-     "when": [
-      "2027-03-19~2027-03-22",
-      "2027-03-19~2027-03-22"
-     ],
-     "venue": [
-      "/ ACCESS FST6.0 の会場・アクセス ホテルニューオータニ博多 福岡県福岡市中央区渡辺通1-1-2 Google Mapsで地図",
-      "の外で出られる予選・サテライトの案内は、まだ確認できていない。 最新の告知は大会の公式 X で 公式 X を見る"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-03-05~2027-03-06",
-      "2027-03-18~2027-03-22",
-      "2027-03-18~2027-03-22",
-      "2027-03-19~2027-03-22"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2026-12-22-wpt-warm-up": {
-   "at": "2026-12-23",
-   "links": [
-    "https://media.ctpclub.app/WPT2026前哨 (1).jpg"
-   ],
-   "pages": []
-  },
-  "2027-01-08-spt-u-30-学生ポ-カ-選手権-2026-winter": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-01-08~2027-01-11",
-      "2027-01-09~2027-01-11",
-      "2027-01-22~2027-01-24",
-      "2027-02-03~2027-02-07"
-     ],
-     "venue": [
-      "開催地",
-      "となります。 NIPPON SERIES 東京 2027 開催場所 開催地"
-     ],
-     "money": [
-      "メインDAY 1Aで使える10,000円分のバウチャーが付きます。 Main Event・Mini Main・Dark",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-01-28-jopt-2027-sapporo-01": {
-   "at": "2026-12-23",
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/272"
-   ],
-   "pages": [
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/272",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-03-05-spt-final-2026": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-02-19~2027-02-23",
-      "2027-02-26~2027-02-28",
-      "2027-03-05~2027-03-06",
-      "2027-03-18~2027-03-22"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-08-31-qpc-autumn-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/184"
-   ],
-   "pages": [
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/184",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-12-30-asia-millions-high-roller-series": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/pokerevent-world-japan/",
-     "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
-     "when": [
-      "2026-12-12~2026-12-23",
-      "2027-12-30~2028-01-10",
-      "2027-12-30~2028-01-10",
-      "2027-12-30~2028-01-10"
-     ],
-     "venue": [
-      "開催地",
-      "と各トーナメントの参加費は未公表です。 JOPT 2028 Tokyo #01 引用"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-01-18-battle-of-malta-heads-to-spain-barcelona-edition-2027-full-s": {
-   "at": "2026-12-23",
-   "links": [
-    "https://battleofmalta.com/battle-of-malta-news/2026/12/battle-of-malta-heads-to-spain-barcelona-edition-2027-full-schedule.html",
-    "https://www.pokernews.com/tours/battle-of-malta/2027-battle-of-malta-barcelona/"
-   ],
-   "pages": [
-    {
-     "u": "https://battleofmalta.com/battle-of-malta-news/2026/12/battle-of-malta-heads-to-spain-barcelona-edition-2027-full-schedule.html",
-     "title": "Battle of Malta | Barcelona Edition 2027 | Full Poker Schedule",
-     "when": [
-      "2027-01-18~2027-01-24",
-      "2027-01-18~2027-01-24",
-      "2027-01-21~2027-01-22",
-      "2027-01-23~2027-01-24"
-     ],
-     "venue": [
-      "Casino Barcelona, Spain Main Event"
-     ],
-     "money": [
-      "ether poker enthusiasts for an exciting start to the 2027 season. The €600 Main Event At the heart of the Barcel",
-      "stack. Main Event Satellites The festival schedule also includes five €100 Main Event satellites, taking place b",
-      "Dates: 18–24 January 2027 Venue: Casino Barcelona, Spain Main Event: €600 Main Event starting stack: 40,000 chip"
-     ]
-    },
-    {
-     "u": "https://www.pokernews.com/tours/battle-of-malta/2027-battle-of-malta-barcelona/",
-     "title": "2027 Battle of Malta Barcelona Edition | PokerNews",
-     "when": [
-      "2027-01-20~2027-01-24"
-     ],
-     "venue": [],
-     "money": [
-      "Nov 02, 2026 Event News Can Battle of Malta Break Another Record With €2M Guaranteed This Fall? 6 min read Oct 1",
-      "Jun 05, 2026 Events Event Status Date Industry Event Upcoming Jan 19, 2027 €600 Main Event Upcoming Jan 20-24, 2"
-     ]
-    }
-   ]
-  },
-  "2027-01-23-onyx-hrs": {
-   "at": "2026-12-23",
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "pages": [
-    {
-     "u": "https://meritpoker.com/tournament-calendar/",
-     "title": "Tournament Calendar - Merit Poker",
-     "when": [],
-     "venue": [],
      "money": []
     }
    ]
