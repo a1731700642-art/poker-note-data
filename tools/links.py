@@ -39,6 +39,10 @@ def same_page(u, f):
     if not pa: return len(pb.strip("/").split("/")) <= 2                  # 첫 화면이 언어별 첫 화면으로 넘어감
     return len(pa) > 1 and (pb.endswith(pa) or pb.startswith(pa + "/")) and (not a.query or a.query == b.query)
 
+def single(u):
+    """대회 한 곳만 다루는 페이지인가. 시리즈 표에 일정 모음으로 적어 둔 주소는 아니다"""
+    return kind(u) == "event" and C.norm(u) not in {C.norm(s[k]) for s in M.series() for k in ("official", "schedule") if s.get(k)}
+
 def judge(u, o):
     """연 결과를 말로: ok 잘 열림 / moved 다른 주소로 옮겨짐 / blocked 로봇을 막아 확인 못 함 / gone 없어짐 / down 지금 안 열림"""
     if o.get("err"): return ("gone" if o["err"] == "주소 없음" else "down"), o["err"], "", ""
@@ -110,7 +114,7 @@ def main():
         elif s.get("state") in ("blocked", "robots"): look.append({"u": u, "why": s["why"], "events": [e["id"] for e in evs]})
         for e in evs:
             ab = (s.get("about") or {}).get(e["id"])
-            if not ab or u != e.get("url") or s.get("state") not in ("ok", "moved") or not e.get("start") or e.get("end", "") < td or kind(u) != "event": continue
+            if not ab or u != e.get("url") or s.get("state") not in ("ok", "moved") or not e.get("start") or e.get("end", "") < td or not single(u): continue
             if ab[1] == "other" or (ab[1] == "none" and ab[0] == 0): prob.append({"u": u, "state": "check", "why": ("대회 페이지에 우리와 다른 날짜만 적혀 있음" if ab[1] == "other" else "대회 페이지에 이름도 날짜도 안 나옴"), "events": [e["id"]], "start": e.get("start", "")})
     cnt = {}
     for u in U: k = (state.get(u) or {}).get("state", "?"); cnt[k] = cnt.get(k, 0) + 1

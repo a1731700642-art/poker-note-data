@@ -17,6 +17,7 @@
 import datetime as dt
 import re
 import sys
+from collections import Counter
 from email.utils import parsedate_to_datetime
 
 import common as C
@@ -182,6 +183,8 @@ def readied(raw):
 def sift(raw, ours, decided, seen, listed, today):
     """읽은 것을 같은 대회끼리 묶고 우리 일정과 견준다 → 새 후보(new), 날짜가 달라진 우리 대회(moved), 지역 대회(local), 취소 표시가 붙은 것(gone), 이미 있는 수(known), 읽은 것 전부(dump), 같은 대회로 보고 넘겼지만 이름이 다른 것(doubt)"""
     td = str(today); known = [M.prep(e) for e in ours]; big = {s["id"] for s in M.series() if s.get("big")}
+    dup = {u for u, n in Counter(u for k in known for u in k["u"]).items() if n > 1}                           # 우리 대회 여럿이 같이 쓰는 주소는 모음 페이지다
+    for k in known: k["u"] -= dup
     lim = today + dt.timedelta(days=560); groups = []; dump = []                                               # 앞으로 18개월 안의 것만
     L = []
     for x in raw:

@@ -52,11 +52,14 @@ def words(name):
     return {x for x in w if (x not in GENERIC or x in SEASON) and x not in COMMON and not re.fullmatch(r"(19|20)\d\d|\d", x) and (len(x) > 1 or x in "vx")}
 SEASON = set("spring summer fall autumn winter classic grand 스프링 서머 오텀 윈터 클래식".split())
 
+_LISTS = None      # 시리즈 표에 적힌 일정 모음 페이지와 첫 화면. 여러 대회가 같이 쓰므로 증거로 치지 않는다
 def pages(e):
     """그 대회만 다루는 페이지의 주소들. 같은 주소면 같은 대회이고, 같은 사이트의 나란한 다른 주소면 다른 대회다"""
+    global _LISTS
+    if _LISTS is None: _LISTS = {norm(s[k]) for s in series() for k in ("official", "schedule") if s.get(k)}
     out = set()
     for u in [e.get("url"), e.get("link"), e.get("source")] + [l.get("u") for l in (e.get("links") or []) if isinstance(l, dict)]:
-        if isinstance(u, str) and u.startswith("http") and kind(u) == "event": out.add(norm(u).split("://", 1)[1].replace("www.", ""))
+        if isinstance(u, str) and u.startswith("http") and kind(u) == "event" and norm(u) not in _LISTS: out.add(norm(u).split("://", 1)[1].replace("www.", ""))
     return out
 
 def prep(e):
