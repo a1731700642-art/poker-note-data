@@ -1,8 +1,7 @@
 {
- "at": "2026-12-23 02:37:16+09:00",
+ "at": "2026-12-23 02:42:16+09:00",
  "count": {
-  "ok": 86,
-  "blocked": 13,
+  "ok": 99,
   "robots": 2,
   "gone": 2
  },
@@ -28,102 +27,10 @@
  ],
  "unseen": [
   {
-   "u": "https://www.wsop.com/schedule/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsop-paradise-2026",
-    "wsop-2027"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-las-vegas-january-2027/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-horseshoe-las-vegas-2027-01"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-lyon/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-lyon-2027-01"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-choctaw-durant-january-2027/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-choctaw-2027-01"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-deerfoot-inn-and-casino-january-2027/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-deerfoot-2027-01"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-caesars-virginia-january-2027/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-caesars-virginia-2027-01"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-es-saadi-marrakech-resort/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-marrakech-2027-01"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-thunder-valley-january-2027/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-thunder-valley-2027-01"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-tunica-january-2027/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-horseshoe-tunica-2027-01"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-super-circuit-latam/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsop-super-circuit-latam-2027"
-   ]
-  },
-  {
    "u": "https://play.google.com/store/search?q=%ED%95%9C%EA%B2%8C%EC%9E%84%20%EB%A1%9C%EC%96%84%ED%99%80%EB%8D%A4&c=apps",
    "why": "사이트가 로봇의 읽기를 막아 두어 확인 못 함",
    "events": [
     "kr-hpt-7-2027"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-january-2027/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-pompano-beach-2027-01"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/wsop-circuit-card-casino-february-2027/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsopc-bratislava-2027-02"
-   ]
-  },
-  {
-   "u": "https://www.wsop.com/tournaments/2027-wsop-europe/",
-   "why": "사이트가 로봇을 막음(403)",
-   "events": [
-    "wsop-europe-2027"
    ]
   },
   {
