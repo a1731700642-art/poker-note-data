@@ -26,6 +26,7 @@ NEWS_OK = re.compile(r"202[6-9]|schedule|dates?\b|announc|reveal|unveil|return|f
 NEWS_POKER = re.compile(r"poker|hold'?em|wsop|wpt|\bept\b|\bapt\b|triton|홀덤|포커|바둑이|ポーカー|撲克|扑克", re.I)
 NEWS_NO = re.compile(r"\bwins?\b|\bwon\b|takes down|crowned|final table|bad beat|hand of|strategy|bonus|free ?roll|promo|rake|우승|준우승|징역|검거|구속|불법 도박|단속", re.I)
 POST_KW = re.compile(r"대회|시즌|시리즈|토너먼트|챔피언십|총상금|본선|개막|일정|마스터스|리그|투어|festival|tournament|series|championship|season|schedule|cup", re.I)
+NOTPOKER = re.compile(r"backgammon|blackjack|baccarat|slot|바카라|블랙잭|バカラ|雀魂|麻雀", re.I)
 HINT = re.compile(r"schedule|calendar|event|tournament|festival|series|tour|일정|대회|토너먼트|스케줄|スケジュール|大会", re.I)
 SITE = re.compile(r"\s*[|\-–—:·]\s*(?:wsop\.com|world poker tour|asian poker tour|pokerstars[^|]*|european poker tour|official[^|]*|home)\s*$", re.I)
 
@@ -191,7 +192,7 @@ def main():
             if any(M.compare(p, q) == "known" for q in g["p"][:8]): hit = g; break
         if hit: hit["p"].append(p); hit["x"].append(x)
         else: groups.append({"p": [p], "x": [x]})
-    cand, moved, n_known, local, listed = [], [], 0, [], C.load("state/listed.json", {}) or {}
+    cand, moved, n_known, local, gone, listed = [], [], 0, [], [], C.load("state/listed.json", {}) or {}
     rank = {"official": 0, "list": 1, "media": 2}
     for g in groups:
         xs = sorted(g["x"], key=lambda x: (rank.get(x["role"], 3), -len(M.toks(x["title"])), -len(x["title"]))); x = xs[0]
@@ -206,6 +207,9 @@ def main():
         for i, r in res.items():
             if r == "known":
                 for q in g["x"]: listed.setdefault(i, {})[q["src"]] = td
+        if any(re.search(r"cancel|취소", q["title"], re.I) for q in g["x"]):                                  # '취소' 표시가 붙은 것: 우리 일정에 있으면 알리고, 없으면 버린다
+            gone += [{"id": i, "src": ", ".join(srcs), "last": td, "why": "취소 표시"} for i, r in res.items() if r == "known"]; continue
+        if NOTPOKER.search(x["title"]): continue
         c = {"key": C.key_of(x["title"], x["start"]), "title": x["title"], "start": x["start"], "end": x["end"], "country": next((q["country"] for q in xs if q["country"]), ""), "region": next((q["region"] for q in xs if q["region"]), ""),
              "series": sorted(set().union(*[p["b"] for p in g["p"]])), "sources": srcs, "links": links[:4], "official": any(q["role"] == "official" for q in xs), "days": (M.d(x["end"]) - M.d(x["start"])).days + 1}
         if "known" in res.values(): n_known += 1; continue
@@ -218,7 +222,7 @@ def main():
         (local if c["tier"] == 3 else cand).append(c)
     cand.sort(key=lambda c: (c["tier"], -len(c["sources"]), c["start"])); local.sort(key=lambda c: (c["start"], c["title"]))
     # 전에는 주최사 일정에 있었는데 사흘 넘게 안 보이는 우리 대회(취소·연기 의심). 그 자료처가 오늘 잘 읽힌 경우만
-    good = {p["id"] for p in pages if p["ok"] and p["n"]}; off = {s["id"] for s in src if s.get("role") == "official"}; lost = []
+    good = {p["id"] for p in pages if p["ok"] and p["n"]}; off = {s["id"] for s in src if s.get("role") == "official"}; lost = [x for x in gone if "취소" not in next((e.get("name", "") + e.get("note", "") for e in ours if e["id"] == x["id"]), "")]
     for e in ours:
         if not e.get("end") or e["end"] < td: listed.pop(e["id"], None); continue
         for sid, day in (listed.get(e["id"]) or {}).items():
@@ -230,8 +234,11 @@ def main():
     C.save("reports/sources.json", {"at": str(C.now()), "pages": pages}); keep = {c["key"] for c in cand + moved + local}
     C.save("state/seen.json", {k: v for k, v in seen.items() if k in keep or v >= str(today - dt.timedelta(days=200))}); C.save("state/listed.json", listed); C.save("state/items.json", sorted(dump, key=lambda x: (x[2], x[1])))
     # 새 소식: 대회를 알리는 글만 14일치
-    ns, fresh = C.load("state/news.json", {}) or {}, []
+    ns, fresh = C.load("state/news.json", {}) or {}, []; told = set()
     for x in news:
+        tk = re.sub(r"\W+", "", x["title"].lower())[:60]
+        if tk in told: continue
+        told.add(tk)
         t = x["title"] + " " + x.get("desc", ""); k = C.norm(x["link"]) if x["link"] else x["title"]
         try:                                                                 # 두 달 넘은 글은 새 소식이 아니다
             if parsedate_to_datetime(x.get("date", "")).date() < today - dt.timedelta(days=60): continue

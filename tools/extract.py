@@ -13,7 +13,7 @@ DULL = re.compile(r"^(?:more( info(rmation)?)?|read more|view( all| event| detai
 LABEL = re.compile(r"^(?:[■●・▶◆🗓📅\-*]\s*)?(?:開催)?(?:予定)?(?:日程|日時|期間|場所|会場|開催日|開催地)|^(?:대회 ?)?(?:일정|기간|일시|날짜|장소)\b|^(?:festival )?dates?\b|^when\b", re.I)
 ONEDATE = re.compile("|".join("(?:" + re.sub(r"[?]P<[a-z]>", "", x) + ")" for x in (MD, DM, YMD, KMD)), re.I)   # 날짜 하나
 MONEYISH = re.compile(r"\b(?:gtd|guaranteed|usd|krw|twd|eur|php|vnd|jpy|cny|hkd|million|billion|total|prize|buy-?in|events?|entries)\b|총상금|보장|억|만|원|円|保証|総額", re.I)      # "1,900,000,000 GTD" 는 이름이 아니다
-FRAG = re.compile(r"[、。]$|日間に|連休|エントリー$|円?保証$|できる$|共催$|(?:は|が|を|に)、?$|入賞|開催(?:され|します|決定)|합니다|입니다|에서$|부터[,，]?|까지는|열린다|열리고|별도 신청|신청 없|매일 \d+회|앞으로|^\d{1,2}월|^[월화수목금토일]\)|\(일\)에는|요일$")        # 문장 토막도 이름이 아니다
+FRAG = re.compile(r"[、。]$|日間に|連休|エントリー$|円?保証$|できる$|共催$|(?:は|が|を|に)、?$|入賞|開催(?:され|します|決定)|합니다|입니다|에서$|부터[,，]?|까지는|열린다|열리고|별도 신청|신청 없|매일 \d+회|앞으로|^\d{1,2}월|^[월화수목금토일]\)|\(일\)에는|요일$|^이번 (?:주|달)$|대회 일정$|まとめ|開催予定|公式.{0,12}こちら|の開催日程")        # 문장 토막도 이름이 아니다
 HEADS = [False]   # 글 가운데 대회마다 소제목이 있는 페이지: 소제목을 이름으로 쓰고 그 아래에서 가장 긴 기간을 고른다
 BLOCKS = ("li", "tr", "article", "section", "div", "p", "td", "a", "dl", "dd", "h1", "h2", "h3", "h4", "h5", "h6", "span", "figure", "button", "time", "strong", "b", "em")
 
@@ -127,7 +127,7 @@ def from_blocks(html, base, today=None, year=None, where=""):
         if not name:                                                           # 칸 안에 이름이 없으면 바로 앞 제목
             h = card.find_previous(["h2", "h3", "h4"] if HEADS[0] else ["h1", "h2", "h3", "h4", "h5"])
             name = clean(h.get_text(" ", strip=True), 140) if h else ""
-        if not name: continue
+        if not name or (HEADS[0] and (FRAG.search(name) or DULL.match(name))): continue
         link = ""
         for q in ([card] if card.name == "a" else []) + card.select("a[href]") + [pp for pp in card.parents if pp.name == "a"][:1]:
             h = q.get("href", "")
@@ -135,6 +135,11 @@ def from_blocks(html, base, today=None, year=None, where=""):
         alts = " ".join(im.get("alt", "") + " " + im.get("title", "") for im in card.select("img[alt],img[title],i[title],span[title]"))[:200]
         out.append(item(name, a, b, link or base, ct, ct + " " + alts, where))
     if HEADS[0]:
+        for h in s.select("h2,h3,h4"):
+            t = clean(h.get_text(" ", strip=True), 160); r = find_ranges(t, today, year)
+            if len(r) == 1 and (r[0][1] - r[0][0]).days >= 1:
+                n = re.sub(r"^[\s】\])）:：|-]+|[\s【\[(（:：|-]+$", "", (t[:r[0][2]] + " " + t[r[0][3]:]).replace("【】", " ").replace("【 】", " ").strip())
+                if len(n) >= 5: out = [x for x in out if x["title"] != t]; out.append(item(n, r[0][0], r[0][1], base, n, n, where))
         best = {}
         for x in out:
             o = best.get(x["title"])

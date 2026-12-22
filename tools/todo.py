@@ -45,7 +45,7 @@ def main():
     rest(L, 25)
     L = cand.get("moved", []); head("3. 날짜가 바뀐 듯한 우리 대회(공식 페이지에서 확인)", len(L))
     for c in cut(L, 20): print(f" - {c['key']}\n   밖: {c['start']}~{c['end']} {c['country']} {c['title'][:80]} · {','.join(c['sources'])} · {' '.join(c['links'][:2])}\n   우리: " + " / ".join(f"{i} {ours.get(i, {}).get('start') or '날짜 미정'}~{ours.get(i, {}).get('end', '')}" for i in c.get("ours", [])))
-    L = cand.get("lost", []); head("4. 주최사 일정에서 사라진 우리 대회(취소·연기 확인)", len(L)); [print(f" - {x['id']} · {x['src']} 에서 {x['last']} 까지 보임") for x in cut(L, 15)]
+    L = cand.get("lost", []); head("4. 주최사 일정에서 사라진 우리 대회(취소·연기 확인)", len(L)); [print(f" - {x['id']} · {x['src']} " + ("에 취소 표시가 붙음" if x.get("why") else f"에서 {x['last']} 까지 보임")) for x in cut(L, 15)]
     for t, tier in (("5. 새 후보: 한국", 0), ("6. 새 후보: 아시아·태평양", 1), ("7. 새 후보: 그 밖의 큰 시리즈", 2)):
         L = [c for c in cand.get("new", []) if c["tier"] == tier]; head(t, len(L)); n = 40 if tier < 2 else 20
         for c in cut(L, n): print(f" - {c['key']}\n   {c['start']}~{c['end']} {c['country']} {c['title'][:90]}" + (f" [{','.join(c['series'])}]" if c["series"] else "") + f" · {','.join(c['sources'])}{' · 주최사 페이지' if c['official'] else ''} · {' '.join(c['links'][:2])}"); facts(c["key"], F)
