@@ -16,7 +16,7 @@ SYM = "(?:" + "|".join(sorted((re.escape(x) for x in [*SIGN, *CODE]), key=len, r
 NUM = r"\d[\d,]*(?:\.\d+)?"
 ROW = re.compile(rf"(?<![\w$€£])(?P<c>{SYM})\s?\$?(?P<b>{NUM})(?:/{SYM}?\s?{NUM})*\s+(?P<name>[A-Z0-9][^$€£₩¥₱]{{2,90}}?)[\s-]*(?:(?P<gc>{SYM})\s?\$?(?P<g>{NUM})\s*(?P<gu>K|M|Million|Billion)?\s*GTD)?\s*\*?\s*(?P<m>Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(?P<d>\d{{1,2}})\s+(?P<n>\d{{1,2}})\s+\$(?P<usd>\d[\d,]*)")
 UNIT = {None: 1, "K": 1e3, "M": 1e6, "Million": 1e6, "Billion": 1e9}
-BIG = 500_000                                                        # 나라 밖 대회는 보장 상금이 미화 50만 달러를 넘는 이벤트가 있는 것만 후보로 올린다
+BIG = 1_000_000                                                      # 아시아 밖의 대회는 보장 상금이 미화 100만 달러 이상인 이벤트가 있는 것만 후보로 올린다. 작은 지역 대회까지 실으면 정작 볼 대회가 묻힌다
 def f(s): x = float(s.replace(",", "")); return int(x) if x == int(x) else x
 
 def rows(text, start, end):
@@ -30,6 +30,11 @@ def rows(text, start, end):
         g = int(f(m["g"]) * UNIT[m["gu"]]) if m["g"] else 0; same = not m["gc"] or SIGN.get(m["gc"], m["gc"]) == cur
         out.append({"name": m["name"].strip(" -"), "cur": cur, "buy": b, "gtd": g if same else 0, "usd": round(g * usd / b) if same else 0, "day": str(d), "days": int(m["n"])})
     return out
+
+PLACE = re.compile(r"'\d\d\s*[-–]\s*[A-Z][a-z]{2}\.? \d{1,2}, '\d\d\s+([A-Z][^()]{2,70}?)\s*\(([^()]{2,50})\)\s*(?:Complete Schedule|Help Card Player)")
+def place(text):
+    """기간 바로 뒤에 적힌 (장소, 도시): Wynn Las Vegas (Las Vegas, NV)"""
+    m = PLACE.search(text); return (C.clean(m[1], 70).replace(" - ", " & "), C.clean(m[2], 50)) if m else ("", "")
 
 def won(n, cur):
     """$150만, €3,500, KRW 22억, TWD 3,000만"""
@@ -66,12 +71,13 @@ def main():
         if o.get("err") or (o.get("st") or 0) >= 400 or not o.get("body"): continue
         title, text = C.page_text(o["body"])
         if C.is_challenge(o, title, text): print("사람 확인 화면이 나와 멈춤"); break
-        L = rows(text, M.d(it[u]["start"]), M.d(it[u]["end"])); g = [r for r in L if r["usd"]]; n += 1; D[u] = {**it[u], "at": td, "n": len(L), "top": max(g, key=lambda r: (r["usd"], r["buy"])) if g else None}
+        L = rows(text, M.d(it[u]["start"]), M.d(it[u]["end"])); g = [r for r in L if r["usd"]]; n += 1; v, ct = place(text); D[u] = {**it[u], "at": td, "venue": v, "at_city": ct, "n": len(L), "top": max(g, key=lambda r: (r["usd"], r["buy"])) if g else None}
     D = {u: {**d, **it.get(u, {})} for u, d in D.items() if u in it or d.get("end", "") >= td}; C.save("state/detail.json", D)
     R = C.load("reports/candidates.json", {}) or {}; up = []
     for c in R.get("new", []) + R.get("local", []):
-        t = next((D[u]["top"] for u in [b["u"] for b in c.get("by", [])] + c["links"] if (D.get(u) or {}).get("top")), None)
-        if t: c["top"] = t
+        d = next((D[u] for u in [b["u"] for b in c.get("by", [])] + c["links"] if u in D), {})
+        if d.get("top"): c["top"] = d["top"]
+        if d.get("venue"): c["at"] = d["venue"] + " · " + d.get("at_city", "")
     for c in list(R.get("local", [])):                                   # 큰 대회는 후보로 올린다
         if (c.get("top") or {}).get("usd", 0) >= BIG and c["days"] >= 4: c["tier"] = 2; R["local"].remove(c); R["new"].append(c); up.append(c["title"])
     if R: C.save("reports/candidates.json", R)

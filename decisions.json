@@ -13,6 +13,13 @@
   "start": "2026-12-12",
   "why": "오늘 끝남"
  },
+ "2026-12-13-pfgt-x-피망-쇼다운-홀덤-cl-2026-본선": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
+  "start": "2026-12-13",
+  "id": "kr-pfgt-pmang-cl-2026"
+ },
  "2026-12-20-jopt-2027-tokyo-01-한국-day1-구로-g-stadium-서울": {
   "do": "dup",
   "on": "2026-12-23",
@@ -69,12 +76,26 @@
   "start": "2027-01-03",
   "id": "center-p-poker-master-5-2027"
  },
+ "2027-01-06-2027-wsop-international-circuit-canada": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "2027 WSOP International Circuit – Canada",
+  "start": "2027-01-06",
+  "id": "wsopc-deerfoot-2027-01"
+ },
  "2027-01-07-ost-2027-1": {
   "do": "skip",
   "on": "2026-12-23",
   "title": "OST 2027.1",
   "start": "2027-01-07",
   "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-01-07-special-event-wpt-prime-taiwan": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "Special Event: WPT Prime Taiwan",
+  "start": "2027-01-07",
+  "id": "wpt-prime-taiwan-2027-01"
  },
  "2027-01-08-spt-u-30-学生ポ-カ-選手権-2026-winter": {
   "do": "skip",
@@ -90,6 +111,27 @@
   "start": "2027-01-10",
   "id": "kr-super-cup-8-jeju-2027"
  },
+ "2027-01-13-tmt": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "TMT",
+  "start": "2027-01-13",
+  "id": "tmt-21-2027"
+ },
+ "2027-01-14-2027-wpt-los-angeles-poker-classic": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "2027 WPT Los Angeles Poker Classic",
+  "start": "2027-01-14",
+  "id": "wpt-lapc-2027"
+ },
+ "2027-01-14-2027-wsop-circuit-california": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "2027 WSOP Circuit – California",
+  "start": "2027-01-14",
+  "id": "wsopc-thunder-valley-2027-01"
+ },
  "2027-01-18-battle-of-malta-heads-to-spain-barcelona-edition-2027-full-s": {
   "do": "dup",
   "on": "2026-12-23",
@@ -104,6 +146,13 @@
   "start": "2027-01-22",
   "why": "일본 지역 점포 연합 대회"
  },
+ "2027-01-22-wpt-prime-캄보디아-챔피언십-2027": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "WPT Prime 캄보디아 챔피언십 2027",
+  "start": "2027-01-22",
+  "id": "wpt-cambodia-2027"
+ },
  "2027-01-23-onyx-hrs": {
   "do": "later",
   "on": "2026-12-23",
@@ -112,6 +161,13 @@
   "why": "참가 방법과 상금을 확인하지 못함",
   "until": "2027-01-02"
  },
+ "2027-01-27-wpt-캄보디아-챔피언십-2027": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "WPT 캄보디아 챔피언십 2027",
+  "start": "2027-01-27",
+  "id": "wpt-cambodia-2027"
+ },
  "2027-01-28-jopt-2027-sapporo-01": {
   "do": "later",
   "on": "2026-12-23",
@@ -119,6 +175,13 @@
   "start": "2027-01-28",
   "why": "JOPT 공식 일정에는 아직 없음",
   "until": "2027-01-02"
+ },
+ "2027-01-28-2027-hpt-premium-7th": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "2027 HPT Premium 7th",
+  "start": "2027-01-28",
+  "id": "kr-hpt-7-2027"
  },
  "2027-02-03-amateras-invitation-amateras-season2": {
   "do": "skip",
@@ -169,12 +232,33 @@
   "start": "2027-03-19",
   "why": "일본 지역 점포 연합 대회"
  },
+ "2027-04-08-2027-aussie-millions-내년-4월-8일-개막-crown-melbourne서-17일간-개최": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "2027 Aussie Millions, 내년 4월 8일 개막…Crown Melbourne서 17일간 개최",
+  "start": "2027-04-08",
+  "id": "aussie-millions-2027"
+ },
  "2027-07-02-rpt-championship-vii": {
   "do": "dup",
   "on": "2026-12-23",
   "title": "RPT Championship VII",
   "start": "2027-07-02",
   "id": "rpt-championship-7-2027"
+ },
+ "2027-08-12-wpt-prime-taiwan-2027-second-special": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "WPT Prime Taiwan 2027 (second special)",
+  "start": "2027-08-12",
+  "id": "wpt-taiwan-2027-08"
+ },
+ "2027-08-12-wpt-taiwan-special-2027-仮称": {
+  "do": "dup",
+  "on": "2026-12-23",
+  "title": "WPT Taiwan Special 2027（仮称）",
+  "start": "2027-08-12",
+  "id": "wpt-taiwan-2027-08"
  },
  "2027-08-31-qpc-autumn-2027": {
   "do": "dup",

@@ -69,19 +69,23 @@ def beside(A, K):
     up = lambda u: u.split("?")[0].rstrip("/").rpartition("/")[0]
     return any(up(x) == up(y) and "/" in up(x) for x in A for y in K if x != y)
 
+def alike(a, k):
+    """같은 대회라는 증거: 같은 페이지, 같은 도시, 이름에 같은 말. 철 이름(winter ...)만 같은 것은 양쪽에 다른 말이 없을 때만 친다. 'Las Vegas (Winter)' 와 'Choctaw (Winter)' 는 다르다"""
+    s = a["x"] & k["x"]; return bool(a["u"] & k["u"] or a["ci"] & k["ci"] or s - SEASON or (s and not (a["x"] - SEASON and k["x"] - SEASON)))
+
 def apart(a, k):
     """같은 시리즈가 비슷한 때 열더라도 다른 대회라는 증거: 나라나 도시가 다르거나, 주최사 사이트에 페이지가 따로 있다"""
-    if a["u"] & k["u"] or a["x"] & k["x"] or a["ci"] & k["ci"]: return False
+    if alike(a, k): return False
     return bool(a["ci"] and k["ci"]) or bool(a["c"] and k["c"] and a["c"] != k["c"]) or beside(a["u"], k["u"])
 
 def clash(a, k):
     """어느 대회인지 가려 주는 말이 양쪽에 다 있는데 하나도 겹치지 않는다: 'WPT Seminole' 과 'WPT Cambodia'"""
-    return bool(a["x"] and k["x"]) and not (a["x"] & k["x"] or a["ci"] & k["ci"] or a["u"] & k["u"])
+    return bool(a["x"] and k["x"]) and not alike(a, k)
 
 def grade(a, k):
     """a: 후보, k: 우리 일정 → (known 이미 있음 / moved 날짜가 달라진 듯 / '' 다른 대회, 확실한 정도 0~2)"""
     if a["c"] and k["c"] and a["c"] != k["c"] and not a["ci"] & k["ci"]: return "", 0
-    tk, bk = a["t"] & k["t"], a["b"] & k["b"]; sure = 2 if a["u"] & k["u"] or a["x"] & k["x"] or a["ci"] & k["ci"] else 1
+    tk, bk = a["t"] & k["t"], a["b"] & k["b"]; sure = 2 if alike(a, k) else 1
     if not k["s"]:                                             # 우리 쪽이 날짜 미정: 이름이 거의 같으면 날짜가 나온 것
         yr = re.findall(r"(?<!\d)20\d\d(?!\d)", k["nm"]); side = lambda p: bool(re.search(r"circuit|서킷|prime|프라임", p["nm"], re.I))      # 'WSOP 2027' 과 'WSOP Circuit 라스베이거스' 는 다른 대회다
         return ("moved", 2) if bk and sure == 2 and a["s"] and (not yr or str(a["s"].year) in yr) and side(a) == side(k) and abs((a["s"] - dt.date.today()).days) < 560 else ("", 0)
@@ -92,6 +96,8 @@ def grade(a, k):
     if a["b"] and k["b"] and not bk and (len(tk) < 2 or len(tk) / len(a["t"] | k["t"]) < 0.5): return "", 0      # 서로 다른 시리즈: 'Triton ONE Jeju' 와 'R1 러너원(RUNNER ONE)' 처럼 낱말 하나가 우연히 같은 것
     if ds <= 2 and de <= 3 and (tk or (a["c"] and a["c"] == k["c"] and not a["b"] and not k["b"] and a["city"] & k["city"])): return "known", sure
     if tk and inter >= max(1, short * 0.5) and a["c"] == k["c"] and (len(tk) >= 2 or ds <= 4): return "known", sure
+    la, lk = (a["e"] - a["s"]).days, (k["e"] - k["s"]).days
+    if abs(la - lk) > max(3, max(la, lk) * 0.5): return "", 0           # 날짜가 옮겨져도 길이는 비슷하다. 하루짜리 경기는 옮겨진 대회가 아니다
     if a["u"] & k["u"] and ds <= 120 and bk: return "moved", 2          # 같은 페이지인데 날짜가 달라졌다
     if bk and a["ci"] & k["ci"] and ds <= 75 and a["s"].year == k["s"].year and not a["x"] - k["x"]: return "moved", 2                   # 같은 시리즈, 같은 도시. 이름에 다른 말이 없다
     if (bk or not a["b"]) and tk and a["t"] and k["t"] and not apart(a, k):

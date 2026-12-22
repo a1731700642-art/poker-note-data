@@ -181,7 +181,7 @@ def readied(raw):
 
 def sift(raw, ours, decided, seen, listed, today):
     """읽은 것을 같은 대회끼리 묶고 우리 일정과 견준다 → 새 후보(new), 날짜가 달라진 우리 대회(moved), 지역 대회(local), 취소 표시가 붙은 것(gone), 이미 있는 수(known), 읽은 것 전부(dump), 같은 대회로 보고 넘겼지만 이름이 다른 것(doubt)"""
-    td = str(today); known = [M.prep(e) for e in ours]
+    td = str(today); known = [M.prep(e) for e in ours]; big = {s["id"] for s in M.series() if s.get("big")}
     lim = today + dt.timedelta(days=560); groups = []; dump = []                                               # 앞으로 18개월 안의 것만
     L = []
     for x in raw:
@@ -229,15 +229,17 @@ def sift(raw, ours, decided, seen, listed, today):
              "series": sorted(set().union(*[p["b"] for p in g["p"]])), "sources": srcs, "links": links[:4], "official": any(q["role"] == "official" for q in xs), "days": (M.d(x["end"]) - M.d(x["start"])).days + 1}
         if "known" in res.values():
             n_known += 1; q = max(g["p"][:8], key=lambda p: len(p["x"]) + len(p["ci"]))
-            if sure < 2 and (q["x"] or q["ci"]) and not M.verdict(c, decided): doubt.append({**{k: c[k] for k in ("key", "title", "start", "end", "country", "sources", "links")}, "ours": [i for i, r in res.items() if r == "known"][:3]})      # 시리즈와 날짜만 맞고 이름은 다르다
+            if sure < 2 and (q["x"] or q["ci"]) and N.good(N.tidy(c["title"]), {}, []) and not M.verdict(c, decided): doubt.append({**{k: c[k] for k in ("key", "title", "start", "end", "country", "sources", "links")}, "ours": [i for i, r in res.items() if r == "known"][:3]})      # 시리즈와 날짜만 맞고 이름은 다르다
             continue
         ks = {C.key_of(q["title"], q["start"]) for q in xs}; c["first"] = min(seen.get(k) or td for k in ks)      # 자료처마다 이름이 달라도 처음 본 날은 하나로 센다
         for k in ks: seen[k] = c["first"]
         c["by"] = [{"src": q["src"], "role": q["role"], "ser": q["ser"], "low": q["low"], "t": q["title"], "s": q["start"], "e": q["end"], "c": q["country"], "u": q["link"], **({"old": True} if q.get("old") else {})} for q in xs[:10]]
         if M.closed(c, decided, td): continue
         if "moved" in res.values(): c["ours"] = [i for i, r in res.items() if r == "moved"][:3]; moved.append(c); continue
-        c["tier"] = 0 if c["region"] == "KR" else 1 if c["region"] == "AS" else 2 if c["series"] else 3
+        # 0 한국, 1 아시아·태평양, 2 그 밖의 이름난 투어와 공식 사이트에서 본 아는 시리즈, 3 지역 대회. 3 이라도 보장 상금이 크면 detail.py 가 2 로 올린다
+        c["tier"] = 0 if c["region"] == "KR" else 1 if c["region"] == "AS" else 2 if set(c["series"]) & big or (c["official"] and c["series"]) else 3
         if any(q.get("low") for q in xs) and c["region"] not in ("KR", "AS"): c["tier"] = 3                          # 지역 대회가 많은 곳에서만 보인 것
+        if M.d(c["end"]) <= today + dt.timedelta(days=1): c["tier"] = 3                                              # 거의 끝난 대회
         if c["days"] == 1 and c["tier"] > 0: c["tier"] = 3                       # 해외의 하루짜리는 큰 대회 안의 한 경기인 경우가 대부분이다
         (local if c["tier"] == 3 else cand).append(c)
     cand.sort(key=lambda c: (c["tier"], -len(c["sources"]), c["start"])); local.sort(key=lambda c: (c["start"], c["title"]))
