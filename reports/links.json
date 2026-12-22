@@ -1,19 +1,10 @@
 {
- "at": "2026-12-23 03:49:56+09:00",
+ "at": "2026-12-23 03:59:37+09:00",
  "count": {
   "ok": 153,
   "robots": 2
  },
  "problems": [
-  {
-   "u": "https://australianpokertour.com.au/SeriesDetail?id=6a39dc1d6c2b79d538560ea4",
-   "state": "check",
-   "why": "대회 페이지에 이름도 날짜도 안 나옴",
-   "events": [
-    "australian-poker-tour-melbourne-2027-01"
-   ],
-   "start": "2027-01-08"
-  },
   {
    "u": "https://mpj-portal.jp/pps/",
    "state": "check",
