@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main                    # 앞 작업을 기다리는 사이에 쌓인 기록까지 받는다
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
