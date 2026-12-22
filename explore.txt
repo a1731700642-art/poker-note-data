@@ -1,5 +1,10 @@
 # 새 자료처를 등록하기 전에 여기 적어 올리면 reports/explore.json 에 읽히는지 나온다
-https://bsop.com.br/proximas-etapas/ find=2027
-https://www.cardplayer.com/poker-tournaments/monthly/2027/01 find=korea|taiwan|vietnam|japan|philippines
-https://www.cardplayer.com/poker-tournaments/monthly/2027/02 find=korea|taiwan|vietnam|japan|philippines
-https://www.cardplayer.com/poker-tournaments/monthly/2027/03 find=korea|taiwan|vietnam|japan|philippines
+https://www.cardplayer.com/poker-tournaments/1788000-2027-borgata-winter-open find=guarant|gtd|prize_pool|main_event
+https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions find=guarant|gtd|prize_pool|main_event
+https://www.cardplayer.com/poker-tournaments/1788020-2027-world-cup-of-cards find=guarant|gtd|prize_pool|main_event
+https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2 find=guarant|gtd|prize_pool|main_event
+https://www.cardplayer.com/poker-tournaments/1776895-2027-balkan-poker-championship find=guarant|gtd|prize_pool|main_event
+https://www.cardplayer.com/poker-tournaments/1788022-2027-kpc-january-poker-series find=guarant|gtd|prize_pool|main_event
+https://www.cardplayer.com/poker-tournaments/monthly/2027/04 find=korea
+https://www.cardplayer.com/poker-tournaments/monthly/2027/06 find=korea
+https://www.cardplayer.com/poker-tournaments/monthly/2027/10 find=korea
