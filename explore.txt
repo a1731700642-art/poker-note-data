@@ -1,41 +1,21 @@
 # 한 줄에 하나: 주소 [js|rss|sitemap]
-https://somuchpoker.com/poker-calendar/2027
-https://www.pokercalendar.asia/
-https://playreddragon.com/
-https://www.useriespoker.com/
-https://www.appt.com/
-https://www.pokerstarslive.com/appt/
-https://www.pokerstarslive.com/appt/manila/
-https://www.pokerstarslive.com/ept/
-https://www.pokerstarslive.com/festival/
-https://acepokerleague.com/series/ js
-https://www.kpcpoker.com/seriesPlus.jhtml
-https://www.kpcpoker.com/seriesTournament.jhtml?leagueId=a08a683d-b1db-4d7e-b160-7723848140f0&lang=en js
-https://godsofpoker.com/series
-https://www.kings-resort.com/poker
-https://meritpoker.com/tournament-calendar/
-https://www.unibetopen.com/events/
-https://bsop.com.br/proximas-etapas/
-https://nippon-series.jp/
-https://www.aussiemillions.com/
-https://www.crownmelbourne.com.au/casino/poker/aussie-millions
-https://msptpoker.com/
-https://www.pokernews.com/live-reporting/upcoming.htm
-https://www.pokernews.com/poker-tournaments/
-https://www.cardplayer.com/poker-tournaments
+https://pubfelt.com/event/
+https://pubfelt.com/event/app-qualifiers/
+https://pubfelt.com/
+https://pubfelt.com/sitemap.xml sitemap
+https://playreddragon.com/series-schedule.html
+https://www.khgames.co.kr/rss/allArticle.xml rss
+https://www.gameple.co.kr/rss/allArticle.xml rss
+https://www.gamevu.co.kr/rss/allArticle.xml rss
+https://www.mhnse.com/rss/allArticle.xml rss
+https://www.ilovepcbang.com/rss/allArticle.xml rss
+https://www.todaymild.com/rss/allArticle.xml rss
+https://news.google.com/rss/search?q=%ED%99%80%EB%8D%A4+%EB%8C%80%ED%9A%8C&hl=ko&gl=KR&ceid=KR:ko rss
+https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4+%EB%8C%80%ED%9A%8C&format=rss rss
+https://acepokerleague.com/ko/event/?series_id=32 js
+https://wpl.winjoygame.com/holdem-masters-10
 https://metrocardclub.com/big-events/
-https://www.irishpokeropen.com/schedule/
-https://www.bluffcatch.com/en/tournaments js
-https://www.holdemmaster.com/tournaments
-https://japanopenpoker.com/events/
-https://hangamepokertour.com/
-https://runnerpoker.com/ko/tournaments js
-https://www.gukpt.com/schedule
-https://www.wsop.com/europe/
-https://www.pokernews.com/tours/apt/
-https://www.pokernews.com/tours/wsop-circuit/
-https://www.poker.org/poker-tours/
-https://light-three.com/pokerevent-world-japan/
-https://www.theasianpokertour.com/
-https://infinitypoker.co/editions
-https://player.pokerasiamanager.com/en/tournaments js
+https://infinitypoker.co/
+https://www.kpcpoker.com/ js
+https://meritpoker.com/tournament-calendar/
+https://www.pokernews.com/live-reporting/upcoming.htm
