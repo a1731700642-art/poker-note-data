@@ -1,716 +1,256 @@
 {
- "at": "2026-12-23 02:00:55+09:00",
+ "at": "2026-12-23 02:03:12+09:00",
  "pages": [
   {
-   "u": "https://pubfelt.com/event/",
-   "bits": [],
-   "st": 200,
-   "ok": true,
-   "why": "",
-   "by": "글",
-   "final": "https://pubfelt.com/event/",
-   "title": "12월~1월 국내 오프라인 홀덤 대회 장소·일정 정리 | 펍펠트",
-   "text": 6260,
-   "n": 10,
-   "items": [
-    [
-     "R1 본선",
-     "2026-12-05",
-     "2026-12-13",
-     "한국",
-     "https://pubfelt.com/event/r1-2026/"
-    ],
-    [
-     "제9회 WPL 홀덤 마스터스",
-     "2026-10-02",
-     "2026-12-13",
-     "한국",
-     "https://pubfelt.com/event/wpl-masters-9/"
-    ],
-    [
-     "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
-     "2026-12-13",
-     "2026-12-28",
-     "한국",
-     "https://pubfelt.com/event/pfgt-cl-2026/"
-    ],
-    [
-     "APL Winter Games 2026",
-     "2026-12-23",
-     "2026-12-27",
-     "",
-     "https://pubfelt.com/event/apl-winter-2026/"
-    ],
-    [
-     "제7회 HPT 메인",
-     "2027-01-28",
-     "2027-01-31",
-     "",
-     "https://pubfelt.com/event/hpt-7/"
-    ],
-    [
-     "제9회 WPL 홀덤 마스터스는 10월 2일에 시작했고, 표의 기간은 대회 전체다. ‘파이널 주간’은 사흘이다. JOPT 기간 ",
-     "2026-12-11",
-     "2026-12-13",
-     "일본",
-     "https://pubfelt.com/event/"
-    ],
-    [
-     "12월 20일(일)에는 구로 G-STADIUM에서",
-     "2027-01-02",
-     "2027-01-03",
-     "한국",
-     "https://pubfelt.com/event/"
-    ],
-    [
-     "12월 셋째 주부터, 구로·시흥·광진",
-     "2026-12-23",
-     "2026-12-27",
-     "",
-     "https://pubfelt.com/event/"
-    ],
-    [
-     "토)까지는 야자수 서울센터에서 제10회 WPL 메인 DAY1이 13번 열린다. 23~27일에는 세종대 광개토관의 APL과 야자",
-     "2026-12-20",
-     "2027-01-02",
-     "한국",
-     "https://pubfelt.com/event/"
-    ],
-    [
-     "1월, 광진과 종로",
-     "2027-01-28",
-     "2027-01-31",
-     "한국",
-     "https://pubfelt.com/events/2027-01/"
-    ]
+   "u": "https://kphf.co.kr/tournament-series",
+   "bits": [
+    "대회 시리즈를 확인하고 참가 신청을 시작해보세요. 진행중 KPHF 26년 하반기 2026-07-01 ~ 2026-12-31 총 GTD - 메인 이벤트 G",
+    "참가 신청을 시작해보세요. 진행중 KPHF 26년 하반기 2026-07-01 ~ 2026-12-31 총 GTD - 메인 이벤트 GTD - 진행중 KPHF",
+    "12-31 총 GTD - 메인 이벤트 GTD - 진행중 KPHF PFGT 상반기 2026-06-13 ~ 2026-06-30 총 GTD 370,000,00",
+    " 메인 이벤트 GTD - 진행중 KPHF PFGT 상반기 2026-06-13 ~ 2026-06-30 총 GTD 370,000,000 메인 이벤트 GTD "
    ],
-   "hints": [
-    [
-     "이번 주 일정",
-     "https://pubfelt.com/this-week/"
-    ],
-    [
-     "대회",
-     "https://pubfelt.com/event/"
-    ],
-    [
-     "대회장",
-     "https://pubfelt.com/venue/"
-    ],
-    [
-     "R1 본선",
-     "https://pubfelt.com/event/r1-2026/"
-    ],
-    [
-     "제10회 WPL 홀덤 마스터스",
-     "https://pubfelt.com/event/wpl-masters-10/"
-    ],
-    [
-     "제9회 WPL 홀덤 마스터스",
-     "https://pubfelt.com/event/wpl-masters-9/"
-    ],
-    [
-     "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
-     "https://pubfelt.com/event/pfgt-cl-2026/"
-    ],
-    [
-     "JOPT 2027 Tokyo #01 한국 DAY1",
-     "https://pubfelt.com/event/jopt-tokyo-01-kr/"
-    ],
-    [
-     "APL Winter Games 2026",
-     "https://pubfelt.com/event/apl-winter-2026/"
-    ],
-    [
-     "제7회 HPT 메인",
-     "https://pubfelt.com/event/hpt-7/"
-    ],
-    [
-     "2027년 1월 홀덤 대회 일정",
-     "https://pubfelt.com/events/2027-01/"
-    ],
-    [
-     "처음 오프라인 대회 나가기",
-     "https://pubfelt.com/event/first-tournament/"
-    ],
-    [
-     "예선이 열리는 앱 4곳",
-     "https://pubfelt.com/event/app-qualifiers/"
-    ],
-    [
-     "무료 홀덤 토너먼트 정리",
-     "https://pubfelt.com/event/freeroll/"
-    ],
-    [
-     "홀덤펍·모바일 비교",
-     "https://pubfelt.com/event/pub-vs-mobile/"
-    ],
-    [
-     "12월 일정",
-     "https://pubfelt.com/events/2026-12/"
-    ],
-    [
-     "1월 일정",
-     "https://pubfelt.com/events/2027-01/"
-    ],
-    [
-     "온라인 예선이 붙은 대회",
-     "https://pubfelt.com/event/qualifiers/"
-    ],
-    [
-     "R1 시즌2",
-     "https://pubfelt.com/event/r1-season2/"
-    ],
-    [
-     "진행 중 제10회 WPL 홀덤 마스터스 야자수 서울센터",
-     "https://pubfelt.com/event/wpl-masters-10/"
-    ],
-    [
-     "01.28 시작 제7회 HPT 메인 HW 컨벤션센터",
-     "https://pubfelt.com/event/hpt-7/"
-    ],
-    [
-     "다음 글 · 우승 기록 국내 오프라인 홀덤 대회 우승 기록 정리 HPT 1~6회와 WPL ",
-     "https://pubfelt.com/results/"
-    ],
-    [
-     "RSS",
-     "https://pubfelt.com/events/feed.xml"
-    ]
-   ],
-   "ext": [
-    "acepokerleague.com",
-    "hangamepokertour.com",
-    "japanopenpoker.com",
-    "kphf.co.kr",
-    "news.seoul.go.kr",
-    "runnerpoker.com",
-    "wpl.winjoygame.com",
-    "www.data.go.kr"
-   ]
-  },
-  {
-   "u": "https://pubfelt.com/event/app-qualifiers/",
-   "bits": [],
-   "st": 200,
-   "ok": true,
-   "why": "",
-   "by": "글",
-   "final": "https://pubfelt.com/event/app-qualifiers/",
-   "title": "홀덤 대회 예선 열리는 앱, 새틀라이트 일정 | 펍펠트",
-   "text": 4641,
-   "n": 8,
-   "items": [
-    [
-     "제7회 HPT 메인",
-     "2027-01-28",
-     "2027-01-31",
-     "",
-     "https://pubfelt.com/event/hpt-7/"
-    ],
-    [
-     "제10회 WPL 홀덤 마스터스",
-     "2027-12-07",
-     "2027-12-31",
-     "한국",
-     "https://pubfelt.com/event/wpl-masters-10/"
-    ],
-    [
-     "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
-     "2026-12-13",
-     "2026-12-28",
-     "",
-     "https://pubfelt.com/event/pfgt-cl-2026/"
-    ],
-    [
-     "JOPT 2027 Tokyo #01 한국 DAY1",
-     "2027-11-04",
-     "2027-12-19",
-     "한국",
-     "https://pubfelt.com/event/jopt-tokyo-01-kr/"
-    ],
-    [
-     "R1 본선",
-     "2026-12-05",
-     "2026-12-13",
-     "한국",
-     "https://pubfelt.com/event/r1-2026/"
-    ],
-    [
-     "대회별 앱 예선 기간과 마감 상태",
-     "2026-11-02",
-     "2026-12-11",
-     "",
-     "https://pubfelt.com/event/app-qualifiers/"
-    ],
-    [
-     "제10회 WPL 홀덤 마스터스",
-     "2026-12-20",
-     "2027-01-02",
-     "",
-     "https://pubfelt.com/event/app-qualifiers/"
-    ],
-    [
-     "R1 본선",
-     "2026-12-01",
-     "2026-12-11",
-     "",
-     "https://pubfelt.com/event/app-qualifiers/"
-    ]
-   ],
-   "hints": [
-    [
-     "이번 주 일정",
-     "https://pubfelt.com/this-week/"
-    ],
-    [
-     "대회",
-     "https://pubfelt.com/event/"
-    ],
-    [
-     "대회장",
-     "https://pubfelt.com/venue/"
-    ],
-    [
-     "제7회 HPT 메인",
-     "https://pubfelt.com/event/hpt-7/"
-    ],
-    [
-     "제10회 WPL 홀덤 마스터스",
-     "https://pubfelt.com/event/wpl-masters-10/"
-    ],
-    [
-     "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
-     "https://pubfelt.com/event/pfgt-cl-2026/"
-    ],
-    [
-     "JOPT 2027 Tokyo #01 한국 DAY1",
-     "https://pubfelt.com/event/jopt-tokyo-01-kr/"
-    ],
-    [
-     "R1 본선",
-     "https://pubfelt.com/event/r1-2026/"
-    ],
-    [
-     "온라인 예선이 붙은 12월~1월 오프라인 홀덤 대회",
-     "https://pubfelt.com/event/qualifiers/"
-    ],
-    [
-     "01.28 시작 제7회 HPT 메인 HW 컨벤션센터",
-     "https://pubfelt.com/event/hpt-7/"
-    ],
-    [
-     "진행 중 제10회 WPL 홀덤 마스터스 야자수 서울센터",
-     "https://pubfelt.com/event/wpl-masters-10/"
-    ],
-    [
-     "진행 중 PFGT x 피망 쇼다운 홀덤 CL 2026 본선 KIMS",
-     "https://pubfelt.com/event/pfgt-cl-2026/"
-    ],
-    [
-     "다음 글 · 대회 처음 오프라인 홀덤 대회 나가기: 참가 방법·신분증·규칙 대회별 나이·신",
-     "https://pubfelt.com/event/first-tournament/"
-    ],
-    [
-     "RSS",
-     "https://pubfelt.com/events/feed.xml"
-    ]
-   ],
-   "ext": [
-    "hangamepokertour.com",
-    "m.pmang.com",
-    "news.seoul.go.kr",
-    "r1-series.com",
-    "runnerpoker.com",
-    "wpl.winjoygame.com",
-    "www.data.go.kr",
-    "www.pokergosu.com"
-   ]
-  },
-  {
-   "u": "https://pubfelt.com/",
-   "bits": [],
-   "st": 200,
-   "ok": true,
-   "why": "",
-   "by": "글",
-   "final": "https://pubfelt.com/",
-   "title": "홀덤펍 지도·대회 장소와 이번 주 일정 | 펍펠트",
-   "text": 5303,
-   "n": 8,
-   "items": [
-    [
-     "12월 23일 수요일",
-     "2026-12-21",
-     "2026-12-27",
-     "",
-     "https://pubfelt.com/"
-    ],
-    [
-     "APL Winter Games 2026 광진 세종대 광개토관",
-     "2026-12-23",
-     "2026-12-27",
-     "한국",
-     "https://pubfelt.com/event/apl-winter-2026/"
-    ],
-    [
-     "PFGT x 피망 쇼다운 홀덤 CL 2026 본선 시흥 거북섬 KIMS",
-     "2026-12-13",
-     "2026-12-28",
-     "",
-     "https://pubfelt.com/event/pfgt-cl-2026/"
-    ],
-    [
-     "제10회 WPL 홀덤 마스터스 광진 야자수 서울센터",
-     "2026-12-07",
-     "2027-01-03",
-     "한국",
-     "https://pubfelt.com/event/wpl-masters-10/"
-    ],
-    [
-     "JOPT 2027 Tokyo #01 한국 DAY1 구로 G-STADIUM 서울",
-     "2026-12-20",
-     "2027-01-03",
-     "한국",
-     "https://pubfelt.com/event/jopt-tokyo-01-kr/"
-    ],
-    [
-     "R1 시즌2 구로 G-STADIUM 서울",
-     "2027-02-25",
-     "2027-03-07",
-     "한국",
-     "https://pubfelt.com/event/r1-season2/"
-    ],
-    [
-     "제7회 HPT 메인 종로 HW 컨벤션센터",
-     "2027-01-28",
-     "2027-01-31",
-     "",
-     "https://pubfelt.com/event/hpt-7/"
-    ],
-    [
-     "해외 포커 씬",
-     "2026-12-01",
-     "2026-12-07",
-     "바하마",
-     "https://pubfelt.com/news/"
-    ]
-   ],
-   "hints": [
-    [
-     "이번 주 일정",
-     "https://pubfelt.com/this-week/"
-    ],
-    [
-     "대회",
-     "https://pubfelt.com/event/"
-    ],
-    [
-     "대회장",
-     "https://pubfelt.com/venue/"
-    ],
-    [
-     "이번 주 일정 전체",
-     "https://pubfelt.com/this-week/"
-    ],
-    [
-     "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
-     "https://pubfelt.com/event/pfgt-cl-2026/"
-    ],
-    [
-     "APL Winter Games 2026",
-     "https://pubfelt.com/event/apl-winter-2026/"
-    ],
-    [
-     "전체 대회 일정 캘린더에 추가(.ics)",
-     "https://pubfelt.com/cal/all.ics"
-    ],
-    [
-     "일정 바뀜 RSS",
-     "https://pubfelt.com/events/feed.xml"
-    ],
-    [
-     "12월 날짜순 일정",
-     "https://pubfelt.com/events/2026-12/"
-    ],
-    [
-     "1월 날짜순 일정",
-     "https://pubfelt.com/events/2027-01/"
-    ],
-    [
-     "예선 총정리 · 2026.12.09 온라인 예선이 붙은 12월~1월 오프라인 홀덤 대회 대",
-     "https://pubfelt.com/event/qualifiers/"
-    ],
-    [
-     "R1 시즌2",
-     "https://pubfelt.com/event/r1-season2/"
-    ],
-    [
-     "예선 총정리",
-     "https://pubfelt.com/event/qualifiers/"
-    ],
-    [
-     "처음 대회 나가기",
-     "https://pubfelt.com/event/first-tournament/"
-    ],
-    [
-     "대회 장소·일정 정리",
-     "https://pubfelt.com/event/"
-    ],
-    [
-     "제10회 WPL 홀덤 마스터스",
-     "https://pubfelt.com/event/wpl-masters-10/"
-    ],
-    [
-     "JOPT 2027 Tokyo #01 한국 DAY1",
-     "https://pubfelt.com/event/jopt-tokyo-01-kr/"
-    ],
-    [
-     "제7회 HPT 메인",
-     "https://pubfelt.com/event/hpt-7/"
-    ],
-    [
-     "대회 · 12.09 홀덤 대회 예선이 열리는 앱 4곳, 대회별 일정과 티켓 규칙",
-     "https://pubfelt.com/event/app-qualifiers/"
-    ],
-    [
-     "대회 · 12.09 처음 오프라인 홀덤 대회 나가기: 참가 방법·신분증·규칙",
-     "https://pubfelt.com/event/first-tournament/"
-    ],
-    [
-     "대회 · 12.09 무료 홀덤 토너먼트(프리롤)는 어디서 열리나, 12월 앱별 정리",
-     "https://pubfelt.com/event/freeroll/"
-    ],
-    [
-     "대회 · 12.09 홀덤펍·대회장 토너먼트와 모바일 홀덤은 무엇이 다른가",
-     "https://pubfelt.com/event/pub-vs-mobile/"
-    ],
-    [
-     "RSS",
-     "https://pubfelt.com/events/feed.xml"
-    ]
-   ],
-   "ext": [
-    "acepokerleague.com",
-    "hangamepokertour.com",
-    "kphf.co.kr",
-    "news.seoul.go.kr",
-    "r1-series.com",
-    "runnerpoker.com",
-    "wpl.winjoygame.com",
-    "www.data.go.kr",
-    "www.pokerstarslive.com",
-    "www.wsop.com"
-   ]
-  },
-  {
-   "u": "https://pubfelt.com/sitemap.xml",
-   "st": 200,
-   "why": "",
-   "final": "https://pubfelt.com/sitemap.xml",
-   "n": 61,
-   "subs": [],
-   "items": [
-    "https://pubfelt.com/",
-    "https://pubfelt.com/map/",
-    "https://pubfelt.com/map/gyeonggi/",
-    "https://pubfelt.com/map/seoul/",
-    "https://pubfelt.com/map/busan/",
-    "https://pubfelt.com/map/gyeongnam/",
-    "https://pubfelt.com/map/daegu/",
-    "https://pubfelt.com/map/jeonnam-gwangju/"
-   ]
-  },
-  {
-   "u": "https://playreddragon.com/series-schedule.html",
-   "bits": [],
    "st": 200,
    "ok": true,
    "why": "",
    "by": "글+화면",
-   "final": "https://playreddragon.com/series-schedule.html",
-   "title": "Jeju Poker Festival Event Schedule",
-   "text": 1664,
-   "n": 0,
-   "items": [],
-   "hints": [
+   "final": "https://kphf.co.kr/tournament-series",
+   "title": "KPHF 대회 시리즈",
+   "text": 761,
+   "n": 1,
+   "items": [
     [
-     "Poker Tour",
-     "https://playreddragon.com/poker-tour.html"
-    ],
-    [
-     "Series Schedule",
-     "https://playreddragon.com/series-schedule.html"
-    ],
-    [
-     "About Red Dragon",
-     "https://playreddragon.com/about-red-dragon-poker-tour.html"
-    ],
-    [
+     "대회 시리즈",
+     "2026-06-13",
+     "2026-06-30",
      "",
-     "https://playreddragon.com/pdf/EN-Taiwan-Schedule.pdf"
-    ],
-    [
-     "",
-     "https://playreddragon.com/RDPT/jeju-poker-festival-2026.html"
-    ],
-    [
-     "",
-     "https://playreddragon.com/jeju-poker-fest-series-schedule-2024.html"
-    ],
-    [
-     "SOCIAL EVENT",
-     "https://playreddragon.com/social-event.html"
-    ],
-    [
-     "",
-     "https://playreddragon.com/social-event.html"
+     "https://kphf.co.kr/tournament-series"
     ]
    ],
-   "ext": [
-    "somuchpoker.com",
-    "t.me",
-    "www.facebook.com",
-    "www.flickr.com",
-    "www.instagram.com",
-    "www.twitch.tv",
-    "www.youtube.com",
-    "x.com"
-   ]
+   "hints": [],
+   "ext": []
   },
   {
-   "u": "https://www.khgames.co.kr/rss/allArticle.xml",
-   "st": 200,
-   "why": "",
-   "final": "https://www.khgames.co.kr/rss/allArticle.xml",
-   "n": 50,
-   "items": [
-    "비트코인 상승 전환 아직 멀었나 ‘예상 시점은’",
-    "넥슨코리아, 강대현·이승면 공동대표 체제 전환",
-    "‘일곱 개의 대죄: Origin’, 23일 연말 업데이트 프리뷰 방송",
-    "[게임스토커] ‘저가 매수세’ 네오리진↑, ‘고점 부담’ 썸에이지↓",
-    "‘RF 온라인 넥스트’, 퍼니셔 개편 및 겨울 축제 개최",
-    "30일 안에 마을을 구하라! ‘30 Days Hero’ 스팀 페이지 공개"
-   ]
-  },
-  {
-   "u": "https://www.gameple.co.kr/rss/allArticle.xml",
-   "st": 200,
-   "why": "",
-   "final": "https://www.gameple.co.kr/rss/allArticle.xml",
-   "n": 50,
-   "items": [
-    "잘 만든 클래스 하나, MMORPG 흥행 '게임 체인저'",
-    "실버 팰리스, 시간·재화 모두 아끼는 내실 꿀팁 6가지",
-    "[12월 22일] RF 온라인 넥스트, ‘홀리데이 페스티벌’ 업데이트 등 게임 업계 핫클립",
-    "2주 만에 게임 두 편 뚝딱... 오픈AI 'GPT-에이다'에 충격",
-    "넥슨코리아, 강대현 연임·이승면 공동대표 내정",
-    "내 딜러 조합은? 아주르 프로밀리아 핵심 6종 파티 총정리"
-   ]
-  },
-  {
-   "u": "https://www.gamevu.co.kr/rss/allArticle.xml",
-   "st": 200,
-   "why": "",
-   "final": "https://www.gamevu.co.kr/rss/allArticle.xml",
-   "n": 50,
-   "items": [
-    "Arknights: Endfield Review – An Anime-Style RPG on a New Planetary Frontier",
-    "레벨 인피니트 ‘아토믹 하트: 더 큐브’, 맵이 돌면 전장이 바뀐다",
-    "젠지, 2026 시즌 끝으로 '배틀그라운드' 팀 운영 중단",
-    "[게임뉴스] 펄어비스 및 원체인 소식 외",
-    "넥슨코리아, 개발 강대현·재무 이승면 공동대표 체제로 개편",
-    "[영상] 시네마틱 공개한 드로이얀M, 사전예약 실시"
-   ]
-  },
-  {
-   "u": "https://www.mhnse.com/rss/allArticle.xml",
-   "st": 404,
-   "why": "",
-   "final": "https://www.mhnse.com/rss/allArticle.xml",
-   "n": 0,
-   "items": []
-  },
-  {
-   "u": "https://www.ilovepcbang.com/rss/allArticle.xml",
-   "st": 200,
-   "why": "",
-   "final": "https://www.ilovepcbang.com/rss/allArticle.xml",
-   "n": 10,
-   "items": [
-    "웨이브, 크리스마스·연말 추천작 공개… 신작부터 시상식까지 ‘풍성’",
-    "코로나 피해 자영업자 1억 원 미만 장기연체, 일괄 매입해 빚 줄인다",
-    "넥슨, 자사 게임 20종에서 크리스마스 이벤트 진행",
-    "‘일곱 개의 대죄: 오리진’ 23일 공식 방송서 대규모 업데이트 소개",
-    "겨울 방학 시즌 개막… 고3 ‘야간출입 경보’는 12월 31일까지",
-    "토스인컴-소진공, 소상공인 정책지원 문턱 낮춘다"
-   ]
-  },
-  {
-   "u": "https://www.todaymild.com/rss/allArticle.xml",
-   "st": 200,
-   "why": "",
-   "final": "https://www.todaymild.com/rss/allArticle.xml",
-   "n": 50,
-   "items": [
-    "대웅제약, 노안 시력 개선 점안제 '니어에이드' 국내 허가 획득",
-    "빙그레, 해리포터 협업 신제품 '끌레도르 호그와트 기숙사 배정 모자' 출시",
-    "호반 '리솜리조트' 스플라스 리솜 '솜니아' 키즈룸 오픈",
-    "DK센텔리안, 프리미엄 덴탈케어 치약 '윈플렉스 불소·화이트' 출시",
-    "한국투자증권, MTS 잔고 화면 전면 개편 \"AI 투자정보 서비스 확대\"",
-    "하나증권 '하나증권V' 출시 '메가 경품 페스티벌' 경품 페스티벌 성료"
-   ]
-  },
-  {
-   "u": "https://news.google.com/rss/search?q=%ED%99%80%EB%8D%A4+%EB%8C%80%ED%9A%8C&hl=ko&gl=KR&ceid=KR:ko",
-   "st": null,
-   "why": "로봇 금지",
-   "final": "",
-   "n": 0,
-   "items": []
-  },
-  {
-   "u": "https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4+%EB%8C%80%ED%9A%8C&format=rss",
-   "st": 200,
-   "why": "",
-   "final": "https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4+%EB%8C%80%ED%9A%8C&format=rss",
-   "n": 11,
-   "items": [
-    "CSIT 브루노 회장, 직장인체육회 홀덤협회 김용대 회장에 마인드스포츠홀덤 아시아국제대회 승인",
-    "리조트서 홀덤대회 가장 23억원 규모 도박판…90명 검거",
-    "사단법인 대한스포츠홀덤협회 2023 KSHA 챔피온쉽 대회 진행 중",
-    "대형 리조트 빌려 23억 도박판…홀덤대회 위장한 일당 90명 적발",
-    "'한게임 로얄홀덤' 대회 'HPT'와 '한게임 바둑&오목' 대회 'HBF'가 펼쳐진 에스팩토리 [포토]",
-    "성수에 모인 '한게임 로얄홀덤' 실력자들…제6회 ‘HPT’ 오프라인 토너먼트 [포토]"
-   ]
-  },
-  {
-   "u": "https://acepokerleague.com/ko/event/?series_id=32",
+   "u": "https://kphf.co.kr/tournament-series/2/tournament/115",
    "bits": [
-    "o Hall 추천 호텔: Hotel The Designers Premier 검색 2026. 12. 23 (수) 진행 예정 레지 시작까지 0d 7h 59m",
-    "바이인: 18 Tickets 상금: 1,000,000,000 GTD 시작 시간: Dec 23, 12:00 0 / 0 진행 예정 레지 시작까지 0d 12h",
-    " Event 바이인: 상금: 6,000,000 Scholarship 시작 시간: Dec 23, 19:30 0 / 0 진행 예정 레지 시작까지 0d 18h",
-    "ualifiers 상금: 667-Ticket Valued SEATS 시작 시간: Dec 24, 10:00 0 / 0 진행 예정 레지 시작까지 1d 8h ",
-    "P 바이인: 24 Tickets 상금: 120,000,000 GTD 시작 시간: Dec 24, 13:00 0 / 0 진행 예정 레지 시작까지 1d 12h",
-    "t I 바이인: 6 Tickets 상금: 30,000,000 GTD 시작 시간: Dec 24, 20:00 0 / 0 진행 예정 레지 시작까지 1d 18h",
-    "ualifiers 상금: 667-Ticket Valued SEATS 시작 시간: Dec 25, 10:00 0 / 0 진행 예정 레지 시작까지 2d 8h ",
-    "ets 상금: 60,000,000 + 5 GOP Main Seats 시작 시간: Dec 25, 14:00 0 / 0 진행 예정 레지 시작까지 2d 12h",
-    " II 바이인: 6 Tickets 상금: 30,000,000 GTD 시작 시간: Dec 25, 20:00 0 / 0 진행 예정 레지 시작까지 2d 19h",
-    " A 바이인: 9 Tickets 상금: 180,000,000 GTD 시작 시간: Dec 26, 11:45 0 / 0 진행 예정 레지 시작까지 3d 9h ",
-    ": 1 Ticket 상금: 10 Seats GTD (10 to 1) 시작 시간: Dec 26, 16:00 0 / 0 진행 예정 레지 시작까지 3d 15h",
-    "이인: 1 Ticket 상금: 5 Seats GTD (8 to 1) 시작 시간: Dec 26, 22:00 0 / 0 2026. 12. 27 (일) 진행 ",
-    " II 바이인: 7 Tickets 상금: 40,000,000 GTD 시작 시간: Dec 27, 12:20 0 / 0 진행 예정 레지 시작까지 4d 10h",
-    "AKA 바이인: 9 Tickets 상금: 40,000,000 GTD 시작 시간: Dec 27, 16:00 0 / 0 2026. 12. 13 (일) 대회 "
+    " 대회 시리즈 PFGT X 피망 쇼다운 홀덤 챔피언스 리그(DAY-1) 일정 · 2026-09-20 12:00:00 ~ 2026-12-28 00:00:0",
+    "홀덤 챔피언스 리그(DAY-1) 일정 · 2026-09-20 12:00:00 ~ 2026-12-28 00:00:00 장소 · KIMS 경기 시흥시 거북섬",
+    " 홀덤 온라인 참가 인원 피망 쇼다운 참가권 획득자 총 라운드 4 DAYS 일정 2026년 9월 20 - 12월 28일 경기방식 피망참가권 복수 소지자는",
+    "인 참가 인원 피망 쇼다운 참가권 획득자 총 라운드 4 DAYS 일정 2026년 9월 20 - 12월 28일 경기방식 피망참가권 복수 소지자는 RE",
+    "피망 쇼다운 참가권 획득자 총 라운드 4 DAYS 일정 2026년 9월 20 - 12월 28일 경기방식 피망참가권 복수 소지자는 RE-ENTRY 가능"
    ],
    "st": 200,
    "ok": true,
    "why": "",
-   "by": "화면",
-   "final": "https://acepokerleague.com/ko/event/?series_id=32",
-   "title": "Event Ace Poker League",
-   "text": 7708,
+   "by": "글+화면",
+   "final": "https://kphf.co.kr/tournament-series/2/tournament/115",
+   "title": "PFGT X 피망 쇼다운 홀덤 챔피언스 리그(DAY-1) | KPHF",
+   "text": 915,
+   "n": 1,
+   "items": [
+    [
+     "PFGT X 피망 쇼다운 홀덤 챔피언스 리그(DAY-1",
+     "2026-09-20",
+     "2026-12-28",
+     "한국",
+     "https://kphf.co.kr/tournament-series/2/tournament/115"
+    ]
+   ],
+   "hints": [],
+   "ext": []
+  },
+  {
+   "u": "https://kphf.co.kr/",
+   "bits": [
+    "F 인사말 조직도 KPHF 공개채용 출전접수 전용경기장 KIMS 로그인 회원가입 26.12.20 PFGT 8'MAX CHALLENGE STAR 26.12",
+    " 로그인 회원가입 26.12.20 PFGT 8'MAX CHALLENGE STAR 26.12.20 PFGT 8'MAX CHALLENGE STAR 26.12",
+    "ENGE STAR 26.12.20 PFGT 8'MAX CHALLENGE STAR 26.12.20 PFGT SUPER NLH MINI MAIN <DAY-2",
+    ".20 PFGT SUPER NLH MINI MAIN <DAY-2 & FINAL> 26.12.20 PFGT SUPER NLH MINI MAIN <DAY-2",
+    ".20 PFGT SUPER NLH MINI MAIN <DAY-2 & FINAL> 26.12.19 PFGT SUPER NLH MINI MAIN (DAY-1",
+    ".19 PFGT SUPER NLH MINI MAIN (DAY-1AB_TURBO) 26.12.19 PFGT SUPER NLH MINI MAIN (DAY-1",
+    ".19 PFGT SUPER NLH MINI MAIN (DAY-1AB_TURBO) 26.12.19 PFGT CHALLENGE 26.12.19 PFGT CH",
+    "MAIN (DAY-1AB_TURBO) 26.12.19 PFGT CHALLENGE 26.12.19 PFGT CHALLENGE 공지사항 More 2026년 ",
+    " CHALLENGE 26.12.19 PFGT CHALLENGE 공지사항 More 2026년 12월 PFGT X 피망쇼다운 챔피언스리그 참여 권종 안내 2",
+    "ENGE 26.12.19 PFGT CHALLENGE 공지사항 More 2026년 12월 PFGT X 피망쇼다운 챔피언스리그 참여 권종 안내 2026-",
+    " More 2026년 12월 PFGT X 피망쇼다운 챔피언스리그 참여 권종 안내 2026-12-03 26-27시즌 루키프로 타이틀전 접수 안내 2026-",
+    " 참여 권종 안내 2026-12-03 26-27시즌 루키프로 타이틀전 접수 안내 2026-02-25 미디어 패스 신청 안내 드립니다. 2025-10-13",
+    "키프로 타이틀전 접수 안내 2026-02-25 미디어 패스 신청 안내 드립니다. 2025-10-13 25-26시즌 프로대회 1차 접수 2025-09-29",
+    "패스 신청 안내 드립니다. 2025-10-13 25-26시즌 프로대회 1차 접수 2025-09-29 25-26시즌 프로대회 3차접수- 최종 안내 2025"
+   ],
+   "st": 200,
+   "ok": true,
+   "why": "",
+   "by": "글+화면",
+   "final": "https://kphf.co.kr/",
+   "title": "KPHF",
+   "text": 1464,
    "n": 0,
    "items": [],
+   "hints": [],
+   "ext": []
+  },
+  {
+   "u": "https://r1-series.com/",
+   "bits": [],
+   "st": null,
+   "ok": false,
+   "why": "사이트가 로봇의 읽기를 막아 두어 읽지 않음",
+   "by": null,
+   "final": "https://r1-series.com/",
+   "title": "",
+   "text": null,
+   "n": 0,
+   "items": [],
+   "hints": [],
+   "ext": []
+  },
+  {
+   "u": "https://r1-series.com/tournament/1",
+   "bits": [],
+   "st": null,
+   "ok": false,
+   "why": "사이트가 로봇의 읽기를 막아 두어 읽지 않음",
+   "by": null,
+   "final": "https://r1-series.com/tournament/1",
+   "title": "",
+   "text": null,
+   "n": 0,
+   "items": [],
+   "hints": [],
+   "ext": []
+  },
+  {
+   "u": "https://pubfelt.com/events/feed.xml",
+   "st": 200,
+   "why": "",
+   "final": "https://pubfelt.com/events/feed.xml",
+   "n": 23,
+   "items": [
+    "대회 7개 공식 페이지를 다시 열어 날짜·시각을 맞추고, 예선 경로 정리를 더함",
+    "2027년 1월 홀덤 대회 일정 표와 캘린더 파일을 더함",
+    "제10회 WPL 홀덤 마스터스, 1월 3일까지 광진 야자수 서울센터",
+    "제7회 HPT 메인, 1월 28~31일 종로 HW 컨벤션센터",
+    "서울시, 홀덤펍을 청소년 출입·고용금지업소로 안내",
+    "전국 홀덤 매장 851곳, 경기 214곳이 가장 많음"
+   ]
+  },
+  {
+   "u": "https://acepokerleague.com/ko/series/",
+   "bits": [],
+   "st": 200,
+   "ok": true,
+   "why": "",
+   "by": "화면",
+   "final": "https://acepokerleague.com/ko/series/",
+   "title": "Series Ace Poker League",
+   "text": 1777,
+   "n": 15,
+   "items": [
+    [
+     "APL WINTER GAMES 2026",
+     "2026-12-23",
+     "2026-12-27",
+     "",
+     "https://acepokerleague.com/ko/event/?series_id=32"
+    ],
+    [
+     "APL WINTER PRELIMS CircuitⅠ2026",
+     "2026-10-23",
+     "2026-10-25",
+     "한국",
+     "https://acepokerleague.com/ko/event/?series_id=31"
+    ],
+    [
+     "APL OSAKA Ⅱ 2026",
+     "2026-08-12",
+     "2026-08-16",
+     "일본",
+     "https://acepokerleague.com/ko/event/?series_id=30"
+    ],
+    [
+     "1.58B KRW+3WSOP ME Seats",
+     "2026-06-19",
+     "2026-06-28",
+     "한국",
+     "https://acepokerleague.com/ko/event/?series_id=29"
+    ],
+    [
+     "APL TAIPEI 2026",
+     "2026-04-03",
+     "2026-04-12",
+     "대만",
+     "https://acepokerleague.com/ko/event/?series_id=27"
+    ],
+    [
+     "APL OSAKA 2026",
+     "2026-02-19",
+     "2026-02-23",
+     "일본",
+     "https://acepokerleague.com/ko/event/?series_id=26"
+    ],
+    [
+     "Main Event GTD 20 Billion",
+     "2025-10-31",
+     "2025-11-10",
+     "베트남",
+     "https://acepokerleague.com/ko/event/?series_id=22"
+    ],
+    [
+     "Main Event ¥20,000,000 GTD",
+     "2025-09-19",
+     "2025-09-23",
+     "일본",
+     "https://acepokerleague.com/ko/event/?series_id=18"
+    ],
+    [
+     "45M NT$ GTD",
+     "2025-06-07",
+     "2025-06-16",
+     "대만",
+     "https://acepokerleague.com/ko/event/?series_id=16"
+    ],
+    [
+     "Main Event ¥30,000,000 GTD",
+     "2025-05-02",
+     "2025-05-06",
+     "일본",
+     "https://acepokerleague.com/ko/event/?series_id=17"
+    ],
+    [
+     "APL MANILA 2025",
+     "2025-02-21",
+     "2025-03-03",
+     "필리핀",
+     "https://acepokerleague.com/ko/event/?series_id=11"
+    ],
+    [
+     "APL seoul 2024",
+     "2024-02-27",
+     "2024-03-04",
+     "한국",
+     "https://acepokerleague.com/ko/event/?series_id=13"
+    ],
+    [
+     "Road to Daegu",
+     "2024-12-28",
+     "2025-01-01",
+     "",
+     "https://acepokerleague.com/ko/event/?series_id=14"
+    ],
+    [
+     "Asia Poker League - APL Danang",
+     "2019-12-12",
+     "2019-12-21",
+     "베트남",
+     "https://acepokerleague.com/ko/event/?series_id=23"
+    ],
+    [
+     "Asia Poker League - APL Ho Chi Minh",
+     "2019-10-04",
+     "2019-10-14",
+     "베트남",
+     "https://acepokerleague.com/ko/event/?series_id=24"
+    ]
+   ],
    "hints": [
     [
      "이벤트",
@@ -722,296 +262,217 @@
     ],
     [
      "Korean",
-     "https://acepokerleague.com/ko/event/?series_id=32"
+     "https://acepokerleague.com/ko/series/"
     ],
     [
      "Chinese",
-     "https://acepokerleague.com/zh/event/?series_id=32"
+     "https://acepokerleague.com/zh/series/"
     ],
     [
      "English",
-     "https://acepokerleague.com/event/?series_id=32"
+     "https://acepokerleague.com/series/"
     ],
     [
-     "진행 예정 레지 시작까지 0d 7h 59m #T-1 POKER LULU x APL Team",
-     "https://acepokerleague.com/ko/event-detail/?event_id=846"
+     "APL WINTER GAMES 2026 1,900,000,000 GTD Dec 23 ~ D",
+     "https://acepokerleague.com/ko/event/?series_id=32"
     ],
     [
-     "진행 예정 레지 시작까지 0d 8h 29m #WPF WPF Seoul City Cup Te",
-     "https://acepokerleague.com/ko/event-detail/?event_id=803"
+     "APL WINTER PRELIMS CircuitⅠ2026 400,000,000 GTD Oc",
+     "https://acepokerleague.com/ko/event/?series_id=31"
     ],
     [
-     "진행 예정 레지 시작까지 0d 8h 59m #S-1 APL Seoul Main Event ",
-     "https://acepokerleague.com/ko/event-detail/?event_id=801"
+     "APL OSAKA Ⅱ 2026 - Aug 12 ~ Aug 16, 2026 Hilton Os",
+     "https://acepokerleague.com/ko/event/?series_id=30"
     ],
     [
-     "진행 예정 레지 시작까지 0d 9h 59m #1 APL SEOUL Main Event - ",
-     "https://acepokerleague.com/ko/event-detail/?event_id=804"
+     "APL JEJU 2026 1.58B KRW+3WSOP ME Seats 2026년 6월 19",
+     "https://acepokerleague.com/ko/event/?series_id=29"
     ],
     [
-     "진행 예정 레지 시작까지 0d 12h 59m #2 Slalom Freezeout 바이인: ",
-     "https://acepokerleague.com/ko/event-detail/?event_id=805"
+     "APL TAIPEI 2026 50,000,000 TWD GTD 2026년 4월 3일 ~ 4",
+     "https://acepokerleague.com/ko/event/?series_id=27"
     ],
     [
-     "진행 예정 레지 시작까지 0d 15h 29m #3 Twilight Icebreaker Sp",
-     "https://acepokerleague.com/ko/event-detail/?event_id=806"
+     "APL OSAKA 2026 ¥111,970,000 2026년 2월 19일 ~ 2월 23일 ",
+     "https://acepokerleague.com/ko/event/?series_id=26"
     ],
     [
-     "진행 예정 레지 시작까지 0d 16h 59m #1 APL SEOUL Main Event -",
-     "https://acepokerleague.com/ko/event-detail/?event_id=807"
+     "APL-VPT CHAMPIONSHIP II 2025 Main Event GTD 20 Bil",
+     "https://acepokerleague.com/ko/event/?series_id=22"
     ],
     [
-     "진행 예정 레지 시작까지 0d 17h 29m #T-UN Intercollegiate Tea",
-     "https://acepokerleague.com/ko/event-detail/?event_id=808"
+     "APL TOKYO 2025 Main Event ¥20,000,000 GTD 2025년 9월",
+     "https://acepokerleague.com/ko/event/?series_id=18"
     ],
     [
-     "진행 예정 레지 시작까지 0d 18h 59m #S-2 APL SEOUL Main Event",
-     "https://acepokerleague.com/ko/event-detail/?event_id=802"
+     "APL TAIPEI 2025 45M NT$ GTD 2025년 6월 7일 ~ 6월 16일 A",
+     "https://acepokerleague.com/ko/event/?series_id=16"
     ],
     [
-     "진행 예정 레지 시작까지 0d 20h 59m #S-3 APL SEOUL Main Event",
-     "https://acepokerleague.com/ko/event-detail/?event_id=809"
+     "APL OSAKA 2025 Main Event ¥30,000,000 GTD 2025년 5월",
+     "https://acepokerleague.com/ko/event/?series_id=17"
     ],
     [
-     "진행 예정 레지 시작까지 1d 7h 59m #T-2 POKER LULU x APL Team",
-     "https://acepokerleague.com/ko/event-detail/?event_id=847"
+     "APL MANILA 2025 ₱ 103,000,000 GTD 2025년 2월 21일 ~ 3",
+     "https://acepokerleague.com/ko/event/?series_id=11"
     ],
     [
-     "진행 예정 레지 시작까지 1d 8h 29m #WPF WPF Seoul City Cup Te",
-     "https://acepokerleague.com/ko/event-detail/?event_id=810"
+     "APL seoul 2024 1,600,000,000 2024년 2월 27일 ~ 3월 4일 ",
+     "https://acepokerleague.com/ko/event/?series_id=13"
     ],
     [
-     "진행 예정 레지 시작까지 1d 8h 59m #S-4 Single Day High Rolle",
-     "https://acepokerleague.com/ko/event-detail/?event_id=811"
+     "Road to Daegu 450,000,000 2024년 12월 28일 ~ 1월 1일 IB",
+     "https://acepokerleague.com/ko/event/?series_id=14"
     ],
     [
-     "진행 예정 레지 시작까지 1d 9h 59m #1 APL SEOUL Main Event - ",
-     "https://acepokerleague.com/ko/event-detail/?event_id=812"
+     "Asia Poker League - APL Danang ₫ 25,399,800,000 20",
+     "https://acepokerleague.com/ko/event/?series_id=23"
     ],
     [
-     "진행 예정 레지 시작까지 1d 10h 59m #4 Single Day High Roller",
-     "https://acepokerleague.com/ko/event-detail/?event_id=813"
+     "Asia Poker League - APL Ho Chi Minh ₫ 13,451,490,0",
+     "https://acepokerleague.com/ko/event/?series_id=24"
     ],
     [
-     "진행 예정 레지 시작까지 1d 12h 59m #5 Glacier Deepstack 바이인:",
-     "https://acepokerleague.com/ko/event-detail/?event_id=814"
+     "Asia Poker League - APL Hanoi - 2019년 8월 6일 ~ 2019",
+     "https://acepokerleague.com/ko/event/?series_id=25"
     ],
     [
-     "진행 예정 레지 시작까지 1d 15h 29m #S-5 APL Seoul Main Event",
-     "https://acepokerleague.com/ko/event-detail/?event_id=815"
+     "Asia Poker League - APL Vietnam - 2019년 05월 09일 ~ ",
+     "https://acepokerleague.com/ko/event/?series_id=28"
     ],
     [
-     "진행 예정 레지 시작까지 1d 16h 59m #1 APL SEOUL Main Event -",
-     "https://acepokerleague.com/ko/event-detail/?event_id=816"
+     "APL 토너먼트 룰",
+     "https://acepokerleague.com/ko/apl-tda/"
     ],
     [
-     "진행 예정 레지 시작까지 1d 17h 59m #6 Nordic Sprint I 바이인: 6",
-     "https://acepokerleague.com/ko/event-detail/?event_id=817"
+     "EN",
+     "https://acepokerleague.com/series/"
     ],
     [
-     "진행 예정 레지 시작까지 1d 18h 59m #S-6 APL SEOUL Main Event",
-     "https://acepokerleague.com/ko/event-detail/?event_id=818"
+     "ZH",
+     "https://acepokerleague.com/zh/series/"
     ]
    ],
-   "ext": [
-    "maps.app.goo.gl"
-   ]
+   "ext": []
   },
   {
-   "u": "https://wpl.winjoygame.com/holdem-masters-10",
+   "u": "https://www.pokergosu.com/notice/100478301",
    "bits": [
-    "제10회 홀덤 마스터스 대회 일정, 상금 등 상세 정보를 확인하세요. 대회 일정 2026년 12월 7일 ~ 2027년 1월 3일 장소 야자수 서울센터 상",
-    "덤 마스터스 대회 일정, 상금 등 상세 정보를 확인하세요. 대회 일정 2026년 12월 7일 ~ 2027년 1월 3일 장소 야자수 서울센터 상금 총 ",
-    " 일정, 상금 등 상세 정보를 확인하세요. 대회 일정 2026년 12월 7일 ~ 2027년 1월 3일 장소 야자수 서울센터 상금 총 9억 원 문의 카카오",
-    "금 등 상세 정보를 확인하세요. 대회 일정 2026년 12월 7일 ~ 2027년 1월 3일 장소 야자수 서울센터 상금 총 9억 원 문의 카카오톡 오",
-    ", 필요한 것만 영상 7편 에 담았습니다. 영상 보러 가기 Copyright © 2020. ZEMPOT Inc. All Rights Reserved. 야"
+    "6 잔여 일정 및 JOPT 특별 부상 변경 안내 조회 수 7643 추천 수 -1 2026.11.18 11:30:51 (수정됨) 피망포커스 https://",
+    " EVENT DAY 1] - 오프라인 이벤트 참가권 소지자 • DAY 1 F | 11월 15일(일) 오후 12시 | 경기 KIMS (종료) └ 특별 ",
+    "27 #01 메인 이벤트 + NLH Colossus 초청권 • DAY 1 H | 11월 29일(일) 오후 2시 | 경기 KIMS └ 특별 부상: 1~",
+    "27 #01 메인 이벤트 + NLH Colossus 초청권 • DAY 1 J | 12월 13일(일) 오후 12시 | 경기 KIMS └ 특별 부상: 1",
+    " 부상: 1~10위 입상자 TMT 21 메인 이벤트 초청권 • DAY 1 M | 12월 24일(목) 오후 2시 | 경기 KIMS └ 특별 부상: 1~",
+    "BO) | 12월 24일(목) 오후 7시 | 경기 KIMS • DAY 1 O | 12월 25일(금) 오후 12시 | 경기 KIMS └ 특별 부상: 1",
+    "AIN EVENT DAY 2 ~ FINAL] - 경기 KIMS • DAY 2 | 12월 26일(토) 오전 11시 • DAY 3 | 12월 27일(일)",
+    " • DAY 3 | 12월 27일(일) 오후 12시 • DAY 4 (파이널) | 12월 28일(월) 오후 2시 ▶ 전체 일정 안내 (링크) [장소 안",
+    " 시 대회 참가가 불가합니다. 0BB -1BB 목록으로 스크랩 댓글 수 7 코융 2026.11.18 11:38:45 1빠 답글달기 NomadG 2026.",
+    "댓글 수 7 코융 2026.11.18 11:38:45 1빠 답글달기 NomadG 2026.11.18 12:13:55 콜로서스로 바뀐 게 이득인가 답글달기",
+    "6.11.18 12:13:55 콜로서스로 바뀐 게 이득인가 답글달기 프로되고싶다 2026.11.18 19:22:24 개손해지 ㅋㅋ 밀리언즈가 훨비싸넫 답",
+    "1.18 19:22:24 개손해지 ㅋㅋ 밀리언즈가 훨비싸넫 답글달기 프로되고싶다 2026.11.18 19:22:32 너프먹엇노 답글달기 프로펭귄파티 20",
+    "프로되고싶다 2026.11.18 19:22:32 너프먹엇노 답글달기 프로펭귄파티 2026.11.19 02:00:42 나름 머리쓴거같은데...밀리언즈(12",
+    "프로펭귄파티 2026.11.19 02:00:42 나름 머리쓴거같은데...밀리언즈(12.24~27) 줬으면 자기들 대회랑 겹친다고 이렇게 바꾼듯? 답글달기"
    ],
    "st": 200,
    "ok": true,
    "why": "",
-   "by": "글",
-   "final": "https://wpl.winjoygame.com/holdem-masters-10",
-   "title": "제10회 홀덤 마스터스",
-   "text": 3278,
-   "n": 1,
-   "items": [
-    [
-     "제10회 홀덤 마스터스 | 잼팟 WPL",
-     "2026-12-07",
-     "2027-01-03",
-     "한국",
-     "https://wpl.winjoygame.com/"
-    ]
-   ],
-   "hints": [
-    [
-     "전체 대회",
-     "https://wpl.winjoygame.com/holdem-masters"
-    ],
-    [
-     "대회 결과",
-     "https://wpl.winjoygame.com/holdem-masters/hall"
-    ],
-    [
-     "대회 가이드 바로 가기",
-     "https://wpl-client.winjoygame.com/wplpoker-real/wplpoker-cms/web/pdf.js/web/viewer.html?file=../../cms-image/ace6c2cc05d24eb79cdaef032543f129.pdf#zoom"
-    ]
-   ],
+   "by": "글+화면",
+   "final": "https://www.pokergosu.com/notice/100478301",
+   "title": "[쇼다운 홀덤] Champions League 2026 잔여 일정 및 JOPT 특별 부상 변경 안내 - 포커고수",
+   "text": 4159,
+   "n": 0,
+   "items": [],
+   "hints": [],
    "ext": [
-    "map.naver.com",
+    "hangamepokertour.com",
+    "hdt-static.pmang.com",
+    "neowizholdem.onelink.me",
     "open.kakao.com",
-    "winjoypokerleauge.sng.link",
-    "www.youtube.com"
+    "runnerpoker.go.link",
+    "shop.pmang.com",
+    "wpl.winjoygame.com"
    ]
   },
   {
-   "u": "https://metrocardclub.com/big-events/",
+   "u": "https://m.pmang.com/notice/view/6317",
    "bits": [],
+   "st": null,
+   "ok": false,
+   "why": "사이트가 로봇의 읽기를 막아 두어 읽지 않음",
+   "by": null,
+   "final": "https://m.pmang.com/notice/view/6317",
+   "title": "",
+   "text": null,
+   "n": 0,
+   "items": [],
+   "hints": [],
+   "ext": []
+  },
+  {
+   "u": "https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4%20%EB%8C%80%ED%9A%8C%20%EC%B4%9D%EC%83%81%EA%B8%88&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
    "st": 200,
-   "ok": true,
    "why": "",
-   "by": "글",
-   "final": "https://metrocardclub.com/big-events/",
-   "title": "Big Events – Metro Card Club",
-   "text": 1073,
-   "n": 7,
+   "final": "https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4%20%EB%8C%80%ED%9A%8C%20%EC%B4%9D%EC%83%81%EA%B8%88&setmkt=ko-KR&qft=interval%3D%229%22&format=rss",
+   "n": 12,
    "items": [
-    [
-     "RVS CUP Philippine Poker Championship",
-     "2026-11-11",
-     "2026-11-16",
-     "",
-     "https://metrocardclub.com/big-events/"
-    ],
-    [
-     "Metro Christmas Special",
-     "2026-12-09",
-     "2026-12-14",
-     "",
-     "https://metrocardclub.com/big-events/"
-    ],
-    [
-     "Metro Million Showdown",
-     "2027-01-04",
-     "2027-01-10",
-     "",
-     "https://metrocardclub.com/big-events/"
-    ],
-    [
-     "Philippine Poker Tournament",
-     "2027-02-17",
-     "2027-02-21",
-     "",
-     "https://metrocardclub.com/big-events/"
-    ],
-    [
-     "Metro Million Showdown",
-     "2027-03-08",
-     "2027-03-14",
-     "",
-     "https://metrocardclub.com/big-events/"
-    ],
-    [
-     "Metro Summer Event",
-     "2027-04-07",
-     "2027-04-12",
-     "",
-     "https://metrocardclub.com/big-events/"
-    ],
-    [
-     "Metro Walk to a Million",
-     "2027-06-16",
-     "2027-06-21",
-     "",
-     "https://metrocardclub.com/big-events/"
-    ]
-   ],
-   "hints": [
-    [
-     "Tournaments",
-     "https://metrocardclub.com/tournaments/"
-    ],
-    [
-     "Big Events",
-     "https://metrocardclub.com/big-events/"
-    ]
-   ],
-   "ext": [
-    "www.google.com"
+    "성수에 모인 '한게임 로얄홀덤' 실력자들…제6회 ‘HPT’ 오프라인 토너먼트 [포토]",
+    "임성재·황유민도 '스크린 치러' 중국으로… 판 커진 실내 골프대회",
+    "리조트서 홀덤대회 가장 23억원 규모 도박판…90명 검거",
+    "'한게임 로얄홀덤' 대회 'HPT'와 '한게임 바둑&오목' 대회 'HBF'가 펼쳐진 에스팩토리 [포토]",
+    "NHN, ‘한게임 로얄홀덤’ 제7회 HPT 개최⋯총상금 18억원",
+    "PGA 대회 평균 상금 168억 … 생존 경쟁 더 뜨거워진다"
    ]
   },
   {
-   "u": "https://infinitypoker.co/",
+   "u": "https://www.bing.com/news/search?q=poker%20tour%20Asia%202027%20schedule&setmkt=en-US&qft=interval%3d%229%22&format=rss",
+   "st": 200,
+   "why": "",
+   "final": "https://www.bing.com/news/search?q=poker%20tour%20Asia%202027%20schedule&setmkt=en-US&qft=interval%3D%229%22&format=rss",
+   "n": 11,
+   "items": [
+    "Fox Midseason 2027 Premiere Dates: Full Schedule",
+    "Play Your Way to the 2027 Dublin Poker Festival From $0.88 at WPT Global",
+    "2027 PDC Darts World Championship: Draw, schedule, results, format and prize mon",
+    "RunGood Poker Series Returns to Japan for Year-End Colossus",
+    "2027 College Football Coaching Carousel",
+    "Architecture Tour"
+   ]
+  },
+  {
+   "u": "https://www.kpcpoker.com/seriesTournament.jhtml?leagueId=a08a683d-b1db-4d7e-b160-7723848140f0&lang=en",
    "bits": [
-    "ncheon 2027 Infinity Poker Incheon 2027 5 – 14 March 2027 Paradise City, Incheon Expl",
-    "Manila 2027 Infinity Poker Manila 2027 20 – 29 August 2027 Venue TBA Details → From t",
-    " Its International Debut at Paradise City in March 2027 Infinity Poker Reimagines the M"
+    "Rules Back Tournaments List KPC POKER SERIES JAN 2027 2 January - 13 January 2027 LES",
+    "RBO 0 19:30 PM Buy-in 400,000 KRW Reg Closes 2027-01-02 22:00 PM Opened #2 | OPENING ",
+    "00 KRW Guaranteed 150,000,000 KRW Reg Closes 2027-01-03 20:55 PM Opened #9 | DRAWMAHA",
+    "RBO 0 13:30 PM Buy-in 800,000 KRW Reg Closes 2027-01-04 17:15 PM Opened #7 | MYSTERY ",
+    "00 KRW Guaranteed 150,000,000 KRW Reg Closes 2026-12-23 02:03 AM Opened #16 | DEALER'",
+    "RBO 0 19:30 PM Buy-in 400,000 KRW Reg Closes 2027-01-05 22:00 PM Opened #23 | FUN GAM",
+    "00 KRW Guaranteed 300,000,000 KRW Reg Closes 2027-01-07 15:45 PM Opened #27 | DOUBLE ",
+    "URE 0 12:30 PM Buy-in 800,000 KRW Reg Closes 2027-01-07 17:30 PM Opened #26 | HIGH RO",
+    "0K) 0 11:00 AM Buy-in 300,000 KRW Reg Closes 2027-01-08 12:45 PM Opened #17 | KPC MAI",
+    "TER 0 22:00 PM Buy-in 400,000 KRW Reg Closes 2027-01-09 00:15 AM 9 January, 2027 Satu",
+    "RBO 0 19:30 PM Buy-in 400,000 KRW Reg Closes 2027-01-09 22:00 PM Opened #47 | FUN GAM",
+    "Y 0 14:00 PM Buy-in 1,000,000 KRW Reg Closes 2027-01-10 19:25 PM Opened #44 | MINI MA",
+    "0K) 0 11:00 AM Buy-in 300,000 KRW Reg Closes 2027-01-11 12:45 PM Opened #44 | MINI MA",
+    "00 KRW Guaranteed 150,000,000 KRW Reg Closes 2027-01-11 21:55 PM Opened #56 | KING BI"
    ],
-   "st": 200,
-   "ok": true,
-   "why": "",
-   "by": "글",
-   "final": "https://infinitypoker.co/",
-   "title": "Infinity Poker - Incheon & Manila 2027",
-   "text": 1394,
-   "n": 2,
-   "items": [
-    [
-     "Infinity Poker Incheon 2027",
-     "2027-03-05",
-     "2027-03-14",
-     "한국",
-     "https://infinitypoker.co/editions/incheon"
-    ],
-    [
-     "Infinity Poker Manila 2027",
-     "2027-08-20",
-     "2027-08-29",
-     "필리핀",
-     "https://infinitypoker.co/editions/philippines"
-    ]
-   ],
-   "hints": [
-    [
-     "Upcoming Events",
-     "https://infinitypoker.co/schedule"
-    ],
-    [
-     "View the full schedule",
-     "https://infinitypoker.co/schedule"
-    ],
-    [
-     "Schedule live Incheon 2027 Infinity Poker Incheon ",
-     "https://infinitypoker.co/editions/incheon"
-    ]
-   ],
-   "ext": [
-    "gtowizard.com",
-    "luxon.com",
-    "online.championpoker.com",
-    "pokerfors.com",
-    "pokerpage.jp",
-    "somuchpoker.com",
-    "t.me",
-    "wa.me",
-    "www.facebook.com",
-    "www.instagram.com",
-    "www.p-city.com",
-    "www.youtube.com"
-   ]
-  },
-  {
-   "u": "https://www.kpcpoker.com/",
-   "bits": [],
    "st": 200,
    "ok": true,
    "why": "",
    "by": "화면",
-   "final": "https://www.kpcpoker.com/?lang=en",
+   "final": "https://www.kpcpoker.com/seriesTournament.jhtml?leagueId=a08a683d-b1db-4d7e-b160-7723848140f0&lang=en",
    "title": "KPC Poker",
-   "text": 336,
-   "n": 0,
-   "items": [],
+   "text": 12188,
+   "n": 1,
+   "items": [
+    [
+     "KPC POKER SERIES JAN 2027",
+     "2027-01-02",
+     "2027-01-13",
+     "한국",
+     "https://www.kpcpoker.com/seriesTournament.jhtml?leagueId=a08a683d-b1db-4d7e-b160-7723848140f0&lang=en"
+    ]
+   ],
    "hints": [
     [
      "Series",
@@ -1026,16 +487,92 @@
      "https://www.kpcpoker.com/tournamentRules.jhtml"
     ],
     [
-     "",
-     "https://www.kpcpoker.com/seriesTournament.jhtml?leagueId=a08a683d-b1db-4d7e-b160-7723848140f0&lang=en"
+     "Back Tournaments List",
+     "https://www.kpcpoker.com/seriesPlus.jhtml"
     ],
     [
-     "",
-     "https://www.kpcpoker.com/seriesImage/42605.jhtml"
+     "Opened #1 | KPC 2027 KICKOFF FREEROLL 0 11:00 AM B",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=bf97b7aa-623c-4028-9e81-f8292a7b1be3"
     ],
     [
-     "",
-     "https://www.kpcpoker.com/seriesImage/42632.jhtml"
+     "Opened #2 | OPENING EVENT DAY 1/A 0 12:00 PM Buy-i",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=87f15d95-fa80-4b79-8ba0-6bfb060f9190"
+    ],
+    [
+     "Opened #3 | SINGLE DAY HIGH ROLLER 0 14:00 PM Buy-",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=dc1aaf8b-9381-4f59-85df-bbdef0c8ed13"
+    ],
+    [
+     "Opened #2 | OPENING EVENT DAY 1/B 0 16:40 PM Buy-i",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=78f43be8-8171-4b29-b270-7a4b719e1622"
+    ],
+    [
+     "Opened #4 | BIG O TURBO 0 19:30 PM Buy-in 400,000 ",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=5902607a-a192-45d9-bea1-d79e2001dff5"
+    ],
+    [
+     "Opened #2 | OPENING EVENT DAY 1/C 0 21:00 PM Buy-i",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=92f788d3-793d-40f1-b260-8cfbea1499cc"
+    ],
+    [
+     "Opened #5 | FUN GAME-WIN THE BUTTON 0 22:00 PM Buy",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=e43c02b9-da8f-45e2-86cd-33b772d584a4"
+    ],
+    [
+     "Opened #2 | OPENING EVENT FINAL DAY 0 12:00 PM Buy",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=cf8cad7a-e6bd-4ab5-b4dd-10ba47dabe9c"
+    ],
+    [
+     "Opened #6 | FL TRIPLE DRAW MIX 0 12:30 PM Buy-in 8",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=6c201434-a728-4971-9363-2824ffbe340a"
+    ],
+    [
+     "Opened #7 | MYSTERY BOUNTY - DAY 1/A 0 13:00 PM Bu",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=19c73545-7b52-4bbc-bd22-823c1cdd5d0e"
+    ],
+    [
+     "Opened #8 | KING'S DEBUT DAY 1/A 0 14:00 PM Buy-in",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=05fa96bc-8dd7-4c0f-81c2-2fab5b3dc398"
+    ],
+    [
+     "Opened #7 | MYSTERY BOUNTY - DAY 1/B 0 18:00 PM Bu",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=ae694e8a-232d-42b7-9505-2ec616763a21"
+    ],
+    [
+     "Opened #9 | DRAWMAHA HIGH SVITEN TURBO 0 19:30 PM ",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=265ac171-f91b-4375-a654-27ae6e681883"
+    ],
+    [
+     "Opened #10 | FUN GAME - THREE CARD POKER 0 22:00 P",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=389fd9cf-bfbd-40f4-bb1b-edd90988f6bb"
+    ],
+    [
+     "Opened #101 MS1 | MILESTONE SATELLITE TO MYSTERY B",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=a611053b-dd29-4895-ad2f-df0c6682bb63"
+    ],
+    [
+     "Opened #7 | MYSTERY BOUNTY - DAY 1/C 0 12:00 PM Bu",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=90054206-3a76-4020-b23b-165149d0707e"
+    ],
+    [
+     "Opened #11 | FL HI-LO MIX 0 12:30 PM Buy-in 800,00",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=a4d14746-42e3-4ba6-8f81-65081fcc2d6e"
+    ],
+    [
+     "Opened #8 | KING'S DEBUT DAY 1/B 0 13:00 PM Buy-in",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=33a5167e-ca59-4081-a384-0b336d9fdca6"
+    ],
+    [
+     "Opened #12 | DEEPSTACK - TURBO 0 13:30 PM Buy-in 8",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=9fdba73e-8ffa-48c1-9c83-6db40ba87f67"
+    ],
+    [
+     "Opened #7 | MYSTERY BOUNTY - DAY 1/D 0 17:00 PM Bu",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=f6ad74b8-7865-4f8a-bfd8-b38c8d034255"
+    ],
+    [
+     "Opened #13 | NLH-TURBO 0 19:00 PM Buy-in 500,000 K",
+     "https://www.kpcpoker.com/seriesTournamentDetail.jhtml?id=c9c7eca7-ddf4-4fce-8b62-5811b1d4f7ed"
     ]
    ],
    "ext": [
@@ -1050,476 +587,1064 @@
    ]
   },
   {
-   "u": "https://meritpoker.com/tournament-calendar/",
-   "bits": [],
+   "u": "https://godsofpoker.com/series/taipei-2027",
+   "bits": [
+    "Taipei 2027 - Gods of Poker Home Series News Cha",
+    " Scheduled Feb 12, 9:00 PM Details Scheduled Feb 12, 9:00 PM Details EVENT #6 Super H",
+    "45 PM Scheduled Buy-in: NT$ 27,500 Scheduled Feb 13, 5:30 PM Details Scheduled Feb 13",
+    "Scheduled Feb 14, 12:30 PM Details Scheduled Feb 14, 12:30 PM Details EVENT #18 GOP H",
+    "NT$ 6,000 Guarantee: NT$ 5,000,000 Scheduled Feb 15, 12:00 PM Details Scheduled Feb 1",
+    "0 PM Details — End of Day 4 — Day 5 Tuesday, February 16, 2027 EVENT #2 Odysseus - Final D",
+    " Scheduled Feb 16, 8:30 PM Details Scheduled Feb 16, 8:30 PM Details EVENT #37 High R",
+    "45 PM Scheduled Buy-in: NT$ 27,500 Scheduled Feb 17, 5:30 PM Details Scheduled Feb 17",
+    "Scheduled Feb 18, 12:30 PM Details Scheduled Feb 18, 12:30 PM Details EVENT #52 Titan",
+    "$ 41,800 Guarantee: NT$ 15,000,000 Scheduled Feb 19, 12:00 PM Details Scheduled Feb 1",
+    ":15 PM Scheduled Buy-in: NT$ 5,500 Scheduled Feb 19, 7:00 PM Details Scheduled Feb 19",
+    "Scheduled Feb 20, 12:00 PM Details Scheduled Feb 20, 12:00 PM Details EVENT #72 High ",
+    "cheduled Guarantee: NT$ 15,000,000 Scheduled Feb 21, 12:00 PM Details Scheduled Feb 2",
+    ":45 PM Scheduled Buy-in: NT$ 6,600 Scheduled Feb 21, 8:30 PM Details Scheduled Feb 21"
+   ],
    "st": 200,
    "ok": true,
    "why": "",
    "by": "글",
-   "final": "https://meritpoker.com/tournament-calendar/",
-   "title": "Tournament Calendar - Merit Poker",
-   "text": 11351,
-   "n": 18,
+   "final": "https://godsofpoker.com/series/taipei-2027",
+   "title": "Taipei 2027 - Gods of Poker",
+   "text": 21833,
+   "n": 1,
    "items": [
     [
-     "Western Festival",
-     "2027-01-11",
-     "2027-01-22",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "ONYX HRS",
-     "2026-01-30",
-     "2026-02-12",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "ONYX HRS",
-     "2026-08-07",
-     "2026-08-16",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "ONYX HRS",
-     "2027-01-23",
-     "2027-01-30",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "Carmen Series",
-     "2026-04-27",
-     "2026-05-10",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "Carmen Series",
-     "2027-03-17",
-     "2027-03-28",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "WSOP",
-     "2027-05-01",
-     "2027-05-11",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "Merit Pokeer Classic",
-     "2027-09-15",
-     "2027-09-26",
-     "키프로스",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "Montenegro Series",
-     "2026-01-13",
-     "2026-01-25",
-     "몬테네그로",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "Backgammon Tournament",
-     "2026-02-18",
-     "2026-02-23",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "EAPT",
-     "2026-03-08",
-     "2026-03-15",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "Montenegro Cash Game Festival",
-     "2026-03-19",
-     "2026-03-27",
-     "몬테네그로",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "VIP CASH GAME FESTIVAL",
-     "2026-06-02",
-     "2026-06-14",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "Noir Series",
-     "2026-07-27",
-     "2026-08-06",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "TRITON ONE",
-     "2026-11-05",
-     "2026-11-15",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "TRITON SHRS",
-     "2026-11-16",
-     "2026-11-29",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "Middle East Backgammon",
-     "2027-02-16",
-     "2027-02-21",
-     "",
-     "https://meritpoker.com/tournament-calendar/"
-    ],
-    [
-     "Merit Poker Series",
-     "2027-03-17",
-     "2027-03-28",
-     "키프로스",
-     "https://meritpoker.com/tournament-calendar/"
+     "Taipei 2027",
+     "2027-02-12",
+     "2027-02-22",
+     "대만",
+     "https://godsofpoker.com/news/gods-of-poker-taipei"
     ]
    ],
    "hints": [
     [
-     "Tournaments",
-     "https://meritpoker.com/tournaments/"
+     "Series",
+     "https://godsofpoker.com/series"
     ],
     [
-     "Tournaments Calendar",
-     "https://meritpoker.com/tournament-calendar/"
+     "View details for FREEROLL Satellite to Odysseus w/",
+     "https://godsofpoker.com/event/06c9cd50-6deb-4da0-ac64-8950f7fa5c5d"
     ],
     [
-     "MPP Series 2026",
-     "https://meritpoker.com/event/mpp-17-27-sep/mpp-series-2026/"
+     "Details",
+     "https://godsofpoker.com/event/06c9cd50-6deb-4da0-ac64-8950f7fa5c5d"
     ],
     [
-     "Noir Series 2026",
-     "https://meritpoker.com/event/noir-series-27-jul-6-aug/noir-series-results/"
+     "View details for Odysseus - Flight A - (ITM 15% Pl",
+     "https://godsofpoker.com/event/a4b89dfc-ff6f-4076-bbef-6a90c836a8ce"
     ],
     [
-     "Carmen Series 2026",
-     "https://meritpoker.com/event/merit-poker-classic-27-7/carmen-series-results/"
+     "Details",
+     "https://godsofpoker.com/event/a4b89dfc-ff6f-4076-bbef-6a90c836a8ce"
     ],
     [
-     "Montenegro Championship 2026",
-     "https://meritpoker.com/event/montenegro-championship-13-25-jan/montenegro-championship-results/"
+     "View details for GOP Titan Stack High Roller - Fli",
+     "https://godsofpoker.com/event/7eaa2956-22b8-4e18-a03b-3f19baaf1a77"
     ],
     [
-     "Tournament Calendar",
-     "https://meritpoker.com/tournament-calendar/"
+     "Details",
+     "https://godsofpoker.com/event/7eaa2956-22b8-4e18-a03b-3f19baaf1a77"
     ],
     [
-     "Western Festival",
-     "https://meritpoker.com/event/western-series-11-22-january/"
+     "View details for NLH Freezeout",
+     "https://godsofpoker.com/event/31cfc838-9a8d-45af-a649-cc118ad565fa"
     ],
     [
-     "Middle East Backgammon",
-     "https://meritpoker.com/event/backgammon-championship-16-21-feb/"
+     "Details",
+     "https://godsofpoker.com/event/31cfc838-9a8d-45af-a649-cc118ad565fa"
     ],
     [
-     "Montenegro Series",
-     "https://meritpoker.com/event/montenegro-championship-13-25-jan/"
+     "View details for Odysseus - Flight B - (ITM 15% Pl",
+     "https://godsofpoker.com/event/d971d402-3887-46b7-a1cd-c7d0f053c12f"
     ],
     [
-     "ONYX HRS",
-     "https://meritpoker.com/event/onyx-high-roller-series-2026/"
+     "Details",
+     "https://godsofpoker.com/event/d971d402-3887-46b7-a1cd-c7d0f053c12f"
     ],
     [
-     "Backgammon Tournament",
-     "https://meritpoker.com/event/backgammon-feb-19-23/"
+     "View details for GOP Titan Stack High Roller - Fli",
+     "https://godsofpoker.com/event/a319d24a-5a84-4e68-800d-988d0fd4bf4a"
     ],
     [
-     "EAPT",
-     "https://meritpoker.com/event/eapt-poker-tour-march-8-15/"
+     "Details",
+     "https://godsofpoker.com/event/a319d24a-5a84-4e68-800d-988d0fd4bf4a"
     ],
     [
-     "Montenegro Cash Game Festival",
-     "https://meritpoker.com/montenegro/"
+     "View details for Odysseus - Turbo Flight C - (ITM ",
+     "https://godsofpoker.com/event/41390e88-e23f-45ec-afb2-5d9541e8022a"
     ],
     [
-     "Carmen Series",
-     "https://meritpoker.com/event/merit-poker-classic-27-7/"
+     "Details",
+     "https://godsofpoker.com/event/41390e88-e23f-45ec-afb2-5d9541e8022a"
     ],
     [
-     "VIP CASH GAME FESTIVAL",
-     "https://meritpoker.com/event/vip-cash-game-festival-2-9-june/"
+     "View details for High Roller - Hyper Turbo",
+     "https://godsofpoker.com/event/8ceb2262-0c25-484f-a261-dde28b1dc6f7"
     ],
     [
-     "Noir Series",
-     "https://meritpoker.com/event/noir-series-27-jul-6-aug/"
+     "Details",
+     "https://godsofpoker.com/event/8ceb2262-0c25-484f-a261-dde28b1dc6f7"
     ],
     [
-     "ONYX HRS",
-     "https://meritpoker.com/event/onyx-hrs-7-16-aug/"
+     "View details for Super Hold'em (3 Hole Cards) - Hy",
+     "https://godsofpoker.com/event/7ed73d1d-55de-4358-9016-a63d03bd29ac"
     ],
     [
-     "MPP",
-     "https://meritpoker.com/event/mpp-17-27-sep/"
+     "Details",
+     "https://godsofpoker.com/event/7ed73d1d-55de-4358-9016-a63d03bd29ac"
     ],
     [
-     "TOURNAMENTS",
-     "https://meritpoker.com/tournaments/"
+     "View details for Odysseus - Flight D - (ITM 15% Pl",
+     "https://godsofpoker.com/event/3275f88c-89c7-43ce-bb41-9ce3da9146a4"
+    ],
+    [
+     "Details",
+     "https://godsofpoker.com/event/3275f88c-89c7-43ce-bb41-9ce3da9146a4"
+    ],
+    [
+     "View details for Aphrodite's Event (Women's)",
+     "https://godsofpoker.com/event/75baa75f-c2a6-49c3-9c94-c50fbcf3bc13"
+    ],
+    [
+     "Details",
+     "https://godsofpoker.com/event/75baa75f-c2a6-49c3-9c94-c50fbcf3bc13"
+    ],
+    [
+     "View details for Titan Stack",
+     "https://godsofpoker.com/event/b53c3775-bb9a-4cef-937c-3cdf6a907b12"
+    ],
+    [
+     "Details",
+     "https://godsofpoker.com/event/b53c3775-bb9a-4cef-937c-3cdf6a907b12"
     ]
    ],
    "ext": [
+    "bit.ly",
+    "ctpclub.app"
+   ]
+  },
+  {
+   "u": "https://aspt.world/en/events/aspt-korea-2027/",
+   "bits": [
+    " site ↗ JA EN Incheon, Korea ASPT KOREA 2027 2027.01.22 – 01.31 Paradise City Schedul",
+    " ↗ JA EN Incheon, Korea ASPT KOREA 2027 2027.01.22 – 01.31 Paradise City Schedule Loc",
+    " Incheon, Korea ASPT KOREA 2027 2027.01.22 – 01.31 Paradise City Schedule Location In",
+    "eld at Paradise City in Incheon, Korea, from January 22 to 31, 2027. The Main Event runs ",
+    "ty in Incheon, Korea, from January 22 to 31, 2027. The Main Event runs from January 2",
+    "ary 22 to 31, 2027. The Main Event runs from January 28 to 31. Search All 61 1/22 Fri 1/2",
+    "nt runs from January 28 to 31. Search All 61 1/22 Fri 1/23 Sat 1/24 Sun 1/25 Mon 1/2",
+    "rom January 28 to 31. Search All 61 1/22 Fri 1/23 Sat 1/24 Sun 1/25 Mon 1/26 Tue 1/2",
+    "ry 28 to 31. Search All 61 1/22 Fri 1/23 Sat 1/24 Sun 1/25 Mon 1/26 Tue 1/27 Wed 1/2",
+    "31. Search All 61 1/22 Fri 1/23 Sat 1/24 Sun 1/25 Mon 1/26 Tue 1/27 Wed 1/28 Thu 1/2",
+    "h All 61 1/22 Fri 1/23 Sat 1/24 Sun 1/25 Mon 1/26 Tue 1/27 Wed 1/28 Thu 1/29 Fri 1/3",
+    "1/22 Fri 1/23 Sat 1/24 Sun 1/25 Mon 1/26 Tue 1/27 Wed 1/28 Thu 1/29 Fri 1/30 Sat 1/3",
+    "1/23 Sat 1/24 Sun 1/25 Mon 1/26 Tue 1/27 Wed 1/28 Thu 1/29 Fri 1/30 Sat 1/31 Sun Fri",
+    "1/24 Sun 1/25 Mon 1/26 Tue 1/27 Wed 1/28 Thu 1/29 Fri 1/30 Sat 1/31 Sun Fri 1/22 14:"
+   ],
+   "st": 200,
+   "ok": true,
+   "why": "",
+   "by": "글",
+   "final": "https://aspt.world/en/events/aspt-korea-2027/",
+   "title": "ASPT KOREA 2027 | ASPT",
+   "text": 4697,
+   "n": 1,
+   "items": [
+    [
+     "ASPT KOREA 2027",
+     "2027-01-22",
+     "2027-01-31",
+     "한국",
+     "https://aspt.world/en/events/aspt-korea-2027/"
+    ]
+   ],
+   "hints": [
+    [
+     "ASIA SERIES POKER TOUR home",
+     "https://aspt.world/en/"
+    ],
+    [
+     "Series",
+     "https://aspt.world/en/events/"
+    ],
+    [
+     "JA",
+     "https://aspt.world/events/aspt-korea-2027/"
+    ],
+    [
+     "ASPT KOREA 2027",
+     "https://aspt.world/en/events/aspt-korea-2027/"
+    ],
+    [
+     "ASPT KOREA 2026",
+     "https://aspt.world/en/events/aspt-korea-2026/"
+    ],
+    [
+     "ASPT KOREA 2025 SUMMER",
+     "https://aspt.world/en/events/aspt-korea-2025-summer/"
+    ],
+    [
+     "ASPT KOREA 2025",
+     "https://aspt.world/en/events/aspt-korea-2025/"
+    ],
+    [
+     "ASPT KOREA 2024",
+     "https://aspt.world/en/events/aspt-korea-2024/"
+    ],
+    [
+     "ASPT TAIWAN 2023",
+     "https://aspt.world/en/events/aspt-taiwan-2023/"
+    ],
+    [
+     "ASPT KOREA 2023",
+     "https://aspt.world/en/events/aspt-korea-2023/"
+    ]
+   ],
+   "ext": [
+    "line.me",
+    "nippon-series.jp",
     "www.facebook.com",
-    "www.flickr.com",
+    "www.google.com",
     "www.instagram.com",
-    "www.merithotels.com",
     "www.youtube.com",
     "x.com"
    ]
   },
   {
-   "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
+   "u": "https://infinitypoker.co/editions/philippines",
+   "bits": [
+    "Infinity Poker Manila 2027 - 20 – 29 August 2027 | Infinity Pok",
+    "Infinity Poker Manila 2027 - 20 – 29 August 2027 | Infinity Poker Infinity ",
+    " editions Infinity Poker Manila 2027 · 20 – 29 August 2027 · Venue TBA Infinity Poker",
+    "ugust 2027 · Venue TBA Infinity Poker Manila 2027 - coming soon . Dates are locked for",
+    "7 - coming soon . Dates are locked for 20 – 29 August 2027 . The venue and full tourn",
+    "g soon . Dates are locked for 20 – 29 August 2027 . The venue and full tournament sche",
+    "et in touch Infinity Poker Incheon 2027 5 – 14 March 2027 Paradise City, Incheon Infi"
+   ],
+   "st": 200,
+   "ok": true,
+   "why": "",
+   "by": "글",
+   "final": "https://infinitypoker.co/editions/philippines",
+   "title": "Infinity Poker Manila 2027 - 20 – 29 August 2027 | Infinity Poker",
+   "text": 672,
+   "n": 2,
+   "items": [
+    [
+     "Infinity Poker Manila 2027 - coming soon .",
+     "2027-08-20",
+     "2027-08-29",
+     "필리핀",
+     "https://infinitypoker.co/contact"
+    ],
+    [
+     "Infinity Poker Incheon 2027 Paradise City, Incheon",
+     "2027-03-05",
+     "2027-03-14",
+     "한국",
+     "https://infinitypoker.co/editions/incheon"
+    ]
+   ],
+   "hints": [
+    [
+     "Upcoming Events",
+     "https://infinitypoker.co/schedule"
+    ]
+   ],
+   "ext": [
+    "t.me",
+    "wa.me",
+    "www.facebook.com",
+    "www.instagram.com",
+    "www.youtube.com"
+   ]
+  },
+  {
+   "u": "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027",
    "bits": [],
    "st": 200,
    "ok": true,
    "why": "",
    "by": "글",
-   "final": "https://www.pokernews.com/live-reporting/upcoming.htm",
-   "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 8863,
-   "n": 16,
+   "final": "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027",
+   "title": "Super Cup 8 Jeju 2027 / SC | 2027.01.10 - 2027.01.17",
+   "text": 8551,
+   "n": 10,
    "items": [
     [
-     "2026 RGPS Golden Expedition Japan",
-     "2026-12-28",
-     "2026-12-30",
-     "일본",
-     "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/"
+     "Super Cup 8 Jeju 2027",
+     "2027-01-10",
+     "2027-01-17",
+     "한국",
+     "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027"
     ],
     [
-     "2027 RPT Casino State Championship",
-     "2026-12-31",
+     "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
+     "2026-12-12",
+     "2026-12-23",
+     "베트남",
+     "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
+    ],
+    [
+     "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
+     "2026-12-18",
+     "2026-12-24",
+     "중국",
+     "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    ],
+    [
+     "APL WINTER GAMES 2026 * multiple venues *",
+     "2026-12-23",
+     "2026-12-27",
+     "한국",
+     "https://somuchpoker.com/events-calendar/apl/2026/apl-winter-games-2026"
+    ],
+    [
+     "JOPT 2027 Tokyo #01 Tokyo, Belle Salle Takadanobaba",
+     "2026-12-24",
      "2027-01-03",
-     "",
-     "https://www.pokernews.com/tours/roughrider-poker-tour/2027-rpt-casino-state-championship/"
+     "일본",
+     "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
     ],
     [
-     "2027 888LIVE Madrid",
-     "2027-01-09",
+     "Super Cup 8 Jeju 2027",
+     "2027-01-10",
      "2027-01-17",
-     "스페인",
-     "https://www.pokernews.com/tours/888live/2027-888live-madrid/"
+     "한국",
+     "https://somuchpoker.com/events-calendar/sc/2026/super-cup-7-incheon-2026"
     ],
     [
-     "€888 Main Event",
+     "Super Cup tour guide",
+     "2027-01-10",
+     "2027-01-17",
+     "한국",
+     "https://somuchpoker.com/events-calendar/tour/super-cup"
+    ],
+    [
+     "Super Cup in Jeju 8 - 2027 : Schedule, Buy-ins & Venue",
      "2027-01-13",
-     "2027-01-17",
-     "",
-     "https://www.pokernews.com/live-reporting/upcoming.htm"
+     "2027-01-15",
+     "한국",
+     "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027"
     ],
     [
-     "2026 PGT Championship",
+     "Entry",
      "2027-01-11",
-     "2027-01-12",
+     "2027-01-13",
      "",
-     "https://www.pokernews.com/tours/pokergo-tour/2026-pgt-championship/"
+     "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027"
     ],
     [
-     "2027 FPN Vegas National Championship",
-     "2027-01-14",
-     "2027-01-17",
-     "미국",
-     "https://www.pokernews.com/tours/fpn/2027-fpn-vegas-national-championship/"
-    ],
-    [
-     "2027 Battle of Malta Barcelona Edition",
-     "2027-01-18",
-     "2027-01-24",
-     "몰타",
-     "https://www.pokernews.com/tours/battle-of-malta/2027-battle-of-malta-barcelona/"
-    ],
-    [
-     "Industry Event Jan 19, 2027",
-     "2027-01-20",
-     "2027-01-24",
-     "",
-     "https://www.pokernews.com/live-reporting/upcoming.htm"
-    ],
-    [
-     "2027 PokerStars EPT Paris",
-     "2027-02-09",
-     "2027-02-20",
-     "프랑스",
-     "https://www.pokernews.com/tours/ept/2027-pokerstars-ept-paris/"
-    ],
-    [
-     "€1,250 PokerStars Open Main Event",
-     "2027-02-09",
-     "2027-02-14",
-     "",
-     "https://www.pokernews.com/live-reporting/upcoming.htm"
-    ],
-    [
-     "€5,000 EPT Main Event",
-     "2027-02-14",
-     "2027-02-20",
-     "",
-     "https://www.pokernews.com/live-reporting/upcoming.htm"
-    ],
-    [
-     "2027 PokerStars EPT Monte-Carlo",
-     "2027-04-21",
-     "2027-05-02",
-     "모나코",
-     "https://www.pokernews.com/live-reporting/upcoming.htm"
-    ],
-    [
-     "2027 World Series of Poker",
-     "2027-05-01",
-     "2027-07-31",
-     "프랑스",
-     "https://www.pokernews.com/tours/wsop/2027-wsop/"
-    ],
-    [
-     "2027 PokerStars EPT Barcelona",
-     "2027-08-15",
-     "2027-08-28",
-     "스페인",
-     "https://www.pokernews.com/poker-rooms/casino-barcelona.htm#casinosTournaments"
-    ],
-    [
-     "2027 PokerStars EPT Malta",
-     "2027-09-28",
-     "2027-10-09",
-     "몰타",
-     "https://www.pokernews.com/live-reporting/upcoming.htm"
-    ],
-    [
-     "2027 PokerStars EPT Prague",
-     "2027-11-28",
-     "2027-12-09",
-     "체코",
-     "https://www.pokernews.com/live-reporting/upcoming.htm"
+     "previous Jeju festival listing",
+     "2025-12-26",
+     "2026-01-04",
+     "한국",
+     "https://somuchpoker.com/events-calendar/sc/2025/super-cup-jeju-2025-2026"
     ]
    ],
    "hints": [
     [
-     "World Series of Poker",
-     "https://www.pokernews.com/news/wsop/"
+     "Poker Calendar",
+     "https://somuchpoker.com/poker-calendar"
     ],
     [
-     "World Poker Tour",
-     "https://www.pokernews.com/news/wpt/"
+     "Poker Calendar",
+     "https://somuchpoker.com/poker-calendar/2026"
     ],
     [
-     "European Poker Tour",
-     "https://www.pokernews.com/news/ept/"
+     "Ongoing 2026.12.12 - 2026.12.23 QPC Winter 2026 Ha",
+     "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
     ],
     [
-     "Online Poker Tournaments",
-     "https://www.pokernews.com/online-poker-tournaments.htm"
+     "Ongoing 2026.12.18 - 2026.12.24 CPG Masters 2026 S",
+     "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
     ],
     [
-     "Current Live Events",
-     "https://www.pokernews.com/live-reporting/"
+     "Upcoming 2026.12.23 - 2026.12.27 APL WINTER GAMES ",
+     "https://somuchpoker.com/events-calendar/apl/2026/apl-winter-games-2026"
     ],
     [
-     "Upcoming Live Events",
-     "https://www.pokernews.com/live-reporting/upcoming.htm"
-    ],
-    [
-     "Past Live Events",
-     "https://www.pokernews.com/live-reporting/past.htm"
-    ],
-    [
-     "Live Tournament Calendar",
-     "https://www.pokernews.com/poker-tournaments/"
+     "Upcoming 2026.12.24 - 2027.01.03 JOPT 2027 Tokyo #",
+     "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
     ],
     [
      "Poker Tours",
-     "https://www.pokernews.com/tours/"
+     "https://somuchpoker.com/events-calendar/tour"
     ],
     [
-     "World Series of Poker",
-     "https://www.pokernews.com/tours/wsop/"
+     "Ola Poker Tour Taipei 2026 Po Chun Shen Taiwan $58",
+     "https://somuchpoker.com/events-calendar/ola/2026/ola-poker-tour-taipei-2026/12-ola-main-event"
     ],
     [
-     "European Poker Tour",
-     "https://www.pokernews.com/tours/ept/"
+     "CD SPC XXIII Chao Dong Singapore $17,665",
+     "https://somuchpoker.com/events-calendar/spc/2026/spc-xxiii/natural8-main-event"
     ],
     [
-     "World Poker Tour",
-     "https://www.pokernews.com/tours/wpt/"
+     "Multi Table Tournament (MTT)",
+     "https://somuchpoker.com/poker-game-types/mtt-multi-table-tournament"
     ],
     [
-     "888poker LIVE",
-     "https://www.pokernews.com/tours/888live/"
+     "Mystery Bounty Poker Tournaments Explained: Rules,",
+     "https://somuchpoker.com/news/mystery-bounty-tournaments"
     ],
     [
-     "Online Tournament Strategy",
-     "https://www.pokernews.com/strategy/five-tips-for-beating-small-stakes-online-poker-tournaments-19377.htm"
+     "Poker Psychology: The Ultimate Guide to Master the",
+     "https://somuchpoker.com/news/poker-psychology-series-main-page"
     ],
     [
-     "Live Tournament Strategy",
-     "https://www.pokernews.com/strategy/poker-tournament/"
+     "Previous festival",
+     "https://somuchpoker.com/events-calendar/sc/2026/super-cup-7-incheon-2026"
     ],
     [
-     "Slots Tournaments",
-     "https://www.pokernews.com/casino/slots/how-slot-tournaments-work.htm"
+     "Super Cup 8 Jeju 2027",
+     "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027/schedule"
     ],
     [
-     "Latest Events",
-     "https://www.pokernews.com/live-reporting/"
+     "Add to Calendar",
+     "https://somuchpoker.com/events-calendar/ics/festival?slug=super-cup-8-jeju-2027"
     ],
     [
-     "Past Events",
-     "https://www.pokernews.com/live-reporting/past.htm"
+     "SC",
+     "https://somuchpoker.com/events-calendar/tour/super-cup"
     ],
     [
-     "Tours",
-     "https://www.pokernews.com/tours/"
+     "Super Cup 8 Jeju 2027",
+     "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027"
     ],
     [
-     "View tournament page",
-     "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/"
+     "Super Cup",
+     "https://somuchpoker.com/events-calendar/tour/super-cup"
     ],
     [
-     "View tournament page",
-     "https://www.pokernews.com/tours/roughrider-poker-tour/2027-rpt-casino-state-championship/"
+     "Overview",
+     "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027"
     ],
     [
-     "View tournament page",
-     "https://www.pokernews.com/tours/888live/2027-888live-madrid/"
+     "Schedule",
+     "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027/schedule"
     ],
     [
-     "View tournament page",
-     "https://www.pokernews.com/tours/pokergo-tour/2026-pgt-championship/"
+     "Super Cup tour guide",
+     "https://somuchpoker.com/events-calendar/tour/super-cup"
     ],
     [
-     "View tournament page",
-     "https://www.pokernews.com/tours/fpn/2027-fpn-vegas-national-championship/"
+     "schedule",
+     "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027/schedule"
     ],
     [
-     "View tournament page",
-     "https://www.pokernews.com/tours/battle-of-malta/2027-battle-of-malta-barcelona/"
+     "previous Jeju festival listing",
+     "https://somuchpoker.com/events-calendar/sc/2025/super-cup-jeju-2025-2026"
+    ],
+    [
+     "Super Cup tour page",
+     "https://somuchpoker.com/events-calendar/tour/super-cup"
+    ],
+    [
+     "Calendar",
+     "https://somuchpoker.com/poker-calendar"
     ]
    ],
    "ext": [
-    "instagram.com",
-    "news.google.com",
+    "acepokerleague.com",
+    "gamecheck.com",
+    "playreddragon.com",
+    "telegram.me",
     "twitter.com",
-    "www.begambleaware.org",
+    "useriespoker.com",
+    "wa.me",
+    "www.appt.com",
     "www.facebook.com",
-    "www.gamblingtherapy.org",
-    "www.gamstop.co.uk",
-    "www.igbaffiliate.com",
-    "www.ncpgambling.org",
-    "www.raig.org",
-    "www.responsiblegambling.org",
-    "www.twitch.tv",
-    "www.youtube.com"
+    "www.gambleaware.org",
+    "www.gamcare.org.uk",
+    "www.glad-hotels.com",
+    "www.instagram.com",
+    "www.pokercalendar.asia",
+    "www.spadepoker.tv",
+    "www.theasianpokertour.com",
+    "www.vip-grinders.com",
+    "www.wpt.com",
+    "x.com",
+    "youtube.com"
+   ]
+  },
+  {
+   "u": "https://somuchpoker.com/events-calendar/tour/poker-dream",
+   "bits": [],
+   "st": 200,
+   "ok": true,
+   "why": "",
+   "by": "글",
+   "final": "https://somuchpoker.com/events-calendar/tour/poker-dream",
+   "title": "Poker Dream: Full Guide, Schedule & History | SoMuchPoker",
+   "text": 17651,
+   "n": 63,
+   "items": [
+    [
+     "Poker Dream 29 Taiwan 2027",
+     "2027-02-19",
+     "2027-03-01",
+     "대만",
+     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-29-taiwan-2027"
+    ],
+    [
+     "Poker Dream 28 Malaysia 2027",
+     "2027-01-21",
+     "2027-02-01",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-28-malaysia-2027"
+    ],
+    [
+     "Poker Dream 27 Sri Lanka",
+     "2027-01-11",
+     "2027-01-17",
+     "스리랑카",
+     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027"
+    ],
+    [
+     "[CANCELLED] Poker Dream 27 Jeju",
+     "2026-11-20",
+     "2026-11-29",
+     "한국",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-27-jeju"
+    ],
+    [
+     "Poker Dream 26 Malaysia",
+     "2026-10-08",
+     "2026-10-19",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-26-malaysia"
+    ],
+    [
+     "Poker Dream 25 Malaysia",
+     "2026-07-23",
+     "2026-08-03",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-25-malaysia"
+    ],
+    [
+     "Poker Dream 23 Taiwan",
+     "2026-06-26",
+     "2026-07-06",
+     "대만",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-23-taiwan"
+    ],
+    [
+     "Poker Dream 22 Jeju",
+     "2026-05-01",
+     "2026-05-10",
+     "한국",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-22-jeju"
+    ],
+    [
+     "Poker Dream 21 Malaysia",
+     "2026-04-09",
+     "2026-04-20",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-21-malaysia"
+    ],
+    [
+     "Poker Dream 20 Malaysia",
+     "2026-01-29",
+     "2026-02-09",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-20-malaysia"
+    ],
+    [
+     "Poker Dream 19 Malaysia",
+     "2025-10-23",
+     "2025-11-03",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2025/poker-dream-19-malaysia"
+    ],
+    [
+     "Poker Dream 18 Malaysia",
+     "2025-08-07",
+     "2025-08-18",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2025/poker-dream-18-malaysia"
+    ],
+    [
+     "Poker Dream 17 Malaysia",
+     "2025-04-10",
+     "2025-04-21",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2025/poker-dream-17-malaysia"
+    ],
+    [
+     "Poker Dream Jeju 16",
+     "2025-02-15",
+     "2025-02-24",
+     "한국",
+     "https://somuchpoker.com/events-calendar/pd/2025/poker-dream-jeju-16"
+    ],
+    [
+     "Poker Dream Malaysia 15",
+     "2025-01-16",
+     "2025-01-26",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2025/poker-dream-malaysia-15"
+    ],
+    [
+     "Poker Dream 13 Malaysia 2024",
+     "2024-11-15",
+     "2024-11-24",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2024/poker-dream-13-malaysia-2024"
+    ],
+    [
+     "Poker Dream 12 Jeju 2024",
+     "2024-09-26",
+     "2024-10-06",
+     "한국",
+     "https://somuchpoker.com/events-calendar/pd/2024/poker-dream-12-jeju-2024"
+    ],
+    [
+     "Poker Dream 11 Malaysia 2024",
+     "2024-08-01",
+     "2024-08-12",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2024/poker-dream-11-malaysia-2024"
+    ],
+    [
+     "Poker Dream 10 Vietnam 2024",
+     "2024-04-29",
+     "2024-05-05",
+     "베트남",
+     "https://somuchpoker.com/events-calendar/pd/2024/poker-dream-10-vietnam-2024"
+    ],
+    [
+     "Poker Dream 9 Malaysia 2024",
+     "2024-03-28",
+     "2024-04-08",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2024/poker-dream-9-malaysia-2024"
+    ],
+    [
+     "Poker Dream 8 Malaysia 2024",
+     "2024-01-25",
+     "2024-02-05",
+     "말레이시아",
+     "https://somuchpoker.com/events-calendar/pd/2024/poker-dream-8-malaysia-2024"
+    ],
+    [
+     "Poker Dream 7 Vietnam 2023",
+     "2023-09-29",
+     "2023-10-08",
+     "베트남",
+     "https://somuchpoker.com/events-calendar/pd/2023/poker-dream-7-vietnam-2023"
+    ],
+    [
+     "Poker Dream Taiwan 2023",
+     "2023-06-16",
+     "2023-06-25",
+     "대만",
+     "https://somuchpoker.com/events-calendar/pd/2023/poker-dream-taiwan-2023"
+    ],
+    [
+     "Poker Dream Manila 2023",
+     "2023-04-27",
+     "2023-05-09",
+     "필리핀",
+     "https://somuchpoker.com/events-calendar/pd/2023/poker-dream-manila-2023"
+    ],
+    [
+     "Poker Dream Vietnam – HoiAn – 2022",
+     "2022-10-14",
+     "2022-10-23",
+     "베트남",
+     "https://somuchpoker.com/events-calendar/pd/2022/poker-dream-vietnam-hoian-2022"
+    ]
+   ],
+   "hints": [
+    [
+     "Poker Calendar",
+     "https://somuchpoker.com/poker-calendar"
+    ],
+    [
+     "Poker Calendar",
+     "https://somuchpoker.com/poker-calendar/2026"
+    ],
+    [
+     "Ongoing 2026.12.12 - 2026.12.23 QPC Winter 2026 Ha",
+     "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
+    ],
+    [
+     "Ongoing 2026.12.18 - 2026.12.24 CPG Masters 2026 S",
+     "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    ],
+    [
+     "Upcoming 2026.12.23 - 2026.12.27 APL WINTER GAMES ",
+     "https://somuchpoker.com/events-calendar/apl/2026/apl-winter-games-2026"
+    ],
+    [
+     "Upcoming 2026.12.24 - 2027.01.03 JOPT 2027 Tokyo #",
+     "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+    ],
+    [
+     "Poker Tours",
+     "https://somuchpoker.com/events-calendar/tour"
+    ],
+    [
+     "Ola Poker Tour Taipei 2026 Po Chun Shen Taiwan $58",
+     "https://somuchpoker.com/events-calendar/ola/2026/ola-poker-tour-taipei-2026/12-ola-main-event"
+    ],
+    [
+     "CD SPC XXIII Chao Dong Singapore $17,665",
+     "https://somuchpoker.com/events-calendar/spc/2026/spc-xxiii/natural8-main-event"
+    ],
+    [
+     "Multi Table Tournament (MTT)",
+     "https://somuchpoker.com/poker-game-types/mtt-multi-table-tournament"
+    ],
+    [
+     "Mystery Bounty Poker Tournaments Explained: Rules,",
+     "https://somuchpoker.com/news/mystery-bounty-tournaments"
+    ],
+    [
+     "Poker Psychology: The Ultimate Guide to Master the",
+     "https://somuchpoker.com/news/poker-psychology-series-main-page"
+    ],
+    [
+     "Previous festival",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-27-jeju"
+    ],
+    [
+     "Next festival",
+     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-28-malaysia-2027"
+    ],
+    [
+     "Poker Dream 27 Sri Lanka",
+     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027/schedule"
+    ],
+    [
+     "Add to Calendar",
+     "https://somuchpoker.com/events-calendar/ics/festival?slug=poker-dream-27-sri-lanka-2027"
+    ],
+    [
+     "PD",
+     "https://somuchpoker.com/events-calendar/tour/poker-dream"
+    ],
+    [
+     "Poker Dream 27 Sri Lanka",
+     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027"
+    ],
+    [
+     "Poker Dream",
+     "https://somuchpoker.com/events-calendar/tour/poker-dream"
+    ],
+    [
+     "2027.02.19 - 2027.03.01 Poker Dream 29 Taiwan 2027",
+     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-29-taiwan-2027"
+    ],
+    [
+     "2027.01.21 - 2027.02.01 Poker Dream 28 Malaysia 20",
+     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-28-malaysia-2027"
+    ],
+    [
+     "2027.01.11 - 2027.01.17 Poker Dream 27 Sri Lanka C",
+     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027"
+    ],
+    [
+     "2026.11.20 - 2026.11.29 [CANCELLED] Poker Dream 27",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-27-jeju"
+    ],
+    [
+     "2026.10.08 - 2026.10.19 Poker Dream 26 Malaysia Pa",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-26-malaysia"
+    ],
+    [
+     "2026.07.23 - 2026.08.03 Poker Dream 25 Malaysia Pa",
+     "https://somuchpoker.com/events-calendar/pd/2026/poker-dream-25-malaysia"
+    ]
+   ],
+   "ext": [
+    "acepokerleague.com",
+    "gamecheck.com",
+    "playreddragon.com",
+    "smp.deals",
+    "telegram.me",
+    "twitter.com",
+    "useriespoker.com",
+    "wa.me",
+    "www.appt.com",
+    "www.facebook.com",
+    "www.gambleaware.org",
+    "www.gamcare.org.uk",
+    "www.instagram.com",
+    "www.pokercalendar.asia",
+    "www.spadepoker.tv",
+    "www.theasianpokertour.com",
+    "www.vip-grinders.com",
+    "www.wpt.com",
+    "x.com",
+    "youtube.com"
+   ]
+  },
+  {
+   "u": "https://japanopenpoker.com/events/",
+   "bits": [],
+   "st": 200,
+   "ok": true,
+   "why": "",
+   "by": "글",
+   "final": "https://japanopenpoker.com/events/",
+   "title": "Events - Japan Open Poker Tour",
+   "text": 6624,
+   "n": 54,
+   "items": [
+    [
+     "2027 Tokyo #01",
+     "2026-12-24",
+     "2027-01-03",
+     "일본",
+     "https://japanopenpoker.com/2027tokyo01/"
+    ],
+    [
+     "2027 Osaka #01",
+     "2027-03-18",
+     "2027-03-22",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2027 Grand Final",
+     "2027-04-28",
+     "2027-05-09",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2027 Fukuoka #01",
+     "2027-05-27",
+     "2027-05-30",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2027 Tokyo #02",
+     "2027-07-15",
+     "2027-07-19",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2027 Osaka #02",
+     "2027-09-09",
+     "2027-09-12",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2027 Tokyo #03",
+     "2027-10-07",
+     "2027-10-11",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2027 Fukuoka #02",
+     "2027-11-18",
+     "2027-11-21",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2028 Tokyo #01",
+     "2027-12-30",
+     "2028-01-10",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2026 Tokyo #01",
+     "2025-12-27",
+     "2026-01-04",
+     "일본",
+     "https://japanopenpoker.com/2026tokyo01/"
+    ],
+    [
+     "2026 Sapporo #01",
+     "2026-02-20",
+     "2026-02-23",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2026 Osaka #01",
+     "2026-03-18",
+     "2026-03-22",
+     "일본",
+     "https://japanopenpoker.com/2026osaka01"
+    ],
+    [
+     "2026 Grand Final",
+     "2026-04-24",
+     "2026-05-06",
+     "일본",
+     "https://events.japanopenpoker.com/2026-grandfinal"
+    ],
+    [
+     "2026 Tokyo #02",
+     "2026-07-16",
+     "2026-07-20",
+     "일본",
+     "https://events.japanopenpoker.com/"
+    ],
+    [
+     "2026 Fukuoka #01",
+     "2026-07-30",
+     "2026-08-02",
+     "일본",
+     "https://japanopenpoker.com/2026tokyo01/"
+    ],
+    [
+     "2026 Sapporo #02",
+     "2026-09-18",
+     "2026-09-23",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2026 Tokyo #03",
+     "2026-10-08",
+     "2026-10-12",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2026 Osaka #02",
+     "2026-10-29",
+     "2026-11-03",
+     "일본",
+     "https://japanopenpoker.com/osaka/"
+    ],
+    [
+     "2025 Tokyo #01",
+     "2024-12-30",
+     "2025-01-05",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2025 Sapporo #01",
+     "2025-02-21",
+     "2025-02-24",
+     "일본",
+     "http://2025sapporo01"
+    ],
+    [
+     "2025 Osaka #01",
+     "2025-03-19",
+     "2025-03-23",
+     "일본",
+     "http://2025sapporo01"
+    ],
+    [
+     "2025 Grand Final",
+     "2025-04-25",
+     "2025-05-06",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2025 Tokyo #02",
+     "2025-07-17",
+     "2025-07-21",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ],
+    [
+     "2025 Sapporo #02",
+     "2025-09-12",
+     "2025-09-15",
+     "일본",
+     "http://2025sapporo01"
+    ],
+    [
+     "2025 Tokyo #03",
+     "2025-10-09",
+     "2025-10-13",
+     "일본",
+     "https://japanopenpoker.com/events/"
+    ]
+   ],
+   "hints": [
+    [
+     "Japan Open Poker Tour - すべてのポーカーに、白熱を。",
+     "https://japanopenpoker.com/"
+    ],
+    [
+     "Events",
+     "https://japanopenpoker.com/events"
+    ],
+    [
+     "English",
+     "https://japanopenpoker.com/international-en-main-event-guide/"
+    ],
+    [
+     "한국어",
+     "https://japanopenpoker.com/international-kr-main-event-guide/"
+    ],
+    [
+     "简体中文",
+     "https://japanopenpoker.com/international-cn-main-event-guide/"
+    ],
+    [
+     "",
+     "https://events.japanopenpoker.com/jopt-2027-tokyo-01"
+    ],
+    [
+     "",
+     "https://events.japanopenpoker.com/2026-grandfinal"
+    ],
+    [
+     "",
+     "https://events.japanopenpoker.com/"
+    ],
+    [
+     "",
+     "https://events.japanopenpoker.com/2026-sapporo-02"
+    ],
+    [
+     "",
+     "https://events.japanopenpoker.com/2026-tokyo-03"
+    ],
+    [
+     "Tournament Rules",
+     "https://japanopenpoker.com/rule"
+    ]
+   ],
+   "ext": [
+    "1link.jp",
+    "2025sapporo01",
+    "blvck.jp",
+    "bulk.co.jp",
+    "chargespot.jp",
+    "chillers.cloud",
+    "clove.jp",
+    "d.pass-store.jp",
+    "gloryacademy.net",
+    "hanakanzashi.theshop.jp",
+    "i-cure.co.jp",
+    "instagram.com",
+    "jpba-poker.com",
+    "liff.line.me",
+    "matchpokerfed.org",
+    "nomu-silica.jp",
+    "ohara-pearl.co.jp",
+    "olive-spa.com",
+    "pokerjapan.jp",
+    "pokerqz.com",
+    "shisha.tokyo",
+    "smdc.com",
+    "taipa-games.com",
+    "twitter.com",
+    "twogate.com"
    ]
   }
  ]
