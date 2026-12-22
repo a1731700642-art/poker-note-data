@@ -1094,7 +1094,7 @@
   "state": "gone",
   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
   "st": 200,
-  "at": "2026-12-23 01:56:28+09:00",
+  "at": "2026-12-23 02:00:09+09:00",
   "title": "ASIA SERIES POKER TOUR | ASPT Official Site",
   "lastOk": "",
   "bad": 1,
@@ -1256,6 +1256,16 @@
   "st": 200,
   "at": "2026-12-23 01:56:28+09:00",
   "title": "이용약관 | 포커일기",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://hangamepokertour.com/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:00:09+09:00",
+  "title": "HPT - 한게임 포커 투어 공식 사이트",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
