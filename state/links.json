@@ -1094,7 +1094,7 @@
   "state": "gone",
   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
   "st": 200,
-  "at": "2026-12-23 02:00:09+09:00",
+  "at": "2026-12-23 02:02:16+09:00",
   "title": "ASIA SERIES POKER TOUR | ASPT Official Site",
   "lastOk": "",
   "bad": 1,
@@ -1266,6 +1266,36 @@
   "st": 200,
   "at": "2026-12-23 02:00:09+09:00",
   "title": "HPT - 한게임 포커 투어 공식 사이트",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://kphf.co.kr/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:02:16+09:00",
+  "title": "KPHF",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://kphf.co.kr/tournament-series": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:02:16+09:00",
+  "title": "KPHF 대회 시리즈",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://meritpoker.com/tournament-calendar/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:02:16+09:00",
+  "title": "Tournament Calendar - Merit Poker",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
