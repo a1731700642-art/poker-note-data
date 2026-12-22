@@ -1,11 +1,11 @@
 {
- "at": "2026-12-23 02:06:17+09:00",
+ "at": "2026-12-23 02:18:32+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
    "how": "auto",
    "ok": true,
-   "n": 154,
+   "n": 139,
    "st": 200,
    "title": "2026 Poker Calendar: The Ultimate Asia-Pacific Tournament Schedule",
    "text": 9663,
@@ -15,13 +15,13 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 154
+   "best": 150
   },
   {
    "u": "https://somuchpoker.com/poker-calendar/2027",
    "how": "auto",
    "ok": true,
-   "n": 69,
+   "n": 59,
    "st": 200,
    "title": "Poker Calendar | Somuchpoker",
    "text": 5733,
@@ -31,22 +31,22 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 69
+   "best": 67
   },
   {
    "u": "https://somuchpoker.com/sitemap.xml",
    "how": "pages",
    "ok": true,
-   "n": 1674,
+   "n": 663,
    "st": 200,
    "why": "",
-   "opened": 71,
+   "opened": 0,
    "wait": 0,
    "id": "somuchpoker",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 8041
+   "best": 7880
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -110,6 +110,51 @@
    "best": 162
   },
   {
+   "u": "https://pubfelt.com/event/",
+   "how": "auto",
+   "ok": true,
+   "n": 10,
+   "st": 200,
+   "title": "12월~1월 국내 오프라인 홀덤 대회 장소·일정 정리 | 펍펠트",
+   "text": 6260,
+   "why": "",
+   "by": "글",
+   "id": "pubfelt",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 10
+  },
+  {
+   "u": "https://pubfelt.com/",
+   "how": "auto",
+   "ok": true,
+   "n": 8,
+   "st": 200,
+   "title": "홀덤펍 지도·대회 장소와 이번 주 일정 | 펍펠트",
+   "text": 5303,
+   "why": "",
+   "by": "글",
+   "id": "pubfelt",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 8
+  },
+  {
+   "u": "https://pubfelt.com/events/feed.xml",
+   "how": "rss",
+   "ok": true,
+   "n": 23,
+   "st": 200,
+   "why": "",
+   "id": "pubfelt",
+   "role": "list",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 23
+  },
+  {
    "u": "https://holdemlens.com/events/",
    "how": "auto",
    "ok": true,
@@ -129,17 +174,17 @@
    "u": "https://www.bluffcatch.com/home",
    "how": "auto",
    "ok": true,
-   "n": 9,
+   "n": 10,
    "st": 200,
    "title": "Bluff&Catch | Asia-Pacific Poker News & Tournament",
-   "text": 9098,
+   "text": 9138,
    "why": "",
    "by": "글+화면",
    "id": "bluffcatch",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 9
+   "best": 10
   },
   {
    "u": "https://pokerroute.app/",
@@ -196,7 +241,7 @@
    "n": 16,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 8878,
+   "text": 8863,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
@@ -208,18 +253,16 @@
   {
    "u": "https://www.wsop.com/schedule/",
    "how": "auto",
-   "ok": true,
-   "n": 12,
-   "st": 200,
-   "title": "WSOP Tournament Schedule | Upcoming WSOP Events | WSOP.com",
-   "text": 3372,
-   "why": "",
+   "ok": false,
+   "n": 0,
+   "st": 403,
+   "why": "응답 403",
    "by": "글",
    "id": "wsop",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 12
+   "best": 11
   },
   {
    "u": "https://www.wsop.com/sitemap.xml",
@@ -228,8 +271,8 @@
    "n": 685,
    "st": 200,
    "why": "",
-   "opened": 25,
-   "wait": 20,
+   "opened": 20,
+   "wait": 0,
    "id": "wsop",
    "role": "official",
    "checked": "2026-12-23",
@@ -259,8 +302,6 @@
    "n": 965,
    "st": 200,
    "why": "",
-   "opened": 5,
-   "wait": 0,
    "id": "wpt",
    "role": "official",
    "checked": "2026-12-23",
@@ -306,7 +347,7 @@
    "n": 120,
    "st": 200,
    "why": "",
-   "opened": 10,
+   "opened": 0,
    "wait": 0,
    "id": "pokerstarslive",
    "role": "official",
@@ -357,7 +398,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 2250
+   "best": 2205
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -530,6 +571,22 @@
    "best": 15
   },
   {
+   "u": "https://kphf.co.kr/tournament-series",
+   "how": "auto",
+   "ok": true,
+   "n": 1,
+   "st": 200,
+   "title": "KPHF 대회 시리즈",
+   "text": 761,
+   "why": "",
+   "by": "글+화면",
+   "id": "kphf",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 1
+  },
+  {
    "u": "https://www.kpcpoker.com/",
    "how": "links",
    "ok": true,
@@ -539,7 +596,7 @@
    "text": 336,
    "why": "",
    "by": "화면",
-   "opened": 1,
+   "opened": 0,
    "wait": 0,
    "links": 1,
    "id": "kpc",
@@ -550,53 +607,89 @@
   },
   {
    "u": "https://playreddragon.com/series-schedule.html",
+   "how": "posts",
+   "ok": true,
+   "n": 1,
+   "st": 200,
+   "title": "Jeju Poker Festival Event Schedule",
+   "text": 1664,
+   "why": "",
+   "by": "글",
+   "id": "rdpt",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 1
+  },
+  {
+   "u": "https://samurai.ajpc.jp/",
+   "how": "auto",
+   "ok": true,
+   "n": 1,
+   "st": 200,
+   "title": "AJPC SAMURAI CIRCUIT",
+   "text": 1978,
+   "why": "",
+   "by": "글",
+   "id": "ajpc",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 1
+  },
+  {
+   "u": "https://mpj-portal.jp/pps/",
    "how": "auto",
    "ok": true,
    "n": 0,
    "st": 200,
-   "title": "Jeju Poker Festival Event Schedule",
-   "text": 1664,
+   "title": "PARADISE CITY POKER SERIES",
+   "text": 939,
    "why": "열리지만 대회 날짜를 찾지 못함",
    "by": "글+화면",
    "hints": [
     [
-     "Poker Tour",
-     "https://playreddragon.com/poker-tour.html"
+     "Schedule",
+     "https://mpj-portal.jp/pps/schedule.html?s=5"
     ],
     [
-     "Series Schedule",
-     "https://playreddragon.com/series-schedule.html"
+     "Schedule",
+     "https://mpj-portal.jp/pps/schedule.html?s=4"
     ],
     [
-     "About Red Dragon",
-     "https://playreddragon.com/about-red-dragon-poker-tour.html"
+     "Schedule",
+     "https://mpj-portal.jp/pps/schedule.html?s=3"
     ],
     [
-     "",
-     "https://playreddragon.com/pdf/EN-Taiwan-Schedule.pdf"
+     "Schedule",
+     "https://mpj-portal.jp/pps/schedule.html?s=2"
     ],
     [
-     "",
-     "https://playreddragon.com/RDPT/jeju-poker-festival-2026.html"
-    ],
-    [
-     "",
-     "https://playreddragon.com/jeju-poker-fest-series-schedule-2024.html"
-    ],
-    [
-     "SOCIAL EVENT",
-     "https://playreddragon.com/social-event.html"
-    ],
-    [
-     "",
-     "https://playreddragon.com/social-event.html"
+     "Schedule",
+     "https://mpj-portal.jp/pps/schedule.html?s=1"
     ]
    ],
-   "id": "rdpt",
+   "id": "pps",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "",
    "best": 0
+  },
+  {
+   "u": "https://ctpclub.app/en/festivals",
+   "how": "auto",
+   "ok": true,
+   "n": 42,
+   "st": 200,
+   "title": "Festivals | CTP",
+   "text": 2708,
+   "why": "",
+   "by": "글",
+   "id": "ctp",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 42
   },
   {
    "u": "https://aspt.world/en/events/",
@@ -608,7 +701,7 @@
    "text": 1413,
    "why": "",
    "by": "글",
-   "opened": 7,
+   "opened": 0,
    "wait": 0,
    "links": 7,
    "id": "aspt",
@@ -684,34 +777,32 @@
   {
    "u": "https://metrocardclub.com/big-events/",
    "how": "auto",
-   "ok": true,
-   "n": 7,
-   "st": 200,
-   "title": "Big Events – Metro Card Club",
-   "text": 1073,
-   "why": "",
-   "by": "글",
+   "ok": false,
+   "n": 0,
+   "st": null,
+   "why": "응답 없음",
+   "by": "글+화면",
    "id": "metro",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 7
+   "best": 6
   },
   {
    "u": "https://meritpoker.com/tournament-calendar/",
    "how": "auto",
-   "ok": true,
-   "n": 18,
+   "ok": false,
+   "n": 0,
    "st": 200,
-   "title": "Tournament Calendar - Merit Poker",
-   "text": 11351,
+   "title": "One moment, please...",
+   "text": 73,
    "why": "",
-   "by": "글",
+   "by": "글+화면",
    "id": "meritpoker",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 18
+   "best": 17
   },
   {
    "u": "https://www.kings-resort.com/poker",
@@ -736,10 +827,10 @@
    "n": 9,
    "st": 200,
    "title": "The Festival Series | Poker, Blackjack, Roulette & Sports Betting",
-   "text": 8359,
+   "text": 8159,
    "why": "",
    "by": "글",
-   "opened": 12,
+   "opened": 0,
    "wait": 0,
    "links": 12,
    "id": "thefestival",
@@ -841,6 +932,149 @@
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
    "best": 50
+  },
+  {
+   "u": "https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4%20%EB%8C%80%ED%9A%8C%20%EC%B4%9D%EC%83%81%EA%B8%88&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
+   "how": "rss",
+   "ok": true,
+   "n": 6,
+   "st": 200,
+   "why": "",
+   "id": "bingnews",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 6
+  },
+  {
+   "u": "https://www.bing.com/news/search?q=%ED%8F%AC%EC%BB%A4%20%EB%8C%80%ED%9A%8C%20%EA%B0%9C%EC%B5%9C&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
+   "how": "rss",
+   "ok": true,
+   "n": 11,
+   "st": 200,
+   "why": "",
+   "id": "bingnews",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 11
+  },
+  {
+   "u": "https://www.bing.com/news/search?q=%ED%8F%AC%EC%BB%A4%20%ED%88%AC%EC%96%B4%20%EC%A0%9C%EC%A3%BC%20%EC%9D%B8%EC%B2%9C&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
+   "how": "rss",
+   "ok": true,
+   "n": 3,
+   "st": 200,
+   "why": "",
+   "id": "bingnews",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 3
+  },
+  {
+   "u": "https://www.bing.com/news/search?q=poker%20festival%20Korea%202027&setmkt=en-US&qft=interval%3d%229%22&format=rss",
+   "how": "rss",
+   "ok": true,
+   "n": 11,
+   "st": 200,
+   "why": "",
+   "id": "bingnews",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 11
+  },
+  {
+   "u": "https://www.bing.com/news/search?q=poker%20tour%20Asia%202027%20schedule&setmkt=en-US&qft=interval%3d%229%22&format=rss",
+   "how": "rss",
+   "ok": true,
+   "n": 11,
+   "st": 200,
+   "why": "",
+   "id": "bingnews",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 11
+  },
+  {
+   "u": "https://www.bing.com/news/search?q=poker%20series%202027%20schedule%20announced&setmkt=en-US&qft=interval%3d%229%22&format=rss",
+   "how": "rss",
+   "ok": true,
+   "n": 11,
+   "st": 200,
+   "why": "",
+   "id": "bingnews",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 11
+  },
+  {
+   "u": "https://www.bing.com/news/search?q=%E3%83%9D%E3%83%BC%E3%82%AB%E3%83%BC%20%E5%A4%A7%E4%BC%9A%202027%20%E9%96%8B%E5%82%AC&setmkt=ja-JP&qft=interval%3d%229%22&format=rss",
+   "how": "rss",
+   "ok": true,
+   "n": 11,
+   "st": 200,
+   "why": "",
+   "id": "bingnews",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 11
+  },
+  {
+   "u": "https://www.bing.com/news/search?q=%E6%92%B2%E5%85%8B%20%E9%8C%A6%E6%A8%99%E8%B3%BD%202027&setmkt=zh-TW&qft=interval%3d%229%22&format=rss",
+   "how": "rss",
+   "ok": true,
+   "n": 4,
+   "st": 200,
+   "why": "",
+   "id": "bingnews",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 4
+  },
+  {
+   "u": "https://www.khgames.co.kr/rss/allArticle.xml",
+   "how": "rss",
+   "ok": true,
+   "n": 50,
+   "st": 200,
+   "why": "",
+   "id": "khgames",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 50
+  },
+  {
+   "u": "https://www.gameple.co.kr/rss/allArticle.xml",
+   "how": "rss",
+   "ok": true,
+   "n": 50,
+   "st": 200,
+   "why": "",
+   "id": "gameple",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 50
+  },
+  {
+   "u": "https://www.ilovepcbang.com/rss/allArticle.xml",
+   "how": "rss",
+   "ok": true,
+   "n": 10,
+   "st": 200,
+   "why": "",
+   "id": "pcbang",
+   "role": "news",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 10
   }
  ]
 }

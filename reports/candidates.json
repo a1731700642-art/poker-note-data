@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 02:06:17+09:00",
- "known": 36,
+ "at": "2026-12-23 02:18:32+09:00",
+ "known": 27,
  "new": [
   {
    "key": "2027-01-22-aspt-korea-2027-aspt",
@@ -14,16 +14,15 @@
    ],
    "sources": [
     "aspt",
-    "holdemmaster",
     "lightthree",
     "pokerasiamanager",
     "somuchpoker"
    ],
    "links": [
     "https://aspt.world/en/events/aspt-korea-2027/",
-    "https://somuchpoker.com/events-calendar/tour/asia-series-poker-tour",
     "https://somuchpoker.com/events-calendar/aspt/2027/aspt-korea-2027",
-    "https://player.pokerasiamanager.com/en/tournament/281"
+    "https://player.pokerasiamanager.com/en/tournament/281",
+    "https://light-three.com/pokerevent-world-japan/"
    ],
    "official": true,
    "days": 10,
@@ -46,7 +45,6 @@
    ],
    "links": [
     "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027",
-    "https://somuchpoker.com/events-calendar/sc/2026/super-cup-7-incheon-2026",
     "https://player.pokerasiamanager.com/en/tournament/267"
    ],
    "official": false,
@@ -55,21 +53,62 @@
    "tier": 0
   },
   {
-   "key": "2027-01-10-sc-2027-festival-statistics",
-   "title": "SC 2027 Festival Statistics",
-   "start": "2027-01-10",
-   "end": "2027-01-17",
+   "key": "2026-12-20-jopt-2027-tokyo-01-한국-day1-구로-g-stadium-서울",
+   "title": "JOPT 2027 Tokyo #01 한국 DAY1 구로 G-STADIUM 서울",
+   "start": "2026-12-20",
+   "end": "2027-01-03",
+   "country": "한국",
+   "region": "KR",
+   "series": [
+    "jopt"
+   ],
+   "sources": [
+    "pubfelt"
+   ],
+   "links": [
+    "https://pubfelt.com/event/jopt-tokyo-01-kr/",
+    "https://pubfelt.com/event/"
+   ],
+   "official": false,
+   "days": 15,
+   "first": "2026-12-23",
+   "tier": 0
+  },
+  {
+   "key": "2026-12-21-이번-주",
+   "title": "이번 주",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
    "country": "한국",
    "region": "KR",
    "series": [],
    "sources": [
-    "somuchpoker"
+    "pubfelt"
    ],
    "links": [
-    "https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027"
+    "https://pubfelt.com/"
    ],
    "official": false,
-   "days": 8,
+   "days": 7,
+   "first": "2026-12-23",
+   "tier": 0
+  },
+  {
+   "key": "2026-12-23-12월-셋째-주부터-구로-시흥-광진",
+   "title": "12월 셋째 주부터, 구로·시흥·광진",
+   "start": "2026-12-23",
+   "end": "2026-12-27",
+   "country": "한국",
+   "region": "KR",
+   "series": [],
+   "sources": [
+    "pubfelt"
+   ],
+   "links": [
+    "https://pubfelt.com/event/"
+   ],
+   "official": false,
+   "days": 5,
    "first": "2026-12-23",
    "tier": 0
   },
@@ -93,81 +132,21 @@
    "tier": 0
   },
   {
-   "key": "2027-01-22-paradise-city-incheon",
-   "title": "Paradise City Incheon",
-   "start": "2027-01-22",
+   "key": "2027-01-28-2027년-1월-홀덤-대회-일정",
+   "title": "2027년 1월 홀덤 대회 일정",
+   "start": "2027-01-28",
    "end": "2027-01-31",
    "country": "한국",
    "region": "KR",
    "series": [],
    "sources": [
-    "somuchpoker"
+    "pubfelt"
    ],
    "links": [
-    "https://somuchpoker.com/poker-guides/venue/paradise-city-incheon",
-    "https://app.contentful.com/poker-guides/venue/paradise-city-incheon"
+    "https://pubfelt.com/events/2027-01/"
    ],
    "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-01-22-ctp-asia-poker-arena",
-   "title": "CTP Asia Poker Arena",
-   "start": "2027-01-22",
-   "end": "2027-01-31",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://app.contentful.com/poker-guides/venue/ctp-asia-poker-arena"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-01-30-apt-제주-클래식",
-   "title": "APT 제주 클래식",
-   "start": "2027-01-30",
-   "end": "2027-02-08",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "apt"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-02-25-les-a-casino",
-   "title": "LES A Casino",
-   "start": "2027-02-25",
-   "end": "2027-03-07",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/triton/2026/super-high-roller-series-north-cyprus-2026"
-   ],
-   "official": false,
-   "days": 11,
+   "days": 4,
    "first": "2026-12-23",
    "tier": 0
   },
@@ -193,52 +172,15 @@
    "tier": 0
   },
   {
-   "key": "2027-03-05-the-tour-s-first-festival-runs-from-at-paradise-city-in-inch",
-   "title": "The tour’s first festival runs from , at Paradise City in Incheon, South Korea.",
-   "start": "2027-03-05",
-   "end": "2027-03-14",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/tour/infinity-poker",
-    "https://somuchpoker.com/poker-guides/venue/paradise-city-incheon"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-03-05-ip-2027-festival-schedule",
-   "title": "IP 2027 Festival Schedule",
-   "start": "2027-03-05",
-   "end": "2027-03-14",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/tour/infinity-poker"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
    "key": "2027-03-18-paradise-city-poker-series-supported-by-m-season-6",
    "title": "PARADISE CITY POKER SERIES supported by m season 6",
    "start": "2027-03-18",
    "end": "2027-03-22",
    "country": "한국",
    "region": "KR",
-   "series": [],
+   "series": [
+    "pps"
+   ],
    "sources": [
     "lightthree"
    ],
@@ -251,8 +193,8 @@
    "tier": 0
   },
   {
-   "key": "2027-04-01-appt-korea-2027-multiple-venues",
-   "title": "APPT Korea 2027 * multiple venues *",
+   "key": "2027-04-01-appt-korea-2027",
+   "title": "APPT Korea 2027",
    "start": "2027-04-01",
    "end": "2027-04-12",
    "country": "한국",
@@ -264,33 +206,10 @@
     "somuchpoker"
    ],
    "links": [
-    "https://somuchpoker.com/events-calendar/appt/2027/appt-korea-2027",
-    "https://somuchpoker.com/events-calendar/appt/2026/appt-championship-2026"
+    "https://somuchpoker.com/events-calendar/appt/2027/appt-korea-2027"
    ],
    "official": false,
    "days": 12,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-04-10-ajpc-사무라이-서킷-인천-1차",
-   "title": "AJPC 사무라이 서킷 인천 1차",
-   "start": "2027-04-10",
-   "end": "2027-04-19",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://samurai.ajpc.jp/en/",
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 10,
    "first": "2026-12-23",
    "tier": 0
   },
@@ -309,152 +228,6 @@
    ],
    "links": [
     "https://samurai.ajpc.jp/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-05-15-gop-인천-prophecy",
-   "title": "GOP 인천 (Prophecy",
-   "start": "2027-05-15",
-   "end": "2027-05-24",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "gop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-05-26-wsop-world-series-of-poker",
-   "title": "WSOP (World Series of Poker",
-   "start": "2027-05-26",
-   "end": "2027-07-15",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com"
-   ],
-   "official": false,
-   "days": 51,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-05-29-제7회-홀덤-마스터스",
-   "title": "제7회 홀덤 마스터스",
-   "start": "2027-05-29",
-   "end": "2027-08-02",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "wpl"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://wpl.winjoygame.com/holdem-masters/hall-7"
-   ],
-   "official": false,
-   "days": 66,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-06-19-apl-제주",
-   "title": "APL 제주",
-   "start": "2027-06-19",
-   "end": "2027-06-28",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-07-10-제5회-hpt-hangame-poker-tour",
-   "title": "제5회 HPT (Hangame Poker Tour",
-   "start": "2027-07-10",
-   "end": "2027-09-10",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "hpt"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://inside.nhn.com/news/956"
-   ],
-   "official": false,
-   "days": 63,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-08-03-제8회-홀덤-마스터스",
-   "title": "제8회 홀덤 마스터스",
-   "start": "2027-08-03",
-   "end": "2027-10-05",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "wpl"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://wpl.winjoygame.com/holdem-masters-8"
-   ],
-   "official": false,
-   "days": 64,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-08-21-ajpc-사무라이-서킷-인천-2차",
-   "title": "AJPC 사무라이 서킷 인천 2차",
-   "start": "2027-08-21",
-   "end": "2027-08-30",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://samurai.ajpc.jp/en/",
-    "https://www.holdemmaster.com/tournaments"
    ],
    "official": false,
    "days": 10,
@@ -526,7 +299,7 @@
     "https://japanopenpoker.com/2027tokyo01/",
     "https://light-three.com/jopt/",
     "https://light-three.com/jopt-2027-tokyo-01-xmas-trophy/",
-    "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+    "https://japanopenpoker.com/events/"
    ],
    "official": true,
    "days": 11,
@@ -592,8 +365,8 @@
    "tier": 1
   },
   {
-   "key": "2027-01-13-taiwan-millions-tournament-tmt-21-taipei-red-space",
-   "title": "Taiwan Millions Tournament - TMT 21 Taipei, Red Space",
+   "key": "2027-01-13-taiwan-millions-tournament-21",
+   "title": "Taiwan Millions Tournament 21",
    "start": "2027-01-13",
    "end": "2027-02-01",
    "country": "대만",
@@ -603,48 +376,19 @@
    ],
    "sources": [
     "bluffcatch",
-    "holdemmaster",
+    "ctp",
     "lightthree",
     "pokerasiamanager",
     "somuchpoker"
    ],
    "links": [
+    "https://ctpclub.app/en/festivals/taiwan-millions-tournament-21",
     "https://somuchpoker.com/events-calendar/tmt/2027/taiwan-millions-tournament-tmt-21",
     "https://player.pokerasiamanager.com/en/tournament/249",
-    "https://ctpclub.app/en/festivals/tmt-19",
-    "https://somuchpoker.com/events-calendar/tmt/2026/tmt-championship-2026"
-   ],
-   "official": false,
-   "days": 20,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-22-manila-super-series-25",
-   "title": "Manila Super Series 25",
-   "start": "2027-01-22",
-   "end": "2027-01-31",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "manila",
-    "wsop"
-   ],
-   "sources": [
-    "appt",
-    "holdemmaster",
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://www.pokerstarslive.com/appt/",
-    "https://somuchpoker.com/events-calendar/pslive/2027/manila-super-series-25",
-    "https://www.wsop.com/",
-    "https://www.holdemmaster.com/ja/tournaments"
+    "https://www.bluffcatch.com/tournament/643"
    ],
    "official": true,
-   "days": 10,
+   "days": 20,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -667,8 +411,8 @@
    ],
    "links": [
     "https://www.pokerstarslive.com/appt/",
-    "https://somuchpoker.com/events-calendar/pslive/2027/manila-megastack-26",
     "https://www.holdemmaster.com/ja/tournaments",
+    "https://somuchpoker.com/events-calendar/pslive/2027/manila-megastack-26",
     "https://player.pokerasiamanager.com/en/tournament/187"
    ],
    "official": true,
@@ -703,8 +447,8 @@
    "tier": 1
   },
   {
-   "key": "2027-01-11-colombo-calling-poker-dream-27-makes-its-historic-sri-lanka",
-   "title": "Colombo Calling - Poker Dream 27 Makes Its Historic Sri Lanka Debut with a $500K Main Event",
+   "key": "2027-01-11-poker-dream-27-sri-lanka",
+   "title": "Poker Dream 27 Sri Lanka",
    "start": "2027-01-11",
    "end": "2027-01-17",
    "country": "스리랑카",
@@ -719,10 +463,10 @@
     "somuchpoker"
    ],
    "links": [
-    "https://somuchpoker.com/news/poker-dream-27-sri-lanka-schedule-2027",
     "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027",
     "https://player.pokerasiamanager.com/en/tournament/264",
-    "https://www.bluffcatch.com/tournament/636"
+    "https://www.bluffcatch.com/tournament/636",
+    "https://light-three.com/pokerdream/"
    ],
    "official": false,
    "days": 7,
@@ -730,8 +474,8 @@
    "tier": 1
   },
   {
-   "key": "2027-01-21-poker-dream-28-malaysia-2027-pahang-resorts-world-genting-ma",
-   "title": "Poker Dream 28 Malaysia 2027 Pahang, Resorts World Genting, Malaysia",
+   "key": "2027-01-21-poker-dream-28-malaysia-2027",
+   "title": "Poker Dream 28 Malaysia 2027",
    "start": "2027-01-21",
    "end": "2027-02-01",
    "country": "말레이시아",
@@ -774,9 +518,9 @@
    ],
    "links": [
     "https://godsofpoker.com/series/taipei-2027",
-    "https://somuchpoker.com/news/gop-taipei-2027-schedule-15-million-main-event",
     "https://somuchpoker.com/events-calendar/gop/2027/gop-taipei-2027",
-    "https://player.pokerasiamanager.com/en/tournament/263"
+    "https://player.pokerasiamanager.com/en/tournament/263",
+    "https://light-three.com/pokerevent-world-japan/"
    ],
    "official": true,
    "days": 11,
@@ -784,8 +528,8 @@
    "tier": 1
   },
   {
-   "key": "2027-02-27-a-new-home-for-the-dragons-red-dragon-poker-tour-heads-to-ta",
-   "title": "A New Home for the Dragons: Red Dragon Poker Tour Heads to Taipei",
+   "key": "2027-02-27-rdpt-2027년-2월-대만-진출-레드-드래곤-챔피언십-개최",
+   "title": "RDPT, 2027년 2월 대만 진출…레드 드래곤 챔피언십 개최",
    "start": "2027-02-27",
    "end": "2027-03-07",
    "country": "대만",
@@ -800,10 +544,10 @@
     "somuchpoker"
    ],
    "links": [
-    "https://somuchpoker.com/news/red-dragon-poker-tour-taiwan-debut-2027",
     "https://www.bluffcatch.com/article/2184",
     "https://somuchpoker.com/events-calendar/rdpt/2027/rdpt-taiwan-2027",
-    "https://player.pokerasiamanager.com/en/tournament/261"
+    "https://player.pokerasiamanager.com/en/tournament/261",
+    "https://light-three.com/pokerevent-world-japan/"
    ],
    "official": false,
    "days": 9,
@@ -863,8 +607,8 @@
    "tier": 1
   },
   {
-   "key": "2027-02-19-poker-dream-29-taiwan-2027-taipei-win-win-poker",
-   "title": "Poker Dream 29 Taiwan 2027 Taipei, Win Win Poker",
+   "key": "2027-02-19-poker-dream-29-taiwan-2027",
+   "title": "Poker Dream 29 Taiwan 2027",
    "start": "2027-02-19",
    "end": "2027-03-01",
    "country": "대만",
@@ -913,13 +657,15 @@
    "tier": 1
   },
   {
-   "key": "2027-03-17-rpt-championship-vi-hanoi-royal-poker-club",
-   "title": "RPT Championship VI Hanoi, Royal Poker Club",
+   "key": "2027-03-17-rpt-championship-vi",
+   "title": "RPT Championship VI",
    "start": "2027-03-17",
    "end": "2027-03-28",
    "country": "베트남",
    "region": "AS",
-   "series": [],
+   "series": [
+    "rpt"
+   ],
    "sources": [
     "lightthree",
     "pokerasiamanager",
@@ -942,7 +688,9 @@
    "end": "2027-04-12",
    "country": "베트남",
    "region": "AS",
-   "series": [],
+   "series": [
+    "asiam"
+   ],
    "sources": [
     "lightthree",
     "pokerasiamanager",
@@ -951,36 +699,10 @@
    "links": [
     "https://player.pokerasiamanager.com/en/tournament/254",
     "https://somuchpoker.com/events-calendar/amsp/2027/asia-millions-circuit",
-    "https://somuchpoker.com/events-calendar/amsp/2027/asia-millions-circuit/schedule",
-    "https://somuchpoker.com/events-calendar/tour/asia-millions-series-of-poker"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-08-2027-aussie-millions-내년-4월-8일-개막-crown-melbourne서-17일간-개최",
-   "title": "2027 Aussie Millions, 내년 4월 8일 개막…Crown Melbourne서 17일간 개최",
-   "start": "2027-04-08",
-   "end": "2027-04-24",
-   "country": "호주",
-   "region": "AS",
-   "series": [
-    "aussie"
-   ],
-   "sources": [
-    "bluffcatch",
-    "lightthree",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://www.bluffcatch.com/article/2166",
-    "https://somuchpoker.com/news/aussie-millions-returns-april-2027",
     "https://light-three.com/pokerevent-world-japan/"
    ],
    "official": false,
-   "days": 17,
+   "days": 12,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -1009,8 +731,8 @@
    "tier": 1
   },
   {
-   "key": "2027-05-07-qpc-summer-2027-hanoi-quads-hanoi-poker-club",
-   "title": "QPC Summer 2027 Hanoi, Quads Hanoi Poker Club",
+   "key": "2027-05-07-qpc-summer-2027",
+   "title": "QPC Summer 2027",
    "start": "2027-05-07",
    "end": "2027-05-18",
    "country": "베트남",
@@ -1058,13 +780,15 @@
    "tier": 1
   },
   {
-   "key": "2027-09-04-rpt-championship-viii-hanoi-royal-poker-club",
-   "title": "RPT Championship VIII Hanoi, Royal Poker Club",
+   "key": "2027-09-04-rpt-championship-viii",
+   "title": "RPT Championship VIII",
    "start": "2027-09-04",
    "end": "2027-09-15",
    "country": "베트남",
    "region": "AS",
-   "series": [],
+   "series": [
+    "rpt"
+   ],
    "sources": [
     "lightthree",
     "pokerasiamanager",
@@ -1153,13 +877,15 @@
    "tier": 1
   },
   {
-   "key": "2027-11-30-rpt-grand-final-ii-2027-hanoi-royal-poker-club",
-   "title": "RPT Grand Final II 2027 Hanoi, Royal Poker Club",
+   "key": "2027-11-30-rpt-grand-final-ii-2027",
+   "title": "RPT Grand Final II 2027",
    "start": "2027-11-30",
    "end": "2027-12-11",
    "country": "베트남",
    "region": "AS",
-   "series": [],
+   "series": [
+    "rpt"
+   ],
    "sources": [
     "lightthree",
     "pokerasiamanager",
@@ -1176,8 +902,8 @@
    "tier": 1
   },
   {
-   "key": "2027-12-12-qpc-winter-2027-hanoi-quads-hanoi-poker-club",
-   "title": "QPC Winter 2027 Hanoi, Quads Hanoi Poker Club",
+   "key": "2027-12-12-qpc-winter-2027",
+   "title": "QPC Winter 2027",
    "start": "2027-12-12",
    "end": "2027-12-23",
    "country": "베트남",
@@ -1225,8 +951,8 @@
    "tier": 1
   },
   {
-   "key": "2026-12-12-qpc-winter-2026-hanoi-quads-hanoi-poker-club-total-prize-poo",
-   "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club Total Prize Pool : 4.6M USD Number of Events : 105 Number of Entries : 11,217",
+   "key": "2026-12-12-qpc-winter-2026-hanoi-quads-hanoi-poker-club",
+   "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
    "start": "2026-12-12",
    "end": "2026-12-23",
    "country": "베트남",
@@ -1240,8 +966,6 @@
    ],
    "links": [
     "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026",
-    "https://somuchpoker.com/news/qpc-winter-2026-hanoi-100-billion-guaranteed",
-    "https://somuchpoker.com/news/qpc-winter-2026-hanoi-preview",
     "https://player.pokerasiamanager.com/en/tournament/173"
    ],
    "official": false,
@@ -1250,8 +974,8 @@
    "tier": 1
   },
   {
-   "key": "2026-12-18-cpg-masters-2026-sanya-jw-marriott-sanya-dadonghai-bay-numbe",
-   "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay Number of Events : 43",
+   "key": "2026-12-18-cpg-masters-2026-sanya-jw-marriott-sanya-dadonghai-bay",
+   "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
    "start": "2026-12-18",
    "end": "2026-12-24",
    "country": "중국",
@@ -1336,28 +1060,6 @@
    "tier": 1
   },
   {
-   "key": "2027-01-04-metro-million-showdown",
-   "title": "Metro Million Showdown",
-   "start": "2027-01-04",
-   "end": "2027-01-10",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "mpt"
-   ],
-   "sources": [
-    "lightthree",
-    "metro"
-   ],
-   "links": [
-    "https://metrocardclub.com/big-events/"
-   ],
-   "official": true,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-01-07-ost-2027-1",
    "title": "OST 2027.1",
    "start": "2027-01-07",
@@ -1379,14 +1081,13 @@
    "tier": 1
   },
   {
-   "key": "2027-01-17-the-australian-poker-tour-high-roller-series-follows-at-crow",
-   "title": "The Australian Poker Tour High Roller Series follows at Crown Metropol from , featuring an A$8,000 High Roller Main Event and High Rolle",
-   "start": "2027-01-17",
-   "end": "2027-02-04",
+   "key": "2027-01-08-australian-poker-tour-summer-series-2027",
+   "title": "Australian Poker Tour Summer Series 2027",
+   "start": "2027-01-08",
+   "end": "2027-01-20",
    "country": "호주",
    "region": "AS",
    "series": [
-    "apt",
     "auspt"
    ],
    "sources": [
@@ -1394,10 +1095,31 @@
     "somuchpoker"
    ],
    "links": [
-    "https://somuchpoker.com/events-calendar/tour/australian-poker-tour",
-    "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-summer-series",
-    "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-high-roller-series",
-    "https://somuchpoker.com/news/apt-melbourne-2027-bryn-kenney-high-roller-series"
+    "https://player.pokerasiamanager.com/en/tournament/274",
+    "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-summer-series"
+   ],
+   "official": false,
+   "days": 13,
+   "first": "2026-12-23",
+   "tier": 1
+  },
+  {
+   "key": "2027-01-17-australian-poker-tour-high-roller-series-2027",
+   "title": "Australian Poker Tour High Roller Series 2027",
+   "start": "2027-01-17",
+   "end": "2027-02-04",
+   "country": "호주",
+   "region": "AS",
+   "series": [
+    "auspt"
+   ],
+   "sources": [
+    "pokerasiamanager",
+    "somuchpoker"
+   ],
+   "links": [
+    "https://player.pokerasiamanager.com/en/tournament/275",
+    "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-high-roller-series"
    ],
    "official": false,
    "days": 19,
@@ -1512,8 +1234,8 @@
    "tier": 1
   },
   {
-   "key": "2027-02-13-grand-loyal-poker-championship-vii-2027-hanoi-grand-loyal-po",
-   "title": "Grand Loyal Poker Championship VII 2027 Hanoi, Grand Loyal Poker Club",
+   "key": "2027-02-13-grand-loyal-poker-championship-vii-2027",
+   "title": "Grand Loyal Poker Championship VII 2027",
    "start": "2027-02-13",
    "end": "2027-02-23",
    "country": "베트남",
@@ -1527,33 +1249,10 @@
    ],
    "links": [
     "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-vii-2027",
-    "https://player.pokerasiamanager.com/en/tournament/269",
-    "https://somuchpoker.com/events-calendar/glpc/2026/grand-loyal-poker-championship-vi-2026"
+    "https://player.pokerasiamanager.com/en/tournament/269"
    ],
    "official": false,
    "days": 11,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-17-philippine-poker-tournament",
-   "title": "Philippine Poker Tournament",
-   "start": "2027-02-17",
-   "end": "2027-02-21",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "ppt"
-   ],
-   "sources": [
-    "lightthree",
-    "metro"
-   ],
-   "links": [
-    "https://metrocardclub.com/big-events/"
-   ],
-   "official": true,
-   "days": 5,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -1586,15 +1285,16 @@
    "end": "2027-03-15",
    "country": "호주",
    "region": "AS",
-   "series": [],
+   "series": [
+    "auleague"
+   ],
    "sources": [
     "pokerasiamanager",
     "somuchpoker"
    ],
    "links": [
     "https://somuchpoker.com/events-calendar/australian-poker-league/2027/apl-million-sydney-2027",
-    "https://player.pokerasiamanager.com/en/tournament/278",
-    "https://somuchpoker.com/events-calendar/australian-poker-league/2026/2026-apl-million"
+    "https://player.pokerasiamanager.com/en/tournament/278"
    ],
    "official": false,
    "days": 20,
@@ -1668,35 +1368,38 @@
    "tier": 1
   },
   {
-   "key": "2027-04-07-metro-summer-event",
-   "title": "Metro Summer Event",
-   "start": "2027-04-07",
-   "end": "2027-04-12",
-   "country": "필리핀",
+   "key": "2027-04-08-2027-aussie-millions-내년-4월-8일-개막-crown-melbourne서-17일간-개최",
+   "title": "2027 Aussie Millions, 내년 4월 8일 개막…Crown Melbourne서 17일간 개최",
+   "start": "2027-04-08",
+   "end": "2027-04-24",
+   "country": "호주",
    "region": "AS",
    "series": [
-    "mpt"
+    "aussie"
    ],
    "sources": [
-    "lightthree",
-    "metro"
+    "bluffcatch",
+    "lightthree"
    ],
    "links": [
-    "https://metrocardclub.com/big-events/"
+    "https://www.bluffcatch.com/article/2166",
+    "https://light-three.com/pokerevent-world-japan/"
    ],
-   "official": true,
-   "days": 6,
+   "official": false,
+   "days": 17,
    "first": "2026-12-23",
    "tier": 1
   },
   {
-   "key": "2027-06-02-rpt-championship-vii-hanoi-royal-poker-club",
-   "title": "RPT Championship VII Hanoi, Royal Poker Club",
+   "key": "2027-06-02-rpt-championship-vii",
+   "title": "RPT Championship VII",
    "start": "2027-06-02",
    "end": "2027-06-13",
    "country": "베트남",
    "region": "AS",
-   "series": [],
+   "series": [
+    "rpt"
+   ],
    "sources": [
     "lightthree",
     "somuchpoker"
@@ -1704,47 +1407,6 @@
    "links": [
     "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-vi",
     "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-06-16-metro-walk-to-a-million",
-   "title": "Metro Walk to a Million",
-   "start": "2027-06-16",
-   "end": "2027-06-21",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "metro"
-   ],
-   "links": [
-    "https://metrocardclub.com/big-events/"
-   ],
-   "official": true,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-07-15-asia-millions-super-circuit",
-   "title": "Asia Millions Super Circuit",
-   "start": "2027-07-15",
-   "end": "2027-07-26",
-   "country": "베트남",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/tour/asia-millions-series-of-poker",
-    "https://light-three.com/pokerevent-world-japan/"
    ],
    "official": false,
    "days": 12,
@@ -1774,8 +1436,8 @@
    "tier": 1
   },
   {
-   "key": "2027-09-18-qpc-autumn-2027-hanoi-quads-hanoi-poker-club",
-   "title": "QPC Autumn 2027 Hanoi, Quads Hanoi Poker Club",
+   "key": "2027-09-18-qpc-autumn-2027",
+   "title": "QPC Autumn 2027",
    "start": "2027-09-18",
    "end": "2027-09-29",
    "country": "베트남",
@@ -1797,44 +1459,23 @@
    "tier": 1
   },
   {
-   "key": "2027-10-12-asia-millions-annual-championship",
-   "title": "Asia Millions Annual Championship",
-   "start": "2027-10-12",
-   "end": "2027-10-25",
-   "country": "베트남",
+   "key": "2026-12-22-wpt-warm-up",
+   "title": "WPT Warm Up",
+   "start": "2026-12-22",
+   "end": "2026-12-27",
+   "country": "대만",
    "region": "AS",
-   "series": [],
+   "series": [
+    "wpt"
+   ],
    "sources": [
-    "lightthree",
-    "somuchpoker"
+    "ctp"
    ],
    "links": [
-    "https://somuchpoker.com/events-calendar/tour/asia-millions-series-of-poker",
-    "https://light-three.com/pokerevent-world-japan/"
+    "https://media.ctpclub.app/WPT2026前哨 (1).jpg"
    ],
-   "official": false,
-   "days": 14,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-12-30-asia-millions-high-roller-series",
-   "title": "Asia Millions High Roller Series",
-   "start": "2027-12-30",
-   "end": "2028-01-10",
-   "country": "베트남",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/tour/asia-millions-series-of-poker",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 12,
+   "official": true,
+   "days": 6,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -1879,21 +1520,23 @@
    "tier": 1
   },
   {
-   "key": "2027-01-08-australianpokertour-2027-festival-schedule",
-   "title": "australianpokertour 2027 Festival Schedule",
-   "start": "2027-01-08",
-   "end": "2027-02-04",
-   "country": "호주",
+   "key": "2027-01-04-metro-million-showdown-2027-jan",
+   "title": "Metro Million Showdown 2027 Jan",
+   "start": "2027-01-04",
+   "end": "2027-01-10",
+   "country": "필리핀",
    "region": "AS",
-   "series": [],
+   "series": [
+    "mpt"
+   ],
    "sources": [
-    "somuchpoker"
+    "lightthree"
    ],
    "links": [
-    "https://somuchpoker.com/events-calendar/tour/australian-poker-tour"
+    "https://metrocardclub.com/big-events/"
    ],
    "official": false,
-   "days": 28,
+   "days": 7,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -1917,23 +1560,21 @@
    "tier": 1
   },
   {
-   "key": "2027-01-17-australian-poker-tour-high-roller-series",
-   "title": "Australian Poker Tour High Roller Series",
-   "start": "2027-01-17",
-   "end": "2027-02-04",
-   "country": "호주",
+   "key": "2027-01-13-register-as-player",
+   "title": "Register as Player",
+   "start": "2027-01-13",
+   "end": "2027-02-01",
+   "country": "대만",
    "region": "AS",
-   "series": [
-    "auspt"
-   ],
+   "series": [],
    "sources": [
-    "somuchpoker"
+    "ctp"
    ],
    "links": [
-    "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-high-roller-series"
+    "https://ctpclub.app/en/"
    ],
-   "official": false,
-   "days": 19,
+   "official": true,
+   "days": 20,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -1979,86 +1620,29 @@
    "tier": 1
   },
   {
-   "key": "2027-02-12-asia-poker-arena-red-space",
-   "title": "Asia Poker Arena & Red Space",
-   "start": "2027-02-12",
-   "end": "2027-02-22",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/gop/2026/the-labyrinth-trail-gop-incheon-2026"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-18-ps-championship-iii-taipei-2026",
-   "title": "PS Championship III Taipei 2026",
-   "start": "2027-02-18",
-   "end": "2027-03-01",
-   "country": "대만",
+   "key": "2027-02-17-philippine-poker-tournament-2027-ppt",
+   "title": "Philippine Poker Tournament 2027 (PPT)",
+   "start": "2027-02-17",
+   "end": "2027-02-21",
+   "country": "필리핀",
    "region": "AS",
    "series": [
-    "players"
+    "ppt"
    ],
    "sources": [
-    "holdemmaster"
+    "lightthree"
    ],
    "links": [
-    "https://www.holdemmaster.com/tournaments"
+    "https://metrocardclub.com/big-events/"
    ],
    "official": false,
-   "days": 12,
+   "days": 5,
    "first": "2026-12-23",
    "tier": 1
   },
   {
-   "key": "2027-02-24-australian-poker-league-2027-festival-statistics",
-   "title": "Australian-Poker-League 2027 Festival Statistics",
-   "start": "2027-02-24",
-   "end": "2027-03-15",
-   "country": "호주",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/australian-poker-league/2027/apl-million-sydney-2027"
-   ],
-   "official": false,
-   "days": 20,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-27-asia-poker-arena-red-space",
-   "title": "Asia Poker Arena & Red Space",
-   "start": "2027-02-27",
-   "end": "2027-03-07",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/rdpt/2026/rdpt-plus-jeju-summer-2026"
-   ],
-   "official": false,
-   "days": 9,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-05-qpc-spring-2027-hanoi-quads-hanoi-poker-club",
-   "title": "QPC Spring 2027 Hanoi, Quads Hanoi Poker Club",
+   "key": "2027-03-05-qpc-spring-2027",
+   "title": "QPC Spring 2027",
    "start": "2027-03-05",
    "end": "2027-03-16",
    "country": "베트남",
@@ -2074,46 +1658,6 @@
    ],
    "official": false,
    "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-05-quads-hanoi-poker-club",
-   "title": "Quads Hanoi Poker Club",
-   "start": "2027-03-05",
-   "end": "2027-03-16",
-   "country": "베트남",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-05-ace-poker-league-apl-taipei-2026",
-   "title": "Ace Poker League: APL Taipei 2026",
-   "start": "2027-03-05",
-   "end": "2027-04-01",
-   "country": "대만",
-   "region": "AS",
-   "series": [
-    "apl"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 28,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -2137,48 +1681,8 @@
    "tier": 1
   },
   {
-   "key": "2027-03-08-metro-million-showdown",
-   "title": "Metro Million Showdown",
-   "start": "2027-03-08",
-   "end": "2027-03-14",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "mpt"
-   ],
-   "sources": [
-    "metro"
-   ],
-   "links": [
-    "https://metrocardclub.com/big-events/"
-   ],
-   "official": true,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-17-royal-poker-club",
-   "title": "Royal Poker Club",
-   "start": "2027-03-17",
-   "end": "2027-03-28",
-   "country": "베트남",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/rpt/2026/rpt-grand-final-2026"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-29-pokerstars-live-manila-special-2027-manila-okada-manila",
-   "title": "PokerStars Live Manila Special 2027 Manila, Okada Manila",
+   "key": "2027-03-29-pokerstars-live-manila-special-2027",
+   "title": "PokerStars Live Manila Special 2027",
    "start": "2027-03-29",
    "end": "2027-04-04",
    "country": "필리핀",
@@ -2196,21 +1700,23 @@
    "tier": 1
   },
   {
-   "key": "2027-04-01-asia-millions-series-of-poker",
-   "title": "Asia Millions Series of Poker",
-   "start": "2027-04-01",
+   "key": "2027-04-07-metro-summer-event-2027",
+   "title": "Metro Summer Event 2027",
+   "start": "2027-04-07",
    "end": "2027-04-12",
-   "country": "베트남",
+   "country": "필리핀",
    "region": "AS",
-   "series": [],
+   "series": [
+    "mpt"
+   ],
    "sources": [
-    "somuchpoker"
+    "lightthree"
    ],
    "links": [
-    "https://somuchpoker.com/events-calendar/amsp/2027/asia-millions-circuit"
+    "https://metrocardclub.com/big-events/"
    ],
    "official": false,
-   "days": 12,
+   "days": 6,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -2255,48 +1761,8 @@
    "tier": 1
   },
   {
-   "key": "2027-05-05-asia-poker-championship-taipei-ii",
-   "title": "Asia Poker Championship Taipei II",
-   "start": "2027-05-05",
-   "end": "2027-05-10",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://ctpclub.app/en/festivals"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-05-11-ajpc-사무라이-서킷-타이베이",
-   "title": "AJPC 사무라이 서킷 타이베이",
-   "start": "2027-05-11",
-   "end": "2027-05-18",
-   "country": "대만",
-   "region": "AS",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://samurai.ajpc.jp/en/"
-   ],
-   "official": false,
-   "days": 8,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-05-20-grand-loyal-poker-championship-viii-2027-hanoi-grand-loyal-p",
-   "title": "Grand Loyal Poker Championship VIII 2027 Hanoi, Grand Loyal Poker Club",
+   "key": "2027-05-20-grand-loyal-poker-championship-viii-2027",
+   "title": "Grand Loyal Poker Championship VIII 2027",
    "start": "2027-05-20",
    "end": "2027-05-31",
    "country": "베트남",
@@ -2322,7 +1788,9 @@
    "end": "2027-06-01",
    "country": "필리핀",
    "region": "AS",
-   "series": [],
+   "series": [
+    "sigma"
+   ],
    "sources": [
     "lightthree"
    ],
@@ -2356,6 +1824,25 @@
    "tier": 1
   },
   {
+   "key": "2027-06-16-metro-walk-to-a-million-2027",
+   "title": "Metro Walk to a Million 2027",
+   "start": "2027-06-16",
+   "end": "2027-06-21",
+   "country": "필리핀",
+   "region": "AS",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://metrocardclub.com/big-events/"
+   ],
+   "official": false,
+   "days": 6,
+   "first": "2026-12-23",
+   "tier": 1
+  },
+  {
    "key": "2027-06-17-center-p-poker-master-season-7",
    "title": "Center-P Poker Master Season 7",
    "start": "2027-06-17",
@@ -2383,7 +1870,9 @@
    "end": "2027-07-13",
    "country": "베트남",
    "region": "AS",
-   "series": [],
+   "series": [
+    "rpt"
+   ],
    "sources": [
     "pokerasiamanager"
    ],
@@ -2396,29 +1885,29 @@
    "tier": 1
   },
   {
-   "key": "2027-07-08-taiwan-millions-tournament-tmt-20",
-   "title": "Taiwan Millions Tournament TMT 20",
-   "start": "2027-07-08",
-   "end": "2027-08-03",
-   "country": "대만",
+   "key": "2027-07-15-asia-millions-super-circuit",
+   "title": "Asia Millions Super Circuit",
+   "start": "2027-07-15",
+   "end": "2027-07-26",
+   "country": "베트남",
    "region": "AS",
    "series": [
-    "tmt"
+    "asiam"
    ],
    "sources": [
-    "holdemmaster"
+    "lightthree"
    ],
    "links": [
-    "https://ctpclub.app/en/festivals/tmt-20"
+    "https://light-three.com/pokerevent-world-japan/"
    ],
    "official": false,
-   "days": 27,
+   "days": 12,
    "first": "2026-12-23",
    "tier": 1
   },
   {
-   "key": "2027-07-26-appt-manila-2027-manila-okada-manila",
-   "title": "APPT Manila 2027 Manila, Okada Manila",
+   "key": "2027-07-26-appt-manila-2027",
+   "title": "APPT Manila 2027",
    "start": "2027-07-26",
    "end": "2027-08-09",
    "country": "필리핀",
@@ -2438,8 +1927,8 @@
    "tier": 1
   },
   {
-   "key": "2027-08-19-grand-loyal-poker-championship-ix-2027-hanoi-grand-loyal-pok",
-   "title": "Grand Loyal Poker Championship IX 2027 Hanoi, Grand Loyal Poker Club",
+   "key": "2027-08-19-grand-loyal-poker-championship-ix-2027",
+   "title": "Grand Loyal Poker Championship IX 2027",
    "start": "2027-08-19",
    "end": "2027-08-30",
    "country": "베트남",
@@ -2480,63 +1969,23 @@
    "tier": 1
   },
   {
-   "key": "2027-09-03-zodiac-series-of-poker-the-final-horse",
-   "title": "Zodiac Series of Poker: The Final Horse",
-   "start": "2027-09-03",
-   "end": "2027-09-14",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://zodiacseriesofpoker.com/series/the-final-horse"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-09-18-gop-taipei-ii-the-trial-of-wisdom",
-   "title": "GOP Taipei II (The Trial of Wisdom",
-   "start": "2027-09-18",
-   "end": "2027-09-27",
-   "country": "대만",
+   "key": "2027-10-12-asia-millions-annual-championship",
+   "title": "Asia Millions Annual Championship",
+   "start": "2027-10-12",
+   "end": "2027-10-25",
+   "country": "베트남",
    "region": "AS",
    "series": [
-    "gop"
+    "asiam"
    ],
    "sources": [
-    "holdemmaster"
+    "lightthree"
    ],
    "links": [
-    "https://godsofpoker.com/series/taipei-2026-ii"
+    "https://light-three.com/pokerevent-world-japan/"
    ],
    "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-09-18-manila-super-series-24",
-   "title": "Manila Super Series 24",
-   "start": "2027-09-18",
-   "end": "2027-09-27",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "manila"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.pokernews.com/tours/appt/"
-   ],
-   "official": false,
-   "days": 10,
+   "days": 14,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -2583,8 +2032,8 @@
    "tier": 1
   },
   {
-   "key": "2027-10-29-grand-loyal-poker-championship-x-ultimate-showdown-2027-hano",
-   "title": "Grand Loyal Poker Championship X Ultimate Showdown 2027 Hanoi, Grand Loyal Poker Club",
+   "key": "2027-10-29-grand-loyal-poker-championship-x-ultimate-showdown-2027",
+   "title": "Grand Loyal Poker Championship X Ultimate Showdown 2027",
    "start": "2027-10-29",
    "end": "2027-11-08",
    "country": "베트남",
@@ -2600,6 +2049,27 @@
    ],
    "official": false,
    "days": 11,
+   "first": "2026-12-23",
+   "tier": 1
+  },
+  {
+   "key": "2027-12-30-asia-millions-high-roller-series",
+   "title": "Asia Millions High Roller Series",
+   "start": "2027-12-30",
+   "end": "2028-01-10",
+   "country": "베트남",
+   "region": "AS",
+   "series": [
+    "asiam"
+   ],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://light-three.com/pokerevent-world-japan/"
+   ],
+   "official": false,
+   "days": 12,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -2631,8 +2101,8 @@
    "title": "BSOP Summer 2027",
    "start": "2027-01-22",
    "end": "2027-01-30",
-   "country": "브라질",
-   "region": "WW",
+   "country": "",
+   "region": "",
    "series": [
     "bsop"
    ],
@@ -2671,48 +2141,6 @@
    "tier": 2
   },
   {
-   "key": "2027-01-11-western-festival",
-   "title": "Western Festival",
-   "start": "2027-01-11",
-   "end": "2027-01-22",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-01-23-onyx-hrs",
-   "title": "ONYX HRS",
-   "start": "2027-01-23",
-   "end": "2027-01-30",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 8,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
    "key": "2027-02-08-the-festival-bratislava-2027-the-festival",
    "title": "The Festival Bratislava 2027 - The Festival",
    "start": "2027-02-08",
@@ -2730,70 +2158,6 @@
    ],
    "official": true,
    "days": 7,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-02-16-middle-east-backgammon",
-   "title": "Middle East Backgammon",
-   "start": "2027-02-16",
-   "end": "2027-02-21",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-03-17-merit-poker-series",
-   "title": "Merit Poker Series",
-   "start": "2027-03-17",
-   "end": "2027-03-28",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-05-01-wsop",
-   "title": "WSOP",
-   "start": "2027-05-01",
-   "end": "2027-05-11",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit",
-    "wsop"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 11,
    "first": "2026-12-23",
    "tier": 2
   },
@@ -2819,345 +2183,6 @@
    "tier": 2
   },
   {
-   "key": "2027-07-10-새틀라이트는-매일-4회-17-30-19-30-21-30-23-30-한게임-로얄홀덤-에서-열리고-별도-신청-없",
-   "title": "새틀라이트는 매일 4회(17:30·19:30·21:30·23:30) 「한게임 로얄홀덤」에서 열리고 별도 신청 없이 참여할 수 있습니다. 토너먼트당 오프라인 참가권 29장 — 상위 20명 1장, TOP9은 1장 추가.",
-   "start": "2027-07-10",
-   "end": "2027-09-10",
-   "country": "",
-   "region": "",
-   "series": [
-    "kpc"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments",
-    "https://www.holdemmaster.com/ja/tournaments"
-   ],
-   "official": false,
-   "days": 63,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-07-21-bsop-winter",
-   "title": "BSOP Winter",
-   "start": "2027-07-21",
-   "end": "2027-07-30",
-   "country": "브라질",
-   "region": "WW",
-   "series": [
-    "bsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://bsop.com.br/proximas-etapas/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-07-24-wsop-circuit-탈린",
-   "title": "WSOP Circuit 탈린",
-   "start": "2027-07-24",
-   "end": "2027-08-02",
-   "country": "에스토니아",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/circuit/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-07-31-wsop-circuit-브라티슬라바",
-   "title": "WSOP Circuit 브라티슬라바",
-   "start": "2027-07-31",
-   "end": "2027-08-11",
-   "country": "슬로바키아",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/circuit/",
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-08-06-wsop-circuit-체로키-8월",
-   "title": "WSOP Circuit 체로키 (8월",
-   "start": "2027-08-06",
-   "end": "2027-08-17",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-08-13-wsop-circuit-애틀랜틱시티",
-   "title": "WSOP Circuit 애틀랜틱시티",
-   "start": "2027-08-13",
-   "end": "2027-08-24",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-08-20-wsop-circuit-튜니카",
-   "title": "WSOP Circuit 튜니카",
-   "start": "2027-08-20",
-   "end": "2027-08-31",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-08-26-wsop-super-circuit-캐나다",
-   "title": "WSOP Super Circuit 캐나다",
-   "start": "2027-08-26",
-   "end": "2027-09-12",
-   "country": "캐나다",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/circuit/",
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 18,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-08-31-wsop-circuit-멕시코시티",
-   "title": "WSOP Circuit 멕시코시티",
-   "start": "2027-08-31",
-   "end": "2027-09-11",
-   "country": "멕시코",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/circuit/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-01-wsop-circuit-파리",
-   "title": "WSOP Circuit 파리",
-   "start": "2027-09-01",
-   "end": "2027-09-14",
-   "country": "프랑스",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/circuit/"
-   ],
-   "official": false,
-   "days": 14,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-03-wsop-circuit-버지니아",
-   "title": "WSOP Circuit 버지니아",
-   "start": "2027-09-03",
-   "end": "2027-09-14",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-03-appt-코리아",
-   "title": "APPT 코리아",
-   "start": "2027-09-03",
-   "end": "2027-09-14",
-   "country": "",
-   "region": "",
-   "series": [
-    "manila"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-04-wpt-bestbet-scramble-챔피언십",
-   "title": "WPT bestbet Scramble 챔피언십",
-   "start": "2027-09-04",
-   "end": "2027-09-09",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wpt"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.worldpokertour.com/event/schedule"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-04-bsop-floripa",
-   "title": "BSOP Floripa",
-   "start": "2027-09-04",
-   "end": "2027-09-08",
-   "country": "브라질",
-   "region": "WW",
-   "series": [
-    "bsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://bsop.com.br/proximas-etapas/"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-10-wsop-circuit-오스틴",
-   "title": "WSOP Circuit 오스틴",
-   "start": "2027-09-10",
-   "end": "2027-09-21",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-11-제5회-hpt-스위스-그랜드-호텔",
-   "title": "제5회 HPT (스위스 그랜드 호텔",
-   "start": "2027-09-11",
-   "end": "2027-09-13",
-   "country": "스위스",
-   "region": "WW",
-   "series": [
-    "hpt"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 3,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
    "key": "2027-09-13-the-festival-malta-2027-the-festival",
    "title": "The Festival Malta 2027 - The Festival",
    "start": "2027-09-13",
@@ -3175,111 +2200,6 @@
    ],
    "official": true,
    "days": 7,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-15-merit-pokeer-classic",
-   "title": "Merit Pokeer Classic",
-   "start": "2027-09-15",
-   "end": "2027-09-26",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-17-wsop-circuit-카운슬블러프스",
-   "title": "WSOP Circuit 카운슬블러프스",
-   "start": "2027-09-17",
-   "end": "2027-09-28",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-17-bpc-megastack-edition",
-   "title": "BPC Megastack Edition",
-   "start": "2027-09-17",
-   "end": "2027-09-27",
-   "country": "벨기에",
-   "region": "WW",
-   "series": [
-    "manila"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.pokernews.com/tours/belgian-poker-challenge/"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-24-wsop-circuit-썬더밸리",
-   "title": "WSOP Circuit 썬더밸리",
-   "start": "2027-09-24",
-   "end": "2027-10-05",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-25-wsop-circuit-몰타",
-   "title": "WSOP Circuit 몰타",
-   "start": "2027-09-25",
-   "end": "2027-10-05",
-   "country": "몰타",
-   "region": "WW",
-   "series": [
-    "wsop"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/circuit/"
-   ],
-   "official": false,
-   "days": 11,
    "first": "2026-12-23",
    "tier": 2
   },
@@ -3307,26 +2227,26 @@
  ],
  "moved": [
   {
-   "key": "2027-01-07-wpt-prime-cambodia-championship",
-   "title": "WPT Prime Cambodia Championship",
-   "start": "2027-01-07",
-   "end": "2027-01-11",
-   "country": "캄보디아",
-   "region": "AS",
+   "key": "2026-12-13-pfgt-x-피망-쇼다운-홀덤-cl-2026-본선-시흥-거북섬-kims",
+   "title": "PFGT x 피망 쇼다운 홀덤 CL 2026 본선 시흥 거북섬 KIMS",
+   "start": "2026-12-13",
+   "end": "2026-12-28",
+   "country": "한국",
+   "region": "KR",
    "series": [
-    "wpt"
+    "pfgt"
    ],
    "sources": [
-    "wpt"
+    "pubfelt"
    ],
    "links": [
-    "https://www.worldpokertour.com/event/prime-wpt-prime-cambodia-championship-season-2027/"
+    "https://pubfelt.com/event/pfgt-cl-2026/"
    ],
-   "official": true,
-   "days": 5,
+   "official": false,
+   "days": 16,
    "first": "2026-12-23",
    "ours": [
-    "wpt-cambodia-2027"
+    "kr-pfgt-pmang-cl-2026"
    ]
   }
  ],
@@ -3540,25 +2460,6 @@
    "tier": 3
   },
   {
-   "key": "2027-01-27-partypoker-tour-셰필드",
-   "title": "partypoker Tour 셰필드",
-   "start": "2027-01-27",
-   "end": "2027-02-01",
-   "country": "영국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
    "key": "2027-01-29-pokergo-cup-11-15-700-no-limit-hold-em",
    "title": "PokerGO Cup #11: $15,700 No-Limit Hold'em",
    "start": "2027-01-29",
@@ -3645,25 +2546,6 @@
    "tier": 3
   },
   {
-   "key": "2027-02-23-メインイベント-5-300",
-   "title": "メインイベント€5,300（ ）",
-   "start": "2027-02-23",
-   "end": "2027-03-01",
-   "country": "",
-   "region": "",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/ja/tournaments"
-   ],
-   "official": false,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
    "key": "2027-03-01-king-s-million",
    "title": "King's Million",
    "start": "2027-03-01",
@@ -3681,348 +2563,6 @@
    ],
    "official": true,
    "days": 16,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-03-15-one-3-5-15-super-high-roller-series-shrsのタイトルスポンサ-はjupiter-e",
-   "title": "ONE 3/5〜15＋Super High Roller Series · SHRSのタイトルスポンサーはJupiter Exchange",
-   "start": "2027-03-15",
-   "end": "2027-04-01",
-   "country": "",
-   "region": "",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/ja/tournaments"
-   ],
-   "official": false,
-   "days": 18,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-03-16-partypoker-tour-세비야",
-   "title": "partypoker Tour 세비야",
-   "start": "2027-03-16",
-   "end": "2027-03-22",
-   "country": "스페인",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-03-18-io-2027-festival-statistics",
-   "title": "IO 2027 Festival Statistics",
-   "start": "2027-03-18",
-   "end": "2027-03-29",
-   "country": "아일랜드",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/io/2027/irish-poker-open-2027"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-05-11-partypoker-tour-마드리드",
-   "title": "partypoker Tour 마드리드",
-   "start": "2027-05-11",
-   "end": "2027-05-17",
-   "country": "스페인",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-06-13-partypoker-tour-맨체스터",
-   "title": "partypoker Tour 맨체스터",
-   "start": "2027-06-13",
-   "end": "2027-06-21",
-   "country": "영국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 9,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-07-04-partypoker-tour-런던-7월",
-   "title": "partypoker Tour 런던 (7월",
-   "start": "2027-07-04",
-   "end": "2027-07-12",
-   "country": "영국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 9,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-07-27-noir-poker-series",
-   "title": "NOIR Poker Series",
-   "start": "2027-07-27",
-   "end": "2027-08-06",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://meritpoker.com/event/noir-series-27-jul-6-aug/"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-08-03-partypoker-tour-글래스고",
-   "title": "partypoker Tour 글래스고",
-   "start": "2027-08-03",
-   "end": "2027-08-09",
-   "country": "영국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-08-07-onyx-high-roller-series-8월",
-   "title": "Onyx High Roller Series (8월",
-   "start": "2027-08-07",
-   "end": "2027-08-16",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://onyxclub.com/events/high-roller-series-aug-26/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-08-19-cap-5-fecha-산타로사",
-   "title": "CAP 5° Fecha 산타로사",
-   "start": "2027-08-19",
-   "end": "2027-08-24",
-   "country": "아르헨티나",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://capoker.com.ar/calendario-2026/"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-08-26-maryland-state-poker-championship",
-   "title": "Maryland State Poker Championship",
-   "start": "2027-08-26",
-   "end": "2027-09-07",
-   "country": "미국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.holdemmaster.com/tournaments"
-   ],
-   "official": false,
-   "days": 13,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-09-01-gpt-저먼-포커-투어",
-   "title": "GPT 저먼 포커 투어",
-   "start": "2027-09-01",
-   "end": "2027-09-06",
-   "country": "체코",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://kings-resort.com/poker"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-09-16-cap-6-fecha-이과수",
-   "title": "CAP 6° Fecha 이과수",
-   "start": "2027-09-16",
-   "end": "2027-09-21",
-   "country": "아르헨티나",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://capoker.com.ar/calendario-2026/"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-09-16-킹스-밀리언-유러피언-포커-챔피언십",
-   "title": "킹스 밀리언 유러피언 포커 챔피언십",
-   "start": "2027-09-16",
-   "end": "2027-10-06",
-   "country": "체코",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://kings-resort.com/poker"
-   ],
-   "official": false,
-   "days": 21,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-09-17-mediterranean-poker-party",
-   "title": "Mediterranean Poker Party",
-   "start": "2027-09-17",
-   "end": "2027-09-27",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://meritpoker.com/tournaments/"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-09-22-capt-그라츠",
-   "title": "CAPT 그라츠",
-   "start": "2027-09-22",
-   "end": "2027-09-27",
-   "country": "오스트리아",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.casinos.at/casinos/graz/spiel/poker/capt-graz"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-09-29-포커매니아-xl-벨덴",
-   "title": "포커매니아 XL 벨덴",
-   "start": "2027-09-29",
-   "end": "2027-10-04",
-   "country": "오스트리아",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.casinos.at/casinos/velden/spiel/poker"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "tier": 3
-  },
-  {
-   "key": "2027-09-30-제40회-포커-서클-스위스-오픈",
-   "title": "제40회 포커 서클 스위스 오픈",
-   "start": "2027-09-30",
-   "end": "2027-10-04",
-   "country": "스위스",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.grandcasinoluzern.ch/en/play/poker-circle"
-   ],
-   "official": false,
-   "days": 5,
    "first": "2026-12-23",
    "tier": 3
   }

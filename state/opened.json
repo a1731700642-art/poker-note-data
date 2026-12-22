@@ -14638,5 +14638,125 @@
   },
   "why": "",
   "src": "thefestival"
+ },
+ "https://www.wsop.com/tournaments/2026-wsop-europe/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/2026-wsop-paradise/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/2027-wsop-europe/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-caesars-virginia-january-2027/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-card-casino-february-2027/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-choctaw-durant-january-2027/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-choctaw-durant-october-2026/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-deerfoot-inn-and-casino-2026/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-deerfoot-inn-and-casino-january-2027/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-atlantic-city-2026/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-cherokee-november-2026/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-2026/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-january-2027/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-holland-casino-may-2026/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-las-vegas-2026-july/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-las-vegas-january-2027/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-tunica-january-2027/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-olympic-park-casino-2026/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-playground-may-2026/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
+ },
+ "https://www.wsop.com/tournaments/wsop-circuit-thunder-valley-january-2027/": {
+  "at": "2026-12-23",
+  "item": null,
+  "why": "응답 403",
+  "src": "wsop"
  }
 }

@@ -4,14 +4,16 @@
   "pokerasiamanager": "2026-12-23",
   "holdemmaster": "2026-12-23",
   "lightthree": "2026-12-23",
-  "apl": "2026-12-23"
+  "apl": "2026-12-23",
+  "pubfelt": "2026-12-23"
  },
  "wpt-prime-taiwan-2027-01": {
   "bluffcatch": "2026-12-23",
   "somuchpoker": "2026-12-23",
   "pokerasiamanager": "2026-12-23",
   "lightthree": "2026-12-23",
-  "wpt": "2026-12-23"
+  "wpt": "2026-12-23",
+  "ctp": "2026-12-23"
  },
  "wsopc-horseshoe-las-vegas-2027-01": {
   "wsop": "2026-12-23"
@@ -35,13 +37,28 @@
   "wsop": "2026-12-23"
  },
  "wsopc-horseshoe-tunica-2027-01": {
-  "wsop": "2026-12-23"
+  "wsop": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "appt": "2026-12-23"
  },
  "wsop-super-circuit-latam-2027": {
-  "wsop": "2026-12-23"
+  "wsop": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "appt": "2026-12-23"
  },
  "wsopc-pompano-beach-2027-01": {
-  "wsop": "2026-12-23"
+  "wsop": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23",
+  "appt": "2026-12-23"
  },
  "ps-open-campione-2027": {
   "pokerstarslive": "2026-12-23",
@@ -71,7 +88,8 @@
   "lightthree": "2026-12-23"
  },
  "kr-wpl-holdem-masters-10-2026": {
-  "wpl": "2026-12-23"
+  "wpl": "2026-12-23",
+  "pubfelt": "2026-12-23"
  },
  "infinity-poker-incheon-2027": {
   "infip": "2026-12-23",
@@ -103,7 +121,8 @@
   "somuchpoker": "2026-12-23",
   "pokerasiamanager": "2026-12-23",
   "lightthree": "2026-12-23",
-  "triton": "2026-12-23"
+  "triton": "2026-12-23",
+  "pubfelt": "2026-12-23"
  },
  "triton-jeju-2027": {
   "somuchpoker": "2026-12-23",
@@ -115,7 +134,8 @@
  "wsop-europe-2027": {
   "somuchpoker": "2026-12-23",
   "lightthree": "2026-12-23",
-  "wsop": "2026-12-23"
+  "wsop": "2026-12-23",
+  "bluffcatch": "2026-12-23"
  },
  "apt-taipei-2027": {
   "somuchpoker": "2026-12-23",
@@ -169,15 +189,24 @@
   "wsop": "2026-12-23"
  },
  "wpt-seminole-showdown-2027": {
-  "wpt": "2026-12-23"
+  "wpt": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23"
  },
  "wpt-lapc-2027": {
-  "wpt": "2026-12-23"
+  "wpt": "2026-12-23",
+  "somuchpoker": "2026-12-23",
+  "pokerasiamanager": "2026-12-23",
+  "holdemmaster": "2026-12-23",
+  "lightthree": "2026-12-23"
  },
  "ps-open-namur-2027": {
   "pokerstarslive": "2026-12-23"
  },
  "kr-hpt-7-2027": {
-  "hpt": "2026-12-23"
+  "hpt": "2026-12-23",
+  "pubfelt": "2026-12-23"
  }
 }
