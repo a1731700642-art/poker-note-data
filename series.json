@@ -292,7 +292,7 @@
    "asia pacific poker tour",
    "red dragon manila"
   ],
-  "tour": "ETC",
+  "tour": "EPT",
   "region": "AS",
   "official": "https://www.pokerstarslive.com/appt/"
  },
@@ -642,5 +642,16 @@
   "tour": "KR",
   "region": "KR",
   "official": "https://www.apokerseries.com/"
+ },
+ {
+  "id": "rgps",
+  "name": "RunGood Poker Series",
+  "aliases": [
+   "rgps",
+   "rungood poker series"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://rungood.com/"
  }
 ]
