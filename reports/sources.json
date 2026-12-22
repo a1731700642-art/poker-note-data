@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 06:26:57+09:00",
+ "at": "2026-12-23 06:39:34+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 6434
+   "best": 6305
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -64,18 +64,16 @@
   {
    "u": "https://player.pokerasiamanager.com/en/tournaments",
    "how": "js",
-   "ok": true,
-   "n": 44,
-   "st": 200,
-   "title": "PokerAsia Manager",
-   "text": 6339,
-   "why": "",
+   "ok": false,
+   "n": 0,
+   "st": null,
+   "why": "Error",
    "by": "화면",
    "id": "pokerasiamanager",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 44
+   "best": 43
   },
   {
    "u": "https://www.holdemmaster.com/tournaments",
@@ -145,7 +143,7 @@
    "n": 12,
    "st": 200,
    "title": "국내 홀덤 대회 일정 — 마이포커트립스",
-   "text": 3531,
+   "text": 3549,
    "why": "",
    "by": "글+화면",
    "id": "mypokertrips",
@@ -174,17 +172,17 @@
    "u": "https://www.bluffcatch.com/home",
    "how": "auto",
    "ok": true,
-   "n": 9,
+   "n": 10,
    "st": 200,
    "title": "Bluff&Catch | Asia-Pacific Poker News & Tournament",
-   "text": 9098,
+   "text": 9138,
    "why": "",
    "by": "글+화면",
    "id": "bluffcatch",
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 9
+   "best": 10
   },
   {
    "u": "https://pokerroute.app/",
@@ -416,7 +414,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 1797
+   "best": 1761
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -924,7 +922,7 @@
    "n": 18,
    "st": 200,
    "title": "Tournament Calendar - Merit Poker",
-   "text": 11348,
+   "text": 11351,
    "why": "",
    "by": "글",
    "id": "meritpoker",
@@ -956,7 +954,7 @@
    "n": 9,
    "st": 200,
    "title": "The Festival Series | Poker, Blackjack, Roulette & Sports Betting",
-   "text": 8159,
+   "text": 8359,
    "why": "",
    "by": "글",
    "opened": 0,
