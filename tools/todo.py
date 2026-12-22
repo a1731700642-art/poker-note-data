@@ -41,7 +41,7 @@ def queries():
 
 def main():
     cand = C.load("reports/candidates.json", {}) or {}; src = C.load("reports/sources.json", {}) or {}; link = C.load("reports/links.json", {}) or {}; pub = C.load("reports/publish.json", {}) or {}; gap = C.load("reports/gaps.json", {}) or {}; news = C.load("reports/news.json", {}) or {}; pages = C.load("reports/pages.json", {}) or {}
-    F = (C.load("reports/facts.json", {}) or {}).get("facts", {})
+    F = (C.load("reports/facts.json", {}) or {}).get("facts", {}); A = C.load("state/auto.json", {}) or {}; done = {a["key"]: i for i, a in (A.get("add") or {}).items()}; why = {h["key"]: h["why"] for h in A.get("held", [])}
     ours = {e["id"]: e for e in (C.load("incoming/events.json") or {"events": []})["events"]}; live = {i for i, e in ours.items() if not e.get("end") or e["end"] >= td}; checked = C.load("state/checked.json", {}) or {}
     print(f"# 오늘 할 일 {td} · 우리 일정 {len(ours)}건(앞으로 {len(live)}건)")
     print(f"찾기 {cand.get('at', '없음')} · 연결 검수 {link.get('at', '없음')} · 관문 {pub.get('at', '없음')} {'통과' if pub.get('ok') else '막힘'}")
@@ -53,12 +53,12 @@ def main():
     for p in cut(L, 25): print(f" - [{p['state']}] {p['why']} · {p['u']}" + (f" → {p['final']}" if p.get("final") else "") + f" · {', '.join(p['events']) or '시리즈 표(series.json)'}")
     rest(L, 25)
     L = waiting(cand.get("moved", []), ours); head("3. 날짜가 바뀐 듯한 우리 대회(공식 페이지에서 확인)", len(L))
-    for c in cut(L, 20): print(f" - {c['key']}\n   밖: {c['start']}~{c['end']} {c['country']} {c['title'][:80]} · {','.join(c['sources'])} · {' '.join(c['links'][:2])}\n   우리: " + " / ".join(f"{i} {ours.get(i, {}).get('start') or '날짜 미정'}~{ours.get(i, {}).get('end', '')}" for i in c.get("ours", [])))
+    for c in cut(L, 20): print(f" - {c['key']}\n   밖: {c['start']}~{c['end']} {c['country']} {c['title'][:80]} · {','.join(c['sources'])} · {' '.join(c['links'][:2])}\n   우리: " + " / ".join(f"{i} {ours.get(i, {}).get('start') or '날짜 미정'}~{ours.get(i, {}).get('end', '')}" + (" (앱에는 이미 새 날짜로 나감)" if i in (A.get("fix") or {}) else "") for i in c.get("ours", [])))
     L = cand.get("lost", []); head("4. 주최사 일정에서 사라진 우리 대회(취소·연기 확인)", len(L)); [print(f" - {x['id']} · {x['src']} " + ("에 취소 표시가 붙음" if x.get("why") else f"에서 {x['last']} 까지 보임")) for x in cut(L, 15)]
     new = waiting(cand.get("new", []), ours)
     for t, tier in (("5. 새 후보: 한국", 0), ("6. 새 후보: 아시아·태평양", 1), ("7. 새 후보: 그 밖의 큰 시리즈", 2)):
         L = [c for c in new if c["tier"] == tier]; head(t, len(L)); n = 40 if tier < 2 else 20
-        for c in cut(L, n): print(f" - {c['key']}\n   {c['start']}~{c['end']} {c['country']} {c['title'][:90]}" + (f" [{','.join(c['series'])}]" if c["series"] else "") + f" · {','.join(c['sources'])}{' · 주최사 페이지' if c['official'] else ''} · {' '.join(c['links'][:2])}"); facts(c["key"], F)
+        for c in cut(L, n): print(f" - {c['key']}\n   {c['start']}~{c['end']} {c['country']} {c['title'][:90]}" + (f" [{','.join(c['series'])}]" if c["series"] else "") + f" · {','.join(c['sources'])}{' · 주최사 페이지' if c['official'] else ''} · {' '.join(c['links'][:2])}" + (f"\n   ※ 앱에 자동으로 실려 있다. 확인한 뒤 문서 id 를 {done[c['key']]} 그대로 해서 넣고 참가비·상금·장소를 채운다" if c["key"] in done else f"\n   (자동으로 싣지 않은 까닭: {why[c['key']]})" if c["key"] in why else "")); facts(c["key"], F)
         rest(L, n)
     L = [g for g in gap.get("gaps", []) if (M.d((checked.get("gap") or {}).get(g["key"])) or dt.date(2000, 1, 1)) < today - dt.timedelta(days=14)]
     head("8. 빠짐 점검(다음 일정이 나왔는지 찾아본다. 본 것은 decide.py gap)", len(L))
@@ -76,6 +76,9 @@ def main():
     L = [p for p in src.get("pages", []) if not p["ok"] or (not p["n"] and p["how"] != "posts")]; head("14. 읽지 못한 자료처(사흘 넘게 안 되면 sources.json 을 고친다)", len(L))
     for p in cut(L, 20): print(f" - {p['id']} · {p.get('why', '')} · 마지막으로 읽힌 날 {p.get('lastOk') or '없음'} · {p['u']}")
     rest(L, 20)
+    L = [c for c in cand.get("doubt", []) if not M.verdict(c, C.load("decisions.json", {}) or {})]; head("15. 이미 있는 대회로 보고 넘겼지만 이름이 다른 것(다른 대회면 새로 넣고, 같으면 decide.py dup)", len(L))
+    for c in cut(L, 12): print(f" - {c['key']}\n   {c['start']}~{c['end']} {c['country']} {c['title'][:90]} · {','.join(c['sources'])} · {' '.join(c['links'][:1])} · 우리: {', '.join(c['ours'])}")
+    rest(L, 12)
 
 try: main()
 except BrokenPipeError: sys.stderr.close()                       # 앞부분만 보려고 head 로 자른 경우

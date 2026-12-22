@@ -13,7 +13,9 @@
   "region": "WW",
   "official": "https://www.wsop.com/",
   "schedule": "https://www.wsop.com/schedule/",
-  "big": true
+  "big": true,
+  "label": "WSOP",
+  "en": true
  },
  {
   "id": "wpt",
@@ -27,7 +29,9 @@
   "region": "WW",
   "official": "https://www.worldpokertour.com/",
   "schedule": "https://www.worldpokertour.com/event/schedule",
-  "big": true
+  "big": true,
+  "label": "WPT",
+  "en": true
  },
  {
   "id": "ept",
@@ -43,7 +47,13 @@
   "region": "WW",
   "official": "https://www.pokerstarslive.com/",
   "schedule": "https://www.pokerstarslive.com/ept/",
-  "big": true
+  "big": true,
+  "label": "EPT",
+  "en": true,
+  "solo": [
+   "pokerstars open",
+   "eureka poker tour"
+  ]
  },
  {
   "id": "apt",
@@ -57,7 +67,9 @@
   "official": "https://www.theasianpokertour.com/",
   "schedule": "https://www.theasianpokertour.com/series",
   "big": true,
-  "unless": "australian"
+  "unless": "australian",
+  "label": "APT",
+  "en": true
  },
  {
   "id": "triton",
@@ -70,7 +82,13 @@
   "region": "WW",
   "official": "https://tritonpokerseries.com/",
   "big": true,
-  "schedule": "https://tritonpokerseries.com/en-US/events"
+  "schedule": "https://tritonpokerseries.com/en-US/events",
+  "label": "Triton Poker Series",
+  "abbr": [
+   "triton poker",
+   "triton"
+  ],
+  "en": true
  },
  {
   "id": "irish",
@@ -85,6 +103,15 @@
   "big": true,
   "domains": [
    "irishpokeropen.com"
+  ],
+  "label": "Irish Open",
+  "abbr": [
+   "irish poker open"
+  ],
+  "en": true,
+  "solo": [
+   "irish open",
+   "irish poker open"
   ]
  },
  {
@@ -101,7 +128,18 @@
   "region": "WW",
   "official": "https://www.pgt.com/",
   "schedule": "https://www.pgt.com/schedule",
-  "big": true
+  "big": true,
+  "label": "PokerGO Tour",
+  "abbr": [
+   "pgt"
+  ],
+  "en": true,
+  "solo": [
+   "super high roller bowl",
+   "us poker open",
+   "poker masters",
+   "pokergo cup"
+  ]
  },
  {
   "id": "infip",
@@ -112,7 +150,9 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://infinitypoker.co/"
+  "official": "https://infinitypoker.co/",
+  "label": "Infinity Poker",
+  "en": true
  },
  {
   "id": "aspt",
@@ -124,7 +164,9 @@
   "tour": "ETC",
   "region": "AS",
   "official": "https://aspt.world/en/",
-  "schedule": "https://aspt.world/en/events/"
+  "schedule": "https://aspt.world/en/events/",
+  "label": "ASPT",
+  "en": true
  },
  {
   "id": "kpc",
@@ -136,7 +178,15 @@
   ],
   "tour": "KR",
   "region": "KR",
-  "official": "https://www.kpcpoker.com/"
+  "official": "https://www.kpcpoker.com/",
+  "label": "KPC Poker Series",
+  "abbr": [
+   "kpc poker",
+   "kpc"
+  ],
+  "solo": [
+   "kpc poker"
+  ]
  },
  {
   "id": "apl",
@@ -159,7 +209,12 @@
   "tour": "KR",
   "region": "KR",
   "official": "https://acepokerleague.com/",
-  "schedule": "https://acepokerleague.com/event/"
+  "schedule": "https://acepokerleague.com/event/",
+  "label": "APL",
+  "abbr": [
+   "ace poker league"
+  ],
+  "en": true
  },
  {
   "id": "wpl",
@@ -171,7 +226,8 @@
   "tour": "KR",
   "region": "KR",
   "official": "https://wpl.winjoygame.com/",
-  "schedule": "https://wpl.winjoygame.com/News"
+  "schedule": "https://wpl.winjoygame.com/News",
+  "label": "WPL"
  },
  {
   "id": "hpt",
@@ -182,7 +238,11 @@
   ],
   "tour": "KR",
   "region": "KR",
-  "official": "https://hangamepokertour.com/"
+  "official": "https://hangamepokertour.com/",
+  "label": "HPT",
+  "abbr": [
+   "한게임 포커 투어"
+  ]
  },
  {
   "id": "runner1",
@@ -195,7 +255,12 @@
   "tour": "KR",
   "region": "KR",
   "official": "https://runnerpoker.com/",
-  "schedule": "https://runnerpoker.com/ko/notice"
+  "schedule": "https://runnerpoker.com/ko/notice",
+  "label": "R1 러너원 포커 시리즈",
+  "abbr": [
+   "runner one",
+   "러너원"
+  ]
  },
  {
   "id": "pfgt",
@@ -212,7 +277,8 @@
   "schedule": "https://kphf.co.kr/tournament-series",
   "domains": [
    "pmang.com"
-  ]
+  ],
+  "label": ""
  },
  {
   "id": "pokerdream",
@@ -223,7 +289,11 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://www.poker-dream.com/en"
+  "official": "https://www.poker-dream.com/en",
+  "label": "포커 드림",
+  "abbr": [
+   "poker dream"
+  ]
  },
  {
   "id": "rdpt",
@@ -235,7 +305,12 @@
   "tour": "ETC",
   "region": "AS",
   "official": "https://playreddragon.com/",
-  "schedule": "https://playreddragon.com/series-schedule.html"
+  "schedule": "https://playreddragon.com/series-schedule.html",
+  "label": "레드 드래곤 포커 투어",
+  "abbr": [
+   "rdpt",
+   "red dragon"
+  ]
  },
  {
   "id": "gop",
@@ -247,7 +322,11 @@
   "tour": "ETC",
   "region": "AS",
   "official": "https://godsofpoker.com/",
-  "schedule": "https://godsofpoker.com/series"
+  "schedule": "https://godsofpoker.com/series",
+  "label": "Gods of Poker",
+  "abbr": [
+   "gop"
+  ]
  },
  {
   "id": "tmt",
@@ -257,7 +336,14 @@
    "tmt"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "label": "타이완 밀리언스 토너먼트",
+  "abbr": [
+   "taiwan millions",
+   "tmt"
+  ],
+  "official": "https://ctpclub.app/en/",
+  "schedule": "https://ctpclub.app/en/festivals"
  },
  {
   "id": "jopt",
@@ -269,7 +355,9 @@
   "tour": "ETC",
   "region": "AS",
   "official": "https://japanopenpoker.com/",
-  "schedule": "https://japanopenpoker.com/events/"
+  "schedule": "https://japanopenpoker.com/events/",
+  "label": "JOPT",
+  "yearFirst": true
  },
  {
   "id": "usop",
@@ -282,7 +370,12 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://userieschampionship.com/"
+  "official": "https://userieschampionship.com/",
+  "label": "USOP",
+  "abbr": [
+   "usop",
+   "u series"
+  ]
  },
  {
   "id": "manila",
@@ -298,7 +391,8 @@
   ],
   "tour": "EPT",
   "region": "AS",
-  "official": "https://www.pokerstarslive.com/appt/"
+  "official": "https://www.pokerstarslive.com/appt/",
+  "label": ""
  },
  {
   "id": "qpc",
@@ -309,7 +403,8 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://quadspoker.vn/"
+  "official": "https://quadspoker.vn/",
+  "label": "QPC"
  },
  {
   "id": "glpc",
@@ -322,7 +417,12 @@
   "tour": "ETC",
   "region": "AS",
   "official": "https://grandloyal.vn/",
-  "schedule": "https://grandloyal.vn/series"
+  "schedule": "https://grandloyal.vn/series",
+  "label": "그랜드 로열 포커 챔피언십",
+  "abbr": [
+   "grand loyal",
+   "glpc"
+  ]
  },
  {
   "id": "thefestival",
@@ -333,7 +433,12 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://www.thefestival.com/"
+  "official": "https://www.thefestival.com/",
+  "label": "더 페스티벌",
+  "abbr": [
+   "the festival in",
+   "the festival"
+  ]
  },
  {
   "id": "bom",
@@ -343,7 +448,8 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://www.battleofmalta.com/"
+  "official": "https://www.battleofmalta.com/",
+  "label": "배틀 오브 몰타"
  },
  {
   "id": "merit",
@@ -359,7 +465,11 @@
   "tour": "ETC",
   "region": "WW",
   "official": "https://meritpoker.com/",
-  "schedule": "https://meritpoker.com/tournament-calendar/"
+  "schedule": "https://meritpoker.com/tournament-calendar/",
+  "label": "메리트 포커",
+  "abbr": [
+   "merit pokeer"
+  ]
  },
  {
   "id": "kings",
@@ -370,7 +480,8 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://www.kings-resort.com/"
+  "official": "https://www.kings-resort.com/",
+  "label": ""
  },
  {
   "id": "gukpt",
@@ -380,7 +491,8 @@
    "goliath"
   ],
   "tour": "ETC",
-  "region": "WW"
+  "region": "WW",
+  "label": "GUKPT"
  },
  {
   "id": "unibet",
@@ -391,7 +503,11 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://www.unibetopen.com/"
+  "official": "https://www.unibetopen.com/",
+  "label": "유니벳 오픈",
+  "abbr": [
+   "unibet open"
+  ]
  },
  {
   "id": "mspt",
@@ -401,7 +517,8 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://msptpoker.com/"
+  "official": "https://msptpoker.com/",
+  "label": "MSPT"
  },
  {
   "id": "bsop",
@@ -411,7 +528,8 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://bsop.com.br/"
+  "official": "https://bsop.com.br/",
+  "label": "BSOP"
  },
  {
   "id": "aussie",
@@ -420,7 +538,11 @@
    "aussie millions"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "label": "오지 밀리언스",
+  "solo": [
+   "aussie millions"
+  ]
  },
  {
   "id": "nippon",
@@ -432,7 +554,8 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://nippon-series.jp/"
+  "official": "https://nippon-series.jp/",
+  "label": "NIPPON SERIES"
  },
  {
   "id": "supercup",
@@ -443,7 +566,8 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "unless": "kite|카이트|보딩|saudi|league|리그|축구|football|soccer|배구|농구"
+  "unless": "kite|카이트|보딩|saudi|league|리그|축구|football|soccer|배구|농구",
+  "label": "SUPER CUP"
  },
  {
   "id": "cpm",
@@ -453,7 +577,12 @@
    "center point poker master"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "label": "센터피 포커 마스터",
+  "abbr": [
+   "center-p poker master",
+   "center point poker master"
+  ]
  },
  {
   "id": "cpg",
@@ -464,7 +593,8 @@
    "cpg"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "label": "CPG"
  },
  {
   "id": "auspt",
@@ -475,7 +605,12 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://australianpokertour.com.au/"
+  "official": "https://australianpokertour.com.au/",
+  "label": "오스트레일리안 포커 투어",
+  "abbr": [
+   "apt"
+  ],
+  "full": "Australian Poker Tour"
  },
  {
   "id": "ola",
@@ -487,7 +622,8 @@
   "tour": "ETC",
   "region": "AS",
   "official": "https://olapokertour.com/",
-  "schedule": "https://olapokertour.com/series/"
+  "schedule": "https://olapokertour.com/series/",
+  "label": "OLA 포커 투어"
  },
  {
   "id": "jpf",
@@ -497,7 +633,14 @@
    "jpf"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "label": "제주 포커 페스티벌",
+  "abbr": [
+   "jpf"
+  ],
+  "solo": [
+   "jeju poker festival"
+  ]
  },
  {
   "id": "lapt-les",
@@ -528,7 +671,13 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://samurai.ajpc.jp/"
+  "official": "https://samurai.ajpc.jp/",
+  "label": "AJPC 사무라이 서킷",
+  "abbr": [
+   "ajpc samurai circuit",
+   "samurai circuit",
+   "ajpc"
+  ]
  },
  {
   "id": "wpc",
@@ -556,7 +705,8 @@
    "888live"
   ],
   "tour": "ETC",
-  "region": "WW"
+  "region": "WW",
+  "label": "888LIVE"
  },
  {
   "id": "mpt",
@@ -571,7 +721,14 @@
   "tour": "ETC",
   "region": "AS",
   "official": "https://metrocardclub.com/",
-  "schedule": "https://metrocardclub.com/big-events/"
+  "schedule": "https://metrocardclub.com/big-events/",
+  "label": "",
+  "solo": [
+   "metro million showdown",
+   "metro summer event",
+   "metro walk to a million",
+   "metro christmas special"
+  ]
  },
  {
   "id": "ppt",
@@ -583,7 +740,11 @@
   "tour": "ETC",
   "region": "AS",
   "official": "https://metrocardclub.com/",
-  "schedule": "https://metrocardclub.com/big-events/"
+  "schedule": "https://metrocardclub.com/big-events/",
+  "label": "필리핀 포커 토너먼트 (PPT)",
+  "solo": [
+   "philippine poker tournament"
+  ]
  },
  {
   "id": "dublin",
@@ -594,7 +755,11 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://www.dublinpokerfestival.com/"
+  "official": "https://www.dublinpokerfestival.com/",
+  "label": "더블린 포커 페스티벌",
+  "solo": [
+   "dublin poker festival"
+  ]
  },
  {
   "id": "pps",
@@ -605,7 +770,11 @@
   ],
   "tour": "ETC",
   "region": "KR",
-  "official": "https://mpj-portal.jp/pps/"
+  "official": "https://mpj-portal.jp/pps/",
+  "label": "파라다이스시티 포커 시리즈",
+  "abbr": [
+   "pps"
+  ]
  },
  {
   "id": "asiam",
@@ -614,7 +783,8 @@
    "asia millions"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "label": "아시아 밀리언스"
  },
  {
   "id": "rpt",
@@ -625,7 +795,11 @@
    "royal poker tour"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "label": "RPT",
+  "abbr": [
+   "royal poker tour"
+  ]
  },
  {
   "id": "auleague",
@@ -639,7 +813,8 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://www.playapl.com/"
+  "official": "https://www.playapl.com/",
+  "label": ""
  },
  {
   "id": "sigma",
@@ -648,7 +823,8 @@
    "sigma poker tour"
   ],
   "tour": "ETC",
-  "region": "WW"
+  "region": "WW",
+  "label": "SiGMA 포커 투어"
  },
  {
   "id": "zsop",
@@ -657,7 +833,8 @@
    "zodiac series of poker"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "label": "조디악 포커 시리즈"
  },
  {
   "id": "aps",
@@ -669,7 +846,8 @@
   ],
   "tour": "KR",
   "region": "KR",
-  "official": "https://www.apokerseries.com/"
+  "official": "https://www.apokerseries.com/",
+  "label": "APS"
  },
  {
   "id": "rgps",
@@ -680,7 +858,11 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://rungood.com/"
+  "official": "https://rungood.com/",
+  "label": "런굿 포커 시리즈",
+  "abbr": [
+   "rgps"
+  ]
  },
  {
   "id": "spadie",
@@ -691,7 +873,8 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://spadie.japanopenpoker.com/"
+  "official": "https://spadie.japanopenpoker.com/",
+  "label": "SPADIE"
  },
  {
   "id": "dps",
@@ -703,7 +886,8 @@
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://diamondpokerseries.com/"
+  "official": "https://diamondpokerseries.com/",
+  "label": "다이아몬드 포커 시리즈"
  },
  {
   "id": "wynn",
@@ -720,6 +904,13 @@
   "official": "https://www.wynnlasvegas.com/casino/poker",
   "domains": [
    "wynnpoker.com"
+  ],
+  "label": "",
+  "solo": [
+   "wynn signature series",
+   "wynn millions",
+   "wynn summer classic",
+   "wynn fall classic"
   ]
  }
 ]

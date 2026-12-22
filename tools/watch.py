@@ -21,6 +21,7 @@ from email.utils import parsedate_to_datetime
 import common as C
 import extract as X
 import match as M
+import names as N
 
 NEWS_OK = re.compile(r"202[6-9]|schedule|dates?\b|announc|reveal|unveil|return|festival|series|championship|circuit|open\b|debut|launch|calendar|guarantee|일정|개최|대회|총상금|시즌|토너먼트|챔피언십|페스티벌|발표", re.I)
 NEWS_POKER = re.compile(r"poker|hold'?em|wsop|wpt|\bept\b|\bapt\b|triton|홀덤|포커|바둑이|ポーカー|撲克|扑克", re.I)
@@ -29,6 +30,8 @@ POST_KW = re.compile(r"대회|시즌|시리즈|토너먼트|챔피언십|총상�
 NOTPOKER = re.compile(r"backgammon|blackjack|baccarat|slot|바카라|블랙잭|バカラ|雀魂|麻雀", re.I)
 HINT = re.compile(r"schedule|calendar|event|tournament|festival|series|tour|일정|대회|토너먼트|스케줄|スケジュール|大会", re.I)
 SITE = re.compile(r"\s*[|\-–—:·]\s*(?:wsop\.com|world poker tour|asian poker tour|pokerstars[^|]*|european poker tour|official[^|]*|home)\s*$", re.I)
+
+SOCIAL = {"facebook.com", "instagram.com", "x.com", "twitter.com", "youtube.com", "t.me", "tiktok.com"}
 
 def next_year(z):
     try: return z.replace(year=z.year + 1)
@@ -159,9 +162,72 @@ def read(R, src, w):
         if html: st["hints"] = [[t[:60], v[:160]] for t, v in X.anchors(html, fin) if HINT.search(t + " " + v) and C.domain(v) == C.domain(u)][:14]
     return items, [], [], st
 
+def sift(raw, ours, decided, seen, listed, today):
+    """읽은 것을 같은 대회끼리 묶고 우리 일정과 견준다 → 새 후보(new), 날짜가 달라진 우리 대회(moved), 지역 대회(local), 취소 표시가 붙은 것(gone), 이미 있는 수(known), 읽은 것 전부(dump), 같은 대회로 보고 넘겼지만 이름이 다른 것(doubt)"""
+    td = str(today); known = [M.prep(e) for e in ours]
+    lim = today + dt.timedelta(days=560); groups = []; dump = []                                               # 앞으로 18개월 안의 것만
+    for x in raw:
+        a, b = M.d(x["start"]), M.d(x["end"])
+        if not a or not b: continue
+        ty = {int(y) for y in re.findall(r"(?<!\d)(20[2-3]\d)(?!\d)", x["title"])}                             # 이름은 'JOPT 2028 #01' 인데 해가 안 적힌 12/30~1/10 을 올해로 읽은 경우
+        if len(ty) == 1 and b.year + 1 in ty: a, b = next_year(a), next_year(b); x = {**x, "start": str(a), "end": str(b)}
+        if b < today or a > lim or (b - a).days > 75: continue
+        if C.domain(x["link"]) in SOCIAL and (len(x["title"]) > 60 or N.NOISE.search(x["title"])): continue       # 사이트에 붙어 나오는 SNS 글의 문장
+        p = M.prep(x)
+        if x["ser"]: p["b"].add(x["ser"])
+        dump.append([x["src"], x["title"], x["start"], x["end"], x["country"], x["link"]]); hit = None
+        for g in groups:                                                    # 가장 확실하게 맞는 묶음에 넣는다. 같은 나라에서 비슷한 때 열리는 같은 시리즈의 다른 대회와 섞이지 않게
+            v, n = M.best(g["p"][:8], p)
+            if v == "known" and n > (hit[0] if hit else 0): hit = (n, g)
+            if n == 2 and hit: break
+        hit = hit and hit[1]
+        if hit: hit["p"].append(p); hit["x"].append(x)
+        else: groups.append({"p": [p], "x": [x]})
+    cand, moved, n_known, local, gone, doubt = [], [], 0, [], [], []
+    rank = {"official": 0, "list": 1, "media": 2}
+    still = {}                                                               # 우리 대회 → 지금 날짜 그대로 적어 둔 자료처들
+    for g in groups:
+        g["m"] = {k["id"]: r for k in known for r in [M.best(g["p"][:8], k)] if r[0]}
+        for i, (v, _) in g["m"].items():
+            if v == "known": still.setdefault(i, set()).update(q["src"] for q in g["x"] if not q.get("old"))
+    for g in groups:
+        xs = sorted(g["x"], key=lambda x: (rank.get(x["role"], 3), -len(M.toks(x["title"])), -len(x["title"]))); x = xs[0]
+        res, sure = {}, 0
+        for i, (v, n) in g["m"].items():
+            if v == "moved" and still.get(i, set()) & {q["src"] for q in g["x"]}: continue                    # 옛 날짜도 그대로 적혀 있으면 날짜가 바뀐 것이 아니라 다른 회차다
+            res[i] = v; sure = max(sure, n) if v == "known" else sure
+        srcs = sorted({q["src"] for q in g["x"]}); links = []
+        for q in xs:
+            if q["link"] and q["link"] not in links: links.append(q["link"])
+        for i, r in res.items():
+            if r == "known":
+                for q in g["x"]:
+                    if not q.get("old"): listed.setdefault(i, {})[q["src"]] = td
+        if any(re.search(r"cancel|취소", q["title"], re.I) for q in g["x"]):                                  # '취소' 표시가 붙은 것: 우리 일정에 있으면 알리고, 없으면 버린다
+            of = any(q["role"] == "official" and re.search(r"cancel|취소", q["title"], re.I) for q in g["x"])
+            gone += [{"id": i, "src": ", ".join(srcs), "last": td, "why": "취소 표시", "official": of, "first": seen.setdefault("gone:" + i, td)} for i, r in res.items() if r == "known"]; continue
+        if NOTPOKER.search(x["title"]): continue
+        c = {"key": C.key_of(x["title"], x["start"]), "title": x["title"], "start": x["start"], "end": x["end"], "country": next((q["country"] for q in xs if q["country"]), ""), "region": next((q["region"] for q in xs if q["region"]), ""),
+             "series": sorted(set().union(*[p["b"] for p in g["p"]])), "sources": srcs, "links": links[:4], "official": any(q["role"] == "official" for q in xs), "days": (M.d(x["end"]) - M.d(x["start"])).days + 1}
+        if "known" in res.values():
+            n_known += 1; q = max(g["p"][:8], key=lambda p: len(p["x"]) + len(p["ci"]))
+            if sure < 2 and (q["x"] or q["ci"]) and not M.verdict(c, decided): doubt.append({**{k: c[k] for k in ("key", "title", "start", "end", "country", "sources", "links")}, "ours": [i for i, r in res.items() if r == "known"][:3]})      # 시리즈와 날짜만 맞고 이름은 다르다
+            continue
+        ks = {C.key_of(q["title"], q["start"]) for q in xs}; c["first"] = min(seen.get(k) or td for k in ks)      # 자료처마다 이름이 달라도 처음 본 날은 하나로 센다
+        for k in ks: seen[k] = c["first"]
+        c["by"] = [{"src": q["src"], "role": q["role"], "ser": q["ser"], "low": q["low"], "t": q["title"], "s": q["start"], "e": q["end"], "c": q["country"], "u": q["link"], **({"old": True} if q.get("old") else {})} for q in xs[:10]]
+        if M.closed(c, decided, td): continue
+        if "moved" in res.values(): c["ours"] = [i for i, r in res.items() if r == "moved"][:3]; moved.append(c); continue
+        c["tier"] = 0 if c["region"] == "KR" else 1 if c["region"] == "AS" else 2 if c["series"] else 3
+        if all(q.get("low") for q in xs): c["tier"] = 3                          # 지역 대회가 많은 곳에서만 보인 것
+        if c["days"] == 1 and c["tier"] > 0: c["tier"] = 3                       # 해외의 하루짜리는 큰 대회 안의 한 경기인 경우가 대부분이다
+        (local if c["tier"] == 3 else cand).append(c)
+    cand.sort(key=lambda c: (c["tier"], -len(c["sources"]), c["start"])); local.sort(key=lambda c: (c["start"], c["title"]))
+    return {"new": cand, "moved": moved, "local": local, "gone": gone, "known": n_known, "dump": dump, "doubt": doubt}
+
 def main():
     only = [a.lower() for a in sys.argv[1:]]; today = C.today(); td = str(today); src = [s for s in C.load("sources.json", []) if not only or any(a in s["id"] for a in only)]
-    ours = (C.load("incoming/events.json") or C.load("events.json") or {"events": []})["events"]; known = [M.prep(e) for e in ours]
+    ours = (C.load("incoming/events.json") or C.load("events.json") or {"events": []})["events"]
     seen, decided = C.load("state/seen.json", {}) or {}, C.load("decisions.json", {}) or {}
     health0 = {h["u"]: h for h in (C.load("reports/sources.json", {}) or {}).get("pages", [])}
     pages, raw, news, maps = [], [], [], []
@@ -184,50 +250,11 @@ def main():
                 for x in ns: news.append({**x, "src": s["id"]})
                 for x in ms: maps.append({**x, "src": s["id"], "kw": bool(w.get("tell", True))})
         C.save("state/opened.json", {k: v for k, v in R.opened.items() if k.startswith(("probe:", "page:")) or v.get("at", "") >= str(today - dt.timedelta(days=120))})
-    # 앞으로 18개월 안의 것만, 같은 대회끼리 묶기
-    lim = today + dt.timedelta(days=560); groups = []; dump = []
-    for x in raw:
-        a, b = M.d(x["start"]), M.d(x["end"])
-        if not a or not b: continue
-        ty = {int(y) for y in re.findall(r"(?<!\d)(20[2-3]\d)(?!\d)", x["title"])}                             # 이름은 'JOPT 2028 #01' 인데 해가 안 적힌 12/30~1/10 을 올해로 읽은 경우
-        if len(ty) == 1 and b.year + 1 in ty: a, b = next_year(a), next_year(b); x = {**x, "start": str(a), "end": str(b)}
-        if b < today or a > lim or (b - a).days > 75: continue
-        p = M.prep(x)
-        if x["ser"]: p["b"].add(x["ser"])
-        dump.append([x["src"], x["title"], x["start"], x["end"], x["country"], x["link"]]); hit = None
-        for g in groups:
-            if any(M.compare(p, q) == "known" for q in g["p"][:8]): hit = g; break
-        if hit: hit["p"].append(p); hit["x"].append(x)
-        else: groups.append({"p": [p], "x": [x]})
-    cand, moved, n_known, local, gone, listed = [], [], 0, [], [], C.load("state/listed.json", {}) or {}
-    rank = {"official": 0, "list": 1, "media": 2}
-    for g in groups:
-        xs = sorted(g["x"], key=lambda x: (rank.get(x["role"], 3), -len(M.toks(x["title"])), -len(x["title"]))); x = xs[0]
-        res = {}
-        for k in known:
-            for p in g["p"][:8]:
-                r = M.compare(p, k)
-                if r == "known" or (r and k["id"] not in res): res[k["id"]] = r
-        srcs = sorted({q["src"] for q in g["x"]}); links = []
-        for q in xs:
-            if q["link"] and q["link"] not in links: links.append(q["link"])
-        for i, r in res.items():
-            if r == "known":
-                for q in g["x"]: listed.setdefault(i, {})[q["src"]] = td
-        if any(re.search(r"cancel|취소", q["title"], re.I) for q in g["x"]):                                  # '취소' 표시가 붙은 것: 우리 일정에 있으면 알리고, 없으면 버린다
-            gone += [{"id": i, "src": ", ".join(srcs), "last": td, "why": "취소 표시"} for i, r in res.items() if r == "known"]; continue
-        if NOTPOKER.search(x["title"]): continue
-        c = {"key": C.key_of(x["title"], x["start"]), "title": x["title"], "start": x["start"], "end": x["end"], "country": next((q["country"] for q in xs if q["country"]), ""), "region": next((q["region"] for q in xs if q["region"]), ""),
-             "series": sorted(set().union(*[p["b"] for p in g["p"]])), "sources": srcs, "links": links[:4], "official": any(q["role"] == "official" for q in xs), "days": (M.d(x["end"]) - M.d(x["start"])).days + 1}
-        if "known" in res.values(): n_known += 1; continue
-        c["first"] = seen.setdefault(c["key"], td)
-        if M.closed(c, decided, td): continue
-        if "moved" in res.values(): c["ours"] = [i for i, r in res.items() if r == "moved"][:3]; moved.append(c); continue
-        c["tier"] = 0 if c["region"] == "KR" else 1 if c["region"] == "AS" else 2 if c["series"] else 3
-        if all(q.get("low") for q in xs): c["tier"] = 3                          # 지역 대회가 많은 곳에서만 보인 것
-        if c["days"] == 1 and c["tier"] > 0: c["tier"] = 3                       # 해외의 하루짜리는 큰 대회 안의 한 경기인 경우가 대부분이다
-        (local if c["tier"] == 3 else cand).append(c)
-    cand.sort(key=lambda c: (c["tier"], -len(c["sources"]), c["start"])); local.sort(key=lambda c: (c["start"], c["title"]))
+    # 오늘 안 열린 자료처: 지난번에 읽어 둔 것을 이레까지 이어서 쓴다. 하루 멈췄다고 후보가 사라지지 않게 하려는 것이고, '오늘 보였다'로 치지는 않는다
+    bad = {p["id"] for p in pages if not p["ok"] and p.get("lastOk", "") >= str(today - dt.timedelta(days=7))}; have = {(x["src"], x["title"], x["start"]) for x in raw}; info = {s["id"]: s for s in src}
+    for i, t, a, b, co, u in C.load("state/items.json", []) or []:
+        if i in bad and (i, t, a) not in have: raw.append({"title": t, "start": a, "end": b, "country": co, "region": next((g for n, g, _ in C.PLACES if n == co), ""), "link": u, "src": i, "role": info[i].get("role", ""), "ser": info[i].get("series", ""), "low": bool(info[i].get("low")), "old": True})
+    listed = C.load("state/listed.json", {}) or {}; r = sift(raw, ours, decided, seen, listed, today); cand, moved, local, gone, n_known, dump = (r[k] for k in ("new", "moved", "local", "gone", "known", "dump"))
     # 전에는 주최사 일정에 있었는데 사흘 넘게 안 보이는 우리 대회(취소·연기 의심). 그 자료처가 오늘 잘 읽힌 경우만
     good = {p["id"] for p in pages if p["ok"] and p["n"]}; off = {s["id"] for s in src if s.get("role") == "official"}; lost = [x for x in gone if "취소" not in next((e.get("name", "") + e.get("note", "") for e in ours if e["id"] == x["id"]), "")]
     for e in ours:
@@ -237,7 +264,7 @@ def main():
     if only:
         for c in moved + cand + local[:80]: print(" ", c["start"], c["end"], c["country"], "|", c["title"], "|", ",".join(c["series"]), "|", ",".join(c["sources"]), c["links"][:1], c.get("ours", ""))
         return
-    C.save("reports/candidates.json", {"at": str(C.now()), "known": n_known, "new": cand, "moved": moved, "lost": lost, "local": local})
+    C.save("reports/candidates.json", {"at": str(C.now()), "known": n_known, "new": cand, "moved": moved, "lost": lost, "local": local, "doubt": r["doubt"]})
     C.save("reports/sources.json", {"at": str(C.now()), "pages": pages}); keep = {c["key"] for c in cand + moved + local}
     C.save("state/seen.json", {k: v for k, v in seen.items() if k in keep or v >= str(today - dt.timedelta(days=200))}); C.save("state/listed.json", listed); C.save("state/items.json", sorted(dump, key=lambda x: (x[2], x[1])))
     # 새 소식: 대회를 알리는 글만 14일치

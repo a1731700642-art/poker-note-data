@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-23",
- "note": "추가 95 · 수정 17 · 삭제 0",
- "stamp": "20261223041147",
+ "note": "추가 0 · 수정 1 · 삭제 0",
+ "stamp": "20261223062206",
  "events": [
   {
    "name": "제9회 WPL 홀덤 마스터스",
@@ -1968,15 +1968,18 @@
    "country": "체코",
    "start": "2027-03-22",
    "end": "2027-04-05",
-   "buyin": "",
+   "buyin": "메인 이벤트 €5,000 · 3/26~4/1",
    "prize": "",
    "entry": "세부 일정과 등록 방법은 추후 발표",
    "url": "https://www.wsop.com/tournaments/2027-wsop-europe/",
-   "source": "https://www.wsop.com/tournaments/2027-wsop-europe/",
-   "sourceName": "WSOP 공식",
-   "checked": "2026-12-19",
+   "source": "https://somuchpoker.com/news/wsop-europe-2027-prague-dates-main-event",
+   "sourceName": "SoMuchPoker",
+   "checked": "2026-12-23",
    "korea": false,
-   "note": "브레이슬릿 대회. 공식 페이지에 이벤트 일정은 '곧 발표'로만 적혀 있습니다.",
+   "note": "브레이슬릿 대회. 메인 이벤트 보장 상금과 플라이트 일정은 아직 발표되지 않았습니다.",
+   "mainName": "메인 이벤트",
+   "mainBuyin": 5000,
+   "cur": "EUR",
    "id": "wsop-europe-2027"
   },
   {

@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/watch.py", "tools/extract.py", "tools/dates.py", "tools/match.py", "tools/common.py", "tools/links.py", "sources.json", ".github/workflows/daily.yml", "state/run-request.txt"]
+    paths: ["tools/watch.py", "tools/extract.py", "tools/dates.py", "tools/match.py", "tools/common.py", "tools/links.py", "tools/auto.py", "tools/names.py", "tools/places.py", "sources.json", ".github/workflows/daily.yml", "state/run-request.txt"]
 permissions:
   contents: write
 concurrency:
@@ -53,7 +53,7 @@ jobs:
       - name: 준비
         run: pip install -q "requests>=2.32,<3" "beautifulsoup4>=4.12,<5" "lxml>=5,<7" "playwright>=1.49,<2"
       - name: 프로그램 스스로 시험
-        run: python tests/test_dates.py && python tests/test_extract.py && python tests/test_gate.py
+        run: python tests/test_dates.py && python tests/test_extract.py && python tests/test_gate.py && python tests/test_auto.py
       - name: 새 대회 찾기
         run: python tools/watch.py
         continue-on-error: true
@@ -68,10 +68,21 @@ jobs:
           git config user.name "poker-note-bot"; git config user.email "poker-note-bot@users.noreply.github.com"
           git add reports state && git commit -q -m "대회 찾기 $(TZ=Asia/Seoul date +%F)" || true
           git pull -q --rebase origin main
+      - name: 확실한 새 대회 고르기
+        run: python tools/auto.py
+        continue-on-error: true
       - name: 연결 검수
         run: python tools/links.py
       - name: 통과한 것만 올리기
         run: python tools/publish.py
         continue-on-error: true
+      - name: 빠뜨림 시험
+        run: python tools/recall.py
+        continue-on-error: true
+      - name: 요약 쓰기
+        run: python tools/health.py
+        continue-on-error: true
       - name: 결과 저장
         run: KEEP=1 bash tools/save.sh "대회 찾기와 연결 검수 $(TZ=Asia/Seoul date +%F)"
+      - name: 이상이 있으면 알리기        # 실패로 끝나면 GitHub 가 저장소 주인에게 메일을 보낸다
+        run: python tools/health.py --fail > /dev/null

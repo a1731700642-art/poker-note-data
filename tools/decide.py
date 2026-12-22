@@ -20,7 +20,7 @@ def main():
         if a.why:
             for k in a.key: s.setdefault("note", {})[k] = a.why[:120]
         C.save("state/checked.json", s); print("적음:", a.do, *a.key); return
-    D = C.load("decisions.json", {}) or {}; R = C.load("reports/candidates.json", {}) or {}; cs = {c["key"]: c for c in R.get("new", []) + R.get("moved", []) + R.get("local", [])}
+    D = C.load("decisions.json", {}) or {}; R = C.load("reports/candidates.json", {}) or {}; cs = {c["key"]: c for c in R.get("new", []) + R.get("moved", []) + R.get("local", []) + R.get("doubt", [])}
     for k in a.key:
         c = cs.get(k)
         if not c and k not in D: print("그런 후보가 없습니다:", k); continue

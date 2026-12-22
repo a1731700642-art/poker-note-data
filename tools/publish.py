@@ -2,7 +2,8 @@
 """올리기 관문: incoming/events.json 을 검사해서 통과한 것만 events.json(앱이 읽는 파일)으로 만든다.
 - 형식·날짜·중복을 검사한다. 틀린 대회 하나 때문에 나머지가 막히지 않게, 틀린 것은 이전 내용을 그대로 둔다
 - 연결은 검수(links.py)를 통과한 것만 단추로 내보낸다. 끊긴 것은 주최사 일정 페이지 → 첫 화면 순서로 바꾸고, 다 안 되면 단추를 뺀다
-- 해외 실제 돈 도박 사이트와 등록되지 않은 사이트로는 연결하지 않는다"""
+- 해외 실제 돈 도박 사이트와 등록되지 않은 사이트로는 연결하지 않는다
+- 프로그램이 스스로 찾은 대회(auto.py)는 공식 페이지를 열어 그 날짜와 해가 적혀 있는 것을 본 뒤에만 보탠다"""
 import datetime as dt
 import os
 import re
@@ -10,7 +11,8 @@ import sys
 
 import common as C
 import match as M
-from links import kind
+from auto import merged
+from common import kind
 
 FIELDS = ["name", "tour", "organizer", "venue", "city", "country", "start", "end", "buyin", "prize", "entry", "url", "source", "sourceName", "checked", "korea", "note", "links", "satFee", "prizeType", "prizeNote", "mainName", "mainBuyin", "mainGtd", "cur", "mainNet",
           "scope", "bizVerified", "bizName", "noCashout", "heldCount", "heldNote", "payout", "en", "series"]
@@ -43,7 +45,7 @@ def valid(e, today):
 def main():
     dry = "--dry" in sys.argv          # 시험: 앱이 읽는 파일은 그대로 두고 reports/preview.json 에만 쓴다
     inc = C.load("incoming/events.json"); old = C.load("events.json", {"events": []}); today = C.today(); td = str(today); state = C.load("state/links.json", {}) or {}; OK, NO = registry(); ser = {s["id"]: s for s in M.series()}
-    rep = {"at": str(C.now()), "ok": False, "from": (inc or {}).get("updated", ""), "stamp": (inc or {}).get("stamp", ""), "errors": [], "fixed": [], "dropped": [], "warn": []}
+    rep = {"at": str(C.now()), "ok": False, "from": (inc or {}).get("updated", ""), "stamp": (inc or {}).get("stamp", ""), "errors": [], "fixed": [], "dropped": [], "warn": [], "auto": []}
     def fail(m): rep["errors"].append(m); C.save("reports/publish.json", rep); print("올리지 않음:", m); sys.exit(1)
     if not inc or not isinstance(inc.get("events"), list): fail("incoming/events.json 을 읽을 수 없음")
     prev = {e["id"]: e for e in old["events"]}; out, ids = [], set()
@@ -62,8 +64,24 @@ def main():
         if k == "down" and s.get("lastOk", "") >= str(today - dt.timedelta(days=3)): return u, ""        # 잠깐 멈춘 것은 사흘까지 기다린다
         if k == "gone" and s.get("lastOk", "") >= str(today - dt.timedelta(days=1)) and s.get("bad", 0) < 2: return u, ""   # 어제까지 열리던 것은 하루 더 본다
         return "", s.get("why") or "아직 검수하지 않음"
-    for e0 in inc["events"]:
+    def seen(e):
+        """공식 페이지가 열리고, 그 페이지에 이 대회의 날짜와 해가 적혀 있나"""
+        for u in {e.get("url"), e.get("source")} - {None, ""}:
+            s = state.get(u) or {}; ab = (s.get("about") or {}).get(e["id"])
+            if s.get("state") in ("ok", "moved") and ab and ab[1] == "match" and len(ab) > 2 and ab[2]: return True
+        return False
+    rep["auto"] = []; every = []
+    for e in merged(inc["events"]):
+        a = e.get("auto")
+        if a in ("new", "date") and not seen(e):
+            rep["auto"].append(f"{e['id']}: 공식 페이지에서 날짜가 확인되지 않아 {'싣지 않음' if a == 'new' else '옛 날짜를 그대로 둠'}({e.get('start')}) {e.get('source', '')}")
+            if a == "date": every.append(e["raw"])
+            continue
+        if a: rep["auto"].append(f"{e['id']}: " + {"new": f"새 대회로 실음 {e.get('start')}~{e.get('end')} {e['name']}", "date": f"날짜를 고쳐 실음 → {e.get('start')}~{e.get('end')}", "note": "안내를 덧붙임"}[a])
+        every.append(e)
+    for e0 in every:
         e = {k: e0[k] for k in FIELDS if k in e0}; e["id"] = e0.get("id"); bad = valid(e, today)
+        if e0.get("auto"): e["auto"] = e0["auto"]                          # 프로그램이 스스로 싣거나 고친 것이라는 표시
         if bad:
             rep["errors"].append(f"{e.get('id')}: {bad}")
             if e.get("id") in prev and e["id"] not in ids: out.append(prev[e["id"]]); ids.add(e["id"])
@@ -114,7 +132,7 @@ def main():
     elif new != old: C.save("events.json", new)
     rep.update(ok=True, count=len(out), changed=new != old); C.save("reports/publish.json", rep)
     print(f"올림: {len(out)}건 · 고침 {len(rep['fixed'])} · 뺀 연결 {len(rep['dropped'])} · 살펴볼 것 {len(rep['warn'])} · 오류 {len(rep['errors'])}")
-    for k in ("errors", "fixed", "dropped", "warn"):
+    for k in ("errors", "fixed", "dropped", "warn", "auto"):
         for x in rep[k]: print("  -", x)
 
 if __name__ == "__main__": main()

@@ -10,6 +10,8 @@ from urllib.parse import urlsplit
 
 import common as C
 import match as M
+from auto import merged
+from common import kind
 from dates import find_days, find_ranges
 
 GONE = re.compile(r"\b404\b|not found|page (?:does ?n[o']t|cannot be|can'?t be|no longer) (?:exist|found|available)|can(?:'t|not) find (?:the|this|that) page|페이지를 찾을 수 없|존재하지 않는|삭제(?:된|되었)|없는 (?:페이지|게시)|요청하신 페이지|잘못된 (?:접근|주소)|ページが見つかりません|页面不存在|找不到(?:頁面|页面)", re.I)
@@ -37,13 +39,6 @@ def same_page(u, f):
     if not pa: return len(pb.strip("/").split("/")) <= 2                  # 첫 화면이 언어별 첫 화면으로 넘어감
     return len(pa) > 1 and (pb.endswith(pa) or pb.startswith(pa + "/")) and (not a.query or a.query == b.query)
 
-def kind(u, ser=None):
-    """대회 한 곳만 다루는 페이지(event)인지, 일정 모음(schedule)인지, 첫 화면(home)인지"""
-    p = urlsplit(u); ser = ser or {}; path = re.sub(r"^/(?:[a-z]{2}(?:-[A-Za-z]{2})?)(?=/|$)", "", p.path).strip("/")
-    if u == ser.get("official") or ((len(path) < 3 or re.fullmatch(r"(?:home|main|index(?:\.\w+)?|default\.\w+)", path, re.I)) and not p.query): return "home"
-    if u == ser.get("schedule") or re.search(r"(?:^|/)(schedule|events?|tours?|series|calendar|tournaments|editions|festivals?|circuit|notice|news)$", path, re.I) and not p.query and not re.search(r"\d{2,}|-[^/]*-", path.rpartition("/")[0]): return "schedule"
-    return "event"
-
 def judge(u, o):
     """연 결과를 말로: ok 잘 열림 / moved 다른 주소로 옮겨짐 / blocked 로봇을 막아 확인 못 함 / gone 없어짐 / down 지금 안 열림"""
     if o.get("err"): return ("gone" if o["err"] == "주소 없음" else "down"), o["err"], "", ""
@@ -59,17 +54,18 @@ def judge(u, o):
     return "ok", "", title, text
 
 def about(e, title, text):
-    """그 대회 이야기가 맞나: 이름이 몇 할 나오는지, 시작일이 적혀 있는지"""
+    """그 대회 이야기가 맞나: [이름이 몇 할 나오는지, 시작일이 적혀 있는지, 그 해가 적혀 있는지]. 작년 페이지의 '1월 22일'을 올해로 잘못 읽지 않으려고 해도 본다"""
     p = M.prep(e); low = (title + " " + text).lower(); t = p["t"]; hit = sum(1 for w in t if w in low); s = p["s"]
     if not s: when = "none"
     else:
         body = text[:120000]; days = find_days(body, s, s.year); rs = find_ranges(body, s); e2 = p["e"] or s; D = dt.timedelta
         near = any(s - D(days=1) <= d <= s + D(days=1) for d in days) or any(min(r[1], e2) - max(r[0], s) >= (e2 - s) / 2 for r in rs)      # 시작일이 적혀 있거나 기간이 절반 넘게 겹친다
         when = "match" if near else "other" if rs else "none"
-    return round(hit / len(t), 2) if t else None, when
+    yy = {str(x.year) for x in (s, p["e"]) if x}; ty = set(re.findall(r"(?<!\d)20[2-3]\d(?!\d)", title))
+    return round(hit / len(t), 2) if t else None, when, bool(yy and any(y in title + text for y in yy) and (not ty or ty & yy))
 
 def main():
-    new = "--new" in sys.argv; data = C.load("incoming/events.json") or C.load("events.json"); state = C.load("state/links.json", {}) or {}; U = uses(data); td = str(C.today()); nw = C.now()
+    new = "--new" in sys.argv; data = C.load("incoming/events.json") or C.load("events.json"); data = {"events": merged(data["events"])}; state = C.load("state/links.json", {}) or {}; U = uses(data); td = str(C.today()); nw = C.now()
     def due(u):
         s = state.get(u)
         if not new or not s: return True

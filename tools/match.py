@@ -3,7 +3,8 @@ import datetime as dt
 import re
 import unicodedata
 
-from common import load, place
+from common import kind, load, norm, place
+from places import cities
 
 GENERIC = set("""poker series tour festival championship championships open main event events tournament tournaments classic cup live the of at in and by for a an de la el casino resort hotel club room center centre card
 january february march april may june july august september october november december jan feb mar apr jun jul aug sep sept oct nov dec winter spring summer fall autumn season schedule upcoming international world national grand special holdem hold'em texas nlh
@@ -37,36 +38,78 @@ def d(s):
 
 def names(e): return " ".join(str(e.get(k) or "") for k in ("name", "en", "title", "mainName", "aliases"))
 
+COMMON = set("circuit prime super champs samurai main mini stop leg side satellite special 서킷 프라임 슈퍼 메인 투어 스페셜".split())      # 같은 시리즈 안에서 되풀이되는 말이라 어느 대회인지 가려 주지 못한다
+_BW = None
+def brand_words(ids):
+    """시리즈 이름에 쓰인 낱말. 이것을 뺀 나머지로 어느 회차, 어느 도시의 대회인지 가린다"""
+    global _BW
+    if _BW is None: _BW = {s["id"]: set().union(*(words(x) for x in [s["name"], s.get("label") or "", *s.get("abbr", [])])) for s in series()}
+    return set().union(*(_BW.get(i, set()) for i in ids)) if ids else set()
+
+def words(name):
+    """이름의 낱말. toks 와 달리 철 이름(spring, winter ...)과 회차(27, VII)를 남긴다"""
+    t = unicodedata.normalize("NFKC", name or "").lower(); w = re.findall(r"[a-z0-9']+|[가-힣]+|[一-龥ぁ-んァ-ン]+", "".join(c for c in unicodedata.normalize("NFC", "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn"))))
+    return {x for x in w if (x not in GENERIC or x in SEASON) and x not in COMMON and not re.fullmatch(r"(19|20)\d\d|\d", x) and (len(x) > 1 or x in "vx")}
+SEASON = set("spring summer fall autumn winter classic grand 스프링 서머 오텀 윈터 클래식".split())
+
+def pages(e):
+    """그 대회만 다루는 페이지의 주소들. 같은 주소면 같은 대회이고, 같은 사이트의 나란한 다른 주소면 다른 대회다"""
+    out = set()
+    for u in [e.get("url"), e.get("link"), e.get("source")] + [l.get("u") for l in (e.get("links") or []) if isinstance(l, dict)]:
+        if isinstance(u, str) and u.startswith("http") and kind(u) == "event": out.add(norm(u).split("://", 1)[1].replace("www.", ""))
+    return out
+
 def prep(e):
     """비교에 쓰는 값만 뽑아 둔다"""
-    nm = names(e); c = e.get("country") or place(nm + " " + str(e.get("city") or ""))[0]
-    return {"id": e.get("id"), "t": toks(nm), "b": set(brand(nm)), "s": d(e.get("start")), "e": d(e.get("end")), "c": c, "city": toks(str(e.get("city") or "")), "nm": nm}
+    nm = names(e); ct = str(e.get("city") or ""); c = e.get("country") or place(nm + " " + ct)[0]; b = set(brand(nm)) | ({e["series"]} if isinstance(e.get("series"), str) and e["series"] else set())
+    return {"id": e.get("id"), "t": toks(nm), "b": b, "s": d(e.get("start")), "e": d(e.get("end")), "c": c, "city": toks(ct), "nm": nm, "x": words(nm) - brand_words(b), "ci": cities(nm, ct), "u": pages(e)}
 
-def compare(a, k):
-    """a: 후보, k: 우리 일정. known 이미 있음 / moved 날짜가 달라진 듯 / '' 다른 대회"""
-    if a["c"] and k["c"] and a["c"] != k["c"]: return ""
-    tk, bk = a["t"] & k["t"], a["b"] & k["b"]
+def beside(A, K):
+    """같은 사이트의 같은 칸에 나란히 있는 서로 다른 주소인가: /tournaments/wsop-circuit-lyon 과 /tournaments/wsop-circuit-choctaw-durant"""
+    up = lambda u: u.split("?")[0].rstrip("/").rpartition("/")[0]
+    return any(up(x) == up(y) and "/" in up(x) for x in A for y in K if x != y)
+
+def apart(a, k):
+    """같은 시리즈가 비슷한 때 열더라도 다른 대회라는 증거: 도시가 다르거나, 주최사 사이트에 페이지가 따로 있다"""
+    if a["u"] & k["u"] or a["x"] & k["x"] or a["ci"] & k["ci"]: return False
+    return bool(a["ci"] and k["ci"]) or beside(a["u"], k["u"])
+
+def grade(a, k):
+    """a: 후보, k: 우리 일정 → (known 이미 있음 / moved 날짜가 달라진 듯 / '' 다른 대회, 확실한 정도 0~2)"""
+    if a["c"] and k["c"] and a["c"] != k["c"] and not a["ci"] & k["ci"]: return "", 0
+    tk, bk = a["t"] & k["t"], a["b"] & k["b"]; sure = 2 if a["u"] & k["u"] or a["x"] & k["x"] or a["ci"] & k["ci"] else 1
     if not k["s"]:                                             # 우리 쪽이 날짜 미정: 이름이 거의 같으면 날짜가 나온 것
-        return "moved" if bk and len(tk) >= 1 and a["s"] and abs((a["s"] - dt.date.today()).days) < 400 else ""
-    if not a["s"]: return ""
+        yr = re.findall(r"(?<!\d)20\d\d(?!\d)", k["nm"]); side = lambda p: bool(re.search(r"circuit|서킷|prime|프라임", p["nm"], re.I))      # 'WSOP 2027' 과 'WSOP Circuit 라스베이거스' 는 다른 대회다
+        return ("moved", 2) if bk and sure == 2 and a["s"] and (not yr or str(a["s"].year) in yr) and side(a) == side(k) and abs((a["s"] - dt.date.today()).days) < 560 else ("", 0)
+    if not a["s"]: return "", 0
     ds, de = abs((a["s"] - k["s"]).days), abs((a["e"] - k["e"]).days)
     inter = (min(a["e"], k["e"]) - max(a["s"], k["s"])).days + 1; short = min((a["e"] - a["s"]).days, (k["e"] - k["s"]).days) + 1
-    if bk and (ds <= 4 or inter >= max(1, short * 0.5)): return "known"
-    if ds <= 2 and de <= 3 and (tk or (a["c"] and a["c"] == k["c"] and not a["b"] and not k["b"] and a["city"] & k["city"])): return "known"
-    if tk and inter >= max(1, short * 0.5) and a["c"] == k["c"] and (len(tk) >= 2 or ds <= 4): return "known"
-    if (bk or not a["b"]) and tk and a["t"] and k["t"]:
+    if bk and (ds <= 4 or inter >= max(1, short * 0.5)): return ("", 0) if apart(a, k) else ("known", sure)
+    if a["b"] and k["b"] and not bk and (len(tk) < 2 or len(tk) / len(a["t"] | k["t"]) < 0.5): return "", 0      # 서로 다른 시리즈: 'Triton ONE Jeju' 와 'R1 러너원(RUNNER ONE)' 처럼 낱말 하나가 우연히 같은 것
+    if ds <= 2 and de <= 3 and (tk or (a["c"] and a["c"] == k["c"] and not a["b"] and not k["b"] and a["city"] & k["city"])): return "known", sure
+    if tk and inter >= max(1, short * 0.5) and a["c"] == k["c"] and (len(tk) >= 2 or ds <= 4): return "known", sure
+    if a["u"] & k["u"] and ds <= 120 and bk: return "moved", 2          # 같은 페이지인데 날짜가 달라졌다
+    if bk and a["ci"] & k["ci"] and ds <= 75 and a["s"].year == k["s"].year and not a["x"] - k["x"]: return "moved", 2                   # 같은 시리즈, 같은 도시. 이름에 다른 말이 없다
+    if (bk or not a["b"]) and tk and a["t"] and k["t"] and not apart(a, k):
         j = len(tk) / len(a["t"] | k["t"])
-        if j >= 0.6 and ds <= 75 and a["s"].year == k["s"].year and a["c"] and a["c"] == k["c"]: return "moved"
-    return ""
+        if j >= 0.6 and ds <= 75 and a["s"].year == k["s"].year and a["c"] and a["c"] == k["c"]: return "moved", sure
+    return "", 0
+
+def compare(a, k): return grade(a, k)[0]
+
+def best(ps, k):
+    """한 대회로 묶인 여러 줄(ps)을 k 와 견준다. 한 줄이라도 다른 대회라는 증거가 있으면 어렴풋한 일치는 버린다"""
+    top = max((grade(p, k) for p in ps), key=lambda g: (g[1], g[0] == "known"), default=("", 0))
+    return ("", 0) if top[1] < 2 and any(apart(p, k) for p in ps) else top
 
 def verdict(c, D):
     """후보에 대해 적어 둔 결정. 자료처마다 이름이 조금씩 달라 key 가 바뀌어도 같은 대회면 찾아낸다"""
     if c["key"] in D: return D[c["key"]]
-    t, s = toks(c["title"]), d(c["start"])
+    T = lambda x: toks(x) | cities(x); t, s = T(c["title"]), d(c["start"])
     for x in D.values():
         s2 = d(x.get("start"))
         if not t or not s or not s2 or abs((s - s2).days) > 2: continue
-        t2 = toks(x.get("title", ""))
+        t2 = T(x.get("title", ""))
         if t2 and len(t & t2) / len(t | t2) >= 0.6: return x
     return None
 

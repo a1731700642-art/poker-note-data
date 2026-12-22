@@ -54,6 +54,13 @@ def norm(u):
     s = urlsplit(u); q = "&".join(x for x in s.query.split("&") if x and not re.match(r"(utm_[a-z]+|fbclid|gclid|ref|amp)(=|$)", x))
     return urlunsplit((s.scheme.lower(), (s.netloc or "").lower(), s.path.rstrip("/") or "/", q, ""))
 
+def kind(u, ser=None):
+    """대회 한 곳만 다루는 페이지(event)인지, 일정 모음(schedule)인지, 첫 화면(home)인지"""
+    p = urlsplit(u); ser = ser or {}; path = re.sub(r"^/(?:[a-z]{2}(?:-[A-Za-z]{2})?)(?=/|$)", "", p.path).strip("/")
+    if u == ser.get("official") or ((len(path) < 3 or re.fullmatch(r"(?:home|main|index(?:\.\w+)?|default\.\w+)", path, re.I)) and not p.query): return "home"
+    if u == ser.get("schedule") or re.search(r"(?:^|/)(schedule|events?|tours?|series|calendar|tournaments|editions|festivals?|circuit|notice|news)$", path, re.I) and not p.query and not re.search(r"\d{2,}|-[^/]*-", path.rpartition("/")[0]): return "schedule"
+    return "event"
+
 # ---------------- 로봇 규칙 ----------------
 _rob, _rl = {}, threading.Lock()
 def allowed(u):

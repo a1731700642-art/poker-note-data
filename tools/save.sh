@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 결과를 저장소에 올린다(GitHub Actions 에서만 쓴다). 그사이 다른 작업이 같은 파일을 바꿨으면, 찾은 것은 챙겨 두고 새 목록으로 관문을 다시 돌린 뒤 올린다.
 set -u
-MSG="$1"; OWN="reports/candidates.json reports/sources.json reports/gaps.json reports/facts.json reports/news.json reports/pages.json state/seen.json state/opened.json state/listed.json state/items.json state/maps.json state/news.json"
+MSG="$1"; OWN="reports/candidates.json reports/sources.json reports/gaps.json reports/facts.json reports/news.json reports/pages.json state/seen.json state/opened.json state/listed.json state/items.json state/maps.json state/news.json state/auto.json reports/recall.json reports/health.json"
 git config user.name "poker-note-bot"; git config user.email "poker-note-bot@users.noreply.github.com"
 save() { git add events.json reports state; git diff --cached --quiet || git commit -q -m "$MSG"; }
 save
