@@ -90,6 +90,11 @@ def main():
             if r[0] != "blocked" and C.host(u) not in STORE and (r[0] in ("gone", "down") or len(r[3]) < 400):
                 o2 = br.get(u, wait=8000); r2 = judge(u, o2)
                 if r2[0] in ("ok", "moved", "blocked") or r[0] not in ("ok", "moved"): r, o = r2, o2
+            elif r[0] in ("ok", "moved") and not o.get("js") and kind(u) == "event":      # 열리지만 글에 이름도 날짜도 없으면, 화면을 그려야 내용이 나오는 사이트일 수 있다
+                evs = [e for e in U[u] if e.get("url") == u and e.get("start")]; ab = [about(e, r[2], r[3]) for e in evs]
+                if ab and all(not x[0] and x[1] == "none" for x in ab):
+                    o2 = br.get(u, wait=8000); r2 = judge(u, o2)
+                    if r2[0] in ("ok", "moved") and len(r2[3]) > len(r[3]): r, o = r2, o2
             return (*r, o)
         for u in todo:                                                      # 이상한 페이지 하나 때문에 검수 전체가 멈추지 않게 한다
             try: res[u] = see(u)
