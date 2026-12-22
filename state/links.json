@@ -1085,7 +1085,7 @@
   "state": "gone",
   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
   "st": 200,
-  "at": "2026-12-23 02:08:21+09:00",
+  "at": "2026-12-23 02:11:18+09:00",
   "title": "ASIA SERIES POKER TOUR | ASPT Official Site",
   "lastOk": "",
   "bad": 1,
@@ -1287,6 +1287,26 @@
   "st": 200,
   "at": "2026-12-23 02:08:21+09:00",
   "title": "Tournament Calendar - Merit Poker",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://samurai.ajpc.jp/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:11:18+09:00",
+  "title": "AJPC SAMURAI CIRCUIT",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://mpj-portal.jp/pps/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 02:11:18+09:00",
+  "title": "PARADISE CITY POKER SERIES",
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
