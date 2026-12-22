@@ -2447,5 +2447,32 @@
   "lastOk": "2026-12-23",
   "bad": 0,
   "about": {}
+ },
+ "https://www.playapl.com/news/2027-apl-poker-calendar": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 03:49:56+09:00",
+  "title": "Your 2027 APL Poker Calendar Starts Here! ♠️",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "aplpt-queensland-2027-01": [
+    0.6,
+    "match"
+   ],
+   "apl600-sydney-2027-01": [
+    0.5,
+    "match"
+   ],
+   "apl-million-sydney-2027": [
+    0.5,
+    "match"
+   ],
+   "apl600-gold-coast-2027-05": [
+    0.6,
+    "match"
+   ]
+  }
  }
 }
