@@ -1950,10 +1950,10 @@
  },
  "https://www.thefestival.com/the-festival-series-rozvadov-2027": {
   "state": "down",
-  "why": "응답 없음",
-  "st": null,
-  "at": "2026-12-23 04:12:24+09:00",
-  "title": "",
+  "why": "응답 504",
+  "st": 504,
+  "at": "2026-12-23 06:22:39+09:00",
+  "title": "thefestival.com | 504: Gateway time-out",
   "lastOk": "2026-12-23",
   "bad": 1,
   "about": {}
@@ -2019,14 +2019,20 @@
   }
  },
  "https://www.thefestival.com/the-festival-series-malta-2027": {
-  "state": "down",
-  "why": "응답 없음",
-  "st": null,
-  "at": "2026-12-23 04:12:24+09:00",
-  "title": "",
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 06:22:39+09:00",
+  "title": "The Festival Malta 2027 - The Festival",
   "lastOk": "2026-12-23",
-  "bad": 1,
-  "about": {}
+  "bad": 0,
+  "about": {
+   "the-festival-malta-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
  },
  "https://www.pokerstarslive.com/ept/malta/": {
   "state": "ok",
@@ -2044,14 +2050,20 @@
   }
  },
  "https://www.thefestival.com/the-festival-series-tallinn-2027": {
-  "state": "down",
-  "why": "응답 없음",
-  "st": null,
-  "at": "2026-12-23 04:12:24+09:00",
-  "title": "",
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 06:22:39+09:00",
+  "title": "The Festival Tallinn 2027 - The Festival",
   "lastOk": "2026-12-23",
-  "bad": 1,
-  "about": {}
+  "bad": 0,
+  "about": {
+   "the-festival-tallinn-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
  },
  "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/": {
   "state": "ok",
@@ -2454,5 +2466,41 @@
     "match"
    ]
   }
+ },
+ "https://somuchpoker.com/news/wsop-europe-2027-prague-dates-main-event": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 06:22:39+09:00",
+  "title": "WSOP Europe 2027 Returns to Prague With €5,000 Main Event",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {
+   "wsop-europe-2027": [
+    1.0,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://ctpclub.app/en/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 06:22:39+09:00",
+  "title": "Homepage | CTP",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
+ },
+ "https://ctpclub.app/en/festivals": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-23 06:22:39+09:00",
+  "title": "Festivals | CTP",
+  "lastOk": "2026-12-23",
+  "bad": 0,
+  "about": {}
  }
 }
