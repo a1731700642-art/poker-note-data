@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 03:59:36+09:00",
+ "at": "2026-12-23 04:12:23+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 6700
+   "best": 6566
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -214,7 +214,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 47
+   "best": 46
   },
   {
    "u": "https://light-three.com/pokerevent-world-japan/",
@@ -228,7 +228,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 69
+   "best": 67
   },
   {
    "u": "https://light-three.com/korea-poker-event/",
@@ -242,7 +242,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 12
+   "best": 11
   },
   {
    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
@@ -251,7 +251,7 @@
    "n": 16,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 8863,
+   "text": 7694,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
@@ -410,7 +410,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 1872
+   "best": 1834
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -918,7 +918,7 @@
    "n": 18,
    "st": 200,
    "title": "Tournament Calendar - Merit Poker",
-   "text": 11347,
+   "text": 11351,
    "why": "",
    "by": "글",
    "id": "meritpoker",
@@ -946,21 +946,18 @@
   {
    "u": "https://www.thefestival.com/",
    "how": "links",
-   "ok": true,
-   "n": 9,
-   "st": 200,
-   "title": "The Festival Series | Poker, Blackjack, Roulette & Sports Betting",
-   "text": 8159,
-   "why": "",
+   "ok": false,
+   "n": 0,
+   "st": 502,
+   "why": "응답 502",
    "by": "글",
-   "opened": 0,
-   "wait": 0,
-   "links": 12,
+   "links": 0,
+   "hints": [],
    "id": "thefestival",
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 9
+   "best": 8
   },
   {
    "u": "https://www.battleofmalta.com/",
