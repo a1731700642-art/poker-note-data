@@ -2,8 +2,14 @@
 # 사이트에는 누구인지 밝히고(PokerIlgiBot) robots.txt 를 지키며 천천히 읽는다. 이 저장소 밖에는 아무것도 쓰지 않는다.
 name: 대회 찾기와 연결 검수
 on:
+  # GitHub 의 예약은 늦어지거나 빠질 때가 있어 여러 번 걸어 둔다. 그날 이미 돌았으면 아래 due 에서 바로 끝난다
   schedule:
-    - cron: "17 18 * * *"          # 한국 시간 03:17
+    - cron: "13 16 * * *"          # 한국 시간 01:13
+    - cron: "47 16 * * *"          # 01:47
+    - cron: "17 17 * * *"          # 02:17
+    - cron: "51 17 * * *"          # 02:51
+    - cron: "17 18 * * *"          # 03:17
+    - cron: "43 18 * * *"          # 03:43
   workflow_dispatch:
   push:
     branches: [main]
@@ -14,7 +20,27 @@ concurrency:
   group: poker-note-daily
   cancel-in-progress: false
 jobs:
+  due:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.a.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: a
+        name: 오늘 이미 돌았는지 보기
+        run: |
+          python3 - "${{ github.event_name }}" <<'PY' | tee -a "$GITHUB_OUTPUT"
+          import datetime as dt, json, sys
+          try: age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(json.load(open("reports/candidates.json", encoding="utf-8"))["at"])).total_seconds() / 3600
+          except Exception: age = 999
+          print("go=" + ("no" if sys.argv[1] == "schedule" and age < 10 else "yes"))
+          PY
   daily:
+    needs: due
+    if: needs.due.outputs.go == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

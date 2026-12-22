@@ -8,13 +8,15 @@
 
 | 시각(한국) | 하는 일 | 결과 |
 | --- | --- | --- |
-| 03:17 | **찾기** `tools/watch.py` 등록한 사이트를 읽어 우리 일정에 없는 대회, 날짜가 바뀐 대회, 사라진 대회를 찾는다 | `reports/candidates.json` |
+| 새벽 1~4시 | **찾기** `tools/watch.py` 등록한 사이트를 읽어 우리 일정에 없는 대회, 날짜가 바뀐 대회, 사라진 대회를 찾는다 | `reports/candidates.json` |
 |  | **빠짐 점검** `tools/gaps.py` 작년 이맘때 열렸는데 올해 일정이 없는 대회를 찾는다 | `reports/gaps.json` |
 |  | **확인 거리 모으기** `tools/facts.py` 후보마다 장소, 참가비, 보장 상금이 적힌 토막을 모은다 | `reports/facts.json` |
 |  | **연결 검수** `tools/links.py` 앱에 실린 모든 주소를 열어 본다 | `reports/links.json` |
 |  | **관문** `tools/publish.py` 통과한 것만 앱으로 올린다 | `events.json` |
 | 04:43 | **확인** 매일 작업이 `tools/todo.py` 의 할 일을 보고, 주최사 자료로 하나씩 확인해 `incoming/events.json` 을 고친다 | `incoming/`, `decisions.json` |
 | 바로 이어서 | **관문** 처음 보는 주소를 열어 보고 검사한 뒤 올린다 | `events.json` |
+
+새벽 찾기는 GitHub 의 예약이 빠질 때를 대비해 여러 번 걸어 두었고, 그날 한 번 돌았으면 나머지는 바로 끝납니다.
 
 프로그램이 찾은 것은 후보일 뿐입니다. 확인을 거치지 않은 대회는 앱에 나오지 않습니다.
 
