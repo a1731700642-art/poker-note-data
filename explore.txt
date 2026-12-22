@@ -1,21 +1,19 @@
 # 한 줄에 하나: 주소 [js|rss|sitemap]
-https://pubfelt.com/event/
-https://pubfelt.com/event/app-qualifiers/
-https://pubfelt.com/
-https://pubfelt.com/sitemap.xml sitemap
-https://playreddragon.com/series-schedule.html
-https://www.khgames.co.kr/rss/allArticle.xml rss
-https://www.gameple.co.kr/rss/allArticle.xml rss
-https://www.gamevu.co.kr/rss/allArticle.xml rss
-https://www.mhnse.com/rss/allArticle.xml rss
-https://www.ilovepcbang.com/rss/allArticle.xml rss
-https://www.todaymild.com/rss/allArticle.xml rss
-https://news.google.com/rss/search?q=%ED%99%80%EB%8D%A4+%EB%8C%80%ED%9A%8C&hl=ko&gl=KR&ceid=KR:ko rss
-https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4+%EB%8C%80%ED%9A%8C&format=rss rss
-https://acepokerleague.com/ko/event/?series_id=32 js
-https://wpl.winjoygame.com/holdem-masters-10
-https://metrocardclub.com/big-events/
-https://infinitypoker.co/
-https://www.kpcpoker.com/ js
-https://meritpoker.com/tournament-calendar/
-https://www.pokernews.com/live-reporting/upcoming.htm
+https://kphf.co.kr/tournament-series
+https://kphf.co.kr/tournament-series/2/tournament/115
+https://kphf.co.kr/
+https://r1-series.com/
+https://r1-series.com/tournament/1
+https://pubfelt.com/events/feed.xml rss
+https://acepokerleague.com/ko/series/ js
+https://www.pokergosu.com/notice/100478301
+https://m.pmang.com/notice/view/6317
+https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4%20%EB%8C%80%ED%9A%8C%20%EC%B4%9D%EC%83%81%EA%B8%88&setmkt=ko-KR&qft=interval%3d%229%22&format=rss rss
+https://www.bing.com/news/search?q=poker%20tour%20Asia%202027%20schedule&setmkt=en-US&qft=interval%3d%229%22&format=rss rss
+https://www.kpcpoker.com/seriesTournament.jhtml?leagueId=a08a683d-b1db-4d7e-b160-7723848140f0&lang=en js
+https://godsofpoker.com/series/taipei-2027
+https://aspt.world/en/events/aspt-korea-2027/
+https://infinitypoker.co/editions/philippines
+https://somuchpoker.com/events-calendar/sc/2027/super-cup-8-jeju-2027
+https://somuchpoker.com/events-calendar/tour/poker-dream
+https://japanopenpoker.com/events/

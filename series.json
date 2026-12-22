@@ -192,14 +192,20 @@
  },
  {
   "id": "pfgt",
-  "name": "PFGT",
+  "name": "PFGT x 피망 쇼다운 홀덤 챔피언스 리그",
   "aliases": [
    "pfgt",
-   "쇼다운 홀덤 champions league"
+   "쇼다운 홀덤 champions league",
+   "쇼다운 홀덤 챔피언스 리그",
+   "kphf"
   ],
   "tour": "KR",
   "region": "KR",
-  "official": "https://www.pmang.com/"
+  "official": "https://kphf.co.kr/",
+  "schedule": "https://kphf.co.kr/tournament-series",
+  "domains": [
+   "pmang.com"
+  ]
  },
  {
   "id": "pokerdream",
@@ -331,11 +337,17 @@
   "id": "merit",
   "name": "Merit Poker",
   "aliases": [
-   "merit poker"
+   "merit poker",
+   "merit pokeer classic",
+   "western festival",
+   "onyx hrs",
+   "carmen series",
+   "noir series"
   ],
   "tour": "ETC",
   "region": "WW",
-  "official": "https://meritpoker.com/"
+  "official": "https://meritpoker.com/",
+  "schedule": "https://meritpoker.com/tournament-calendar/"
  },
  {
   "id": "kings",

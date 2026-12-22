@@ -16,6 +16,7 @@
 import datetime as dt
 import re
 import sys
+from email.utils import parsedate_to_datetime
 
 import common as C
 import extract as X
@@ -125,9 +126,9 @@ def read(R, src, w):
         st.update(ok=bool(items), n=len(items), last=mem["n"], why="" if items else "번호를 바꿔 봐도 대회가 안 나옴"); return items, [], [], st
     items, (html, fin) = R.page(u, st, "auto" if how == "posts" else how, need=(lambda i: False) if how == "posts" and w.get("js") else (lambda i: True) if how == "posts" else lambda i: len(i) >= w.get("min", 1), src=src, w=w)
     if how == "posts":
-        L = [(t, v) for t, v in (X.anchors(html, fin) if html else []) if len(t) >= 6 and re.search(w.get("only", "."), v)]; st["n"] = len(L); st["ok"] = bool(L)
+        L = [(t, v) for t, v in (X.anchors(html, fin) if html else []) if (len(t) >= 6 or w.get("all")) and re.search(w.get("only", "."), v)]; st["n"] = len(L); st["ok"] = bool(L)
         if not L and not st.get("why"): st["why"] = "글 목록이 읽히지 않음"
-        return [], [], [{"link": v, "t": t, "date": ""} for t, v in L if POST_KW.search(t)], st
+        return [], [], [{"link": v, "t": t, "date": ""} for t, v in L if POST_KW.search(t) or (not t and POST_KW.search(v)) or w.get("all")], st
     st["n"] = len(items)
     if st["ok"] and not items:
         st["why"] = "열리지만 대회 날짜를 찾지 못함"
@@ -211,6 +212,9 @@ def main():
     ns, fresh = C.load("state/news.json", {}) or {}, []
     for x in news:
         t = x["title"] + " " + x.get("desc", ""); k = C.norm(x["link"]) if x["link"] else x["title"]
+        try:                                                                 # 두 달 넘은 글은 새 소식이 아니다
+            if parsedate_to_datetime(x.get("date", "")).date() < today - dt.timedelta(days=60): continue
+        except (TypeError, ValueError, IndexError): pass
         if not NEWS_POKER.search(t) or not NEWS_OK.search(x["title"]) or NEWS_NO.search(x["title"]): continue
         ns.setdefault(k, td); r = X.find_ranges(t, today)
         if ns[k] >= str(today - dt.timedelta(days=14)): fresh.append({"title": x["title"], "link": x["link"], "src": x["src"], "first": ns[k], "when": [str(r[0][0]), str(r[0][1])] if r else []})

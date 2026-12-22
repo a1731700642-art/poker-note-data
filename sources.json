@@ -54,6 +54,26 @@
   ]
  },
  {
+  "id": "pubfelt",
+  "name": "펍펠트(국내 대회)",
+  "role": "list",
+  "where": "Korea",
+  "watch": [
+   {
+    "u": "https://pubfelt.com/event/",
+    "min": 3
+   },
+   {
+    "u": "https://pubfelt.com/",
+    "min": 3
+   },
+   {
+    "u": "https://pubfelt.com/events/feed.xml",
+    "how": "rss"
+   }
+  ]
+ },
+ {
   "id": "holdemlens",
   "name": "홀덤렌즈(국내)",
   "role": "list",
@@ -322,6 +342,19 @@
   ]
  },
  {
+  "id": "kphf",
+  "name": "한국프로스포츠홀덤연맹(PFGT 주최)",
+  "role": "official",
+  "where": "Korea",
+  "series": "pfgt",
+  "watch": [
+   {
+    "u": "https://kphf.co.kr/tournament-series",
+    "min": 1
+   }
+  ]
+ },
+ {
   "id": "kpc",
   "name": "KPC Poker",
   "role": "official",
@@ -346,7 +379,9 @@
   "watch": [
    {
     "u": "https://playreddragon.com/series-schedule.html",
-    "min": 1
+    "how": "posts",
+    "only": "\\.pdf",
+    "all": 1
    }
   ]
  },
@@ -539,6 +574,78 @@
   "watch": [
    {
     "u": "https://www.gametoc.co.kr/rss/allArticle.xml",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "bingnews",
+  "name": "뉴스 검색(한국어·영어·일본어·중국어)",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.bing.com/news/search?q=%ED%99%80%EB%8D%A4%20%EB%8C%80%ED%9A%8C%20%EC%B4%9D%EC%83%81%EA%B8%88&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
+    "how": "rss"
+   },
+   {
+    "u": "https://www.bing.com/news/search?q=%ED%8F%AC%EC%BB%A4%20%EB%8C%80%ED%9A%8C%20%EA%B0%9C%EC%B5%9C&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
+    "how": "rss"
+   },
+   {
+    "u": "https://www.bing.com/news/search?q=%ED%8F%AC%EC%BB%A4%20%ED%88%AC%EC%96%B4%20%EC%A0%9C%EC%A3%BC%20%EC%9D%B8%EC%B2%9C&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
+    "how": "rss"
+   },
+   {
+    "u": "https://www.bing.com/news/search?q=poker%20festival%20Korea%20{y1}&setmkt=en-US&qft=interval%3d%229%22&format=rss",
+    "how": "rss"
+   },
+   {
+    "u": "https://www.bing.com/news/search?q=poker%20tour%20Asia%20{y1}%20schedule&setmkt=en-US&qft=interval%3d%229%22&format=rss",
+    "how": "rss"
+   },
+   {
+    "u": "https://www.bing.com/news/search?q=poker%20series%20{y1}%20schedule%20announced&setmkt=en-US&qft=interval%3d%229%22&format=rss",
+    "how": "rss"
+   },
+   {
+    "u": "https://www.bing.com/news/search?q=%E3%83%9D%E3%83%BC%E3%82%AB%E3%83%BC%20%E5%A4%A7%E4%BC%9A%20{y1}%20%E9%96%8B%E5%82%AC&setmkt=ja-JP&qft=interval%3d%229%22&format=rss",
+    "how": "rss"
+   },
+   {
+    "u": "https://www.bing.com/news/search?q=%E6%92%B2%E5%85%8B%20%E9%8C%A6%E6%A8%99%E8%B3%BD%20{y1}&setmkt=zh-TW&qft=interval%3d%229%22&format=rss",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "khgames",
+  "name": "경향게임스",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.khgames.co.kr/rss/allArticle.xml",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "gameple",
+  "name": "게임플",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.gameple.co.kr/rss/allArticle.xml",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "pcbang",
+  "name": "아이러브PC방",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.ilovepcbang.com/rss/allArticle.xml",
     "how": "rss"
    }
   ]
