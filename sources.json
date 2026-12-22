@@ -79,6 +79,22 @@
   ]
  },
  {
+  "id": "mypokertrips",
+  "name": "마이포커트립스(국내·해외)",
+  "role": "list",
+  "watch": [
+   {
+    "u": "https://mypokertrips.com/korea",
+    "min": 3,
+    "where": "Korea"
+   },
+   {
+    "u": "https://mypokertrips.com/",
+    "min": 3
+   }
+  ]
+ },
+ {
   "id": "holdemlens",
   "name": "홀덤렌즈(국내)",
   "role": "list",
@@ -126,6 +142,12 @@
     "u": "https://light-three.com/pokerevent-world-japan/",
     "min": 5,
     "heads": 1
+   },
+   {
+    "u": "https://light-three.com/korea-poker-event/",
+    "min": 2,
+    "heads": 1,
+    "where": "Korea"
    }
   ]
  },
@@ -358,6 +380,19 @@
   ]
  },
  {
+  "id": "aps",
+  "name": "APS(ASIA POKER SERIES)",
+  "role": "official",
+  "where": "Seoul, Korea",
+  "series": "aps",
+  "watch": [
+   {
+    "u": "https://www.apokerseries.com/index.php",
+    "min": 1
+   }
+  ]
+ },
+ {
   "id": "kpc",
   "name": "KPC Poker",
   "role": "official",
@@ -489,6 +524,31 @@
   ]
  },
  {
+  "id": "pokerdream",
+  "name": "Poker Dream",
+  "role": "official",
+  "series": "pokerdream",
+  "watch": [
+   {
+    "u": "https://www.poker-dream.com/en",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "qpc",
+  "name": "Quads Poker(하노이)",
+  "role": "official",
+  "where": "Hanoi, Vietnam",
+  "series": "qpc",
+  "watch": [
+   {
+    "u": "https://quadspoker.vn/",
+    "min": 1
+   }
+  ]
+ },
+ {
   "id": "metro",
   "name": "Metro Card Club(필리핀)",
   "role": "official",
@@ -603,6 +663,17 @@
   "watch": [
    {
     "u": "https://www.ggrasia.com/feed/",
+    "how": "rss"
+   }
+  ]
+ },
+ {
+  "id": "asports",
+  "name": "AsportsNEWS",
+  "role": "news",
+  "watch": [
+   {
+    "u": "https://www.asportstv.kr/rss/allArticle.xml",
     "how": "rss"
    }
   ]

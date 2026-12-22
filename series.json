@@ -218,7 +218,8 @@
    "포커 드림"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://www.poker-dream.com/en"
  },
  {
   "id": "rdpt",
@@ -303,7 +304,8 @@
    "qpc"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://quadspoker.vn/"
  },
  {
   "id": "glpc",
@@ -628,5 +630,17 @@
   ],
   "tour": "ETC",
   "region": "AS"
+ },
+ {
+  "id": "aps",
+  "name": "APS(ASIA POKER SERIES)",
+  "aliases": [
+   "aps x fulpot",
+   "apspoker",
+   "asia poker series"
+  ],
+  "tour": "KR",
+  "region": "KR",
+  "official": "https://www.apokerseries.com/"
  }
 ]
