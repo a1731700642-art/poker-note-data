@@ -1,27 +1,17 @@
 # 한 줄에 하나: 주소 [js|rss|sitemap] [find=찾을_말|찾을_말]
-https://www.apokerseries.com/index.php find=사업자|대표|통신판매|시즌3|참가
-https://somuchpoker.com/events-calendar/tour/super-cup find=organi|operat|official_website|founded|launched
-https://mypokertrips.com/korea
-https://mypokertrips.com/
-https://light-three.com/korea-poker-event/
-https://www.asportstv.kr/rss/allArticle.xml rss
-https://www.poker-dream.com/en find=2027|Main_Event
-https://quadspoker.vn/ find=2027
-https://samurai.ajpc.jp/ find=2027
-https://mpj-portal.jp/pps/ find=Season_6|2027|Season_5
-https://somuchpoker.com/news/pokerstars-live-manila-first-half-2027-schedule find=APPT_Korea|Special|Main_Event
-https://somuchpoker.com/news/qpc-2027-schedule-festival-dates find=2027
-https://somuchpoker.com/news/aussie-millions-returns-april-2027 find=Main_Event|April
-https://www.thefestival.com/the-festival-series-bratislava-2027 find=Main_Event|€
-https://battleofmalta.com/battle-of-malta-news/2026/12/battle-of-malta-heads-to-spain-barcelona-edition-2027-full-schedule.html find=Main_Event|Casino
-https://www.pokernews.com/news/2026/12/888live-heads-back-to-madrid-to-open-2027-poker-season-53066.htm find=Main_Event|Casino
-https://japanopenpoker.com/events/ find=2027
-https://japanopenpoker.com/2027tokyo01/ find=会場|メイン|Main_Event|プライズ
-https://kphf.co.kr/tournament-series/2/tournament/115 find=장소|참가|상금|GTD|주최
-https://www.kpcpoker.com/seriesTournament.jhtml?leagueId=a08a683d-b1db-4d7e-b160-7723848140f0&lang=en js find=MAIN_EVENT
-https://www.pokerstarslive.com/ept/barcelona/ find=2027
-https://www.pokerstarslive.com/ept/prague/ find=2027
-https://www.pokerstarslive.com/ept/malta/ find=2027
-https://www.wsop.com/schedule/
-https://www.wsop.com/tournaments/wsop-circuit-merit-cyprus-2027/
-https://bsop.com.br/proximas-etapas/ js find=Summer|2027|Etapa
+https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-5 find=Hanoi|Ho_Chi_Minh|Da_Nang|Center_Point|Main_Event
+https://somuchpoker.com/events-calendar/amsp/2027/asia-millions-circuit find=Hanoi|Quads
+https://somuchpoker.com/events-calendar/tour/super-cup find=Samsung|sponsor|Ltd|Inc|Co\.|partner|presented|website|instagram
+https://mypokertrips.com/korea/2027-super-cup-in-jeju find=주최|운영|문의|공식|참가비
+https://mypokertrips.com/korea/pokerlife-fullpot-poker-x-aps-championship-2027-01-15 find=주최|운영|문의|공식|참가비|바이인
+https://www.apokerseries.com/bbs/content.php?co_id=company find=사업자|대표|주소|통신판매
+https://apislive.com/tournaments/orca01/ find=주최|운영|기간|장소|会場|主催|총상금
+https://www.thefestival.com/the-festival-series-rozvadov-2027 find=Venue|Resort|June
+https://www.thefestival.com/the-festival-series-malta-2027 find=Venue|Casino|September
+https://www.thefestival.com/the-festival-series-tallinn-2027 find=Venue|Casino|November
+https://www.thefestival.com/the-festival-series-bratislava-2027 find=Venue|Casino|Hotel
+https://meritpoker.com/tournament-calendar/
+https://www.pgt.com/schedule find=PokerGO_Cup|Poker_Masters|U.S._Poker_Open
+https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/ find=Tokyo|Osaka|Venue|Main_Event|Colossus
+https://somuchpoker.com/poker-calendar/2027 find=APPT|Special|Asia_Millions
+https://player.pokerasiamanager.com/en/tournament/267 js find=Organi|Host|Venue|Casino|Hotel
