@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 02:41:17+09:00",
+ "at": "2026-12-23 02:54:30+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -15,7 +15,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 147
+   "best": 144
   },
   {
    "u": "https://somuchpoker.com/poker-calendar/2027",
@@ -31,7 +31,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 65
+   "best": 63
   },
   {
    "u": "https://somuchpoker.com/sitemap.xml",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 7722
+   "best": 7567
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -161,7 +161,7 @@
    "n": 12,
    "st": 200,
    "title": "국내 홀덤 대회 일정 — 마이포커트립스",
-   "text": 3531,
+   "text": 3549,
    "why": "",
    "by": "글+화면",
    "id": "mypokertrips",
@@ -177,7 +177,7 @@
    "n": 0,
    "st": 200,
    "title": "마이포커트립스 - 전 세계 포커 대회 일정",
-   "text": 4977,
+   "text": 4959,
    "why": "열리지만 대회 날짜를 찾지 못함",
    "by": "글+화면",
    "hints": [
@@ -328,7 +328,7 @@
    "u": "https://light-three.com/korea-poker-event/",
    "how": "auto",
    "ok": true,
-   "n": 19,
+   "n": 16,
    "st": 200,
    "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
    "text": 16921,
@@ -338,7 +338,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 19
+   "best": 18
   },
   {
    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
@@ -347,7 +347,7 @@
    "n": 16,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 8863,
+   "text": 7694,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
@@ -506,7 +506,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 2160
+   "best": 2116
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -953,7 +953,7 @@
    "n": 18,
    "st": 200,
    "title": "Tournament Calendar - Merit Poker",
-   "text": 11348,
+   "text": 11351,
    "why": "",
    "by": "글",
    "id": "meritpoker",

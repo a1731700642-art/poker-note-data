@@ -1,34 +1,7 @@
 {
- "at": "2026-12-23 02:41:17+09:00",
- "known": 33,
+ "at": "2026-12-23 02:54:30+09:00",
+ "known": 90,
  "new": [
-  {
-   "key": "2027-01-22-aspt-korea-2027-aspt",
-   "title": "ASPT KOREA 2027 | ASPT",
-   "start": "2027-01-22",
-   "end": "2027-01-31",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "aspt"
-   ],
-   "sources": [
-    "aspt",
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://aspt.world/en/events/aspt-korea-2027/",
-    "https://aspt.world/events/aspt-korea-2027/#schedule",
-    "https://somuchpoker.com/events-calendar/aspt/2027/aspt-korea-2027",
-    "https://player.pokerasiamanager.com/en/tournament/281"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
   {
    "key": "2027-01-10-2027-super-cup-in-jeju",
    "title": "2027 SUPER CUP IN JEJU",
@@ -55,56 +28,8 @@
    "tier": 0
   },
   {
-   "key": "2027-01-15-aps-x-fulpot-championship-시즌3",
-   "title": "APS X FULPOT CHAMPIONSHIP 시즌3",
-   "start": "2027-01-15",
-   "end": "2027-01-17",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "aps"
-   ],
-   "sources": [
-    "aps",
-    "lightthree",
-    "mypokertrips"
-   ],
-   "links": [
-    "https://www.apokerseries.com/index.php",
-    "https://mypokertrips.com/korea/pokerlife-fullpot-poker-x-aps-championship-2027-01-15",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": true,
-   "days": 3,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-04-01-appt-korea-2027",
-   "title": "APPT Korea 2027",
-   "start": "2027-04-01",
-   "end": "2027-04-12",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "manila"
-   ],
-   "sources": [
-    "mypokertrips",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/appt/2027/appt-korea-2027",
-    "https://mypokertrips.com/korea/appt-korea-2027-2027-04-01"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2026-11-08-11-08-12-27-orca-winter-series-2026",
-   "title": "【11.08～12.27】 ORCA WINTER SERIES 2026",
+   "key": "2026-11-08-orca-winter-series-2026",
+   "title": "ORCA WINTER SERIES 2026",
    "start": "2026-11-08",
    "end": "2026-12-27",
    "country": "한국",
@@ -114,31 +39,10 @@
     "lightthree"
    ],
    "links": [
-    "https://apislive.com/tournaments/orca01/"
+    "https://light-three.com/korea-poker-event/"
    ],
    "official": false,
    "days": 50,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2026-12-14-cancelled-the-olympus-return-gop-jeju-2026",
-   "title": "CANCELLED] The Olympus Return – GOP Jeju 2026",
-   "start": "2026-12-14",
-   "end": "2026-12-23",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "gop"
-   ],
-   "sources": [
-    "mypokertrips"
-   ],
-   "links": [
-    "https://mypokertrips.com/korea/the-olympus-return-gop-jeju-2026-12-14-12-23"
-   ],
-   "official": false,
-   "days": 10,
    "first": "2026-12-23",
    "tier": 0
   },
@@ -165,8 +69,8 @@
    "tier": 0
   },
   {
-   "key": "2026-12-21-이번-주",
-   "title": "이번 주",
+   "key": "2026-12-21-마지막-갱신",
+   "title": "마지막 갱신",
    "start": "2026-12-21",
    "end": "2026-12-27",
    "country": "한국",
@@ -222,8 +126,8 @@
    "tier": 0
   },
   {
-   "key": "2027-01-28-2027년-1월-홀덤-대회-일정",
-   "title": "2027년 1월 홀덤 대회 일정",
+   "key": "2027-01-28-에-있다",
+   "title": "에 있다.",
    "start": "2027-01-28",
    "end": "2027-01-31",
    "country": "한국",
@@ -239,570 +143,6 @@
    "days": 4,
    "first": "2026-12-23",
    "tier": 0
-  },
-  {
-   "key": "2027-02-25-2027-01-22-01-31-apt-jeju-classic-2027",
-   "title": "【2027.01.22～01.31】 APT Jeju Classic 2027",
-   "start": "2027-02-25",
-   "end": "2027-03-07",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "apt"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-02-25-まとめ-韓国のポ-カ-大会を選ぶときは",
-   "title": "まとめ｜ 韓国のポーカー大会を選ぶときは",
-   "start": "2027-02-25",
-   "end": "2027-03-20",
-   "country": "한국",
-   "region": "KR",
-   "series": [],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "official": false,
-   "days": 24,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-02-26-ajpc-samurai-circuit-busan-2027",
-   "title": "AJPC SAMURAI CIRCUIT BUSAN 2027",
-   "start": "2027-02-26",
-   "end": "2027-02-28",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://samurai.ajpc.jp/"
-   ],
-   "official": false,
-   "days": 3,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-03-05-2027-02-26-02-28-ajpc-samurai-circuit-busan-2027",
-   "title": "【2027.02.26～02.28】 AJPC Samurai Circuit Busan 2027",
-   "start": "2027-03-05",
-   "end": "2027-03-14",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-03-18-paradise-city-poker-series-supported-by-m-season-6",
-   "title": "PARADISE CITY POKER SERIES supported by m season 6",
-   "start": "2027-03-18",
-   "end": "2027-03-22",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "pps"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://mpj-portal.jp/pps/"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-04-16-ajpc-samurai-circuit-incheon-2027-4月",
-   "title": "AJPC SAMURAI CIRCUIT INCHEON 2027（4月）",
-   "start": "2027-04-16",
-   "end": "2027-04-25",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://samurai.ajpc.jp/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-04-16-2027年4月開催予定-apl-jeju-2027",
-   "title": "【2027年4月開催予定】 APL JEJU 2027",
-   "start": "2027-04-16",
-   "end": "2027-04-25",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "apl"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-08-11-2027-04-16-04-25-ajpc-samurai-circuit-incheon-2027-4月",
-   "title": "【2027.04.16～04.25】 AJPC Samurai Circuit Incheon 2027（4月）",
-   "start": "2027-08-11",
-   "end": "2027-08-22",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-08-27-2027-08-27-09-05-ajpc-samurai-circuit-incheon-2027-8月",
-   "title": "【2027.08.27～09.05】 AJPC Samurai Circuit Incheon 2027（8月）",
-   "start": "2027-08-27",
-   "end": "2027-09-05",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://samurai.ajpc.jp/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-10-01-2027年9月開催予定-apl-seoul-2027",
-   "title": "【2027年9月開催予定】 APL SEOUL 2027",
-   "start": "2027-10-01",
-   "end": "2027-10-10",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "apl"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2027-12-03-2027-12-03-12-12-ajpc-samurai-circuit-incheon-2027-12月",
-   "title": "【2027.12.03～12.12】 AJPC Samurai Circuit Incheon 2027（12月）",
-   "start": "2027-12-03",
-   "end": "2027-12-12",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://samurai.ajpc.jp/"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 0
-  },
-  {
-   "key": "2026-12-24-2027-tokyo-01",
-   "title": "2027 Tokyo #01",
-   "start": "2026-12-24",
-   "end": "2027-01-03",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "bluffcatch",
-    "holdemmaster",
-    "jopt",
-    "lightthree",
-    "pokerasiamanager",
-    "pokerroute",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://japanopenpoker.com/2027tokyo01/",
-    "https://light-three.com/jopt/",
-    "https://light-three.com/jopt-2027-tokyo-01-xmas-trophy/",
-    "https://japanopenpoker.com/events/"
-   ],
-   "official": true,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-18-2027-osaka-01",
-   "title": "2027 Osaka #01",
-   "start": "2027-03-18",
-   "end": "2027-03-22",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster",
-    "jopt",
-    "lightthree",
-    "pokerasiamanager",
-    "pokerroute",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://somuchpoker.com/events-calendar/jopt/2027/jopt-2027-osaka-01",
-    "https://player.pokerasiamanager.com/en/tournament/133",
-    "https://pokerroute.app/events/jopt-2027-osaka-01"
-   ],
-   "official": true,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-05-27-2027-fukuoka-01",
-   "title": "2027 Fukuoka #01",
-   "start": "2027-05-27",
-   "end": "2027-05-30",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster",
-    "jopt",
-    "lightthree",
-    "pokerasiamanager",
-    "pokerroute",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://somuchpoker.com/events-calendar/jopt/2027/jopt-2027-fukuoka-01",
-    "https://player.pokerasiamanager.com/en/tournament/273",
-    "https://pokerroute.app/events/jopt-2027-fukuoka-01"
-   ],
-   "official": true,
-   "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-11-poker-dream-27-sri-lanka",
-   "title": "POKER DREAM 27 SRI LANKA",
-   "start": "2027-01-11",
-   "end": "2027-01-17",
-   "country": "스리랑카",
-   "region": "AS",
-   "series": [
-    "pokerdream"
-   ],
-   "sources": [
-    "bluffcatch",
-    "lightthree",
-    "pokerasiamanager",
-    "pokerdream",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://www.poker-dream.com/en/tournaments/874c3b8f-df87-4fbc-88e9-cf9fe73ff460",
-    "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027",
-    "https://player.pokerasiamanager.com/en/tournament/264",
-    "https://www.bluffcatch.com/tournament/636"
-   ],
-   "official": true,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-13-taiwan-millions-tournament-21",
-   "title": "Taiwan Millions Tournament 21",
-   "start": "2027-01-13",
-   "end": "2027-02-01",
-   "country": "대만",
-   "region": "AS",
-   "series": [
-    "tmt"
-   ],
-   "sources": [
-    "bluffcatch",
-    "ctp",
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://ctpclub.app/en/festivals/taiwan-millions-tournament-21",
-    "https://somuchpoker.com/events-calendar/tmt/2027/taiwan-millions-tournament-tmt-21",
-    "https://player.pokerasiamanager.com/en/tournament/249",
-    "https://www.bluffcatch.com/tournament/643"
-   ],
-   "official": true,
-   "days": 20,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-21-poker-dream-28-malaysia",
-   "title": "POKER DREAM 28 MALAYSIA",
-   "start": "2027-01-21",
-   "end": "2027-02-01",
-   "country": "말레이시아",
-   "region": "AS",
-   "series": [
-    "pokerdream"
-   ],
-   "sources": [
-    "bluffcatch",
-    "lightthree",
-    "pokerasiamanager",
-    "pokerdream",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://www.poker-dream.com/en/tournaments/f4bc73b5-202e-495b-b191-e9b56df0ecec",
-    "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-28-malaysia-2027",
-    "https://player.pokerasiamanager.com/en/tournament/276",
-    "https://www.bluffcatch.com/tournament/646"
-   ],
-   "official": true,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-22-manila-megastack-26",
-   "title": "Manila Megastack 26",
-   "start": "2027-02-22",
-   "end": "2027-03-07",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "manila"
-   ],
-   "sources": [
-    "appt",
-    "holdemmaster",
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://www.pokerstarslive.com/appt/",
-    "https://www.holdemmaster.com/ja/tournaments",
-    "https://somuchpoker.com/events-calendar/pslive/2027/manila-megastack-26",
-    "https://player.pokerasiamanager.com/en/tournament/187"
-   ],
-   "official": true,
-   "days": 14,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-03-aps-vietnam-시즌2-총-상금-40억-gtd",
-   "title": "APS VIETNAM 시즌2 총 상금 40억 GTD",
-   "start": "2027-01-03",
-   "end": "2027-01-14",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "aps",
-    "cpm"
-   ],
-   "sources": [
-    "aps",
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://www.apokerseries.com/index.php",
-    "https://light-three.com/pokerevent-world-japan/",
-    "https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-5",
-    "https://player.pokerasiamanager.com/en/tournament/280"
-   ],
-   "official": true,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-09-nippon-series-tokyo-2027",
-   "title": "NIPPON SERIES TOKYO 2027",
-   "start": "2027-01-09",
-   "end": "2027-01-11",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "nippon"
-   ],
-   "sources": [
-    "holdemmaster",
-    "lightthree",
-    "nippon",
-    "pokerroute"
-   ],
-   "links": [
-    "https://nippon-series.jp/event-nippon-series-tokyo-2027.html",
-    "https://light-three.com/pokerevent/",
-    "https://pokerroute.app/events/nippon-series-tokyo-2027"
-   ],
-   "official": true,
-   "days": 3,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-12-gop-taipei-2027",
-   "title": "GOP Taipei 2027",
-   "start": "2027-02-12",
-   "end": "2027-02-22",
-   "country": "대만",
-   "region": "AS",
-   "series": [
-    "gop"
-   ],
-   "sources": [
-    "gop",
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://godsofpoker.com/series/taipei-2027",
-    "https://somuchpoker.com/events-calendar/gop/2027/gop-taipei-2027",
-    "https://player.pokerasiamanager.com/en/tournament/263",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": true,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-27-rdpt-2027년-2월-대만-진출-레드-드래곤-챔피언십-개최",
-   "title": "RDPT, 2027년 2월 대만 진출…레드 드래곤 챔피언십 개최",
-   "start": "2027-02-27",
-   "end": "2027-03-07",
-   "country": "대만",
-   "region": "AS",
-   "series": [
-    "rdpt"
-   ],
-   "sources": [
-    "bluffcatch",
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://www.bluffcatch.com/article/2184",
-    "https://somuchpoker.com/events-calendar/rdpt/2027/rdpt-taiwan-2027",
-    "https://player.pokerasiamanager.com/en/tournament/261",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 9,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-26-okada-manila-millions",
-   "title": "Okada Manila Millions",
-   "start": "2027-04-26",
-   "end": "2027-05-09",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "manila"
-   ],
-   "sources": [
-    "appt",
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://www.pokerstarslive.com/appt/",
-    "https://somuchpoker.com/events-calendar/pslive/2027/okada-manila-millions-2027",
-    "https://player.pokerasiamanager.com/en/tournament/244",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": true,
-   "days": 14,
-   "first": "2026-12-23",
-   "tier": 1
   },
   {
    "key": "2026-12-12-qpc-winter-2026",
@@ -830,31 +170,6 @@
    "tier": 1
   },
   {
-   "key": "2027-02-19-poker-dream-29-taiwan-2027",
-   "title": "Poker Dream 29 Taiwan 2027",
-   "start": "2027-02-19",
-   "end": "2027-03-01",
-   "country": "대만",
-   "region": "AS",
-   "series": [
-    "pokerdream"
-   ],
-   "sources": [
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-29-taiwan-2027",
-    "https://player.pokerasiamanager.com/en/tournament/277",
-    "https://www.poker-dream.com/en"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-02-26-go-utsunomiya",
    "title": "GO UTSUNOMIYA",
    "start": "2027-02-26",
@@ -876,300 +191,6 @@
    ],
    "official": true,
    "days": 3,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-03-17-rpt-championship-vi",
-   "title": "RPT Championship VI",
-   "start": "2027-03-17",
-   "end": "2027-03-28",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "rpt"
-   ],
-   "sources": [
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-v",
-    "https://player.pokerasiamanager.com/en/tournament/255",
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-01-asia-millions-circuit-hanoi-2027",
-   "title": "Asia Millions Circuit Hanoi 2027",
-   "start": "2027-04-01",
-   "end": "2027-04-12",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "asiam"
-   ],
-   "sources": [
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/254",
-    "https://somuchpoker.com/events-calendar/amsp/2027/asia-millions-circuit",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-28-2027-grand-final",
-   "title": "2027 Grand Final",
-   "start": "2027-04-28",
-   "end": "2027-05-09",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster",
-    "jopt",
-    "lightthree"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": true,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-05-07-qpc-summer-2027",
-   "title": "QPC Summer 2027",
-   "start": "2027-05-07",
-   "end": "2027-05-18",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "qpc"
-   ],
-   "sources": [
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/qpc/2027/qpc-summer-2027",
-    "https://player.pokerasiamanager.com/en/tournament/185",
-    "https://quadspoker.vn/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-07-15-2027-tokyo-02",
-   "title": "2027 Tokyo #02",
-   "start": "2027-07-15",
-   "end": "2027-07-19",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster",
-    "jopt",
-    "lightthree"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": true,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-09-04-rpt-championship-viii",
-   "title": "RPT Championship VIII",
-   "start": "2027-09-04",
-   "end": "2027-09-15",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "rpt"
-   ],
-   "sources": [
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-vii",
-    "https://player.pokerasiamanager.com/en/tournament/257",
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-09-09-2027-osaka-02",
-   "title": "2027 Osaka #02",
-   "start": "2027-09-09",
-   "end": "2027-09-12",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster",
-    "jopt",
-    "lightthree"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": true,
-   "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-10-07-2027-tokyo-03",
-   "title": "2027 Tokyo #03",
-   "start": "2027-10-07",
-   "end": "2027-10-11",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster",
-    "jopt",
-    "lightthree"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": true,
-   "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-11-18-2027-fukuoka-02",
-   "title": "2027 Fukuoka #02",
-   "start": "2027-11-18",
-   "end": "2027-11-21",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster",
-    "jopt",
-    "lightthree"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": true,
-   "days": 4,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-11-30-rpt-grand-final-ii-2027",
-   "title": "RPT Grand Final II 2027",
-   "start": "2027-11-30",
-   "end": "2027-12-11",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "rpt"
-   ],
-   "sources": [
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/rpt/2027/rpt-grand-final-2027",
-    "https://player.pokerasiamanager.com/en/tournament/258",
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-12-12-qpc-winter-2027",
-   "title": "QPC Winter 2027",
-   "start": "2027-12-12",
-   "end": "2027-12-23",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "qpc"
-   ],
-   "sources": [
-    "lightthree",
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/qpc/2027/qpc-winter-2027",
-    "https://player.pokerasiamanager.com/en/tournament/183",
-    "https://quadspoker.vn/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-12-30-2028-tokyo-01",
-   "title": "2028 Tokyo #01",
-   "start": "2027-12-30",
-   "end": "2028-01-10",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster",
-    "jopt",
-    "lightthree"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": true,
-   "days": 12,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -1303,52 +324,6 @@
    "tier": 1
   },
   {
-   "key": "2027-01-08-australian-poker-tour-summer-series-2027",
-   "title": "Australian Poker Tour Summer Series 2027",
-   "start": "2027-01-08",
-   "end": "2027-01-20",
-   "country": "호주",
-   "region": "AS",
-   "series": [
-    "auspt"
-   ],
-   "sources": [
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/274",
-    "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-summer-series"
-   ],
-   "official": false,
-   "days": 13,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-01-17-australian-poker-tour-high-roller-series-2027",
-   "title": "Australian Poker Tour High Roller Series 2027",
-   "start": "2027-01-17",
-   "end": "2027-02-04",
-   "country": "호주",
-   "region": "AS",
-   "series": [
-    "auspt"
-   ],
-   "sources": [
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/275",
-    "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-high-roller-series"
-   ],
-   "official": false,
-   "days": 19,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-01-22-fst-in-kitakyushu",
    "title": "FST in KITAKYUSHU",
    "start": "2027-01-22",
@@ -1456,29 +431,6 @@
    "tier": 1
   },
   {
-   "key": "2027-02-13-grand-loyal-poker-championship-vii-2027",
-   "title": "Grand Loyal Poker Championship VII 2027",
-   "start": "2027-02-13",
-   "end": "2027-02-23",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "glpc"
-   ],
-   "sources": [
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-vii-2027",
-    "https://player.pokerasiamanager.com/en/tournament/269"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-02-17-philippine-poker-tournament",
    "title": "Philippine Poker Tournament",
    "start": "2027-02-17",
@@ -1519,29 +471,6 @@
    ],
    "official": false,
    "days": 5,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-02-24-apl-million-sydney-2027",
-   "title": "APL Million Sydney 2027",
-   "start": "2027-02-24",
-   "end": "2027-03-15",
-   "country": "호주",
-   "region": "AS",
-   "series": [
-    "auleague"
-   ],
-   "sources": [
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/australian-poker-league/2027/apl-million-sydney-2027",
-    "https://player.pokerasiamanager.com/en/tournament/278"
-   ],
-   "official": false,
-   "days": 20,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -1634,52 +563,6 @@
    "tier": 1
   },
   {
-   "key": "2027-04-08-2027-aussie-millions-내년-4월-8일-개막-crown-melbourne서-17일간-개최",
-   "title": "2027 Aussie Millions, 내년 4월 8일 개막…Crown Melbourne서 17일간 개최",
-   "start": "2027-04-08",
-   "end": "2027-04-24",
-   "country": "호주",
-   "region": "AS",
-   "series": [
-    "aussie"
-   ],
-   "sources": [
-    "bluffcatch",
-    "lightthree"
-   ],
-   "links": [
-    "https://www.bluffcatch.com/article/2166",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 17,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-06-02-rpt-championship-vii",
-   "title": "RPT Championship VII",
-   "start": "2027-06-02",
-   "end": "2027-06-13",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "rpt"
-   ],
-   "sources": [
-    "lightthree",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-vi",
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-06-16-metro-walk-to-a-million",
    "title": "Metro Walk to a Million",
    "start": "2027-06-16",
@@ -1696,51 +579,6 @@
    ],
    "official": true,
    "days": 6,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-08-20-infinity-poker-manila-2027",
-   "title": "Infinity Poker Manila 2027",
-   "start": "2027-08-20",
-   "end": "2027-08-29",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "infip"
-   ],
-   "sources": [
-    "infip",
-    "lightthree"
-   ],
-   "links": [
-    "https://infinitypoker.co/editions/philippines"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-09-18-qpc-autumn-2027",
-   "title": "QPC Autumn 2027",
-   "start": "2027-09-18",
-   "end": "2027-09-29",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "qpc"
-   ],
-   "sources": [
-    "lightthree",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/qpc/2027/qpc-autumn-2027",
-    "https://quadspoker.vn/"
-   ],
-   "official": false,
-   "days": 12,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -1781,27 +619,6 @@
    ],
    "official": false,
    "days": 3,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2026-12-30-jopt-2028-tokyo-01",
-   "title": "JOPT 2028 Tokyo #01",
-   "start": "2026-12-30",
-   "end": "2027-01-10",
-   "country": "일본",
-   "region": "AS",
-   "series": [
-    "jopt"
-   ],
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://japanopenpoker.com/events/"
-   ],
-   "official": false,
-   "days": 12,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -1885,27 +702,6 @@
    "tier": 1
   },
   {
-   "key": "2027-03-05-qpc-spring-2027",
-   "title": "QPC Spring 2027",
-   "start": "2027-03-05",
-   "end": "2027-03-16",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "qpc"
-   ],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/qpc/2027/qpc-spring-2027"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-03-05-spt-final-2026",
    "title": "SPT Final 2026",
    "start": "2027-03-05",
@@ -1946,46 +742,6 @@
    "tier": 1
   },
   {
-   "key": "2027-03-29-pokerstars-live-manila-special-2027",
-   "title": "PokerStars Live Manila Special 2027",
-   "start": "2027-03-29",
-   "end": "2027-04-04",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/pslive/2027/pokerstars-live-manila-special-2027"
-   ],
-   "official": false,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-04-15-center-p-poker-master-season-6",
-   "title": "Center-P Poker Master Season 6",
-   "start": "2027-04-15",
-   "end": "2027-04-26",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "cpm"
-   ],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-6"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-04-28-ゴ-ルデンウィ-クをまたぐ12日間",
    "title": "ゴールデンウィークをまたぐ12日間",
    "start": "2027-04-28",
@@ -1998,27 +754,6 @@
    ],
    "links": [
     "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-05-20-grand-loyal-poker-championship-viii-2027",
-   "title": "Grand Loyal Poker Championship VIII 2027",
-   "start": "2027-05-20",
-   "end": "2027-05-31",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "glpc"
-   ],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-viii-2027"
    ],
    "official": false,
    "days": 12,
@@ -2068,48 +803,6 @@
    "tier": 1
   },
   {
-   "key": "2027-06-17-center-p-poker-master-season-7",
-   "title": "Center-P Poker Master Season 7",
-   "start": "2027-06-17",
-   "end": "2027-06-28",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "cpm"
-   ],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-7"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-07-02-rpt-championship-vii",
-   "title": "RPT Championship VII",
-   "start": "2027-07-02",
-   "end": "2027-07-13",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "rpt"
-   ],
-   "sources": [
-    "pokerasiamanager"
-   ],
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/256"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-07-15-asia-millions-super-circuit",
    "title": "Asia Millions Super Circuit",
    "start": "2027-07-15",
@@ -2124,48 +817,6 @@
    ],
    "links": [
     "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-07-26-appt-manila-2027",
-   "title": "APPT Manila 2027",
-   "start": "2027-07-26",
-   "end": "2027-08-09",
-   "country": "필리핀",
-   "region": "AS",
-   "series": [
-    "manila"
-   ],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/appt/2027/appt-manila-2027"
-   ],
-   "official": false,
-   "days": 15,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-08-19-grand-loyal-poker-championship-ix-2027",
-   "title": "Grand Loyal Poker Championship IX 2027",
-   "start": "2027-08-19",
-   "end": "2027-08-30",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "glpc"
-   ],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-ix-2027"
    ],
    "official": false,
    "days": 12,
@@ -2215,27 +866,6 @@
    "tier": 1
   },
   {
-   "key": "2027-10-16-center-p-poker-master-season-8",
-   "title": "Center-P Poker Master Season 8",
-   "start": "2027-10-16",
-   "end": "2027-10-26",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "cpm"
-   ],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-8"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
    "key": "2027-10-27-ola-poker-tour-2027-taipei",
    "title": "OLA POKER TOUR 2027 TAIPEI",
    "start": "2027-10-27",
@@ -2253,27 +883,6 @@
    ],
    "official": false,
    "days": 6,
-   "first": "2026-12-23",
-   "tier": 1
-  },
-  {
-   "key": "2027-10-29-grand-loyal-poker-championship-x-ultimate-showdown-2027",
-   "title": "Grand Loyal Poker Championship X Ultimate Showdown 2027",
-   "start": "2027-10-29",
-   "end": "2027-11-08",
-   "country": "베트남",
-   "region": "AS",
-   "series": [
-    "glpc"
-   ],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-x-ultimate-showdown-2027"
-   ],
-   "official": false,
-   "days": 11,
    "first": "2026-12-23",
    "tier": 1
   },
@@ -2322,50 +931,6 @@
    "tier": 2
   },
   {
-   "key": "2027-01-22-bsop-summer-2027",
-   "title": "BSOP Summer 2027",
-   "start": "2027-01-22",
-   "end": "2027-01-30",
-   "country": "",
-   "region": "",
-   "series": [
-    "bsop"
-   ],
-   "sources": [
-    "holdemmaster",
-    "lightthree"
-   ],
-   "links": [
-    "https://bsop.com.br/proximas-etapas/",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "official": false,
-   "days": 9,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-01-09-2027-888live-madrid",
-   "title": "2027 888LIVE Madrid",
-   "start": "2027-01-09",
-   "end": "2027-01-17",
-   "country": "스페인",
-   "region": "WW",
-   "series": [
-    "live888"
-   ],
-   "sources": [
-    "pokernews-cal"
-   ],
-   "links": [
-    "https://www.pokernews.com/tours/888live/2027-888live-madrid/"
-   ],
-   "official": false,
-   "days": 9,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
    "key": "2027-01-11-western-festival",
    "title": "Western Festival",
    "start": "2027-01-11",
@@ -2404,48 +969,6 @@
    ],
    "official": true,
    "days": 8,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-02-08-the-festival-bratislava-2027-the-festival",
-   "title": "The Festival Bratislava 2027 - The Festival",
-   "start": "2027-02-08",
-   "end": "2027-02-14",
-   "country": "슬로바키아",
-   "region": "WW",
-   "series": [
-    "thefestival"
-   ],
-   "sources": [
-    "thefestival"
-   ],
-   "links": [
-    "https://www.thefestival.com/the-festival-series-bratislava-2027"
-   ],
-   "official": true,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-02-16-middle-east-backgammon",
-   "title": "Middle East Backgammon",
-   "start": "2027-02-16",
-   "end": "2027-02-21",
-   "country": "키프로스",
-   "region": "WW",
-   "series": [
-    "merit"
-   ],
-   "sources": [
-    "meritpoker"
-   ],
-   "links": [
-    "https://meritpoker.com/tournament-calendar/"
-   ],
-   "official": true,
-   "days": 6,
    "first": "2026-12-23",
    "tier": 2
   },
@@ -2493,48 +1016,6 @@
    "tier": 2
   },
   {
-   "key": "2027-06-08-the-festival-rozvadov-2027-the-festival",
-   "title": "The Festival Rozvadov 2027 - The Festival",
-   "start": "2027-06-08",
-   "end": "2027-06-14",
-   "country": "체코",
-   "region": "WW",
-   "series": [
-    "thefestival"
-   ],
-   "sources": [
-    "thefestival"
-   ],
-   "links": [
-    "https://www.thefestival.com/the-festival-series-rozvadov-2027"
-   ],
-   "official": true,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
-   "key": "2027-09-13-the-festival-malta-2027-the-festival",
-   "title": "The Festival Malta 2027 - The Festival",
-   "start": "2027-09-13",
-   "end": "2027-09-19",
-   "country": "몰타",
-   "region": "WW",
-   "series": [
-    "thefestival"
-   ],
-   "sources": [
-    "thefestival"
-   ],
-   "links": [
-    "https://www.thefestival.com/the-festival-series-malta-2027"
-   ],
-   "official": true,
-   "days": 7,
-   "first": "2026-12-23",
-   "tier": 2
-  },
-  {
    "key": "2027-09-15-merit-pokeer-classic",
    "title": "Merit Pokeer Classic",
    "start": "2027-09-15",
@@ -2554,51 +1035,53 @@
    "days": 12,
    "first": "2026-12-23",
    "tier": 2
-  },
-  {
-   "key": "2027-11-19-the-festival-tallinn-2027-the-festival",
-   "title": "The Festival Tallinn 2027 - The Festival",
-   "start": "2027-11-19",
-   "end": "2027-11-28",
-   "country": "에스토니아",
-   "region": "WW",
-   "series": [
-    "thefestival"
-   ],
-   "sources": [
-    "thefestival"
-   ],
-   "links": [
-    "https://www.thefestival.com/the-festival-series-tallinn-2027"
-   ],
-   "official": true,
-   "days": 10,
-   "first": "2026-12-23",
-   "tier": 2
   }
  ],
  "moved": [
   {
-   "key": "2026-12-13-pfgt-x-피망-쇼다운-홀덤-cl-2026-본선-시흥-거북섬-kims",
-   "title": "PFGT x 피망 쇼다운 홀덤 CL 2026 본선 시흥 거북섬 KIMS",
-   "start": "2026-12-13",
-   "end": "2026-12-28",
-   "country": "한국",
-   "region": "KR",
+   "key": "2027-07-02-rpt-championship-vii",
+   "title": "RPT Championship VII",
+   "start": "2027-07-02",
+   "end": "2027-07-13",
+   "country": "베트남",
+   "region": "AS",
    "series": [
-    "pfgt"
+    "rpt"
    ],
    "sources": [
-    "pubfelt"
+    "pokerasiamanager"
    ],
    "links": [
-    "https://pubfelt.com/event/pfgt-cl-2026/"
+    "https://player.pokerasiamanager.com/en/tournament/256"
    ],
    "official": false,
-   "days": 16,
+   "days": 12,
    "first": "2026-12-23",
    "ours": [
-    "kr-pfgt-pmang-cl-2026"
+    "rpt-championship-7-2027"
+   ]
+  },
+  {
+   "key": "2026-12-30-jopt-2028-tokyo-01",
+   "title": "JOPT 2028 Tokyo #01",
+   "start": "2026-12-30",
+   "end": "2027-01-10",
+   "country": "일본",
+   "region": "AS",
+   "series": [
+    "jopt"
+   ],
+   "sources": [
+    "holdemmaster"
+   ],
+   "links": [
+    "https://japanopenpoker.com/events/"
+   ],
+   "official": false,
+   "days": 12,
+   "first": "2026-12-23",
+   "ours": [
+    "jopt-2027-tokyo-01"
    ]
   }
  ],

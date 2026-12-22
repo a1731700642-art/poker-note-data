@@ -1,106 +1,43 @@
 {
- "at": "2026-12-23 02:42:15+09:00",
+ "at": "2026-12-23 02:55:17+09:00",
  "facts": {
-  "2026-12-13-pfgt-x-피망-쇼다운-홀덤-cl-2026-본선-시흥-거북섬-kims": {
+  "2027-07-02-rpt-championship-vii": {
    "at": "2026-12-23",
    "links": [
-    "https://pubfelt.com/event/pfgt-cl-2026/"
+    "https://player.pokerasiamanager.com/en/tournament/256"
    ],
    "pages": [
     {
-     "u": "https://pubfelt.com/event/pfgt-cl-2026/",
-     "title": "PFGT x 피망 쇼다운 홀덤 CL 2026 본선 장소·일정 | 펍펠트",
-     "when": [
-      "2026-12-05~2026-12-13",
-      "2026-12-07~2027-01-03",
-      "2026-10-02~2026-12-13",
-      "2026-12-20~2027-01-03"
-     ],
-     "venue": [
-      "·일정",
-      "KIMS · 경기 시흥시 거북섬로 116 주최·운영 한국프로스포츠홀덤연맹(KPHF) 주최 · PFGT 주관 · PFGT x 피"
-     ],
+     "u": "https://player.pokerasiamanager.com/en/tournament/256",
+     "title": "PokerAsia Manager",
+     "when": [],
+     "venue": [],
      "money": []
     }
    ]
   },
-  "2027-01-22-aspt-korea-2027-aspt": {
+  "2026-12-30-jopt-2028-tokyo-01": {
    "at": "2026-12-23",
    "links": [
-    "https://aspt.world/en/events/aspt-korea-2027/",
-    "https://aspt.world/events/aspt-korea-2027/#schedule",
-    "https://somuchpoker.com/events-calendar/aspt/2027/aspt-korea-2027"
+    "https://japanopenpoker.com/events/"
    ],
    "pages": [
     {
-     "u": "https://aspt.world/en/events/aspt-korea-2027/",
-     "title": "ASPT KOREA 2027 | ASPT",
+     "u": "https://japanopenpoker.com/events/",
+     "title": "Events - Japan Open Poker Tour",
      "when": [
-      "2027-01-22~2027-01-31",
-      "2027-01-22~2027-01-31",
-      "2027-01-28~2027-01-31"
+      "2026-12-24~2027-01-03",
+      "2027-03-18~2027-03-22",
+      "2027-04-28~2027-05-09",
+      "2027-05-27~2027-05-30"
      ],
      "venue": [
-      "Incheon, Korea Venue Paradise City Events 57 Tournaments Status Upcomi",
-      "& Access Venue Paradise City Nearest airport Incheon International Air",
-      "Korea Venue Paradise City",
-      "Access Venue Paradise City"
+      "Sapporo Factory Hall",
+      "GARDEN SAPPORO Sapporo Factory Hall",
+      "Convention Hall",
+      "Port Hall"
      ],
-     "money": [
-      "1/28 Thu 1/29 Fri 1/30 Sat 1/31 Sun Fri 1/22 14:00 #1 Warm-up Buy-in ₩600,000 Late Reg 17:50 18:00 #2 Escalating",
-      "-in ₩500,000 Late Reg 00:00 Sat 1/23 11:00 #4 Deep Stack Turbo Buy-in ₩400,000 Late Reg 13:50 11:00 #5 HORSE Mix",
-      "Buy-in ₩200,000 Late Reg 15:10 13:00 #7 Single Day High Roller Buy-in ₩2,500,000 Late Reg 16:50 14:00 #8 NLH Cha",
-      "Mix Buy-in ₩600,000 Late Reg 19:50 18:00 #10 Escalating Bounty Buy-in ₩600,000 Late Reg 21:10 21:30 #11 Double S",
-      "Buy-in ₩400,000 Late Reg 13:50 11:00 #44 7-Games Limit Mix Mix Buy-in ₩800,000 Late Reg 15:30 12:00 #38 Main Eve",
-      "in ₩500,000 Late Reg 00:00 Sat 1/30 11:00 #48 Deep Stack Turbo Buy-in ₩400,000 Late Reg 13:50 11:00 #38 Main Eve",
-      "00 Late Reg 17:50 17:00 #38 Main Event Day 1D Last Chance Main Buy-in ₩1,500,000 Late Reg 20:10 18:00 #51 Escala"
-     ]
-    },
-    {
-     "u": "https://aspt.world/events/aspt-korea-2027/#schedule",
-     "title": "ASPT KOREA 2027 | ASPT",
-     "when": [
-      "2027-01-22~2027-01-31",
-      "2027-01-22~2027-01-31",
-      "2027-01-28~2027-01-31"
-     ],
-     "venue": [
-      "韓国・仁川 Venue パラダイスシティ Events 57 トーナメント Status Upcoming Schedule Tournam",
-      "・アクセス Venue パラダイスシティ 最寄り空港 仁川国際空港 Google マップで開く ↗"
-     ],
-     "money": [
-      "火 1/27 水 1/28 木 1/29 金 1/30 土 1/31 日 1/22（金） 14:00 #1 Warm-up Buy-in ₩600,000 Late Reg 17:50 18:00 #2 Escalating",
-      "y-in ₩500,000 Late Reg 00:00 1/23（土） 11:00 #4 Deep Stack Turbo Buy-in ₩400,000 Late Reg 13:50 11:00 #5 HORSE Mix",
-      "Buy-in ₩200,000 Late Reg 15:10 13:00 #7 Single Day High Roller Buy-in ₩2,500,000 Late Reg 16:50 14:00 #8 NLH Cha",
-      "Mix Buy-in ₩600,000 Late Reg 19:50 18:00 #10 Escalating Bounty Buy-in ₩600,000 Late Reg 21:10 21:30 #11 Double S",
-      "Buy-in ₩400,000 Late Reg 13:50 11:00 #44 7-Games Limit Mix Mix Buy-in ₩800,000 Late Reg 15:30 12:00 #38 Main Eve",
-      "-in ₩500,000 Late Reg 00:00 1/30（土） 11:00 #48 Deep Stack Turbo Buy-in ₩400,000 Late Reg 13:50 11:00 #38 Main Eve",
-      "00 Late Reg 17:50 17:00 #38 Main Event Day 1D Last Chance Main Buy-in ₩1,500,000 Late Reg 20:10 18:00 #51 Escala"
-     ]
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/aspt/2027/aspt-korea-2027",
-     "title": "ASPT Korea 2027 / ASPT | 2027.01.22 - 2027.01.31",
-     "when": [
-      "2027-01-22~2027-01-31",
-      "2027-01-22~2027-01-31",
-      "2027-01-28~2027-01-31",
-      "2027-01-28~2027-01-31"
-     ],
-     "venue": [
-      "& Player Information Paradise City is an integrated resort on Yeongjon",
-      "s in Asia to reach by air. South Korean casinos outside Kangwon Land a",
-      "Player Information Paradise City"
-     ],
-     "money": [
-      "e operating team, the festival lists 57 tournaments with buy-ins from ₩200,000 to ₩2,500,000, including 14 non-H",
-      "oted in Korean won with rake included. The headline attraction is the ₩1,500,000 Main Event, which runs from Jan",
-      "ionship. Key Event Date Buy-in Game #7 Single Day High Roller January 23 ₩2,500,000 NLH #8 NLH Championship Janu",
-      "ry Bounty January 24 ₩1,000,000 NLH #26 ASPT × RDPT Challenge January 26 ₩1,000,000 NLH #38 Main Event January 2",
-      "e in the Schedule tab . Main Event Details The Main Event (#38) costs ₩1,500,000, rake included. Day 1A and Day ",
-      "(January 23 – February 1, 2026) featured 54 tournaments and the same ₩1,500,000 Main Event buy-in; Japan's Hiroh",
-      "i Yano won the ASPT Korea 2025 Summer Main Event from 280 entries for ₩55,660,000. Paradise City stays busy afte"
-     ]
+     "money": []
     }
    ]
   },
@@ -161,153 +98,29 @@
     }
    ]
   },
-  "2027-01-15-aps-x-fulpot-championship-시즌3": {
+  "2026-11-08-orca-winter-series-2026": {
    "at": "2026-12-23",
    "links": [
-    "https://www.apokerseries.com/index.php",
-    "https://mypokertrips.com/korea/pokerlife-fullpot-poker-x-aps-championship-2027-01-15",
-    "https://light-three.com/pokerevent-world-japan/"
+    "https://light-three.com/korea-poker-event/"
    ],
    "pages": [
     {
-     "u": "https://www.apokerseries.com/index.php",
-     "title": "APOKERSERIES",
+     "u": "https://light-three.com/korea-poker-event/",
+     "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
      "when": [
-      "2027-01-15~2027-01-17",
-      "2027-01-03~2027-01-14",
-      "2026-10-30~2026-11-01",
-      "2026-09-24~2026-10-05"
-     ],
-     "venue": [],
-     "money": [
-      "S X FULPOT CHAMPIONSHIP 시즌3 2027.01.15 - 2027.01.17 서울 뉴스톤아레나 강남 총 상금 5.3억원 / 메인이벤트 4억원 예정 APS VIETNAM 시즌2 총 상금 ",
-      "27.01.03 - 2027.01.14 베트남 하노이 센터포인트 대회장 APS X CPM 총상금 40억원 / 메인이벤트 상금 10억원 지난 대회 APS X FULPOT CHAMPIONSHIP 시즌2 2",
-      "스톤아레나 총상금 5억원 GTD 메인이벤트 / 팀매치 / 클라이맥스 지난 대회 APS X CPM 베트남 하노이 개최 총 상금 40억원GTD 2026.09.24 - 2026.10.05 베트남 하노이 센터",
-      "2.10 APS타이틀스폰서 미투온 카카오게임즈와 인수합병 2026.12.08 APS VIETNAM 두번째 시리즈 개최 총상금 40억원 ABOUT APS APS HISTORY 도전과 열정으로 이어온 AP"
-     ]
-    },
-    {
-     "u": "https://mypokertrips.com/korea/pokerlife-fullpot-poker-x-aps-championship-2027-01-15",
-     "title": "Fullpot Poker X APS Championship Ⅲ 2027.01 — 마이포커트립스",
-     "when": [
-      "2027-01-15~2027-01-17",
-      "2027-01-15~2027-01-17",
-      "2027-01-15~2027-01-17",
-      "2027-01-28~2027-01-31"
+      "2026-11-08~2026-12-27",
+      "2026-12-23~2026-12-27",
+      "2027-01-02~2027-01-13",
+      "2027-01-22~2027-01-31"
      ],
      "venue": [
-      "Rpt Casino"
+      "、参加費とともに紹介します。 スクロールできます 開催日程 大会名 開催場所 11.08～12.27 ORCA WINTER SERIES",
+      "未公表 2027.03.05～03.14 Infinity Poker Incheon 2027 仁川・Paradise City 2027",
+      "Sejong University Gwanggaeto Hall",
+      "Casino Jeju Shinhwa World"
      ],
      "money": [
-      "I 2027.01.15 ~ 01.17 · 뉴스톤아레나 다이어리에 담기 공유하기 공식 페이지 출처 8 이벤트 미정 참가비 범위 ₩4억 GTD 최대 개런티 2027.01.15 ~ 01.17 기간 같이 비교",
-      "일 월 화 수 목 금 토 10 11 12 13 14 15 2 16 4 한 달 전체 보기 진행 중 예정 종료 참가비 전체 ~ ₩100만 ₩100만 ~ ₩1,000만 ₩1,000만+ 게임 전체 No Lim",
-      "Hold'em 2027.01.16 · 4 오후 12:00 TEAM MATCH 참가비 미정 · No Limit Hold'em ₩2,000만 GTD 오후 1:00 MAIN EVENT Offline DAY-",
-      "01.17 · 2 오후 12:00 MAIN EVENT DAY-2 (FINAL) 참가비 미정 · No Limit Hold'em ₩4억 GTD 오후 2:00 CLIMAX 참가비 미정 · No Limit H"
-     ]
-    },
-    {
-     "u": "https://light-three.com/pokerevent-world-japan/",
-     "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
-     "when": [
-      "2027-01-15~2027-01-17",
-      "2027-01-15~2027-01-17",
-      "2027-01-18~2027-01-24",
-      "2027-01-20~2027-01-24"
-     ],
-     "venue": [
-      "開催地",
-      "Newstone Arena",
-      "Resorts World",
-      "Hard Rock Hotel & Casino"
-     ],
-     "money": [
-      "月26日(金)の1回です。複数の初日から選ぶ形式とは異なるため、この日に合わせて現地へ向かう必要があります。 シリーズでは、参加費約48,000円の夜間トーナメントも毎日予定されています。Championshipの出場権を争",
-      "4日(日)16:00 開始のFinalへ進みます。 土曜から日曜にかけてメインをプレイする日程 も選べます。時刻はスペイン現地時間です。 約52,000円で参加するMini Battleは23日(土)・24日(日)の2日間。",
-      "28(木)～01.31(日) 賞金総額 メイン約2,520万円保証を含む メインイベント総額 約2,520万円保証 メインイベント参加費 約47,000円 Manila Super Series 25は、 メイン参加費約47",
-      "開催日程 2027.02.17(水)～02.21(日) 賞金総額 未公表 メインイベント総額 約1,252万円保証 メインイベント参加費 約15,000円 ※手数料込み 公式サイト 公式サイトはこちら▷ Philippine",
-      "～21日(日)にマニラ首都圏のMetro Card Clubで開催予定です。 メインイベントは約1,252万円保証で、参加費は手数料込みで約15,000円 です。メインイベントのDay 1から最終日までの日程は未公表です。 "
-     ]
-    }
-   ]
-  },
-  "2027-04-01-appt-korea-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://somuchpoker.com/events-calendar/appt/2027/appt-korea-2027",
-    "https://mypokertrips.com/korea/appt-korea-2027-2027-04-01"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/appt/2027/appt-korea-2027",
-     "title": "APPT Korea 2027 / APPT | 2027.04.01 - 2027.04.12",
-     "when": [
-      "2027-04-01~2027-04-12",
-      "2027-04-01~2027-04-12",
-      "2027-07-26~2027-08-09",
-      "2026-09-03~2026-09-14"
-     ],
-     "venue": [
-      "The host venue for the 2027 edition has not been confirmed yet. This p"
-     ],
-     "money": [
-      "years. The festival recorded 4,355 entries and a total prize pool of $3,065,373. Hirotaka Fukatsu won the KRW 1,"
-     ]
-    },
-    {
-     "u": "https://mypokertrips.com/korea/appt-korea-2027-2027-04-01",
-     "title": "APPT Korea 2027 4월 — 마이포커트립스",
-     "when": [
-      "2027-04-01~2027-04-12",
-      "2027-04-01~2027-04-12",
-      "2027-04-01~2027-04-12",
-      "2027-02-09~2027-02-20"
-     ],
-     "venue": [],
-     "money": [
-      "8 – 4.3 일 월 화 수 목 금 토 28 29 30 31 1 2 3 한 달 전체 보기 진행 중 예정 종료 참가비 전체 ~ ₩100만 ₩100만 ~ ₩1,000만 ₩1,000만+ 곧 일정이 공개돼요 "
-     ]
-    }
-   ]
-  },
-  "2026-11-08-11-08-12-27-orca-winter-series-2026": {
-   "at": "2026-12-23",
-   "links": [
-    "https://apislive.com/tournaments/orca01/"
-   ],
-   "pages": [
-    {
-     "u": "https://apislive.com/tournaments/orca01/",
-     "title": "ORCA WINTER SERIES 2026 — 참가비 없는 홀덤 프리롤 대회 | APIS",
-     "when": [
-      "2026-11-08~2026-12-27"
-     ],
-     "venue": [
-      "서울 마포·서대문·중구 · 아이란도 라운지 홍대점 · ACE's 홀덤 신촌점 · 몬스터홀덤 종로점 참가비 없음 · FREERO"
-     ],
-     "money": [
-      "구 · 아이란도 라운지 홍대점 · ACE's 홀덤 신촌점 · 몬스터홀덤 종로점 기간 11.8 – 12.27 TOTAL GTD 5,000만원 앱에서 실시간 현황 보기 APIS 주최 · 참가비 없는 초청 "
-     ]
-    }
-   ]
-  },
-  "2026-12-14-cancelled-the-olympus-return-gop-jeju-2026": {
-   "at": "2026-12-23",
-   "links": [
-    "https://mypokertrips.com/korea/the-olympus-return-gop-jeju-2026-12-14-12-23"
-   ],
-   "pages": [
-    {
-     "u": "https://mypokertrips.com/korea/the-olympus-return-gop-jeju-2026-12-14-12-23",
-     "title": "[CANCELLED] The Olympus Return – GOP Jeju 2026 12월 — 마이포커트립스",
-     "when": [
-      "2026-12-14~2026-12-23",
-      "2026-12-14~2026-12-23",
-      "2026-12-14~2026-12-23",
-      "2027-01-28~2027-01-31"
-     ],
-     "venue": [],
-     "money": [
-      "2.26 일 월 화 수 목 금 토 20 21 22 23 24 25 26 한 달 전체 보기 진행 중 예정 종료 참가비 전체 ~ ₩100만 ₩100만 ~ ₩1,000만 ₩1,000만+ 취소된 대회예요 주최"
+      "公式サイトはこちら▷ UAEを拠点とするInfinity Pokerが、初のシリーズを仁川で開きます。全114トーナメントのうち、参加費約54,000円(45万ウォン)のMini Mainは約1,800万円保証です。 各フラ"
      ]
     }
    ]
@@ -351,7 +164,7 @@
     }
    ]
   },
-  "2026-12-21-이번-주": {
+  "2026-12-21-마지막-갱신": {
    "at": "2026-12-23",
    "links": [
     "https://pubfelt.com/"
@@ -422,7 +235,7 @@
     }
    ]
   },
-  "2027-01-28-2027년-1월-홀덤-대회-일정": {
+  "2027-01-28-에-있다": {
    "at": "2026-12-23",
    "links": [
     "https://pubfelt.com/events/2027-01/"
@@ -440,899 +253,6 @@
      "venue": [
       "는 공식 페이지에 ‘서울 종로구 HW 컨벤션센터 그랜드볼룸’으로 나와 있다. 제10회 WPL, 1월 1~3일 광진 DAY1은"
      ],
-     "money": []
-    }
-   ]
-  },
-  "2027-02-25-2027-01-22-01-31-apt-jeju-classic-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/korea-poker-event/",
-     "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-     "when": [
-      "2027-01-22~2027-01-31",
-      "2027-01-22~2027-01-31",
-      "2027-01-22~2027-01-31",
-      "2027-01-22~2027-01-31"
-     ],
-     "venue": [
-      "開催地"
-     ],
-     "money": [
-      "公式サイトはこちら▷ UAEを拠点とするInfinity Pokerが、初のシリーズを仁川で開きます。全114トーナメントのうち、参加費約54,000円(45万ウォン)のMini Mainは約1,800万円保証です。 各フラ"
-     ]
-    }
-   ]
-  },
-  "2027-02-25-まとめ-韓国のポ-カ-大会を選ぶときは": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/korea-poker-event/",
-     "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-     "when": [
-      "2027-02-25~2027-03-20"
-     ],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-02-26-ajpc-samurai-circuit-busan-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://samurai.ajpc.jp/"
-   ],
-   "pages": [
-    {
-     "u": "https://samurai.ajpc.jp/",
-     "title": "AJPC SAMURAI CIRCUIT",
-     "when": [
-      "2026-05-11~2026-05-18"
-     ],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-03-05-2027-02-26-02-28-ajpc-samurai-circuit-busan-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/korea-poker-event/",
-     "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-     "when": [
-      "2026-03-05~2026-03-15",
-      "2027-02-26~2027-02-28",
-      "2027-02-26~2027-02-28",
-      "2027-03-05~2027-03-14"
-     ],
-     "venue": [
-      "開催地",
-      "名やメインイベントの日程、参加費は未公表です。 AJPCの公式Xはこちら 詳細・最新情報を確認する AJPCの年間開催日程はこちら▷ 【20",
-      "Paradise City Casino Resort"
-     ],
-     "money": [
-      "公式サイトはこちら▷ UAEを拠点とするInfinity Pokerが、初のシリーズを仁川で開きます。全114トーナメントのうち、参加費約54,000円(45万ウォン)のMini Mainは約1,800万円保証です。 各フラ"
-     ]
-    }
-   ]
-  },
-  "2027-03-18-paradise-city-poker-series-supported-by-m-season-6": {
-   "at": "2026-12-23",
-   "links": [
-    "https://mpj-portal.jp/pps/"
-   ],
-   "pages": [
-    {
-     "u": "https://mpj-portal.jp/pps/",
-     "title": "PARADISE CITY POKER SERIES",
-     "when": [],
-     "venue": [
-      "には日本人スタッフが常駐しています。 初心者向けガイドをはじめ、各シーズンの写真やトーナメント結果も順次公開しています。詳しくは、下記リンク",
-      "PARADISE CITY Incheon Schedule Completed PPS Season 4 実施期間 2026.07.16"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-04-16-ajpc-samurai-circuit-incheon-2027-4月": {
-   "at": "2026-12-23",
-   "links": [
-    "https://samurai.ajpc.jp/"
-   ],
-   "pages": [
-    {
-     "u": "https://samurai.ajpc.jp/",
-     "title": "AJPC SAMURAI CIRCUIT",
-     "when": [
-      "2026-05-11~2026-05-18"
-     ],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-04-16-2027年4月開催予定-apl-jeju-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/korea-poker-event/",
-     "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-     "when": [
-      "2026-09-18~2026-09-27",
-      "2027-04-16~2027-04-25",
-      "2027-04-16~2027-04-25",
-      "2027-04-16~2027-04-25"
-     ],
-     "venue": [
-      "は仁川国際空港から… 【2027年4月開催予定】 APL JEJU 2027 APL JEJU 2027 開催場所 開催地",
-      "や個別のトーナメントは未公表です。 【2027.04.16～04.25】 AJPC Samurai Circuit Incheon 2027",
-      "Paradise City Casino Resort",
-      "Jeju Shinhwa World"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-08-11-2027-04-16-04-25-ajpc-samurai-circuit-incheon-2027-4月": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/korea-poker-event/",
-     "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-     "when": [
-      "2027-04-16~2027-04-25",
-      "2027-04-16~2027-04-25",
-      "2027-04-16~2027-04-25",
-      "2026-04-10~2026-04-19"
-     ],
-     "venue": [
-      "や個別のトーナメントは未公表です。 【2027.04.16～04.25】 AJPC Samurai Circuit Incheon 2027",
-      "開催地",
-      "Paradise City Casino Resort",
-      "Jeju Shinhwa World"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-08-27-2027-08-27-09-05-ajpc-samurai-circuit-incheon-2027-8月": {
-   "at": "2026-12-23",
-   "links": [
-    "https://samurai.ajpc.jp/"
-   ],
-   "pages": [
-    {
-     "u": "https://samurai.ajpc.jp/",
-     "title": "AJPC SAMURAI CIRCUIT",
-     "when": [
-      "2026-05-11~2026-05-18"
-     ],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-10-01-2027年9月開催予定-apl-seoul-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://light-three.com/korea-poker-event/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/korea-poker-event/",
-     "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-     "when": [
-      "2026-08-21~2026-08-30",
-      "2027-10-01~2027-10-10",
-      "2027-10-01~2027-10-10",
-      "2026-09-25~2026-10-07"
-     ],
-     "venue": [
-      "開催地",
-      "やトーナメント、日本語窓口の有無は未公表です。 【2027.10.01～10.10】 APT Jeju 2027 APT Jeju 2027",
-      "Jeju Shinhwa World"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-12-03-2027-12-03-12-12-ajpc-samurai-circuit-incheon-2027-12月": {
-   "at": "2026-12-23",
-   "links": [
-    "https://samurai.ajpc.jp/"
-   ],
-   "pages": [
-    {
-     "u": "https://samurai.ajpc.jp/",
-     "title": "AJPC SAMURAI CIRCUIT",
-     "when": [
-      "2026-05-11~2026-05-18"
-     ],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2026-12-24-2027-tokyo-01": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/2027tokyo01/",
-    "https://light-three.com/jopt/",
-    "https://light-three.com/jopt-2027-tokyo-01-xmas-trophy/"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/2027tokyo01/",
-     "title": "Players Guide 2027 Tokyo #01",
-     "when": [],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/jopt/",
-     "title": "【総額1億円】JOPT 2027 Tokyo #01が2026年12月24日から年明けまで開催！",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2026-12-24~2027-01-03",
-      "2026-12-24~2027-01-03",
-      "2026-12-15~2026-12-30"
-     ],
-     "venue": [
-      "開催地",
-      "は、前回の東京イベントと同じ ベルサール高田馬場 です。 JR高田馬場駅から徒歩4分 、住友不動産新宿ガーデンタワーの エントランス1F・イ"
-     ],
-     "money": [
-      "式 Day1 → Day2 → Day3の3段階 最後まで勝ち残ると計3日間プレイ 会場Day 1の参加費 JOPTメインチケット3枚 ＋ 8,000円 追加費用 各Day 1の初回エントリー時、Day 2・Day 3の開始",
-      "ubles チケット1枚でミリオネアへ｜ NLH Millions JOPT flickr 「NLH Millions」は、 チケット1枚＋8,000円で、メインイベントのように2日間にわたって勝ち残りを目指せる トーナメン",
-      "6(土) 16:00 開始 / 19:30 締切 Day 2 12.27(日) 11:00 再開 参加費 JOPT メインチケット1枚 + 8,000円 追加費用 各Day 1の初回エントリー時 Day 2開始時にドリンク代",
-      "ay 1D Turbo 01.02(土) 23:00 開始 / 翌02:30 締切 Day 2 01.03(日) 11:00 再開 参加費 30,000円 追加費用 各Day 1の初回エントリー時 Day 2開始時にドリンク",
-      "®Stack Sponsored by BURGER KING 開催日程 12.26(土) 11:00 開始 / 14:55 締切 参加費 20,000円 追加費用 初回エントリー時にドリンク代1,000円 開始スタック 5",
-      "30 締切 Day 1B 01.02(土) 13:00 開始 / 19:30 締切 Day 2 01.03(日) 12:00 再開 参加費 50,000円 追加費用 各Day 1の初回エントリー時と Day 2開始時にドリン",
-      "ります。 TMT Main Event Japan Day 1 開催日程 01.03(日) 13:00 開始 / 17:50 締切 参加費 45,000円 追加費用 初回エントリー時にドリンク代1,000円 開始スタック 2"
-     ]
-    },
-    {
-     "u": "https://light-three.com/jopt-2027-tokyo-01-xmas-trophy/",
-     "title": "聖夜限定のステンドグラストロフィーが登場！JOPT 2027 Tokyo #01のクリスマストーナメント情報",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2026-12-24~2027-01-03",
-      "2026-12-27~2027-01-01",
-      "2026-12-24~2027-01-03"
-     ],
-     "venue": [
-      "では駐車場を利用できません メインイベント プライズ総額 約1億円相当 Main Event 日程 Main Eventは プライズ総額約1"
-     ],
-     "money": [
-      "X’mas 1000 日程 12.24(木) 18:00開始 / 21:55受付締切 参加費 10万円 ※初回エントリー時、別途ドリンク代1,000円 スタック 100,000点 サテライト 12.24(木) 17:00開始",
-      "X’mas 1000 日程 12.25(金) 18:00開始 / 21:55受付締切 参加費 10万円 ※初回エントリー時、別途ドリンク代1,000円 スタック 100,000点 サテライト 12.24(木)深夜（12.25",
-      "X’mas Heads-up Doubles 日程 12.24(木) 21:00開始 / 20:45受付締切 ※開始前に受付終了 参加費 30,000円 ※初回エントリー時、別途ドリンク代2,000円 スタック 50,000",
-      "かもしれません。 日時 イベント名 / 参加費 12.24(木) 19:00 #05 NLH X’mas Mystery Bounty / 15,000円 12.25(金) 18:00 #15 FL 2-7TD & Badu",
-      "0締切 DAY 2 01.02(土) 11:00開始 DAY 3 01.03(日) 11:00開始 参加条件 JOPT Ticket 3枚+8,000円 ※初回エントリー時、別途ドリンク代1,000円 スタック 50,000"
-     ]
-    }
-   ]
-  },
-  "2027-03-18-2027-osaka-01": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://somuchpoker.com/events-calendar/jopt/2027/jopt-2027-osaka-01",
-    "https://player.pokerasiamanager.com/en/tournament/133"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/events/",
-     "title": "Events - Japan Open Poker Tour",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2027-03-18~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30"
-     ],
-     "venue": [
-      "Sapporo Factory Hall",
-      "GARDEN SAPPORO Sapporo Factory Hall",
-      "Convention Hall",
-      "Port Hall"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/jopt/2027/jopt-2027-osaka-01",
-     "title": "JOPT 2027 Osaka #01 / JOPT | 2027.03.18 - 2027.03.22",
-     "when": [
-      "2027-03-18~2027-03-22",
-      "2026-12-12~2026-12-23",
-      "2026-12-18~2026-12-24",
-      "2026-12-23~2026-12-27"
-     ],
-     "venue": [
-      "s * Upcoming 2026.12.24 - 2027.01.03 JOPT 2027 Tokyo #01 Tokyo, Belle",
-      "s Quads Hanoi Poker Club Hanoi facebook.com/quads.hanoipokerclub JW Ma",
-      "Play Online Poker Online Casino",
-      "Online Poker Online Casino"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/133",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-05-27-2027-fukuoka-01": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://somuchpoker.com/events-calendar/jopt/2027/jopt-2027-fukuoka-01",
-    "https://player.pokerasiamanager.com/en/tournament/273"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/events/",
-     "title": "Events - Japan Open Poker Tour",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2027-03-18~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30"
-     ],
-     "venue": [
-      "Sapporo Factory Hall",
-      "GARDEN SAPPORO Sapporo Factory Hall",
-      "Convention Hall",
-      "Port Hall"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/jopt/2027/jopt-2027-fukuoka-01",
-     "title": "JOPT 2027 Fukuoka #01 / JOPT | 2027.05.27 - 2027.05.30",
-     "when": [
-      "2027-05-27~2027-05-30",
-      "2026-12-12~2026-12-23",
-      "2026-12-18~2026-12-24",
-      "2026-12-23~2026-12-27"
-     ],
-     "venue": [
-      "s * Upcoming 2026.12.24 - 2027.01.03 JOPT 2027 Tokyo #01 Tokyo, Belle",
-      "s Quads Hanoi Poker Club Hanoi facebook.com/quads.hanoipokerclub JW Ma",
-      "Play Online Poker Online Casino",
-      "Online Poker Online Casino"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/273",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-01-11-poker-dream-27-sri-lanka": {
-   "at": "2026-12-23",
-   "links": [
-    "https://www.poker-dream.com/en/tournaments/874c3b8f-df87-4fbc-88e9-cf9fe73ff460",
-    "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027",
-    "https://player.pokerasiamanager.com/en/tournament/264"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027",
-     "title": "Poker Dream 27 Sri Lanka / PD | 2027.01.11 - 2027.01.17",
-     "when": [
-      "2027-01-11~2027-01-17",
-      "2027-01-11~2027-01-17",
-      "2027-01-12~2027-01-13",
-      "2027-01-13~2027-01-14"
-     ],
-     "venue": [
-      "& Player Information City of Dreams Sri Lanka is an integrated resort",
-      "without travelling across the city between flights. See the Sri Lanka"
-     ],
-     "money": [
-      "Event begins. Key Event Dates Buy-in Guarantee Sri Lanka Open January 11 USD 300 USD 30,000 Mystery Bounty Janua",
-      "ent January 13–14 USD 200–300 USD 80,000 Super High Roller January 13–14 USD 3,500 — Main Event January 14–17 US",
-      "ser on January 17. Main Event Details All six Main Event flights cost USD 800 and play down to 15% of the field.",
-      "aysia in October 2026, the Main Event drew 1,266 entries and paid out MYR 4,640,116 in prize money. Dick Son Loo",
-      "is the Main Event buy-in and guarantee? All six starting flights cost USD 800. The Main Event has a USD 500,000 ",
-      "ng and Queen of the Series titles, and QQPK online qualifiers for its $500,000 guaranteed Main Event in Sri Lank",
-      "bo Calling - Poker Dream 27 Makes Its Historic Sri Lanka Debut with a $500K Main Event Poker Dream 27 debuts at "
-     ]
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/264",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-01-13-taiwan-millions-tournament-21": {
-   "at": "2026-12-23",
-   "links": [
-    "https://ctpclub.app/en/festivals/taiwan-millions-tournament-21",
-    "https://somuchpoker.com/events-calendar/tmt/2027/taiwan-millions-tournament-tmt-21",
-    "https://player.pokerasiamanager.com/en/tournament/249"
-   ],
-   "pages": [
-    {
-     "u": "https://ctpclub.app/en/festivals/taiwan-millions-tournament-21",
-     "title": "Taiwan Millions Tournament 21 | CTP",
-     "when": [
-      "2027-01-13~2027-02-01",
-      "2027-01-13~2027-02-01",
-      "2027-01-13~2027-02-01"
-     ],
-     "venue": [
-      "Red Space"
-     ],
-     "money": [
-      "lions Tournament 21 January 13, 2027 - February 1, 2027 Red Space TWD $30,000,000 Main Event GTD 20 Days Schedul",
-      "Event #1 Reg Open Freeroll To Warm Up Giant Stack GTD:20 SEAT Buy-in: NT$500 (500+0) Prize Pool: NT$70,000 Time:",
-      "loses: LV8@13:10 Event #3 Warm Up Giant Stack GTD:NT1,000,000 Buy-in: NT$3,500 (2,975+525) Prize Pool: NT$1,000,",
-      "Level time: 20min Reg. closes: LV8@21:00 Event #7 Kick-Off Day 1A GTD:NT$10,000,000 Buy-in: NT$4,000 (3,400+600)",
-      "Level time: 10min Reg. closes: LV6@12:30 Event #7 Kick-Off Day 1B GTD:NT$10,000,000 Buy-in: NT$4,000 (3,400+600)",
-      "Level time: 20min Reg. closes: LV6@20:10 Event #7 Kick-Off Day 1C GTD:NT$10,000,000 Buy-in: NT$4,000 (3,400+600)",
-      "oses: LV7@23:25 Friday, January 15, 2027 Event #7 Kick-Off Day 1D GTD:NT$10,000,000 Buy-in: NT$4,000 (3,400+600)"
-     ]
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/tmt/2027/taiwan-millions-tournament-tmt-21",
-     "title": "Taiwan Millions Tournament - TMT 21 / TMT | 2027.01.13 - 2027.02.01",
-     "when": [
-      "2027-01-13~2027-02-01",
-      "2027-01-13~2027-02-01",
-      "2027-01-13~2027-02-01",
-      "2027-01-13~2027-02-01"
-     ],
-     "venue": [
-      "& Player Information Red Space hosts the festival at 多元商務中心 B1, No. 15",
-      "s used for TMT 20. For venue details, see SMP’s Red Space guide , and",
-      "Red Space",
-      "CTP Club"
-     ],
-     "money": [
-      "1) in Taipei. Its headline tournament, the TMT 21 Main Event , has an NT$9,000 buy-in and an NT$30,000,000 guara",
-      "val-wide total provided TMT 21 Main Event Event dates to be announced NT$9,000 NT$30,000,000 TMT 20’s July–Augus",
-      "ng records 40,940 entries across 228 events and a total prize pool of $8,039,306 . The TMT 20 Main Event set a s",
-      "rate Crown Main Event drew 1,635 entries , with Chun Liang Kuo taking TWD 4.5 million . The preceding TMT 19 ran",
-      ", Taiwan. What are the Main Event buy-in and guarantee? The buy-in is NT$9,000 and the guaranteed prize pool is ",
-      "Teaser TMT21 Teams Up With Red Dragon and Gods of Poker to Award Over TWD 700,000 in Main Event Tickets TMT21 pa",
-      "r Tour and Gods of Poker, offering at least 18 Main Event tickets and TWD 6.5 million in combined minimum prize "
-     ]
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/249",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-01-21-poker-dream-28-malaysia": {
-   "at": "2026-12-23",
-   "links": [
-    "https://www.poker-dream.com/en/tournaments/f4bc73b5-202e-495b-b191-e9b56df0ecec",
-    "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-28-malaysia-2027",
-    "https://player.pokerasiamanager.com/en/tournament/276"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-28-malaysia-2027",
-     "title": "Poker Dream 28 Malaysia 2027 / PD | 2027.01.21 - 2027.02.01",
-     "when": [
-      "2027-01-21~2027-02-01",
-      "2027-01-21~2027-02-01"
-     ],
-     "venue": [
-      "for the tour's 28th edition. The previous Malaysian stop, Poker Dream",
-      "Resorts World"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/276",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-02-22-manila-megastack-26": {
-   "at": "2026-12-23",
-   "links": [
-    "https://www.pokerstarslive.com/appt/",
-    "https://www.holdemmaster.com/ja/tournaments",
-    "https://somuchpoker.com/events-calendar/pslive/2027/manila-megastack-26"
-   ],
-   "pages": [
-    {
-     "u": "https://www.pokerstarslive.com/appt/",
-     "title": "Asia Pacific Poker Tour - APPT - Live Poker Tournaments",
-     "when": [
-      "2026-07-28~2026-08-10",
-      "2026-09-03~2026-09-14",
-      "2026-10-08~2026-10-19",
-      "2026-11-23~2026-11-25"
-     ],
-     "venue": [],
-     "money": [
-      "Dates Manila Megastack Warm-Up November 23-25, 2026 Manila Megastack 25 ₱50M+ GTD (around $800K) November 26-Dec",
-      "mber 7, 2026 December Special December 8-21, 2026 Manila Super Series 25 ₱22M+ GTD (around $370K+) January 22-31",
-      "+ GTD (around $812K+) February 22-March 7, 2027 Okada Manila Millions ₱25M+ GTD (around $400K+) April 26-May 9, "
-     ]
-    },
-    {
-     "u": "https://www.holdemmaster.com/ja/tournaments",
-     "title": "【2026年最新】ポーカー大会スケジュール｜国内・海外の日程一覧｜ホールデムマスター",
-     "when": [
-      "2026-12-23~2026-12-27",
-      "2026-12-24~2027-01-03",
-      "2027-01-09~2027-01-11",
-      "2027-03-18~2027-03-22"
-     ],
-     "venue": [
-      "Sejong University Gwanggaeto Hall , ソウル 公式サイト 12〜1月 JOPT 2027 東京 #01 予",
-      "ベルサール高田馬場（新宿区） , 東京 年末年始の開催 — 2027シーズンの開幕戦 公式サイト 詳細ガイド 1月 NIPPON SERIE",
-      "Sejong University Gwanggaeto Hall",
-      "NagaWorld Integrated Resort"
-     ],
-     "money": [
-      "〜01.26 バイイン $1,100 会場 NagaWorld Integrated Resort , Phnom Penh メインイベント$1,100／$500,000 GTD · WPTシーズン25の開幕戦 公式サイト ",
-      "〜02.01 バイイン $3,500 会場 NagaWorld Integrated Resort , Phnom Penh メインイベント$3,500／$1,000,000 GTD 公式サイト 2〜3月 マニラ Megas",
-      "6 予定 日程 2027.02.22〜03.07 バイイン ₱45,000 会場 Okada Manila , パラニャーケ メインイベント₱45,000／₱20M GTD · シリーズ保証₱52M以上 日程未定 WPT ワ",
-      "バイイン ¥2,000〜¥300,000 会場 UNITEDLAB, Daimyo , 福岡 JOPT史上初の福岡開催 · メインイベント¥15,000,000 GTD 公式サイト 詳細ガイド 12月 OLA Poker T",
-      "16〜12.21 バイイン NT$3,000〜NT$55,000 会場 CTP Asia Poker Arena , 台北 シリーズ保証総額NT$16.6M・メイン NT$22,000 / NT$10,000,000 GTD",
-      "日程 2026.11.23〜11.26 バイイン 公式未掲載 会場 Okada Manila , パラニャーケ Megastack直接予選 ₱5,300（11/26）· ₱450K GTD（10席） 11月 WSOP Cir",
-      "0,000 GTD 公式サイト 11月 Triton SHR 北キプロス 2026 終了 日程 2026.11.15〜11.30 バイイン $25,000〜$200,000 会場 Merit Royal Diamond Ho"
-     ]
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/pslive/2027/manila-megastack-26",
-     "title": "Manila Megastack 26 / PSLIVE | 2027.02.22 - 2027.03.07",
-     "when": [
-      "2027-02-22~2027-03-07",
-      "2027-02-22~2027-03-07",
-      "2027-02-22~2027-02-24",
-      "2027-03-03~2027-03-04"
-     ],
-     "venue": [
-      "& Player Information Okada Manila is in Entertainment City, Parañaque,",
-      "guide states that entry to the poker room is for guests aged 21 or old"
-     ],
-     "money": [
-      "anila in Parañaque, Philippines. PokerStars LIVE advertises more than PHP 50 million in guaranteed prizes across",
-      "ats, turbo tournaments, qualifiers and multiple starting flights. Its PHP 45,000 Main Event carries a separate P",
-      "week schedule. Individual tournament guarantees are listed below; the PHP 50 million-plus figure is the advertis",
-      "P 7,500 buy-in | PHP 2 million guaranteed Mystery Bounty: March 3–4 | PHP 20,000 buy-in | PHP 2 million guarante",
-      "n | PHP 20 million guaranteed Manila Megastack High Roller: March 7 | PHP 75,000 buy-in | PHP 2 million guarante",
-      "try details. Full Manila Megastack 26 schedule Main Event Details The PHP 45,000 Manila Megastack 26 Main Event ",
-      "What is the Main Event buy-in and guarantee? The Main Event buy-in is PHP 45,000, with PHP 20 million guaranteed"
-     ]
-    }
-   ]
-  },
-  "2027-01-03-aps-vietnam-시즌2-총-상금-40억-gtd": {
-   "at": "2026-12-23",
-   "links": [
-    "https://www.apokerseries.com/index.php",
-    "https://light-three.com/pokerevent-world-japan/",
-    "https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-5"
-   ],
-   "pages": [
-    {
-     "u": "https://www.apokerseries.com/index.php",
-     "title": "APOKERSERIES",
-     "when": [
-      "2027-01-15~2027-01-17",
-      "2027-01-03~2027-01-14",
-      "2026-10-30~2026-11-01",
-      "2026-09-24~2026-10-05"
-     ],
-     "venue": [],
-     "money": [
-      "S X FULPOT CHAMPIONSHIP 시즌3 2027.01.15 - 2027.01.17 서울 뉴스톤아레나 강남 총 상금 5.3억원 / 메인이벤트 4억원 예정 APS VIETNAM 시즌2 총 상금 ",
-      "27.01.03 - 2027.01.14 베트남 하노이 센터포인트 대회장 APS X CPM 총상금 40억원 / 메인이벤트 상금 10억원 지난 대회 APS X FULPOT CHAMPIONSHIP 시즌2 2",
-      "스톤아레나 총상금 5억원 GTD 메인이벤트 / 팀매치 / 클라이맥스 지난 대회 APS X CPM 베트남 하노이 개최 총 상금 40억원GTD 2026.09.24 - 2026.10.05 베트남 하노이 센터",
-      "2.10 APS타이틀스폰서 미투온 카카오게임즈와 인수합병 2026.12.08 APS VIETNAM 두번째 시리즈 개최 총상금 40억원 ABOUT APS APS HISTORY 도전과 열정으로 이어온 AP"
-     ]
-    },
-    {
-     "u": "https://light-three.com/pokerevent-world-japan/",
-     "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
-     "when": [
-      "2026-11-27~2026-12-21",
-      "2026-12-13~2026-12-20",
-      "2026-12-13~2026-12-20",
-      "2026-12-08~2026-12-21"
-     ],
-     "venue": [
-      "開催地",
-      "WPT World",
-      "Quads Poker Club",
-      "Asia Poker Arena"
-     ],
-     "money": [
-      "(月) メイン：12.18(金)～12.20(日)（終了） 賞金総額 未公表 メインイベント総額 約125万円保証 メインイベント参加費 約5,000円 公式サイト 公式サイトはこちら▷ Okada Manilaの12月シリ",
-      "b 開催日程 2027.01.04(月)～01.10(日) 賞金総額 未公表 メインイベント総額 約250万円保証 メインイベント参加費 約3,800円 ※手数料込み 公式サイト 公式サイトはこちら▷ Metro Milli",
-      "月) メイン：01.24(日)～02.01(月) 賞金総額 約3.2億円保証 メインイベント総額 約1.4億円保証 メインイベント参加費 約43,000円 公式サイト 公式サイトはこちら▷ 台湾のCTPが手がけるTMTは、 ",
-      "28(木)～01.31(日) 賞金総額 メイン約2,520万円保証を含む メインイベント総額 約2,520万円保証 メインイベント参加費 約47,000円 Manila Super Series 25は、 メイン参加費約47",
-      "開催日程 2027.02.17(水)～02.21(日) 賞金総額 未公表 メインイベント総額 約1,252万円保証 メインイベント参加費 約15,000円 ※手数料込み 公式サイト 公式サイトはこちら▷ Philippine",
-      "～21日(日)にマニラ首都圏のMetro Card Clubで開催予定です。 メインイベントは約1,252万円保証で、参加費は手数料込みで約15,000円 です。メインイベントのDay 1から最終日までの日程は未公表です。 ",
-      "、メインの各開催回やサテライトを含む114の枠が公開されています。 メインイベントは参加費約18万円で、約7,050万円保証です。 参加費約54,000円のMini Mainでは、 各フライトの上位15％が当日に賞金を受け取"
-     ]
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-5",
-     "title": "Center-P Poker Master Season 5 / CPM | 2027.01.03 - 2027.01.14",
-     "when": [
-      "2027-01-03~2027-01-14",
-      "2027-01-03~2027-01-14",
-      "2027-01-08~2027-01-12",
-      "2027-01-03~2027-01-05"
-     ],
-     "venue": [
-      "& Player Information Center Point Poker Club is a dedicated tournament",
-      "on the fifth floor of the Center Point shopping centre at 27 Lê Văn Lư",
-      "Center Point Poker Club",
-      "Poker Master. Center"
-     ],
-     "money": [
-      "per Star Challenge, and the organiser puts the combined guarantees at VND 80 billion. The headline attraction is",
-      "llion guarantee and runs January 8 to 12. The festival opens with the VND 6 billion guaranteed Kick-Off and clos",
-      "published guarantees. Key Event Dates Buy-in Guarantee Kick-Off Jan 3–5 VND 6,600,000 VND 6 billion Championship",
-      "r Jan 12–14 VND 16,500,000 VND 10 billion Every day also features the VND 3,400,000 Mini Deepstack (VND 120 mill",
-      "11,000,000 Mini High Roller (VND 200 million GTD) and the late-night VND 2,300,000 After Dark (VND 30 million GT",
-      "ain Event Details The Center-P Poker Master Season 5 Main Event has a VND 22,000,000 buy-in, a VND 20 billion gu",
-      "n Hanoi from January 3–14, 2027, with VND 80 billion guaranteed and a VND 20 billion Main Event."
-     ]
-    }
-   ]
-  },
-  "2027-01-09-nippon-series-tokyo-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://nippon-series.jp/event-nippon-series-tokyo-2027.html",
-    "https://light-three.com/pokerevent/",
-    "https://pokerroute.app/events/nippon-series-tokyo-2027"
-   ],
-   "pages": [
-    {
-     "u": "https://nippon-series.jp/event-nippon-series-tokyo-2027.html",
-     "title": "NIPPON SERIES TOKYO 2027 | NIPPON SERIES",
-     "when": [
-      "2027-01-09~2027-01-11",
-      "2027-01-09~2027-01-11"
-     ],
-     "venue": [
-      "s About Contact 次回大会 Metropolitan Series NIPPON SERIES TOKYO 2027 2027",
-      "/ Access TOKYO サミー本社 〒141-0033 東京都品川区西品川一丁目1番1号 住友不動産大崎ガーデンタワー JR・りんかい"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2026-12-25~2026-12-27",
-      "2027-01-07~2027-01-11",
-      "2027-01-08~2027-01-11",
-      "2027-01-09~2027-01-11"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    },
-    {
-     "u": "https://pokerroute.app/events/nippon-series-tokyo-2027",
-     "title": "NIPPON SERIES TOKYO 2027｜東京・1/9〜1/11のポーカー大会日程 | ポーカールート",
-     "when": [
-      "2027-01-09~2027-01-11",
-      "2027-01-09~2027-01-11",
-      "2027-02-26~2027-02-28",
-      "2026-12-11~2026-12-13"
-     ],
-     "venue": [
-      "はサミー本社（大崎）。 東京都 MAIN EVENT NIPPON SERIES TOKYO 2027 の参加方法・参加費（Main Eve",
-      "/ ACCESS NIPPON SERIES TOKYO 2027 の会場・アクセス サミー本社（大崎） 東京都品川区西品川一丁目1番1号"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-02-12-gop-taipei-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://godsofpoker.com/series/taipei-2027",
-    "https://somuchpoker.com/events-calendar/gop/2027/gop-taipei-2027",
-    "https://player.pokerasiamanager.com/en/tournament/263"
-   ],
-   "pages": [
-    {
-     "u": "https://godsofpoker.com/series/taipei-2027",
-     "title": "Taipei 2027 - Gods of Poker",
-     "when": [
-      "2027-02-12~2027-02-22"
-     ],
-     "venue": [],
-     "money": [
-      "27 Taipei 2027 Feb 12-22, 2027 51 Days : 11 Hours : 10 Mins : 34 Secs NT$ 15,000,000 Main Event Guarantee Schedu",
-      "400,000) - 10 Seats GTD 11:00 AM Closes 1:15 PM Scheduled Guarantee: NT$ 60,000 Scheduled Feb 12, 11:00 AM Detai",
-      "00 AM Details EVENT #2 Odysseus - Flight A - (ITM 15% Plays to 10%) - NT$ 5,000,000 GTD 12:00 PM Closes 4:00 PM ",
-      "00 PM Details EVENT #2 Odysseus - Flight B - (ITM 15% Plays to 10%) - NT$ 5,000,000 GTD 4:00 PM Closes 7:00 PM S",
-      "Details EVENT #2 Odysseus - Turbo Flight C - (ITM 15% Plays to 10%) - NT$ 5,000,000 GTD 7:00 PM Closes 9:25 PM S",
-      "uary 13, 2027 EVENT #2 Odysseus - Flight D - (ITM 15% Plays to 10%) - NT$ 5,000,000 GTD 12:00 PM Closes 4:00 PM ",
-      "00 PM Details EVENT #2 Odysseus - Flight E - (ITM 15% Plays to 10%) - NT$ 5,000,000 GTD 4:00 PM Closes 7:00 PM S"
-     ]
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/gop/2027/gop-taipei-2027",
-     "title": "GOP Taipei 2027 / GOP | 2027.02.12 - 2027.02.22",
-     "when": [
-      "2027-02-12~2027-02-22",
-      "2027-02-12~2027-02-22",
-      "2027-02-13~2027-02-14",
-      "2027-02-15~2027-02-16"
-     ],
-     "venue": [
-      "& Player Information The festival is confirmed for the Asia Poker Aren",
-      "sits in Taipei’s Zhongshan District and is accessible by MRT. The tour",
-      "Asia Poker Arena",
-      "CTP Asia Poker Arena & Red"
-     ],
-     "money": [
-      "he opening stop of its 2027 season. The headline Main Event carries a TWD 15,000,000 guarantee and a TWD 41,800 ",
-      "Event Dates Buy-in Guarantee GOP Titan Stack High Roller February 13–14 TWD 72,600 — GOP High Roller February 15",
-      "s start times, flight details and any updates. Main Event Details The TWD 15 million guaranteed Main Event start",
-      "r Arena. SoMuchPoker recorded 2,796 entries and a total prize pool of USD 1,452,770 for that edition. Those figu",
-      "Taipei 2027 Main Event buy-in and guarantee? The Main Event buy-in is TWD 41,800 and its guaranteed prize pool i",
-      "News 2026.12.03 Teaser Gods of Poker Opens 2027 Season in Taipei With TWD 15 Million Main Event GOP Taipei 2027 "
-     ]
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/263",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-02-27-rdpt-2027년-2월-대만-진출-레드-드래곤-챔피언십-개최": {
-   "at": "2026-12-23",
-   "links": [
-    "https://www.bluffcatch.com/article/2184",
-    "https://somuchpoker.com/events-calendar/rdpt/2027/rdpt-taiwan-2027",
-    "https://player.pokerasiamanager.com/en/tournament/261"
-   ],
-   "pages": [
-    {
-     "u": "https://www.bluffcatch.com/article/2184",
-     "title": "RDPT, 2027년 2월 대만 진출…레드 드래곤 챔피언십 개최 | 블러프앤캐치",
-     "when": [],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/rdpt/2027/rdpt-taiwan-2027",
-     "title": "RDPT Taiwan 2027 / RDPT | 2027.02.27 - 2027.03.07",
-     "when": [
-      "2027-02-27~2027-03-07",
-      "2027-02-27~2027-03-07",
-      "2027-02-28~2027-03-02",
-      "2027-03-02~2027-03-03"
-     ],
-     "venue": [
-      "& Player Information CTP Asia Poker Arena is located at B1, No. 80, Se",
-      "runs tournaments only. International players need a valid passport to",
-      "CTP Asia Poker Arena",
-      "Information CTP Asia Poker Arena"
-     ],
-     "money": [
-      "lus 16 Milestone Satellites, with numbered-event buy-ins ranging from NT$5,000 to NT$150,000 . No total festival",
-      "guarantees. The headline event is the Red Dragon Main Event , with an NT$38,000 buy-in. As this is RDPT's first ",
-      "r events. Key Event Dates Buy-in Baby Dragon (#4) February 28 – March 2 NT$20,000 The Dragon's Mystery Bounty (#",
-      "nt (#22) March 3–7 NT$38,000 Red Dragon Mini Main Event (#41) March 6–7 NT$25,000 Red Dragon Super High Roller (",
-      "ails The Red Dragon Main Event runs from March 3 to March 7 , with an NT$38,000 buy-in (NT$34,200 to the prize p",
-      "ore: the 2025 Road to Jeju Kick-Off drew 215 entries and generated an NT$433,500 prize pool. Earlier in 2026, RD",
-      "the Main Event buy-in and guarantee? The Red Dragon Main Event has an NT$38,000 buy-in (NT$34,200 + NT$3,800). A"
-     ]
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/261",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-04-26-okada-manila-millions": {
-   "at": "2026-12-23",
-   "links": [
-    "https://www.pokerstarslive.com/appt/",
-    "https://somuchpoker.com/events-calendar/pslive/2027/okada-manila-millions-2027",
-    "https://player.pokerasiamanager.com/en/tournament/244"
-   ],
-   "pages": [
-    {
-     "u": "https://www.pokerstarslive.com/appt/",
-     "title": "Asia Pacific Poker Tour - APPT - Live Poker Tournaments",
-     "when": [
-      "2026-07-28~2026-08-10",
-      "2026-09-03~2026-09-14",
-      "2026-10-08~2026-10-19",
-      "2026-11-23~2026-11-25"
-     ],
-     "venue": [],
-     "money": [
-      "Dates Manila Megastack Warm-Up November 23-25, 2026 Manila Megastack 25 ₱50M+ GTD (around $800K) November 26-Dec",
-      "mber 7, 2026 December Special December 8-21, 2026 Manila Super Series 25 ₱22M+ GTD (around $370K+) January 22-31",
-      "+ GTD (around $812K+) February 22-March 7, 2027 Okada Manila Millions ₱25M+ GTD (around $400K+) April 26-May 9, "
-     ]
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/pslive/2027/okada-manila-millions-2027",
-     "title": "Okada Manila Millions 2027 / PSLIVE | 2027.04.26 - 2027.05.09",
-     "when": [
-      "2027-04-26~2027-05-09",
-      "2026-12-12~2026-12-23",
-      "2026-12-18~2026-12-24",
-      "2026-12-23~2026-12-27"
-     ],
-     "venue": [
-      "s * Upcoming 2026.12.24 - 2027.01.03 JOPT 2027 Tokyo #01 Tokyo, Belle",
-      "s Quads Hanoi Poker Club Hanoi facebook.com/quads.hanoipokerclub JW Ma",
-      "Play Online Poker Online Casino",
-      "Online Poker Online Casino"
-     ],
-     "money": [
-      "rom April 26 to May 9, 2027, at Okada Manila in the Philippines, with PHP 25,000,000+ guaranteed; the full sched"
-     ]
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/244",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
      "money": []
     }
    ]
@@ -1398,41 +318,6 @@
     }
    ]
   },
-  "2027-02-19-poker-dream-29-taiwan-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-29-taiwan-2027",
-    "https://player.pokerasiamanager.com/en/tournament/277",
-    "https://www.poker-dream.com/en"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-29-taiwan-2027",
-     "title": "Poker Dream 29 Taiwan 2027 / PD | 2027.02.19 - 2027.03.01",
-     "when": [
-      "2027-02-19~2027-03-01",
-      "2027-02-19~2027-03-01",
-      "2026-06-26~2026-07-06"
-     ],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/277",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://www.poker-dream.com/en",
-     "title": "Poker Dream - Dream The Impossible",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
   "2027-02-26-go-utsunomiya": {
    "at": "2026-12-23",
    "links": [
@@ -1477,527 +362,6 @@
       "2027-01-07~2027-01-11",
       "2027-01-08~2027-01-11",
       "2027-01-09~2027-01-11"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-03-17-rpt-championship-vi": {
-   "at": "2026-12-23",
-   "links": [
-    "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-v",
-    "https://player.pokerasiamanager.com/en/tournament/255",
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-v",
-     "title": "RPT Championship VI / RPT | 2027.03.17 - 2027.03.28",
-     "when": [
-      "2027-03-17~2027-03-28"
-     ],
-     "venue": [
-      "Royal Poker Club"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/255",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-04-01-asia-millions-circuit-hanoi-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/254",
-    "https://somuchpoker.com/events-calendar/amsp/2027/asia-millions-circuit",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "pages": [
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/254",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/amsp/2027/asia-millions-circuit",
-     "title": "Asia Millions Circuit / AMSP | 2027.04.01 - 2027.04.12",
-     "when": [
-      "2027-04-01~2027-04-12",
-      "2027-04-01~2027-04-12"
-     ],
-     "venue": [
-      "remain provisional, subject to final confirmation, venue arrangements,",
-      "Quads Poker Club"
-     ],
-     "money": [
-      "guide . Festival Highlights The announced AM Circuit Main Event has a VND 12 million buy-in and an VND 11 billio",
-      "her headline tournaments include the Kick Off at VND 4.5 million with VND 6 billion guaranteed, the Mini Main Ev",
-      "billion guaranteed, and the Micro Main Event at VND 6.7 million with VND 5 billion guaranteed. The High Roller p"
-     ]
-    },
-    {
-     "u": "https://light-three.com/pokerevent-world-japan/",
-     "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
-     "when": [
-      "2027-04-01~2027-04-12",
-      "2027-04-01~2027-04-12",
-      "2027-04-07~2027-04-12",
-      "2027-04-07~2027-04-12"
-     ],
-     "venue": [
-      "開催地",
-      "Quads Poker Club",
-      "Poker Club",
-      "Metro Card Club"
-     ],
-     "money": [
-      "開催日程 2027.04.07(水)～04.12(月) 賞金総額 未公表 メインイベント総額 約1,500万円保証 メインイベント参加費 約28,000円 ※手数料込み 公式サイト 公式サイトはこちら▷ Metro Summ",
-      "も大きい約1,500万円 の開催です。4月7日(水)～12日(月)、パシッグのMetrowalk内で行われます。 メイン参加費は手数料込み約28,000円、参加は21歳以上です。各トーナメントの開催日程とメインの個別条件は未",
-      "現地時間です。 本大会に向け、メインの出場チケットを獲得するための現地予選「サテライト」も実施され、300席以上の出場枠を保証しています。約9,000円のPhase 1から段階を踏む形式もあり、直接参加とは別の予算で出場を目",
-      ".04.26(月)～05.09(日) 賞金総額 約6,240万円以上保証 メインイベント総額 約1,512万円保証 メインイベント参加費 約20,000円 Okada Manila Millionsは、 メイン参加費約20,",
-      "開催日程 2027.06.16(水)～06.21(月) 賞金総額 未公表 メインイベント総額 約1,252万円保証 メインイベント参加費 約15,000円 ※手数料込み 公式サイト 公式サイトはこちら▷ Metro Walk"
-     ]
-    }
-   ]
-  },
-  "2027-04-28-2027-grand-final": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/events/",
-     "title": "Events - Japan Open Poker Tour",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2027-03-18~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30"
-     ],
-     "venue": [
-      "Sapporo Factory Hall",
-      "GARDEN SAPPORO Sapporo Factory Hall",
-      "Convention Hall",
-      "Port Hall"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-03-05~2027-03-06",
-      "2027-03-18~2027-03-22",
-      "2027-03-18~2027-03-22",
-      "2027-03-19~2027-03-22"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-05-07-qpc-summer-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://somuchpoker.com/events-calendar/qpc/2027/qpc-summer-2027",
-    "https://player.pokerasiamanager.com/en/tournament/185",
-    "https://quadspoker.vn/"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/qpc/2027/qpc-summer-2027",
-     "title": "QPC Summer 2027 / QPC | 2027.05.07 - 2027.05.18",
-     "when": [
-      "2027-05-07~2027-05-18"
-     ],
-     "venue": [
-      "Quads Hanoi Poker Club"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/185",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://quadspoker.vn/",
-     "title": "하노이 포커 클럽 | Quads Poker Club",
-     "when": [
-      "2026-12-12~2026-12-23",
-      "2026-10-12~2026-10-21",
-      "2026-08-09~2026-08-19",
-      "2026-06-17~2026-06-29"
-     ],
-     "venue": [
-      "Quads Poker Club"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-07-15-2027-tokyo-02": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/events/",
-     "title": "Events - Japan Open Poker Tour",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2027-03-18~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30"
-     ],
-     "venue": [
-      "Sapporo Factory Hall",
-      "GARDEN SAPPORO Sapporo Factory Hall",
-      "Convention Hall",
-      "Port Hall"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-03-19~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30",
-      "2027-07-15~2027-07-19"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-09-04-rpt-championship-viii": {
-   "at": "2026-12-23",
-   "links": [
-    "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-vii",
-    "https://player.pokerasiamanager.com/en/tournament/257",
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-vii",
-     "title": "RPT Championship VIII / RPT | 2027.09.04 - 2027.09.15",
-     "when": [
-      "2027-09-04~2027-09-15"
-     ],
-     "venue": [
-      "Royal Poker Club"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/257",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-09-09-2027-osaka-02": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/events/",
-     "title": "Events - Japan Open Poker Tour",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2027-03-18~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30"
-     ],
-     "venue": [
-      "Sapporo Factory Hall",
-      "GARDEN SAPPORO Sapporo Factory Hall",
-      "Convention Hall",
-      "Port Hall"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30",
-      "2027-07-15~2027-07-19",
-      "2027-09-09~2027-09-12"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-10-07-2027-tokyo-03": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/events/",
-     "title": "Events - Japan Open Poker Tour",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2027-03-18~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30"
-     ],
-     "venue": [
-      "Sapporo Factory Hall",
-      "GARDEN SAPPORO Sapporo Factory Hall",
-      "Convention Hall",
-      "Port Hall"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-05-27~2027-05-30",
-      "2027-07-15~2027-07-19",
-      "2027-09-09~2027-09-12",
-      "2027-10-07~2027-10-11"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-11-18-2027-fukuoka-02": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/events/",
-     "title": "Events - Japan Open Poker Tour",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2027-03-18~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30"
-     ],
-     "venue": [
-      "Sapporo Factory Hall",
-      "GARDEN SAPPORO Sapporo Factory Hall",
-      "Convention Hall",
-      "Port Hall"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-07-15~2027-07-19",
-      "2027-09-09~2027-09-12",
-      "2027-10-07~2027-10-11",
-      "2027-11-18~2027-11-21"
-     ],
-     "venue": [
-      "開催地",
-      "DAY 1"
-     ],
-     "money": [
-      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
-      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
-      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
-      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
-      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
-      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
-      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
-     ]
-    }
-   ]
-  },
-  "2027-11-30-rpt-grand-final-ii-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://somuchpoker.com/events-calendar/rpt/2027/rpt-grand-final-2027",
-    "https://player.pokerasiamanager.com/en/tournament/258",
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/rpt/2027/rpt-grand-final-2027",
-     "title": "RPT Grand Final II 2027 / RPT | 2027.11.30 - 2027.12.11",
-     "when": [
-      "2027-11-30~2027-12-11"
-     ],
-     "venue": [
-      "Royal Poker Club"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/258",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-12-12-qpc-winter-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://somuchpoker.com/events-calendar/qpc/2027/qpc-winter-2027",
-    "https://player.pokerasiamanager.com/en/tournament/183",
-    "https://quadspoker.vn/"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/qpc/2027/qpc-winter-2027",
-     "title": "QPC Winter 2027 / QPC | 2027.12.12 - 2027.12.23",
-     "when": [
-      "2027-12-12~2027-12-23"
-     ],
-     "venue": [
-      "Quads Hanoi Poker Club",
-      "Quads Poker Club",
-      "Hanoi Quads Poker Club"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/183",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://quadspoker.vn/",
-     "title": "하노이 포커 클럽 | Quads Poker Club",
-     "when": [
-      "2026-12-12~2026-12-23",
-      "2026-10-12~2026-10-21",
-      "2026-08-09~2026-08-19",
-      "2026-06-17~2026-06-29"
-     ],
-     "venue": [
-      "Quads Poker Club"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-12-30-2028-tokyo-01": {
-   "at": "2026-12-23",
-   "links": [
-    "https://japanopenpoker.com/events/",
-    "https://light-three.com/pokerevent/"
-   ],
-   "pages": [
-    {
-     "u": "https://japanopenpoker.com/events/",
-     "title": "Events - Japan Open Poker Tour",
-     "when": [
-      "2026-12-24~2027-01-03",
-      "2027-03-18~2027-03-22",
-      "2027-04-28~2027-05-09",
-      "2027-05-27~2027-05-30"
-     ],
-     "venue": [
-      "Sapporo Factory Hall",
-      "GARDEN SAPPORO Sapporo Factory Hall",
-      "Convention Hall",
-      "Port Hall"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://light-three.com/pokerevent/",
-     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-     "when": [
-      "2027-09-09~2027-09-12",
-      "2027-10-07~2027-10-11",
-      "2027-11-18~2027-11-21",
-      "2027-12-30~2028-01-10"
      ],
      "venue": [
       "開催地",
@@ -2278,84 +642,6 @@
     }
    ]
   },
-  "2027-01-08-australian-poker-tour-summer-series-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/274",
-    "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-summer-series"
-   ],
-   "pages": [
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/274",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-summer-series",
-     "title": "Australian Poker Tour Summer Series / AUSTRALIANPOKERTOUR | 2027.01.08 - 2027.01.20",
-     "when": [
-      "2027-01-08~2027-01-20",
-      "2027-01-08~2027-01-20",
-      "2027-01-17~2027-02-04",
-      "2027-01-08~2027-01-10"
-     ],
-     "venue": [
-      "& Player Information Crown Melbourne sits on the Southbank of the Yarr",
-      ". The Australian Poker Tour offers VIP packages for the series, with a"
-     ],
-     "money": [
-      "atures 29 dealer-dealt tournaments plus satellites, with buy-ins from A$250 to A$5,000. The organiser lists more",
-      "The headline attraction is the Melbourne Champs Main Event , with an A$1,500 buy-in and an A$300,000 guarantee. ",
-      "formats. Key Event Dates Buy-in Guarantee The Opening Event January 8–10 A$1,000 A$100,000 Van's Vault January 1",
-      "on January 8 and 9, while the APT Mini Main offers five flights from A$400 with an A$100,000 guarantee. Live sat",
-      "ils The Melbourne Champs Main Event runs from January 13–17 , with an A$1,500 buy-in (A$1,300 to the prize pool ",
-      "Main Event, the November 2026 Sydney Champs, drew 219 entries and an A$284,700 prize pool; these figures come fr",
-      "in Event buy-in and guarantee? The Melbourne Champs Main Event has an A$1,500 buy-in and an A$300,000 guarantee,"
-     ]
-    }
-   ]
-  },
-  "2027-01-17-australian-poker-tour-high-roller-series-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://player.pokerasiamanager.com/en/tournament/275",
-    "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-high-roller-series"
-   ],
-   "pages": [
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/275",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    },
-    {
-     "u": "https://somuchpoker.com/events-calendar/australianpokertour/2027/australian-poker-tour-high-roller-series",
-     "title": "Australian Poker Tour High Roller Series / AUSTRALIANPOKERTOUR | 2027.01.17 - 2027.02.04",
-     "when": [
-      "2027-01-17~2027-02-04",
-      "2027-01-17~2027-02-04",
-      "2027-01-18~2027-01-20",
-      "2027-01-22~2027-01-26"
-     ],
-     "venue": [
-      ". Learn more about the tour on our Australian Poker Tour page . APT Hi",
-      "& Player Information Crown Melbourne , at 8 Whiteman Street in Southba"
-     ],
-     "money": [
-      "gh Roller Series, it features 10 High Roller events with buy-ins from A$5,000 to A$100,000 . The APT advertises ",
-      "ction, not a total festival guarantee. The headline attraction is the A$8,000 High Roller Main Event , which the",
-      "ller Main Event January 22–26 A$8,000 A$25,000 High Roller January 29–31 A$25,000 (A$24,000 + A$1,000 fee) A$100",
-      "00 High Roller is the only High Roller event with a guarantee, set at A$200,000. The A$25,000 one-day events run",
-      "is available in the Schedule tab on this page. Main Event Details The A$8,000 High Roller Main Event runs from J",
-      "evel 9 in each flight. The organisers estimate the prize pool at over A$2 million but have not announced a guara",
-      "he Main Event buy-in and guarantee? The High Roller Main Event has an A$8,000 buy-in and a guarantee that has no"
-     ]
-    }
-   ]
-  },
   "2027-01-22-fst-in-kitakyushu": {
    "at": "2026-12-23",
    "links": [
@@ -2615,34 +901,6 @@
     }
    ]
   },
-  "2027-02-13-grand-loyal-poker-championship-vii-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-vii-2027",
-    "https://player.pokerasiamanager.com/en/tournament/269"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-vii-2027",
-     "title": "Grand Loyal Poker Championship VII 2027 / GLPC | 2027.02.13 - 2027.02.23",
-     "when": [
-      "2027-02-13~2027-02-23",
-      "2027-02-13~2027-02-23"
-     ],
-     "venue": [
-      "Grand Loyal Poker Club"
-     ],
-     "money": []
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/269",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
   "2027-02-17-philippine-poker-tournament": {
    "at": "2026-12-23",
    "links": [
@@ -2718,45 +976,6 @@
       "は東京都のベルサール新宿グランド。 大会の説明をすべて読む 戦国ポーカーツアーは「もしも戦国時代にポーカーがあったら」をコンセプトにしたポー",
       "は2026年の秋の陣と同じ東京都のベルサール新宿グランド。 公式Xのプロフィールには大会の写真（flickr）とPlayers Pageへの"
      ],
-     "money": []
-    }
-   ]
-  },
-  "2027-02-24-apl-million-sydney-2027": {
-   "at": "2026-12-23",
-   "links": [
-    "https://somuchpoker.com/events-calendar/australian-poker-league/2027/apl-million-sydney-2027",
-    "https://player.pokerasiamanager.com/en/tournament/278"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/australian-poker-league/2027/apl-million-sydney-2027",
-     "title": "APL Million Sydney 2027 / AUSTRALIAN-POKER-LEAGUE | 2027.02.24 - 2027.03.15",
-     "when": [
-      "2027-02-24~2027-03-15",
-      "2027-02-24~2027-03-15",
-      "2027-02-24~2027-02-28",
-      "2027-03-01~2027-03-03"
-     ],
-     "venue": [
-      "network a route into the APL Million Sydney. Main Event Details The AP",
-      "& Player Information The Star Sydney is located at 20–80 Pyrmont Stree"
-     ],
-     "money": [
-      "atures 36 events, all of them dealer-dealt, with buy-ins ranging from AUD 350 to AUD 5,000 – see the full APL Mi",
-      "val-wide guarantee has been announced. The headline attraction is the AUD 1,500 APL Million Main Event, which ru",
-      "Roller March 6–7 AUD 2,500 APL Million Main Event February 28 – March 15 AUD 1,500 $5K Shot Clock Challenge Marc",
-      "AUD 5,000 Main Event satellites run throughout the series, including AUD 180 1-in-10 and AUD 350 1-in-5 formats,",
-      "lion Sydney. Main Event Details The APL Million Main Event carries an AUD 1,500 buy-in (AUD 1,300 + AUD 200). Pl",
-      ", the 2026 APL Million Main Event drew 3,614 entries and generated an AUD 4,698,200 prize pool. The 2026 APL Mil",
-      "he Main Event buy-in and guarantee? The APL Million Main Event has an AUD 1,500 buy-in (AUD 1,300 + AUD 200) and"
-     ]
-    },
-    {
-     "u": "https://player.pokerasiamanager.com/en/tournament/278",
-     "title": "PokerAsia Manager",
-     "when": [],
-     "venue": [],
      "money": []
     }
    ]
@@ -2891,6 +1110,535 @@
       "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
       "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
      ]
+    }
+   ]
+  },
+  "2027-04-07-metro-summer-event": {
+   "at": "2026-12-23",
+   "links": [
+    "https://metrocardclub.com/big-events/"
+   ],
+   "pages": [
+    {
+     "u": "https://metrocardclub.com/big-events/",
+     "title": "Big Events – Metro Card Club",
+     "when": [
+      "2026-11-11~2026-11-16",
+      "2026-12-09~2026-12-14",
+      "2027-01-04~2027-01-10",
+      "2027-02-17~2027-02-21"
+     ],
+     "venue": [
+      "Metro Card Club"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-06-16-metro-walk-to-a-million": {
+   "at": "2026-12-23",
+   "links": [
+    "https://metrocardclub.com/big-events/"
+   ],
+   "pages": [
+    {
+     "u": "https://metrocardclub.com/big-events/",
+     "title": "Big Events – Metro Card Club",
+     "when": [
+      "2026-11-11~2026-11-16",
+      "2026-12-09~2026-12-14",
+      "2027-01-04~2027-01-10",
+      "2027-02-17~2027-02-21"
+     ],
+     "venue": [
+      "Metro Card Club"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2026-12-22-wpt-warm-up": {
+   "at": "2026-12-23",
+   "links": [
+    "https://media.ctpclub.app/WPT2026前哨 (1).jpg"
+   ],
+   "pages": []
+  },
+  "2026-12-28-2026-rgps-golden-expedition-japan": {
+   "at": "2026-12-23",
+   "links": [
+    "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/"
+   ],
+   "pages": [
+    {
+     "u": "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/",
+     "title": "2026 RGPS Golden Expedition Japan | PokerNews",
+     "when": [
+      "2026-12-28~2026-12-30"
+     ],
+     "venue": [],
+     "money": []
+    }
+   ]
+  },
+  "2027-01-08-spt-u-30-学生ポ-カ-選手権-2026-winter": {
+   "at": "2026-12-23",
+   "links": [
+    "https://light-three.com/pokerevent/"
+   ],
+   "pages": [
+    {
+     "u": "https://light-three.com/pokerevent/",
+     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
+     "when": [
+      "2027-01-08~2027-01-11",
+      "2027-01-09~2027-01-11",
+      "2027-01-22~2027-01-24",
+      "2027-02-03~2027-02-07"
+     ],
+     "venue": [
+      "開催地",
+      "となります。 NIPPON SERIES 東京 2027 開催場所 開催地"
+     ],
+     "money": [
+      "メインDAY 1Aで使える10,000円分のバウチャーが付きます。 Main Event・Mini Main・Dark",
+      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
+      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
+     ]
+    }
+   ]
+  },
+  "2027-01-13-register-as-player": {
+   "at": "2026-12-23",
+   "links": [
+    "https://ctpclub.app/en/"
+   ],
+   "pages": [
+    {
+     "u": "https://ctpclub.app/en/",
+     "title": "Homepage | CTP",
+     "when": [
+      "2027-01-13~2027-02-01",
+      "2027-01-13~2027-02-01",
+      "2026-12-22~2026-12-27",
+      "2026-12-22~2026-12-27"
+     ],
+     "venue": [
+      "CTP Club"
+     ],
+     "money": [
+      "ll. View all tournaments CTP Keelung 新人菁英賽 2026-11-05 - 14:00 Buy-in: NT$550 Prize Pool NT$ 7,000 CTP Zhongli 中壢",
+      "000 CTP Kaohsiung 13/14 #1 - CTPKH 3400TLT 2026-11-19 - 15:30 Buy-in: NT$3,400 Prize Pool NT$ 42,000 CTP Kaohsiu",
+      "NT$ 6,000 CTP Kaohsiung 5/7 #1 - 3400TLT#3 2026-11-23 - 20:04 Buy-in: NT$3,400 Prize Pool NT$ 21,000 CTP Kaohsiu",
+      "NT$3,400 CTP Kaohsiung 5/6 #1 - 3400TLT#1 2026-11-23 - 23:07 Buy-in: NT$3,400 Prize Pool NT$ 18,000 CTP Keelung ",
+      "- 18:00 Buy-in: NT$1,000 CTP Keelung 週六競技夜 2026-11-28 - 18:00 Buy-in: NT$1,500 Prize Pool NT$ 40,000 CTP Kaohsiu",
+      "000 View all tournaments CTP Keelung 新人菁英賽 2026-11-05 - 14:00 Buy-in: NT$550 Prize Pool NT$ 7,000 CTP Zhongli 中壢",
+      "000 CTP Kaohsiung 13/14 #1 - CTPKH 3400TLT 2026-11-19 - 15:30 Buy-in: NT$3,400 Prize Pool NT$ 42,000 CTP Kaohsiu"
+     ]
+    }
+   ]
+  },
+  "2027-01-28-jopt-2027-sapporo-01": {
+   "at": "2026-12-23",
+   "links": [
+    "https://player.pokerasiamanager.com/en/tournament/272"
+   ],
+   "pages": [
+    {
+     "u": "https://player.pokerasiamanager.com/en/tournament/272",
+     "title": "PokerAsia Manager",
+     "when": [],
+     "venue": [],
+     "money": []
+    }
+   ]
+  },
+  "2027-02-10-spadie-osaka-4th": {
+   "at": "2026-12-23",
+   "links": [
+    "https://light-three.com/pokerevent/",
+    "https://pokerguild.jp/spadie/"
+   ],
+   "pages": [
+    {
+     "u": "https://light-three.com/pokerevent/",
+     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
+     "when": [
+      "2027-02-03~2027-02-07",
+      "2027-02-03~2027-02-07",
+      "2027-02-04~2027-02-07",
+      "2027-02-10~2027-02-14"
+     ],
+     "venue": [
+      "開催地",
+      "DAY 1"
+     ],
+     "money": [
+      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
+      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
+      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
+      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
+      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
+      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
+      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
+     ]
+    },
+    {
+     "u": "https://pokerguild.jp/spadie/",
+     "title": "HOME - SPADIE POKER LEAGUE",
+     "when": [
+      "2027-02-10~2027-02-14",
+      "2027-03-18~2027-03-22"
+     ],
+     "venue": [],
+     "money": []
+    }
+   ]
+  },
+  "2027-03-05-spt-final-2026": {
+   "at": "2026-12-23",
+   "links": [
+    "https://light-three.com/pokerevent/"
+   ],
+   "pages": [
+    {
+     "u": "https://light-three.com/pokerevent/",
+     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
+     "when": [
+      "2027-02-19~2027-02-23",
+      "2027-02-26~2027-02-28",
+      "2027-03-05~2027-03-06",
+      "2027-03-18~2027-03-22"
+     ],
+     "venue": [
+      "開催地",
+      "DAY 1"
+     ],
+     "money": [
+      "などで獲得したチケット ・オンラインDAY 1：JOPT Games(下記日程) 参加費 メイン： ・会場DAY 1：JOPTチケット3枚＋8,000円 ・各DAY 1初回、DAY 2・DAY 3開始時にドリンク代各1,00",
+      "イベント：ダイレクトバイイン 参加費 メイン：チケット2枚 本会場の施設利用料：未公表 店舗DAY 1（12月19日開催分）：別途施設利用料5,000円＋エントランス サイドイベント：0円〜（フリーロール初回無料） 本会場：",
+      "(土)〜2027.01.03(日) プライズ 未公表 参加方法 全トーナメント：チケット不要・ダイレクトバイイン 参加費 メインDAY 1：9,000円 メインDAY 2 FINAL：2,000円 サイドイベント：0円〜（フ",
+      "メイン／Mini Main：P1チケットで参加 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：チケット2枚または3枚＋5,000円 メインDAY 2：3,000円 メイン：各DAY 1・DAY 2・Fi",
+      "バイイン（現金） ・会場サテライト：開催予定 ・Heads-up Tournament［EC64］：公式XのDMで事前申込 参加費 メイン：40,000円 別途費用：未公表 1月7日の「Heads-up Tournament",
+      "・抽選100名 ・Poker Jam Championship：招待制 ・その他：各トーナメントの指定条件で参加 参加費 メインDAY 1：25,000円 サイドイベント：5,000円〜（無料・招待制を除く） 別途費用：未公",
+      "・店舗最強決定戦：参加店舗が選出した代表者 ・その他：ダイレクトバイイン／チケット／招待制 参加費 メイン：チケット2枚 サイドイベント：8,000円〜（チケット・招待制のトーナメントを除く） 追加費用：未公表 メインや「F"
+     ]
+    }
+   ]
+  },
+  "2027-03-08-metro-million-showdown": {
+   "at": "2026-12-23",
+   "links": [
+    "https://metrocardclub.com/big-events/"
+   ],
+   "pages": [
+    {
+     "u": "https://metrocardclub.com/big-events/",
+     "title": "Big Events – Metro Card Club",
+     "when": [
+      "2026-11-11~2026-11-16",
+      "2026-12-09~2026-12-14",
+      "2027-01-04~2027-01-10",
+      "2027-02-17~2027-02-21"
+     ],
+     "venue": [
+      "Metro Card Club"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-04-28-ゴ-ルデンウィ-クをまたぐ12日間": {
+   "at": "2026-12-23",
+   "links": [
+    "https://light-three.com/pokerevent/"
+   ],
+   "pages": [
+    {
+     "u": "https://light-three.com/pokerevent/",
+     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
+     "when": [
+      "2027-04-28~2027-05-09",
+      "2027-04-28~2027-05-09",
+      "2027-05-27~2027-05-30",
+      "2027-07-15~2027-07-19"
+     ],
+     "venue": [
+      "はベルサール高田馬場です。 JOPT 2027 Grand Final 開催場所 開催地",
+      "を確認する プレイヤーズガイドは未公表です JOPT 2027 Fukuoka #01 2026年夏に始まったJOPT福岡は、2027年に2"
+     ],
+     "money": [
+      "ーイベントへの出場を目指す 公式アプリです。 トライアルは基本無料ですが、サテライトステージ以降はSilver以上のサブスクリプション(月額980円〜)とエントリー用チケットが必要です。対象イベントや日程は、本文中のオンライ"
+     ]
+    }
+   ]
+  },
+  "2027-05-26-sigma-poker-tour-manila-2027": {
+   "at": "2026-12-23",
+   "links": [
+    "https://light-three.com/pokerevent-world-japan/"
+   ],
+   "pages": [
+    {
+     "u": "https://light-three.com/pokerevent-world-japan/",
+     "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
+     "when": [
+      "2027-05-09~2027-05-24",
+      "2027-05-26~2027-06-01",
+      "2027-05-26~2027-06-01",
+      "2027-05-26~2027-05-30"
+     ],
+     "venue": [
+      "開催地",
+      "、確定日程、メインの参加条件は未公表です。 AJPC SAMURAI CIRCUIT TAIPEI 2027 引用",
+      "Royal Poker Club",
+      "Metro Card Club"
+     ],
+     "money": [
+      "開催日程 2027.06.16(水)～06.21(月) 賞金総額 未公表 メインイベント総額 約1,252万円保証 メインイベント参加費 約15,000円 ※手数料込み 公式サイト 公式サイトはこちら▷ Metro Walk"
+     ]
+    }
+   ]
+  },
+  "2027-05-26-ajpc-samurai-circuit-taipei-2027": {
+   "at": "2026-12-23",
+   "links": [
+    "https://samurai.ajpc.jp/"
+   ],
+   "pages": [
+    {
+     "u": "https://samurai.ajpc.jp/",
+     "title": "AJPC SAMURAI CIRCUIT",
+     "when": [
+      "2026-05-11~2026-05-18"
+     ],
+     "venue": [],
+     "money": []
+    }
+   ]
+  },
+  "2027-07-15-asia-millions-super-circuit": {
+   "at": "2026-12-23",
+   "links": [
+    "https://light-three.com/pokerevent-world-japan/"
+   ],
+   "pages": [
+    {
+     "u": "https://light-three.com/pokerevent-world-japan/",
+     "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
+     "when": [
+      "2027-06-16~2027-06-21",
+      "2027-07-15~2027-07-26",
+      "2027-07-15~2027-07-26",
+      "2027-07-15~2027-07-19"
+     ],
+     "venue": [
+      "開催地",
+      "、各トーナメントの参加費・賞金保証は未公表です。 JOPT 2027 Tokyo #02 引用",
+      "Paradise City Casino",
+      "City Casino"
+     ],
+     "money": [
+      "ト 公式サイトはこちら▷ Metro Walk to a Millionは、Metro Card Clubの2月のPPTと同じく、 メイン約15,000円・約1,252万円保証 で案内されています。6月16日(水)～21日("
+     ]
+    }
+   ]
+  },
+  "2027-08-31-qpc-autumn-2027": {
+   "at": "2026-12-23",
+   "links": [
+    "https://player.pokerasiamanager.com/en/tournament/184"
+   ],
+   "pages": [
+    {
+     "u": "https://player.pokerasiamanager.com/en/tournament/184",
+     "title": "PokerAsia Manager",
+     "when": [],
+     "venue": [],
+     "money": []
+    }
+   ]
+  },
+  "2027-10-12-asia-millions-annual-championship": {
+   "at": "2026-12-23",
+   "links": [
+    "https://light-three.com/pokerevent-world-japan/"
+   ],
+   "pages": [
+    {
+     "u": "https://light-three.com/pokerevent-world-japan/",
+     "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
+     "when": [
+      "2027-10-12~2027-10-25",
+      "2026-10-12~2026-10-25",
+      "2027-10-27~2027-11-01",
+      "2027-11-12~2027-11-28"
+     ],
+     "venue": [
+      "は夏のTokyo #02と同じで、JR高田馬場駅から徒歩4分です。都内から通う場合も、遠方から滞在する場合も、移動時間を見込みやすい立地です",
+      "開催地",
+      "Asia Poker Arena",
+      "Red Space"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-10-27-ola-poker-tour-2027-taipei": {
+   "at": "2026-12-23",
+   "links": [
+    "https://jp.olapokertour.com/series/ola-poker-tour-2027-taipei/"
+   ],
+   "pages": [
+    {
+     "u": "https://jp.olapokertour.com/series/ola-poker-tour-2027-taipei/",
+     "title": "OLA Poker Tour | OLA POKER TOUR 2027 TAIPEI",
+     "when": [
+      "2027-10-27~2027-11-01",
+      "2027-10-27~2027-11-01"
+     ],
+     "venue": [
+      "Asia Poker Arena 連絡先 +886 2 2577 0051 住所 No. 80, Section 1, Jianguo N",
+      "Asia Poker Arena"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-12-30-asia-millions-high-roller-series": {
+   "at": "2026-12-23",
+   "links": [
+    "https://light-three.com/pokerevent-world-japan/"
+   ],
+   "pages": [
+    {
+     "u": "https://light-three.com/pokerevent-world-japan/",
+     "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
+     "when": [
+      "2026-12-12~2026-12-23",
+      "2027-12-30~2028-01-10",
+      "2027-12-30~2028-01-10",
+      "2027-12-30~2028-01-10"
+     ],
+     "venue": [
+      "開催地",
+      "と各トーナメントの参加費は未公表です。 JOPT 2028 Tokyo #01 引用"
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-01-18-battle-of-malta-heads-to-spain-barcelona-edition-2027-full-s": {
+   "at": "2026-12-23",
+   "links": [
+    "https://battleofmalta.com/battle-of-malta-news/2026/12/battle-of-malta-heads-to-spain-barcelona-edition-2027-full-schedule.html",
+    "https://www.pokernews.com/tours/battle-of-malta/2027-battle-of-malta-barcelona/"
+   ],
+   "pages": [
+    {
+     "u": "https://battleofmalta.com/battle-of-malta-news/2026/12/battle-of-malta-heads-to-spain-barcelona-edition-2027-full-schedule.html",
+     "title": "Battle of Malta | Barcelona Edition 2027 | Full Poker Schedule",
+     "when": [
+      "2027-01-18~2027-01-24",
+      "2027-01-18~2027-01-24",
+      "2027-01-21~2027-01-22",
+      "2027-01-23~2027-01-24"
+     ],
+     "venue": [
+      "Casino Barcelona, Spain Main Event"
+     ],
+     "money": [
+      "ether poker enthusiasts for an exciting start to the 2027 season. The €600 Main Event At the heart of the Barcel",
+      "stack. Main Event Satellites The festival schedule also includes five €100 Main Event satellites, taking place b",
+      "Dates: 18–24 January 2027 Venue: Casino Barcelona, Spain Main Event: €600 Main Event starting stack: 40,000 chip"
+     ]
+    },
+    {
+     "u": "https://www.pokernews.com/tours/battle-of-malta/2027-battle-of-malta-barcelona/",
+     "title": "2027 Battle of Malta Barcelona Edition | PokerNews",
+     "when": [
+      "2027-01-20~2027-01-24"
+     ],
+     "venue": [],
+     "money": [
+      "Nov 02, 2026 Event News Can Battle of Malta Break Another Record With €2M Guaranteed This Fall? 6 min read Oct 1",
+      "Jun 05, 2026 Events Event Status Date Industry Event Upcoming Jan 19, 2027 €600 Main Event Upcoming Jan 20-24, 2"
+     ]
+    }
+   ]
+  },
+  "2027-01-11-western-festival": {
+   "at": "2026-12-23",
+   "links": [
+    "https://meritpoker.com/tournament-calendar/"
+   ],
+   "pages": [
+    {
+     "u": "https://meritpoker.com/tournament-calendar/",
+     "title": "Tournament Calendar - Merit Poker",
+     "when": [],
+     "venue": [],
+     "money": []
+    }
+   ]
+  },
+  "2027-01-23-onyx-hrs": {
+   "at": "2026-12-23",
+   "links": [
+    "https://meritpoker.com/tournament-calendar/"
+   ],
+   "pages": [
+    {
+     "u": "https://meritpoker.com/tournament-calendar/",
+     "title": "Tournament Calendar - Merit Poker",
+     "when": [],
+     "venue": [],
+     "money": []
+    }
+   ]
+  },
+  "2027-03-17-merit-poker-series": {
+   "at": "2026-12-23",
+   "links": [
+    "https://meritpoker.com/tournament-calendar/"
+   ],
+   "pages": [
+    {
+     "u": "https://meritpoker.com/tournament-calendar/",
+     "title": "Tournament Calendar - Merit Poker",
+     "when": [],
+     "venue": [],
+     "money": []
+    }
+   ]
+  },
+  "2027-05-01-wsop": {
+   "at": "2026-12-23",
+   "links": [
+    "https://meritpoker.com/tournament-calendar/"
+   ],
+   "pages": [
+    {
+     "u": "https://meritpoker.com/tournament-calendar/",
+     "title": "Tournament Calendar - Merit Poker",
+     "when": [],
+     "venue": [],
+     "money": []
+    }
+   ]
+  },
+  "2027-09-15-merit-pokeer-classic": {
+   "at": "2026-12-23",
+   "links": [
+    "https://meritpoker.com/tournament-calendar/"
+   ],
+   "pages": [
+    {
+     "u": "https://meritpoker.com/tournament-calendar/",
+     "title": "Tournament Calendar - Merit Poker",
+     "when": [],
+     "venue": [],
+     "money": []
     }
    ]
   }

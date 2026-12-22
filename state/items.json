@@ -1,11 +1,11 @@
 [
  [
   "lightthree",
-  "【11.08～12.27】 ORCA WINTER SERIES 2026",
+  "ORCA WINTER SERIES 2026",
   "2026-11-08",
   "2026-12-27",
   "한국",
-  "https://apislive.com/tournaments/orca01/"
+  "https://light-three.com/korea-poker-event/"
  ],
  [
   "hpt",
@@ -177,7 +177,7 @@
  ],
  [
   "pubfelt",
-  "이번 주",
+  "마지막 갱신",
   "2026-12-21",
   "2026-12-27",
   "한국",
@@ -248,6 +248,14 @@
   "https://acepokerleague.com/"
  ],
  [
+  "lightthree",
+  "APL WINTER GAMES 2026",
+  "2026-12-23",
+  "2026-12-27",
+  "한국",
+  "https://light-three.com/korea-poker-event/"
+ ],
+ [
   "apl",
   "APL WINTER GAMES 2026",
   "2026-12-23",
@@ -294,14 +302,6 @@
   "2026-12-27",
   "한국",
   "https://pubfelt.com/event/apl-winter-2026/"
- ],
- [
-  "lightthree",
-  "【12.23～12.27】 APL WINTER GAMES 2026",
-  "2026-12-23",
-  "2026-12-27",
-  "한국",
-  "https://acepokerleague.com/event/?series_id=32"
  ],
  [
   "somuchpoker",
@@ -584,6 +584,14 @@
   "https://light-three.com/pokerevent-world-japan/"
  ],
  [
+  "lightthree",
+  "KPC Poker Series January 2027",
+  "2027-01-02",
+  "2027-01-13",
+  "한국",
+  "https://light-three.com/korea-poker-event/"
+ ],
+ [
   "bluffcatch",
   "Special Event : WPT Prime Taiwan",
   "2027-01-02",
@@ -646,14 +654,6 @@
   "2027-01-13",
   "한국",
   "https://light-three.com/korea-poker-event/"
- ],
- [
-  "lightthree",
-  "【2027.01.02～01.13】 KPC Poker Series January 2027",
-  "2027-01-02",
-  "2027-01-13",
-  "한국",
-  "https://www.kpclive.com/ja-JP/schedule?date=2027-01-02"
  ],
  [
   "aps",
@@ -1417,11 +1417,27 @@
  ],
  [
   "lightthree",
+  "APT Jeju Classic 2027",
+  "2027-01-22",
+  "2027-01-31",
+  "한국",
+  "https://light-three.com/korea-poker-event/"
+ ],
+ [
+  "lightthree",
   "ASPT KOREA 2027",
   "2027-01-22",
   "2027-01-31",
   "한국",
   "https://light-three.com/pokerevent-world-japan/"
+ ],
+ [
+  "lightthree",
+  "ASPT KOREA 2027",
+  "2027-01-22",
+  "2027-01-31",
+  "한국",
+  "https://light-three.com/korea-poker-event/"
  ],
  [
   "aspt",
@@ -1592,14 +1608,6 @@
   "https://www.worldpokertour.com/event/main-tour-wpt-seminole-hard-rock-poker-showdown-championship-season-2027"
  ],
  [
-  "lightthree",
-  "【2027.01.22～01.31】 ASPT KOREA 2027",
-  "2027-01-22",
-  "2027-01-31",
-  "한국",
-  "https://aspt.world/events/aspt-korea-2027/#schedule"
- ],
- [
   "holdemmaster",
   "マニラ Super Series 25",
   "2027-01-22",
@@ -1704,14 +1712,6 @@
   "https://mypokertrips.com/korea/hangame-hpt-7"
  ],
  [
-  "pubfelt",
-  "2027년 1월 홀덤 대회 일정",
-  "2027-01-28",
-  "2027-01-31",
-  "한국",
-  "https://pubfelt.com/events/2027-01/"
- ],
- [
   "hpt",
   "EVENT SCHEDULE",
   "2027-01-28",
@@ -1750,6 +1750,14 @@
   "2027-02-08",
   "미국",
   "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-january-2027/"
+ ],
+ [
+  "pubfelt",
+  "에 있다.",
+  "2027-01-28",
+  "2027-01-31",
+  "한국",
+  "https://pubfelt.com/events/2027-01/"
  ],
  [
   "pubfelt",
@@ -2377,25 +2385,9 @@
  ],
  [
   "lightthree",
-  "【2027.01.22～01.31】 APT Jeju Classic 2027",
+  "Triton ONE Jeju 2027",
   "2027-02-25",
   "2027-03-07",
-  "한국",
-  "https://light-three.com/korea-poker-event/"
- ],
- [
-  "lightthree",
-  "【2027.02.25～03.07】 Triton ONE Jeju 2027",
-  "2027-02-25",
-  "2027-03-07",
-  "한국",
-  "https://tritonpokerseries.com/en-US/news/headlines/two-familiar-favorites-and-a-mystery-new-location-as-triton-reveals-2027-schedule"
- ],
- [
-  "lightthree",
-  "まとめ｜ 韓国のポーカー大会を選ぶときは",
-  "2027-02-25",
-  "2027-03-20",
   "한국",
   "https://light-three.com/korea-poker-event/"
  ],
@@ -2406,6 +2398,14 @@
   "2027-02-28",
   "한국",
   "https://samurai.ajpc.jp/"
+ ],
+ [
+  "lightthree",
+  "AJPC Samurai Circuit Busan 2027",
+  "2027-02-26",
+  "2027-02-28",
+  "한국",
+  "https://light-three.com/korea-poker-event/"
  ],
  [
   "nippon",
@@ -2528,6 +2528,14 @@
   "https://light-three.com/pokerevent-world-japan/"
  ],
  [
+  "lightthree",
+  "Infinity Poker Incheon 2027",
+  "2027-03-05",
+  "2027-03-14",
+  "한국",
+  "https://light-three.com/korea-poker-event/"
+ ],
+ [
   "infip",
   "Infinity Poker Incheon 2027",
   "2027-03-05",
@@ -2566,14 +2574,6 @@
   "2027-03-06",
   "일본",
   "https://light-three.com/pokerevent/"
- ],
- [
-  "lightthree",
-  "【2027.02.26～02.28】 AJPC Samurai Circuit Busan 2027",
-  "2027-03-05",
-  "2027-03-14",
-  "한국",
-  "https://light-three.com/korea-poker-event/"
  ],
  [
   "triton",
@@ -2625,19 +2625,11 @@
  ],
  [
   "lightthree",
-  "【2027.03.05～03.14】 Infinity Poker Incheon 2027",
+  "Triton Super High Roller Series Jeju 2027",
   "2027-03-07",
   "2027-03-20",
   "한국",
   "https://light-three.com/korea-poker-event/"
- ],
- [
-  "lightthree",
-  "【2027.03.07～03.20】 Triton Super High Roller Series Jeju 2027",
-  "2027-03-07",
-  "2027-03-20",
-  "한국",
-  "https://tritonpokerseries.com/en-US/news/headlines/two-familiar-favorites-and-a-mystery-new-location-as-triton-reveals-2027-schedule"
  ],
  [
   "metro",
@@ -2822,6 +2814,14 @@
   "2027-03-22",
   "한국",
   "https://mpj-portal.jp/pps/"
+ ],
+ [
+  "lightthree",
+  "PARADISE CITY POKER SERIES supported by m season 6",
+  "2027-03-18",
+  "2027-03-22",
+  "한국",
+  "https://light-three.com/korea-poker-event/"
  ],
  [
   "pokerroute",
@@ -3057,7 +3057,7 @@
  ],
  [
   "lightthree",
-  "【2027年4月開催予定】 APL JEJU 2027",
+  "AJPC Samurai Circuit Incheon 2027（4月）",
   "2027-04-16",
   "2027-04-25",
   "한국",
@@ -3616,28 +3616,20 @@
   "https://light-three.com/pokerevent-world-japan/"
  ],
  [
-  "apt",
-  "Incheon, South Korea 2027",
-  "2027-08-11",
-  "2027-08-22",
-  "한국",
-  "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2027"
- ],
- [
   "lightthree",
-  "【2027.04.16～04.25】 AJPC Samurai Circuit Incheon 2027（4月）",
+  "APT Incheon 2027",
   "2027-08-11",
   "2027-08-22",
   "한국",
   "https://light-three.com/korea-poker-event/"
  ],
  [
-  "lightthree",
-  "【2027.08.11～08.22】 APT Incheon 2027",
+  "apt",
+  "Incheon, South Korea 2027",
   "2027-08-11",
   "2027-08-22",
   "한국",
-  "https://www.theasianpokertour.com/ja/series/apt-incheon-south-korea-2027/events"
+  "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2027"
  ],
  [
   "somuchpoker",
@@ -3761,11 +3753,11 @@
  ],
  [
   "lightthree",
-  "【2027.08.27～09.05】 AJPC Samurai Circuit Incheon 2027（8月）",
+  "AJPC Samurai Circuit Incheon 2027（8月）",
   "2027-08-27",
   "2027-09-05",
   "한국",
-  "https://samurai.ajpc.jp/"
+  "https://light-three.com/korea-poker-event/"
  ],
  [
   "pokerasiamanager",
@@ -3976,20 +3968,20 @@
   "https://www.theasianpokertour.com/"
  ],
  [
+  "lightthree",
+  "APT Jeju 2027",
+  "2027-10-01",
+  "2027-10-10",
+  "한국",
+  "https://light-three.com/korea-poker-event/"
+ ],
+ [
   "apt",
   "Jeju, South Korea 2027",
   "2027-10-01",
   "2027-10-10",
   "한국",
   "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2027"
- ],
- [
-  "lightthree",
-  "【2027年9月開催予定】 APL SEOUL 2027",
-  "2027-10-01",
-  "2027-10-10",
-  "한국",
-  "https://light-three.com/korea-poker-event/"
  ],
  [
   "jopt",
@@ -4249,11 +4241,11 @@
  ],
  [
   "lightthree",
-  "【2027.12.03～12.12】 AJPC Samurai Circuit Incheon 2027（12月）",
+  "AJPC Samurai Circuit Incheon 2027（12月）",
   "2027-12-03",
   "2027-12-12",
   "한국",
-  "https://samurai.ajpc.jp/"
+  "https://light-three.com/korea-poker-event/"
  ],
  [
   "somuchpoker",
