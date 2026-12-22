@@ -316,10 +316,13 @@
   "name": "Grand Loyal Poker Championship",
   "aliases": [
    "grand loyal",
-   "glpc"
+   "glpc",
+   "그랜드 로열"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://grandloyal.vn/",
+  "schedule": "https://grandloyal.vn/series"
  },
  {
   "id": "thefestival",
@@ -467,10 +470,12 @@
   "id": "auspt",
   "name": "Australian Poker Tour",
   "aliases": [
-   "australian poker tour"
+   "australian poker tour",
+   "오스트레일리안 포커 투어"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://australianpokertour.com.au/"
  },
  {
   "id": "ola",
@@ -627,10 +632,12 @@
   "name": "Australian Poker League",
   "aliases": [
    "apl million",
-   "australian poker league"
+   "australian poker league",
+   "apl 밀리언"
   ],
   "tour": "ETC",
-  "region": "AS"
+  "region": "AS",
+  "official": "https://www.playapl.com/"
  },
  {
   "id": "sigma",

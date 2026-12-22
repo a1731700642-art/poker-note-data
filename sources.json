@@ -574,6 +574,32 @@
   ]
  },
  {
+  "id": "glpc",
+  "name": "Grand Loyal Poker Club(하노이)",
+  "role": "official",
+  "where": "Hanoi, Vietnam",
+  "series": "glpc",
+  "watch": [
+   {
+    "u": "https://grandloyal.vn/series",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "auspt",
+  "name": "Australian Poker Tour",
+  "role": "official",
+  "where": "Australia",
+  "series": "auspt",
+  "watch": [
+   {
+    "u": "https://australianpokertour.com.au/",
+    "min": 2
+   }
+  ]
+ },
+ {
   "id": "metro",
   "name": "Metro Card Club(필리핀)",
   "role": "official",

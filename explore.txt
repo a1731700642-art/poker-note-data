@@ -1,24 +1,6 @@
 # 새 자료처를 등록하기 전에 여기 적어 올리면 reports/explore.json 에 읽히는지 나온다
-https://www.australianpokertour.com.au/ find=2027|melbourne
-https://australianpokertour.com/ find=2027|melbourne
-https://www.apl.com.au/ find=2027|million
-https://www.playapl.com/ find=2027|million
-https://www.aussiemillions.com/ find=2027
-https://aussiemillions.com/ find=2027
-https://www.crownmelbourne.com.au/casino/poker find=2027|aussie
-https://www.crownpoker.com.au/aussie-millions find=2027
-https://asiamillions.com/ find=2027
-https://asiamillionspoker.com/ find=2027
-https://www.sigmapokertour.com/ find=2027|manila
-https://centerpointpokerclub.com/ find=2027
-https://cpm.vn/ find=2027
-https://grandloyalpoker.com/ find=2027
-https://grandloyal.vn/ find=2027
-https://royalpokertour.com/ find=2027
-https://www.royalpokertour.vn/ find=2027
-https://somuchpoker.com/events-calendar/tour/grand-loyal-poker-championship find=official|website
-https://somuchpoker.com/events-calendar/tour/royal-poker-tour find=official|website
-https://somuchpoker.com/events-calendar/tour/australian-poker-tour find=official|website
-https://somuchpoker.com/events-calendar/aptau/2027/australian-poker-tour-melbourne-2027 find=official|website
-
-# 다시 보기 1
+https://grandloyal.vn/series find=2027
+https://www.playapl.com/news/2027-apl-poker-calendar find=million|2027|star|sydney
+https://www.playapl.com/major-events find=million|2027
+https://www.crownmelbourne.com.au/casino find=aussie_millions
+https://www.crownmelbourne.com.au/casino/poker/aussie-millions find=2027
