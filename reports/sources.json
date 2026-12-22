@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 03:47:14+09:00",
+ "at": "2026-12-23 03:59:36+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -46,7 +46,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 6837
+   "best": 6700
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -214,7 +214,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 48
+   "best": 47
   },
   {
    "u": "https://light-three.com/pokerevent-world-japan/",
@@ -228,7 +228,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 71
+   "best": 69
   },
   {
    "u": "https://light-three.com/korea-poker-event/",
@@ -242,7 +242,7 @@
    "role": "list",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 13
+   "best": 12
   },
   {
    "u": "https://www.pokernews.com/live-reporting/upcoming.htm",
@@ -251,7 +251,7 @@
    "n": 16,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 7694,
+   "text": 8863,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
@@ -410,7 +410,7 @@
    "role": "official",
    "checked": "2026-12-23",
    "lastOk": "2026-12-23",
-   "best": 1911
+   "best": 1872
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -848,6 +848,54 @@
    "best": 4
   },
   {
+   "u": "https://grandloyal.vn/series",
+   "how": "auto",
+   "ok": true,
+   "n": 12,
+   "st": 200,
+   "title": "Grand Loyal",
+   "text": 1775,
+   "why": "",
+   "by": "글",
+   "id": "glpc",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 12
+  },
+  {
+   "u": "https://australianpokertour.com.au/",
+   "how": "auto",
+   "ok": true,
+   "n": 19,
+   "st": 200,
+   "title": "Australian Poker Tour",
+   "text": 20712,
+   "why": "",
+   "by": "글+화면",
+   "id": "auspt",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 19
+  },
+  {
+   "u": "https://www.playapl.com/news/2027-apl-poker-calendar",
+   "how": "auto",
+   "ok": true,
+   "n": 4,
+   "st": 200,
+   "title": "Your 2027 APL Poker Calendar Starts Here! ♠️",
+   "text": 3072,
+   "why": "",
+   "by": "글",
+   "id": "auleague",
+   "role": "official",
+   "checked": "2026-12-23",
+   "lastOk": "2026-12-23",
+   "best": 4
+  },
+  {
    "u": "https://metrocardclub.com/big-events/",
    "how": "auto",
    "ok": true,
@@ -870,7 +918,7 @@
    "n": 18,
    "st": 200,
    "title": "Tournament Calendar - Merit Poker",
-   "text": 11350,
+   "text": 11347,
    "why": "",
    "by": "글",
    "id": "meritpoker",

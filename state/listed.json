@@ -233,7 +233,8 @@
  },
  "australian-poker-tour-melbourne-2027-01": {
   "somuchpoker": "2026-12-23",
-  "pokerasiamanager": "2026-12-23"
+  "pokerasiamanager": "2026-12-23",
+  "auspt": "2026-12-23"
  },
  "poker-dream-27-sri-lanka-2027": {
   "somuchpoker": "2026-12-23",
@@ -294,7 +295,8 @@
  },
  "apl-million-sydney-2027": {
   "somuchpoker": "2026-12-23",
-  "pokerasiamanager": "2026-12-23"
+  "pokerasiamanager": "2026-12-23",
+  "auleague": "2026-12-23"
  },
  "rdpt-taiwan-2027": {
   "somuchpoker": "2026-12-23",
@@ -444,7 +446,8 @@
  },
  "aussie-millions-2027": {
   "bluffcatch": "2026-12-23",
-  "lightthree": "2026-12-23"
+  "lightthree": "2026-12-23",
+  "auspt": "2026-12-23"
  },
  "ajpc-busan-2027-02": {
   "lightthree": "2026-12-23"
@@ -571,5 +574,24 @@
  },
  "diamond-poker-series-batumi-2027": {
   "dps": "2026-12-23"
+ },
+ "australian-poker-tour-melbourne-2027-04": {
+  "bluffcatch": "2026-12-23",
+  "auspt": "2026-12-23"
+ },
+ "australian-poker-tour-adelaide-2027-02": {
+  "auspt": "2026-12-23"
+ },
+ "australian-poker-tour-sydney-2027-03": {
+  "auspt": "2026-12-23"
+ },
+ "aplpt-queensland-2027-01": {
+  "auleague": "2026-12-23"
+ },
+ "apl600-sydney-2027-01": {
+  "auleague": "2026-12-23"
+ },
+ "apl600-gold-coast-2027-05": {
+  "auleague": "2026-12-23"
  }
 }
