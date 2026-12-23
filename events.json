@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23",
- "note": "추가 101 · 수정 18 · 삭제 0",
+ "updated": "2026-12-24",
+ "note": "추가 0 · 수정 2 · 삭제 0 · 신고 처리 0건",
  "linksAt": "2026-12-24",
  "events": [
   {
@@ -306,26 +306,27 @@
    "name": "런굿 포커 시리즈 재팬 2026",
    "tour": "ETC",
    "organizer": "RunGood Poker Series",
-   "venue": "",
-   "city": "",
+   "venue": "벨살 다카다노바바",
+   "city": "도쿄",
    "country": "일본",
    "start": "2026-12-28",
    "end": "2026-12-30",
    "buyin": "콜로서스 ¥15,000",
    "prize": "",
-   "entry": "장소와 참가 방법은 출처에서 확인",
-   "url": "https://rungood.com/",
-   "source": "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/",
+   "entry": "JOPT 2027 도쿄 #01의 이벤트 #58로 열립니다. Day 1 플라이트 5개(12/28~30), Day 2는 12/30. 등록 방법은 JOPT 공식 플레이어 가이드에서 확인",
+   "url": "https://events.japanopenpoker.com/jopt-2027-tokyo-01",
+   "source": "https://www.pokernews.com/news/2026/12/rungood-poker-series-returns-to-japan-for-year-end-colossus-53015.htm",
    "sourceName": "PokerNews",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "korea": false,
+   "note": "JOPT 2027 도쿄 #01 안에서 열리는 대회입니다. 보장 상금은 발표된 것이 없고, 우승자에게 RGPS 챔피언 반지를 줍니다.",
    "mainName": "콜로서스",
    "mainBuyin": 15000,
    "cur": "JPY",
    "en": "2026 RGPS Golden Expedition Japan",
    "series": "rgps",
    "id": "rgps-japan-2026-12",
-   "urlKind": "home",
+   "urlKind": "event",
    "linkAt": "2026-12-24"
   },
   {
@@ -749,13 +750,13 @@
    "country": "일본",
    "start": "2027-01-09",
    "end": "2027-01-11",
-   "buyin": "",
-   "prize": "",
+   "buyin": "메인 이벤트(#5 NLH) 참가비 25,000(공식 일정표 표기, 단위 표기 없음)",
+   "prize": "메인 이벤트 상금 5,000,000(공식 일정표 표기. 보장 여부는 적혀 있지 않습니다)",
    "entry": "참가 방법은 공식 페이지에서 확인",
    "url": "https://nippon-series.jp/event-nippon-series-tokyo-2027",
    "source": "https://nippon-series.jp/event-nippon-series-tokyo-2027",
    "sourceName": "NIPPON SERIES 공식",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "korea": false,
    "en": "NIPPON SERIES TOKYO 2027",
    "series": "nippon",
@@ -1699,7 +1700,7 @@
    "buyin": "",
    "prize": "",
    "entry": "세부 일정 발표 전",
-   "url": "https://grandloyal.vn/series",
+   "url": "",
    "source": "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-vii-2027",
    "sourceName": "SoMuchPoker",
    "checked": "2026-12-23",
@@ -1707,8 +1708,7 @@
    "en": "Grand Loyal Poker Championship VII 2027",
    "series": "glpc",
    "id": "grand-loyal-7-2027",
-   "urlKind": "schedule",
-   "linkAt": "2026-12-23"
+   "urlKind": ""
   },
   {
    "name": "윈 밀리언스 2027",
@@ -2745,7 +2745,7 @@
    "buyin": "",
    "prize": "",
    "entry": "세부 일정 발표 전",
-   "url": "https://grandloyal.vn/series",
+   "url": "",
    "source": "https://somuchpoker.com/poker-calendar/2027",
    "sourceName": "SoMuchPoker",
    "checked": "2026-12-23",
@@ -2753,8 +2753,7 @@
    "en": "Grand Loyal Poker Championship VIII 2027",
    "series": "glpc",
    "id": "grand-loyal-8-2027",
-   "urlKind": "schedule",
-   "linkAt": "2026-12-23"
+   "urlKind": ""
   },
   {
    "name": "AJPC 사무라이 서킷 타이베이 2027",
@@ -3128,7 +3127,7 @@
    "buyin": "",
    "prize": "",
    "entry": "세부 일정 발표 전",
-   "url": "https://grandloyal.vn/series",
+   "url": "",
    "source": "https://somuchpoker.com/poker-calendar/2027",
    "sourceName": "SoMuchPoker",
    "checked": "2026-12-23",
@@ -3136,8 +3135,7 @@
    "en": "Grand Loyal Poker Championship IX 2027",
    "series": "glpc",
    "id": "grand-loyal-9-2027",
-   "urlKind": "schedule",
-   "linkAt": "2026-12-23"
+   "urlKind": ""
   },
   {
    "name": "Infinity Poker Manila 2027",
@@ -3451,7 +3449,7 @@
    "buyin": "",
    "prize": "",
    "entry": "세부 일정 발표 전",
-   "url": "https://grandloyal.vn/series",
+   "url": "",
    "source": "https://somuchpoker.com/poker-calendar/2027",
    "sourceName": "SoMuchPoker",
    "checked": "2026-12-23",
@@ -3459,8 +3457,7 @@
    "en": "Grand Loyal Poker Championship X Ultimate Showdown 2027",
    "series": "glpc",
    "id": "grand-loyal-10-2027",
-   "urlKind": "schedule",
-   "linkAt": "2026-12-23"
+   "urlKind": ""
   },
   {
    "name": "APT Championship 2027",

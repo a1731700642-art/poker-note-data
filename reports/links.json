@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24 01:58:25+09:00",
+ "at": "2026-12-24 05:40:58+09:00",
  "count": {
   "ok": 160,
   "robots": 2,
@@ -10,7 +10,7 @@
   {
    "u": "https://grandloyal.vn/series",
    "state": "gone",
-   "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
+   "why": "다른 사이트로 넘어감(google.com)",
    "final": "https://www.google.com/",
    "bad": 1,
    "lastOk": "2026-12-23",

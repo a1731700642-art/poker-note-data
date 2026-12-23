@@ -1,11 +1,16 @@
 {
- "at": "2026-12-24 02:00:58+09:00",
+ "at": "2026-12-24 05:41:04+09:00",
  "ok": true,
- "from": "2026-12-23",
- "stamp": "20261223070716",
+ "from": "2026-12-24",
+ "stamp": "20261224054040",
  "errors": [],
  "fixed": [],
- "dropped": [],
+ "dropped": [
+  "grand-loyal-7-2027: 연결 뺌(다른 사이트로 넘어감(google.com)) https://grandloyal.vn/series",
+  "grand-loyal-8-2027: 연결 뺌(다른 사이트로 넘어감(google.com)) https://grandloyal.vn/series",
+  "grand-loyal-9-2027: 연결 뺌(다른 사이트로 넘어감(google.com)) https://grandloyal.vn/series",
+  "grand-loyal-10-2027: 연결 뺌(다른 사이트로 넘어감(google.com)) https://grandloyal.vn/series"
+ ],
  "warn": [],
  "auto": [
   "merit-western-2027-01: 참가비와 보장 상금을 채움 보장 상금이 가장 큰 이벤트 $5,500 · 1/17 시작 · 가장 큰 이벤트 $300만 개런티",

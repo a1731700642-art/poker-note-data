@@ -2550,9 +2550,9 @@
  },
  "https://grandloyal.vn/series": {
   "state": "gone",
-  "why": "대회 페이지가 없어지고 첫 화면으로 넘어감",
+  "why": "다른 사이트로 넘어감(google.com)",
   "st": 200,
-  "at": "2026-12-24 01:58:25+09:00",
+  "at": "2026-12-24 05:40:58+09:00",
   "title": "Google",
   "final": "https://www.google.com/",
   "lastOk": "2026-12-23",
@@ -2738,6 +2738,22 @@
   "about": {
    "wynn-millions-2027": [
     0.33,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.pokernews.com/news/2026/12/rungood-poker-series-returns-to-japan-for-year-end-colossus-53015.htm": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-24 05:40:58+09:00",
+  "title": "2026 RGPS Golden Expedition Japan Colossus Preview | PokerNews",
+  "lastOk": "2026-12-24",
+  "bad": 0,
+  "about": {
+   "rgps-japan-2026-12": [
+    0.5,
     "match",
     true
    ]
