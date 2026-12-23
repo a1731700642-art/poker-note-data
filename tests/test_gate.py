@@ -46,4 +46,5 @@ V = {"k1": {"do": "skip", "title": "FST in KITAKYUSHU", "start": "2027-01-22"}, 
 c = lambda t, s: {"key": "z", "title": t, "start": s}
 chk("이름이 조금 달라진 후보", M.closed(c("FST KITAKYUSHU", "2027-01-22"), V, "2026-12-23")); chk("날짜가 다르면 다른 후보", not M.closed(c("FST KITAKYUSHU", "2027-03-22"), V, "2026-12-23")); chk("같은 날의 다른 대회", not M.closed(c("WSOP Circuit - Deerfoot Inn", "2027-01-06"), V, "2026-12-23"))
 chk("나중에 보기로 한 날이 되면 다시 나옴", M.closed(c("WSOP Circuit Choctaw Durant", "2027-01-06"), V, "2026-12-23") and not M.closed(c("WSOP Circuit Choctaw Durant", "2027-01-06"), V, "2027-01-02"))
+for a, b in [("대회 공지에서 참가하기", "대회 공지 보기"), ("피망 공지에서 참가 방법 보기", "피망 공지 보기"), ("지금 등록", "대회 안내 보기"), ("러너포커 앱 받기", "러너포커 앱 받기"), ("Google Play에서 쇼다운 홀덤 찾기", "Google Play에서 쇼다운 홀덤 찾기")]: chk("참가를 이끄는 말은 안내하는 말로: " + a, P.calm(a) == b, P.calm(a))
 shutil.rmtree(tmp); print("관문 시험:", "모두 통과" if not bad else f"{bad}건 틀림"); sys.exit(1 if bad else 0)

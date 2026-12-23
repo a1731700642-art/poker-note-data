@@ -42,6 +42,12 @@ def valid(e, today):
         if isinstance(v, str) and re.search(r"<[a-z/!]", v, re.I): return f"{k} 에 태그가 들어 있음"
     return ""
 
+# 대회에 참가하라고 이끄는 말은 단추에 쓰지 않는다(구글 플레이 정책). 그렇게 적혀 와도 안내하는 말로 바꿔 내보낸다. 앱(calendar.html)의 calm 과 같은 규칙이다
+def calm(t):
+    if not re.search(r"(참가|등록|접수|신청) ?(하기|하러|하세요|방법)|지금 ?(참가|등록|신청)", t): return t
+    m = re.match(r".{0,24}?(공지|안내|홈페이지|페이지)", t); return (m.group(0) if m else "대회 안내") + " 보기"
+
+
 def main():
     dry = "--dry" in sys.argv          # 시험: 앱이 읽는 파일은 그대로 두고 reports/preview.json 에만 쓴다
     inc = C.load("incoming/events.json"); old = C.load("events.json", {"events": []}); today = C.today(); td = str(today); state = C.load("state/links.json", {}) or {}; OK, NO = registry(); ser = {s["id"]: s for s in M.series()}
@@ -111,7 +117,7 @@ def main():
             v, why = link(l.get("u"), e, hand)
             if not v: rep["dropped"].append(f"{e['id']}: '{l.get('t')}' 뺌({why}) {l.get('u')}"); continue
             if C.norm(v) in seen: continue
-            seen.add(C.norm(v)); ls.append({"t": str(l["t"])[:40], "u": v})
+            seen.add(C.norm(v)); ls.append({"t": calm(str(l["t"])[:40]), "u": v})
         if ls: e["links"] = ls[:4]
         else: e.pop("links", None)
         if e.get("source"):
