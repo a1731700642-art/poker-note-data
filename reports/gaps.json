@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 06:51:56+09:00",
+ "at": "2026-12-24 01:58:24+09:00",
  "history": 663,
  "gaps": [
   {
@@ -43,6 +43,17 @@
     }
    ],
    "page": "https://somuchpoker.com/events-calendar/lapt/2026/les-a-poker-tour-december-2026"
+  },
+  {
+   "key": "next-pfgt",
+   "tour": "PFGT x 피망 쇼다운 홀덤 챔피언스 리그",
+   "series": [
+    "pfgt"
+   ],
+   "why": "다음 대회가 일정에 없음",
+   "kr": true,
+   "last": [],
+   "page": "https://kphf.co.kr/tournament-series"
   },
   {
    "key": "next-tlpt",
@@ -630,6 +641,24 @@
     }
    ],
    "page": "https://somuchpoker.com/events-calendar/gop/2026/the-coiled-path-gop-phnom-penh-2026"
+  },
+  {
+   "key": "year-gop-2026-08",
+   "tour": "gop",
+   "series": [
+    "gop"
+   ],
+   "why": "작년 8월에 필리핀에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "The Arena of Champions - GOP Manila 2026",
+     "start": "2026-08-21",
+     "end": "2026-08-30",
+     "country": "필리핀"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/gop/2026/the-arena-of-champions-gop-manila-2026"
   },
   {
    "key": "year-pd-2026-04",

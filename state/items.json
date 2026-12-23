@@ -8,14 +8,6 @@
   "https://light-three.com/korea-poker-event/"
  ],
  [
-  "cardplayer-cal",
-  "2026 Deepstack Extravaganza IV",
-  "2026-11-16",
-  "2026-12-23",
-  "미국",
-  "https://www.cardplayer.com/poker-tournaments/1753168-2026-deepstack-extravaganza-iv"
- ],
- [
   "hpt",
   "Events",
   "2026-11-30",
@@ -56,60 +48,12 @@
   "https://wpl.winjoygame.com/holdem-masters-10"
  ],
  [
-  "somuchpoker",
-  "QPC Winter 2026",
-  "2026-12-12",
-  "2026-12-23",
-  "베트남",
-  "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
- ],
- [
-  "somuchpoker",
-  "QPC Winter 2026",
-  "2026-12-12",
-  "2026-12-23",
-  "베트남",
-  "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
- ],
- [
-  "pokerasiamanager",
-  "QPC Winter 2026",
-  "2026-12-12",
-  "2026-12-23",
-  "베트남",
-  "https://player.pokerasiamanager.com/en/tournament/173"
- ],
- [
-  "qpc",
-  "QPC Winter 2026",
-  "2026-12-12",
-  "2026-12-23",
-  "베트남",
-  "https://quadspoker.vn/ko/series/qpc-winter-2026"
- ],
- [
-  "somuchpoker",
-  "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-  "2026-12-12",
-  "2026-12-23",
-  "베트남",
-  "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
- ],
- [
   "pubfelt",
   "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
   "2026-12-13",
   "2026-12-28",
   "한국",
   "https://pubfelt.com/event/pfgt-cl-2026/"
- ],
- [
-  "mypokertrips",
-  "CANCELLED] The Olympus Return – GOP Jeju 2026",
-  "2026-12-14",
-  "2026-12-23",
-  "한국",
-  "https://mypokertrips.com/korea/the-olympus-return-gop-jeju-2026-12-14-12-23"
  ],
  [
   "somuchpoker",
@@ -134,6 +78,14 @@
   "2026-12-24",
   "중국",
   "https://player.pokerasiamanager.com/en/tournament/266"
+ ],
+ [
+  "lightthree",
+  "CPG Masters 2026",
+  "2026-12-18",
+  "2026-12-24",
+  "중국",
+  "https://light-three.com/pokerevent-world-japan/"
  ],
  [
   "somuchpoker",
@@ -416,14 +368,6 @@
   "https://pokerroute.app/events/lfes-2026-12"
  ],
  [
-  "pokerroute",
-  "LFES POKER TOURNAMENT 2026",
-  "2026-12-25",
-  "2026-12-27",
-  "일본",
-  "https://pokerroute.app/events/lfes-2026-12"
- ],
- [
   "cardplayer-cal",
   "2026 Chips & Cheer Holiday Poker Festival",
   "2026-12-26",
@@ -496,14 +440,6 @@
   "https://pokerroute.app/events/i-love-poker-2026-12"
  ],
  [
-  "pokerroute",
-  "I LOVE POKER 2026.12",
-  "2026-12-26",
-  "2027-01-03",
-  "일본",
-  "https://pokerroute.app/events/i-love-poker-2026-12"
- ],
- [
   "lightthree",
   "I LOVE POKER（らぶぽ）",
   "2026-12-26",
@@ -542,14 +478,6 @@
   "2026-12-30",
   "일본",
   "https://www.rungood.com/pages/events"
- ],
- [
-  "pokerroute",
-  "ポーカー戦国乱世 天下布武 by P1 CIRCUIT",
-  "2026-12-29",
-  "2027-01-03",
-  "일본",
-  "https://pokerroute.app/events/p1-circuit-nagoya-2026-12"
  ],
  [
   "pokerroute",
@@ -749,7 +677,7 @@
   "2027-01-02",
   "2027-01-11",
   "대만",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://www.worldpokertour.com/"
  ],
  [
   "ctp",
@@ -805,7 +733,7 @@
   "2027-01-03",
   "2027-01-14",
   "베트남",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://www.facebook.com/centerpoint.pokerclub"
  ],
  [
   "wsop",
@@ -950,14 +878,6 @@
   "2027-01-11",
   "일본",
   "https://light-three.com/pokerevent/"
- ],
- [
-  "pokerroute",
-  "OST 2027.1",
-  "2027-01-07",
-  "2027-01-11",
-  "일본",
-  "https://pokerroute.app/events/ost-2027-01"
  ],
  [
   "pokerroute",
@@ -1168,14 +1088,6 @@
   "https://pokerroute.app/events/nippon-series-tokyo-2027"
  ],
  [
-  "pokerroute",
-  "NIPPON SERIES TOKYO 2027",
-  "2027-01-09",
-  "2027-01-11",
-  "일본",
-  "https://pokerroute.app/events/nippon-series-tokyo-2027"
- ],
- [
   "nippon",
   "NIPPON SERIES TOKYO 2027",
   "2027-01-09",
@@ -1272,6 +1184,14 @@
   "https://www.cardplayer.com/poker-tournaments/1772645-2027-deepstack-showdown-i"
  ],
  [
+  "pokernews-cal",
+  "2027 Merit Poker Western Series",
+  "2027-01-11",
+  "2027-01-22",
+  "키프로스",
+  "https://www.pokernews.com/tours/merit-poker/2027-merit-poker-western-series/"
+ ],
+ [
   "cardplayer-cal",
   "2027 Merit Poker Western Series",
   "2027-01-11",
@@ -1365,7 +1285,7 @@
   "2027-01-11",
   "2027-01-17",
   "스리랑카",
-  "https://light-three.com/pokerdream/"
+  "https://www.poker-dream.com/en/tournaments/874c3b8f-df87-4fbc-88e9-cf9fe73ff460"
  ],
  [
   "wynn",
@@ -1390,6 +1310,14 @@
   "2027-01-24",
   "미국",
   "https://www.wynnlasvegas.com/casino/poker"
+ ],
+ [
+  "pokernews-cal",
+  "$3,500 Merit Poker Cup",
+  "2027-01-12",
+  "2027-01-15",
+  "키프로스",
+  "https://www.pokernews.com/live-reporting/upcoming.htm"
  ],
  [
   "cardplayer-cal",
@@ -1485,7 +1413,7 @@
   "2027-01-12",
   "2027-01-27",
   "",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://www.worldpokertour.com/event/main-tour-wpt-seminole-hard-rock-poker-showdown-championship-season-2027"
  ],
  [
   "bluffcatch",
@@ -1533,7 +1461,7 @@
   "2027-01-13",
   "2027-02-01",
   "대만",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://ctpclub.app/ja/festivals/taiwan-millions-tournament-21"
  ],
  [
   "ctp",
@@ -1629,7 +1557,7 @@
   "2027-01-14",
   "2027-03-07",
   "",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://www.worldpokertour.com/"
  ],
  [
   "wsop",
@@ -1656,6 +1584,14 @@
   "https://www.wsop.com/tournaments/wsop-circuit-thunder-valley-january-2027/"
  ],
  [
+  "pokernews-cal",
+  "$7,500 High Roller",
+  "2027-01-15",
+  "2027-01-17",
+  "",
+  "https://www.pokernews.com/live-reporting/upcoming.htm"
+ ],
+ [
   "lightthree",
   "APS X FULPOT CHAMPIONSHIP Season 3",
   "2027-01-15",
@@ -1678,6 +1614,14 @@
   "2027-01-17",
   "한국",
   "https://mypokertrips.com/korea/pokerlife-fullpot-poker-x-aps-championship-2027-01-15"
+ ],
+ [
+  "pokernews-cal",
+  "$5,500 Main Event",
+  "2027-01-17",
+  "2027-01-22",
+  "",
+  "https://www.pokernews.com/live-reporting/upcoming.htm"
  ],
  [
   "somuchpoker",
@@ -1718,6 +1662,14 @@
   "2027-01-24",
   "프랑스",
   "https://www.cardplayer.com/poker-tournaments/1800687-2027-european-championship-of-poker"
+ ],
+ [
+  "lightthree",
+  "Battle of Malta Barcelona 2027",
+  "2027-01-18",
+  "2027-01-24",
+  "몰타",
+  "https://light-three.com/pokerevent-world-japan/"
  ],
  [
   "bom",
@@ -1973,7 +1925,7 @@
   "2027-01-22",
   "2027-01-31",
   "한국",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://www.theasianpokertour.com/"
  ],
  [
   "lightthree",
@@ -1989,7 +1941,7 @@
   "2027-01-22",
   "2027-01-31",
   "한국",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://aspt.world/events/aspt-korea-2027/"
  ],
  [
   "lightthree",
@@ -2072,14 +2024,6 @@
   "https://pokerroute.app/events/fst-kitakyushu-2027"
  ],
  [
-  "pokerroute",
-  "FST KITAKYUSHU",
-  "2027-01-22",
-  "2027-01-24",
-  "일본",
-  "https://pokerroute.app/events/fst-kitakyushu-2027"
- ],
- [
   "lightthree",
   "FST in KITAKYUSHU",
   "2027-01-22",
@@ -2128,6 +2072,14 @@
   "https://player.pokerasiamanager.com/en/tournament/188"
  ],
  [
+  "lightthree",
+  "Manila Super Series 25",
+  "2027-01-22",
+  "2027-01-31",
+  "필리핀",
+  "https://light-three.com/pokerevent-world-japan/"
+ ],
+ [
   "appt",
   "Manila Super Series 25",
   "2027-01-22",
@@ -2142,14 +2094,6 @@
   "2027-01-22",
   "미국",
   "https://www.pgt.com/schedule"
- ],
- [
-  "bsop",
-  "Próximas etapas",
-  "2027-01-22",
-  "2027-01-30",
-  "브라질",
-  "https://bsop.com.br/summer/"
  ],
  [
   "wpt",
@@ -2608,14 +2552,6 @@
   "https://pokerroute.app/events/amateras-invitation-2027"
  ],
  [
-  "pokerroute",
-  "AMATERAS INVITATION 2027",
-  "2027-02-03",
-  "2027-02-07",
-  "일본",
-  "https://pokerroute.app/events/amateras-invitation-2027"
- ],
- [
   "lightthree",
   "AMATERAS INVITATION／AMATERAS Season2",
   "2027-02-03",
@@ -2638,22 +2574,6 @@
   "2027-02-07",
   "일본",
   "https://pokerroute.app/events/amateras-season2-2027"
- ],
- [
-  "pokerroute",
-  "AMATERAS Season2",
-  "2027-02-03",
-  "2027-02-07",
-  "일본",
-  "https://pokerroute.app/events/amateras-season2-2027"
- ],
- [
-  "pokerroute",
-  "WOLF SERIES of POKER 2027 #01",
-  "2027-02-03",
-  "2027-02-07",
-  "일본",
-  "https://pokerroute.app/events/wolf-series-of-poker-2027-01"
  ],
  [
   "pokerroute",
@@ -2696,36 +2616,12 @@
   "https://pokerroute.app/events/spadie-fukuoka-2027"
  ],
  [
-  "pokerroute",
-  "SPADIE FUKUOKA 2nd",
-  "2027-02-04",
-  "2027-02-07",
-  "일본",
-  "https://pokerroute.app/events/spadie-fukuoka-2027"
- ],
- [
   "lightthree",
   "SPADIE FUKUOKA 2nd",
   "2027-02-04",
   "2027-02-07",
   "일본",
   "https://light-three.com/pokerevent/"
- ],
- [
-  "lightthree",
-  "SPADIE FUKUOKA 2nd",
-  "2027-02-04",
-  "2027-02-07",
-  "일본",
-  "https://light-three.com/pokerevent/"
- ],
- [
-  "lightthree",
-  "SPADIE FUKUOKA 2nd",
-  "2027-02-04",
-  "2027-02-07",
-  "일본",
-  "https://pokerguild.jp/spadie/"
  ],
  [
   "cardplayer-cal",
@@ -2829,7 +2725,7 @@
   "2027-02-09",
   "2027-02-20",
   "프랑스",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://www.pokerstarslive.com/ept/paris/"
  ],
  [
   "pokerstarslive",
@@ -2944,14 +2840,6 @@
   "https://pokerroute.app/events/xpt-yamaguchi-2027"
  ],
  [
-  "pokerroute",
-  "XPT -YAMAGUCHI- 3rd",
-  "2027-02-11",
-  "2027-02-14",
-  "일본",
-  "https://pokerroute.app/events/xpt-yamaguchi-2027"
- ],
- [
   "lightthree",
   "XPT -YAMAGUCHI- 3rd",
   "2027-02-11",
@@ -3005,7 +2893,7 @@
   "2027-02-12",
   "2027-02-22",
   "대만",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://godsofpoker.com/news/gop-taipei-2027"
  ],
  [
   "gop",
@@ -3174,14 +3062,6 @@
   "2027-02-23",
   "일본",
   "https://light-three.com/pokerevent/"
- ],
- [
-  "pokerroute",
-  "戦国ポーカーツアー2027 -春の陣",
-  "2027-02-19",
-  "2027-02-23",
-  "일본",
-  "https://pokerroute.app/events/sengoku-poker-tour-2027-spring"
  ],
  [
   "pokerroute",
@@ -3448,14 +3328,6 @@
   "https://pokerroute.app/events/nippon-series-go-utsunomiya-2027"
  ],
  [
-  "pokerroute",
-  "GO by NIPPON SERIES 宇都宮",
-  "2027-02-26",
-  "2027-02-28",
-  "일본",
-  "https://pokerroute.app/events/nippon-series-go-utsunomiya-2027"
- ],
- [
   "lightthree",
   "GO by NIPPON SERIES 宇都宮",
   "2027-02-26",
@@ -3509,7 +3381,7 @@
   "2027-02-27",
   "2027-03-07",
   "대만",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://playreddragon.com/"
  ],
  [
   "somuchpoker",
@@ -3621,7 +3493,7 @@
   "2027-03-05",
   "2027-03-14",
   "한국",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://infinitypoker.co/editions/incheon"
  ],
  [
   "lightthree",
@@ -3824,14 +3696,6 @@
   "https://www.cardplayer.com/poker-tournaments/1775200-2027-irish-open"
  ],
  [
-  "pokerroute",
-  "2027 Osaka #01",
-  "2027-03-18",
-  "2027-03-22",
-  "일본",
-  "https://pokerroute.app/events/jopt-2027-osaka-01"
- ],
- [
   "jopt",
   "2027 Osaka #01",
   "2027-03-18",
@@ -3968,22 +3832,6 @@
   "https://light-three.com/korea-poker-event/"
  ],
  [
-  "bsop",
-  "Próximas etapas",
-  "2027-03-18",
-  "2027-03-24",
-  "브라질",
-  "https://bsop.com.br/proximas-etapas/"
- ],
- [
-  "pokerroute",
-  "SPADIE POKER LEAGUE TOKYO 44th",
-  "2027-03-18",
-  "2027-03-22",
-  "일본",
-  "https://pokerroute.app/events/spadie-poker-league-tokyo-44th"
- ],
- [
   "pokerroute",
   "SPADIE POKER LEAGUE TOKYO 44th",
   "2027-03-18",
@@ -4030,14 +3878,6 @@
   "2027-03-24",
   "브라질",
   "https://bsop.com.br/proximas-etapas/"
- ],
- [
-  "pokerroute",
-  "FST6.0",
-  "2027-03-19",
-  "2027-03-22",
-  "일본",
-  "https://pokerroute.app/events/fst-6-0"
  ],
  [
   "pokerroute",
@@ -4112,44 +3952,52 @@
   "https://www.wsop.com/tournaments/2027-wsop-europe/"
  ],
  [
-  "somuchpoker",
-  "WSOPE 2027 Prague",
+  "bluffcatch",
+  "WSOP Europe 2027",
   "2027-03-22",
   "2027-04-05",
   "체코",
-  "https://somuchpoker.com/events-calendar/wsope/2027/wsope-2027-prague"
- ],
- [
-  "somuchpoker",
-  "WSOPE 2027 Prague",
-  "2027-03-22",
-  "2027-04-05",
-  "체코",
-  "https://somuchpoker.com/events-calendar/wsope/2027/wsope-2027-prague"
- ],
- [
-  "cardplayer-cal",
-  "2027 Spring Poker Palooza",
-  "2027-03-26",
-  "2027-04-04",
-  "",
-  "https://www.cardplayer.com/poker-tournaments/1741450-2027-spring-poker-palooza"
- ],
- [
-  "cardplayer-cal",
-  "2027 Spring Poker Palooza",
-  "2027-03-26",
-  "2027-04-04",
-  "",
-  "https://www.cardplayer.com/poker-tournaments/1741450-2027-spring-poker-palooza"
+  "https://www.bluffcatch.com/article/2191"
  ],
  [
   "lightthree",
   "WSOP Europe 2027",
+  "2027-03-22",
+  "2027-04-05",
+  "체코",
+  "https://x.com/WSOP/status/2133833062299615677"
+ ],
+ [
+  "somuchpoker",
+  "WSOPE 2027 Prague",
+  "2027-03-22",
+  "2027-04-05",
+  "체코",
+  "https://somuchpoker.com/events-calendar/wsope/2027/wsope-2027-prague"
+ ],
+ [
+  "somuchpoker",
+  "WSOPE 2027 Prague",
+  "2027-03-22",
+  "2027-04-05",
+  "체코",
+  "https://somuchpoker.com/events-calendar/wsope/2027/wsope-2027-prague"
+ ],
+ [
+  "cardplayer-cal",
+  "2027 Spring Poker Palooza",
   "2027-03-26",
-  "2027-04-01",
+  "2027-04-04",
   "",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://www.cardplayer.com/poker-tournaments/1741450-2027-spring-poker-palooza"
+ ],
+ [
+  "cardplayer-cal",
+  "2027 Spring Poker Palooza",
+  "2027-03-26",
+  "2027-04-04",
+  "",
+  "https://www.cardplayer.com/poker-tournaments/1741450-2027-spring-poker-palooza"
  ],
  [
   "somuchpoker",
@@ -4292,8 +4140,8 @@
   "Aussie Millions Poker Championship 2027",
   "2027-04-08",
   "2027-04-24",
-  "",
-  "https://light-three.com/pokerevent-world-japan/"
+  "호주",
+  "https://www.crownmelbourne.com.au/casino/offers/aussie-millions"
  ],
  [
   "auspt",
@@ -4342,6 +4190,14 @@
   "2027-04-25",
   "한국",
   "https://light-three.com/korea-poker-event/"
+ ],
+ [
+  "lightthree",
+  "OLA POKER TOUR 2027 BRATISLAVA",
+  "2027-04-19",
+  "2027-04-26",
+  "슬로바키아",
+  "https://olapokertour.com/series/ola-poker-tour-2027-bratislava/"
  ],
  [
   "ola",
@@ -4429,7 +4285,7 @@
   "2027-04-21",
   "2027-05-03",
   "대만",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://www.theasianpokertour.com/"
  ],
  [
   "pokerstarslive",
@@ -4848,14 +4704,6 @@
   "https://light-three.com/pokerevent-world-japan/"
  ],
  [
-  "pokerroute",
-  "2027 Fukuoka #01",
-  "2027-05-27",
-  "2027-05-30",
-  "일본",
-  "https://pokerroute.app/events/jopt-2027-fukuoka-01"
- ],
- [
   "jopt",
   "2027 Fukuoka #01",
   "2027-05-27",
@@ -4960,14 +4808,6 @@
   "https://www.instagram.com/royalpoker.hn/"
  ],
  [
-  "thefestival",
-  "The Festival Rozvadov 2027 - The Festival",
-  "2027-06-08",
-  "2027-06-14",
-  "체코",
-  "https://www.thefestival.com/the-festival-series-rozvadov-2027"
- ],
- [
   "metro",
   "Metro Walk to a Million",
   "2027-06-16",
@@ -5057,14 +4897,6 @@
  ],
  [
   "bsop",
-  "Próximas etapas",
-  "2027-07-20",
-  "2027-07-29",
-  "브라질",
-  "https://bsop.com.br/proximas-etapas/"
- ],
- [
-  "bsop",
   "São Paulo - SP",
   "2027-07-20",
   "2027-07-29",
@@ -5125,7 +4957,7 @@
   "2027-08-11",
   "2027-08-22",
   "한국",
-  "https://light-three.com/pokerevent-world-japan/"
+  "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2027/events"
  ],
  [
   "lightthree",
@@ -5430,14 +5262,6 @@
   "2027-09-12",
   "일본",
   "https://japanopenpoker.com/events/"
- ],
- [
-  "thefestival",
-  "The Festival Malta 2027 - The Festival",
-  "2027-09-13",
-  "2027-09-19",
-  "몰타",
-  "https://www.thefestival.com/the-festival-series-malta-2027"
  ],
  [
   "rgps",
@@ -5809,14 +5633,6 @@
  ],
  [
   "bsop",
-  "Próximas etapas",
-  "2027-11-12",
-  "2027-11-27",
-  "브라질",
-  "https://bsop.com.br/proximas-etapas/"
- ],
- [
-  "bsop",
   "São Paulo - SP",
   "2027-11-12",
   "2027-11-27",
@@ -5870,14 +5686,6 @@
   "2027-11-21",
   "일본",
   "https://japanopenpoker.com/events/"
- ],
- [
-  "thefestival",
-  "The Festival Tallinn 2027 - The Festival",
-  "2027-11-19",
-  "2027-11-28",
-  "에스토니아",
-  "https://www.thefestival.com/the-festival-series-tallinn-2027"
  ],
  [
   "pokernews-cal",

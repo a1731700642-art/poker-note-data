@@ -1,814 +1,7 @@
 {
- "at": "2026-12-23 06:49:57+09:00",
- "known": 156,
- "new": [
-  {
-   "key": "2027-01-20-2027-playlive-melbourne-millions",
-   "title": "2027 PlayLive Melbourne Millions",
-   "start": "2027-01-20",
-   "end": "2027-02-09",
-   "country": "호주",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2"
-   ],
-   "official": false,
-   "days": 21,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 PlayLive Melbourne Millions",
-     "s": "2027-01-20",
-     "e": "2027-02-09",
-     "c": "호주",
-     "u": "https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2"
-    },
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 PlayLive Melbourne Millions",
-     "s": "2027-01-20",
-     "e": "2027-02-09",
-     "c": "호주",
-     "u": "https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2"
-    }
-   ],
-   "tier": 1,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "AUD",
-    "buy": 2500,
-    "gtd": 1000000,
-    "usd": 661600,
-    "day": "2027-01-23",
-    "days": 18
-   }
-  },
-  {
-   "key": "2027-01-14-2027-gukpt-london",
-   "title": "2027 GUKPT – London",
-   "start": "2027-01-14",
-   "end": "2027-01-24",
-   "country": "영국",
-   "region": "WW",
-   "series": [
-    "gukpt"
-   ],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1776893-2027-gukpt-london"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 GUKPT – London",
-     "s": "2027-01-14",
-     "e": "2027-01-24",
-     "c": "영국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1776893-2027-gukpt-london"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "GBP",
-    "buy": 1500,
-    "gtd": 300000,
-    "usd": 386600,
-    "day": "2027-01-21",
-    "days": 4
-   }
-  },
-  {
-   "key": "2027-01-22-2027-unibet-open-aix-en-provence",
-   "title": "2027 Unibet Open – Aix-en-Provence",
-   "start": "2027-01-22",
-   "end": "2027-01-31",
-   "country": "프랑스",
-   "region": "WW",
-   "series": [
-    "unibet"
-   ],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1800688-2027-unibet-open-aix-en-provence"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Unibet Open – Aix-en-Provence",
-     "s": "2027-01-22",
-     "e": "2027-01-31",
-     "c": "프랑스",
-     "u": "https://www.cardplayer.com/poker-tournaments/1800688-2027-unibet-open-aix-en-provence"
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "key": "2027-02-01-2027-pgt-mixed-games-festival",
-   "title": "2027 PGT Mixed Games Festival",
-   "start": "2027-02-01",
-   "end": "2027-02-10",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "pgt"
-   ],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival"
-   ],
-   "official": false,
-   "days": 10,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 PGT Mixed Games Festival",
-     "s": "2027-02-01",
-     "e": "2027-02-10",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival"
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "key": "2027-02-04-2027-gukpt-manchester",
-   "title": "2027 GUKPT – Manchester",
-   "start": "2027-02-04",
-   "end": "2027-02-14",
-   "country": "영국",
-   "region": "WW",
-   "series": [
-    "gukpt"
-   ],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1776897-2027-gukpt-manchester"
-   ],
-   "official": false,
-   "days": 11,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 GUKPT – Manchester",
-     "s": "2027-02-04",
-     "e": "2027-02-14",
-     "c": "영국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1776897-2027-gukpt-manchester"
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "key": "2027-02-15-2027-wynn-millions",
-   "title": "2027 Wynn Millions",
-   "start": "2027-02-15",
-   "end": "2027-03-21",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "wynn"
-   ],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions"
-   ],
-   "official": false,
-   "days": 35,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Wynn Millions",
-     "s": "2027-02-15",
-     "e": "2027-03-21",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions"
-    },
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Wynn Millions",
-     "s": "2027-02-15",
-     "e": "2027-03-21",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions"
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "key": "2027-03-09-2027-mspt-south-bend",
-   "title": "2027 MSPT – South Bend",
-   "start": "2027-03-09",
-   "end": "2027-03-14",
-   "country": "",
-   "region": "",
-   "series": [
-    "mspt"
-   ],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1741441-2027-mspt-south-bend"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 MSPT – South Bend",
-     "s": "2027-03-09",
-     "e": "2027-03-14",
-     "c": "",
-     "u": "https://www.cardplayer.com/poker-tournaments/1741441-2027-mspt-south-bend"
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "key": "2027-03-16-2027-mspt-riverside",
-   "title": "2027 MSPT – Riverside",
-   "start": "2027-03-16",
-   "end": "2027-03-21",
-   "country": "",
-   "region": "",
-   "series": [
-    "mspt"
-   ],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1741442-2027-mspt-riverside"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 MSPT – Riverside",
-     "s": "2027-03-16",
-     "e": "2027-03-21",
-     "c": "",
-     "u": "https://www.cardplayer.com/poker-tournaments/1741442-2027-mspt-riverside"
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "key": "2027-03-31-2027-mspt-larchwood",
-   "title": "2027 MSPT – Larchwood",
-   "start": "2027-03-31",
-   "end": "2027-04-04",
-   "country": "",
-   "region": "",
-   "series": [
-    "mspt"
-   ],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 MSPT – Larchwood",
-     "s": "2027-03-31",
-     "e": "2027-04-04",
-     "c": "",
-     "u": "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood"
-    },
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 MSPT – Larchwood",
-     "s": "2027-03-31",
-     "e": "2027-04-04",
-     "c": "",
-     "u": "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood"
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "key": "2027-04-27-2027-mspt-milwaukee",
-   "title": "2027 MSPT – Milwaukee",
-   "start": "2027-04-27",
-   "end": "2027-05-02",
-   "country": "미국",
-   "region": "WW",
-   "series": [
-    "mspt"
-   ],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee"
-   ],
-   "official": false,
-   "days": 6,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 MSPT – Milwaukee",
-     "s": "2027-04-27",
-     "e": "2027-05-02",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee"
-    },
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 MSPT – Milwaukee",
-     "s": "2027-04-27",
-     "e": "2027-05-02",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee"
-    }
-   ],
-   "tier": 2
-  },
-  {
-   "key": "2026-11-16-2026-deepstack-extravaganza-iv",
-   "title": "2026 Deepstack Extravaganza IV",
-   "start": "2026-11-16",
-   "end": "2026-12-23",
-   "country": "미국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1753168-2026-deepstack-extravaganza-iv"
-   ],
-   "official": false,
-   "days": 38,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2026 Deepstack Extravaganza IV",
-     "s": "2026-11-16",
-     "e": "2026-12-23",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1753168-2026-deepstack-extravaganza-iv"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em PokerAtlas Title",
-    "cur": "USD",
-    "buy": 2200,
-    "gtd": 1000000,
-    "usd": 1000000,
-    "day": "2026-12-12",
-    "days": 3
-   }
-  },
-  {
-   "key": "2026-12-26-2026-the-gardens-winter-series",
-   "title": "2026 The Gardens Winter Series",
-   "start": "2026-12-26",
-   "end": "2027-01-11",
-   "country": "",
-   "region": "",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series"
-   ],
-   "official": false,
-   "days": 17,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2026 The Gardens Winter Series",
-     "s": "2026-12-26",
-     "e": "2027-01-11",
-     "c": "",
-     "u": "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series"
-    },
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2026 The Gardens Winter Series",
-     "s": "2026-12-26",
-     "e": "2027-01-11",
-     "c": "",
-     "u": "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "USD",
-    "buy": 1100,
-    "gtd": 500000,
-    "usd": 500000,
-    "day": "2027-01-06",
-    "days": 6
-   }
-  },
-  {
-   "key": "2026-12-26-2027-trailblazer-tour-poker-houston",
-   "title": "2027 Trailblazer Tour Poker – Houston",
-   "start": "2026-12-26",
-   "end": "2027-01-11",
-   "country": "미국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston"
-   ],
-   "official": false,
-   "days": 17,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Trailblazer Tour Poker – Houston",
-     "s": "2026-12-26",
-     "e": "2027-01-11",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston"
-    },
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Trailblazer Tour Poker – Houston",
-     "s": "2026-12-26",
-     "e": "2027-01-11",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "USD",
-    "buy": 800,
-    "gtd": 500000,
-    "usd": 500000,
-    "day": "2027-01-06",
-    "days": 6
-   }
-  },
-  {
-   "key": "2027-01-01-epm-euro-poker-million-3million",
-   "title": "EPM Euro Poker Million €3Million",
-   "start": "2027-01-01",
-   "end": "2027-01-11",
-   "country": "체코",
-   "region": "WW",
-   "series": [
-    "kings"
-   ],
-   "sources": [
-    "cardplayer-cal",
-    "kings"
-   ],
-   "links": [
-    "https://www.kings-resort.com/poker/festival/epm-euro-poker-million-3million-301",
-    "https://www.cardplayer.com/poker-tournaments/1800685-2027-euro-poker-million"
-   ],
-   "official": true,
-   "days": 11,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "kings",
-     "role": "official",
-     "ser": "kings",
-     "low": true,
-     "t": "EPM Euro Poker Million €3Million",
-     "s": "2027-01-01",
-     "e": "2027-01-11",
-     "c": "체코",
-     "u": "https://www.kings-resort.com/poker/festival/epm-euro-poker-million-3million-301"
-    },
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Euro Poker Million",
-     "s": "2027-01-01",
-     "e": "2027-01-13",
-     "c": "체코",
-     "u": "https://www.cardplayer.com/poker-tournaments/1800685-2027-euro-poker-million"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "EUR",
-    "buy": 590,
-    "gtd": 3000000,
-    "usd": 3203390,
-    "day": "2027-01-01",
-    "days": 13
-   }
-  },
-  {
-   "key": "2027-01-02-2027-uncork-champagne-series",
-   "title": "2027 Uncork Champagne Series",
-   "start": "2027-01-02",
-   "end": "2027-01-10",
-   "country": "",
-   "region": "",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1777151-2027-uncork-champagne-series"
-   ],
-   "official": false,
-   "days": 9,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Uncork Champagne Series",
-     "s": "2027-01-02",
-     "e": "2027-01-10",
-     "c": "",
-     "u": "https://www.cardplayer.com/poker-tournaments/1777151-2027-uncork-champagne-series"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "USD",
-    "buy": 600,
-    "gtd": 500000,
-    "usd": 500000,
-    "day": "2027-01-07",
-    "days": 4
-   }
-  },
-  {
-   "key": "2027-01-06-2027-borgata-winter-open",
-   "title": "2027 Borgata Winter Open",
-   "start": "2027-01-06",
-   "end": "2027-01-21",
-   "country": "미국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1788000-2027-borgata-winter-open"
-   ],
-   "official": false,
-   "days": 16,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Borgata Winter Open",
-     "s": "2027-01-06",
-     "e": "2027-01-21",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1788000-2027-borgata-winter-open"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "USD",
-    "buy": 3500,
-    "gtd": 1500000,
-    "usd": 1500000,
-    "day": "2027-01-16",
-    "days": 5
-   }
-  },
-  {
-   "key": "2027-01-06-2027-the-heater-series",
-   "title": "2027 The Heater Series",
-   "start": "2027-01-06",
-   "end": "2027-01-18",
-   "country": "미국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1776886-2027-the-heater-series"
-   ],
-   "official": false,
-   "days": 13,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 The Heater Series",
-     "s": "2027-01-06",
-     "e": "2027-01-18",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1776886-2027-the-heater-series"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "USD",
-    "buy": 1200,
-    "gtd": 2000000,
-    "usd": 2000000,
-    "day": "2027-01-14",
-    "days": 5
-   }
-  },
-  {
-   "key": "2027-01-12-2027-mid-atlantic-poker-open",
-   "title": "2027 Mid-Atlantic Poker Open",
-   "start": "2027-01-12",
-   "end": "2027-01-25",
-   "country": "",
-   "region": "",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1783483-2027-mid-atlantic-poker-open"
-   ],
-   "official": false,
-   "days": 14,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Mid-Atlantic Poker Open",
-     "s": "2027-01-12",
-     "e": "2027-01-25",
-     "c": "",
-     "u": "https://www.cardplayer.com/poker-tournaments/1783483-2027-mid-atlantic-poker-open"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "USD",
-    "buy": 1700,
-    "gtd": 500000,
-    "usd": 500000,
-    "day": "2027-01-21",
-    "days": 4
-   }
-  },
-  {
-   "key": "2027-01-12-2027-ohio-poker-state-championship",
-   "title": "2027 Ohio Poker State Championship",
-   "start": "2027-01-12",
-   "end": "2027-01-24",
-   "country": "미국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1760079-2027-ohio-poker-state-championship"
-   ],
-   "official": false,
-   "days": 13,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2027 Ohio Poker State Championship",
-     "s": "2027-01-12",
-     "e": "2027-01-24",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1760079-2027-ohio-poker-state-championship"
-    }
-   ],
-   "tier": 2,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "USD",
-    "buy": 1110,
-    "gtd": 500000,
-    "usd": 500000,
-    "day": "2027-01-21",
-    "days": 4
-   }
-  }
- ],
+ "at": "2026-12-24 01:57:05+09:00",
+ "known": 158,
+ "new": [],
  "moved": [],
  "lost": [],
  "local": [
@@ -1065,6 +258,110 @@
    "tier": 3
   },
   {
+   "key": "2026-12-26-2026-the-gardens-winter-series",
+   "title": "2026 The Gardens Winter Series",
+   "start": "2026-12-26",
+   "end": "2027-01-11",
+   "country": "",
+   "region": "",
+   "series": [],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series"
+   ],
+   "official": false,
+   "days": 17,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2026 The Gardens Winter Series",
+     "s": "2026-12-26",
+     "e": "2027-01-11",
+     "c": "",
+     "u": "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series"
+    },
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2026 The Gardens Winter Series",
+     "s": "2026-12-26",
+     "e": "2027-01-11",
+     "c": "",
+     "u": "https://www.cardplayer.com/poker-tournaments/1776891-2026-the-gardens-winter-series"
+    }
+   ],
+   "tier": 3,
+   "top": {
+    "name": "No-Limit Hold'em",
+    "cur": "USD",
+    "buy": 1100,
+    "gtd": 500000,
+    "usd": 500000,
+    "day": "2027-01-06",
+    "days": 6
+   }
+  },
+  {
+   "key": "2026-12-26-2027-trailblazer-tour-poker-houston",
+   "title": "2027 Trailblazer Tour Poker – Houston",
+   "start": "2026-12-26",
+   "end": "2027-01-11",
+   "country": "미국",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston"
+   ],
+   "official": false,
+   "days": 17,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 Trailblazer Tour Poker – Houston",
+     "s": "2026-12-26",
+     "e": "2027-01-11",
+     "c": "미국",
+     "u": "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston"
+    },
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 Trailblazer Tour Poker – Houston",
+     "s": "2026-12-26",
+     "e": "2027-01-11",
+     "c": "미국",
+     "u": "https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston"
+    }
+   ],
+   "tier": 3,
+   "top": {
+    "name": "No-Limit Hold'em",
+    "cur": "USD",
+    "buy": 800,
+    "gtd": 500000,
+    "usd": 500000,
+    "day": "2027-01-06",
+    "days": 6
+   }
+  },
+  {
    "key": "2026-12-31-2027-rpt-casino-state-championship",
    "title": "2027 RPT Casino State Championship",
    "start": "2026-12-31",
@@ -1151,6 +448,47 @@
     }
    ],
    "tier": 3
+  },
+  {
+   "key": "2027-01-02-2027-uncork-champagne-series",
+   "title": "2027 Uncork Champagne Series",
+   "start": "2027-01-02",
+   "end": "2027-01-10",
+   "country": "",
+   "region": "",
+   "series": [],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1777151-2027-uncork-champagne-series"
+   ],
+   "official": false,
+   "days": 9,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 Uncork Champagne Series",
+     "s": "2027-01-02",
+     "e": "2027-01-10",
+     "c": "",
+     "u": "https://www.cardplayer.com/poker-tournaments/1777151-2027-uncork-champagne-series"
+    }
+   ],
+   "tier": 3,
+   "top": {
+    "name": "No-Limit Hold'em",
+    "cur": "USD",
+    "buy": 600,
+    "gtd": 500000,
+    "usd": 500000,
+    "day": "2027-01-07",
+    "days": 4
+   }
   },
   {
    "key": "2027-01-05-2027-chicago-winter-showdown",
@@ -1495,6 +833,88 @@
    "tier": 3
   },
   {
+   "key": "2027-01-12-2027-mid-atlantic-poker-open",
+   "title": "2027 Mid-Atlantic Poker Open",
+   "start": "2027-01-12",
+   "end": "2027-01-25",
+   "country": "",
+   "region": "",
+   "series": [],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1783483-2027-mid-atlantic-poker-open"
+   ],
+   "official": false,
+   "days": 14,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 Mid-Atlantic Poker Open",
+     "s": "2027-01-12",
+     "e": "2027-01-25",
+     "c": "",
+     "u": "https://www.cardplayer.com/poker-tournaments/1783483-2027-mid-atlantic-poker-open"
+    }
+   ],
+   "tier": 3,
+   "top": {
+    "name": "No-Limit Hold'em",
+    "cur": "USD",
+    "buy": 1700,
+    "gtd": 500000,
+    "usd": 500000,
+    "day": "2027-01-21",
+    "days": 4
+   }
+  },
+  {
+   "key": "2027-01-12-2027-ohio-poker-state-championship",
+   "title": "2027 Ohio Poker State Championship",
+   "start": "2027-01-12",
+   "end": "2027-01-24",
+   "country": "미국",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1760079-2027-ohio-poker-state-championship"
+   ],
+   "official": false,
+   "days": 13,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 Ohio Poker State Championship",
+     "s": "2027-01-12",
+     "e": "2027-01-24",
+     "c": "미국",
+     "u": "https://www.cardplayer.com/poker-tournaments/1760079-2027-ohio-poker-state-championship"
+    }
+   ],
+   "tier": 3,
+   "top": {
+    "name": "No-Limit Hold'em",
+    "cur": "USD",
+    "buy": 1110,
+    "gtd": 500000,
+    "usd": 500000,
+    "day": "2027-01-21",
+    "days": 4
+   }
+  },
+  {
    "key": "2027-01-12-2027-sycuan-socal-classic-series",
    "title": "2027 Sycuan SoCal Classic Series",
    "start": "2027-01-12",
@@ -1636,6 +1056,113 @@
      "e": "2027-01-17",
      "c": "미국",
      "u": "https://www.pokernews.com/tours/fpn/2027-fpn-vegas-national-championship/"
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "key": "2027-01-14-2027-gukpt-london",
+   "title": "2027 GUKPT – London",
+   "start": "2027-01-14",
+   "end": "2027-01-24",
+   "country": "영국",
+   "region": "WW",
+   "series": [
+    "gukpt"
+   ],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1776893-2027-gukpt-london"
+   ],
+   "official": false,
+   "days": 11,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 GUKPT – London",
+     "s": "2027-01-14",
+     "e": "2027-01-24",
+     "c": "영국",
+     "u": "https://www.cardplayer.com/poker-tournaments/1776893-2027-gukpt-london"
+    }
+   ],
+   "tier": 3,
+   "top": {
+    "name": "No-Limit Hold'em",
+    "cur": "GBP",
+    "buy": 1500,
+    "gtd": 300000,
+    "usd": 386600,
+    "day": "2027-01-21",
+    "days": 4
+   }
+  },
+  {
+   "key": "2027-01-15-7-500-high-roller",
+   "title": "$7,500 High Roller",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "country": "",
+   "region": "",
+   "series": [],
+   "sources": [
+    "pokernews-cal"
+   ],
+   "links": [
+    "https://www.pokernews.com/live-reporting/upcoming.htm"
+   ],
+   "official": false,
+   "days": 3,
+   "first": "2026-12-24",
+   "by": [
+    {
+     "src": "pokernews-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "$7,500 High Roller",
+     "s": "2027-01-15",
+     "e": "2027-01-17",
+     "c": "",
+     "u": "https://www.pokernews.com/live-reporting/upcoming.htm"
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "key": "2027-01-17-5-500-main-event",
+   "title": "$5,500 Main Event",
+   "start": "2027-01-17",
+   "end": "2027-01-22",
+   "country": "",
+   "region": "",
+   "series": [],
+   "sources": [
+    "pokernews-cal"
+   ],
+   "links": [
+    "https://www.pokernews.com/live-reporting/upcoming.htm"
+   ],
+   "official": false,
+   "days": 6,
+   "first": "2026-12-24",
+   "by": [
+    {
+     "src": "pokernews-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "$5,500 Main Event",
+     "s": "2027-01-17",
+     "e": "2027-01-22",
+     "c": "",
+     "u": "https://www.pokernews.com/live-reporting/upcoming.htm"
     }
    ],
    "tier": 3
@@ -1875,6 +1402,40 @@
     "day": "2027-01-24",
     "days": 9
    }
+  },
+  {
+   "key": "2027-01-22-2027-unibet-open-aix-en-provence",
+   "title": "2027 Unibet Open – Aix-en-Provence",
+   "start": "2027-01-22",
+   "end": "2027-01-31",
+   "country": "프랑스",
+   "region": "WW",
+   "series": [
+    "unibet"
+   ],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1800688-2027-unibet-open-aix-en-provence"
+   ],
+   "official": false,
+   "days": 10,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 Unibet Open – Aix-en-Provence",
+     "s": "2027-01-22",
+     "e": "2027-01-31",
+     "c": "프랑스",
+     "u": "https://www.cardplayer.com/poker-tournaments/1800688-2027-unibet-open-aix-en-provence"
+    }
+   ],
+   "tier": 3
   },
   {
    "key": "2027-01-23-2027-chainsaw-mixed-series-of-poker",
@@ -2153,7 +1714,17 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1795308-2027-namur-winter-festival"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "top": {
+    "name": "No-Limit Hold'em",
+    "cur": "EUR",
+    "buy": 250,
+    "gtd": 500000,
+    "usd": 540000,
+    "day": "2027-01-30",
+    "days": 9
+   },
+   "at": "Circus Casino Resort Namur · Namur"
   },
   {
    "key": "2027-01-28-2027-world-cup-of-cards",
@@ -2196,7 +1767,17 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1788020-2027-world-cup-of-cards"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "top": {
+    "name": "No-Limit Hold'em",
+    "cur": "CAD",
+    "buy": 1000,
+    "gtd": 250000,
+    "usd": 173000,
+    "day": "2027-02-04",
+    "days": 4
+   },
+   "at": "Playground Poker Club · Kahnawake"
   },
   {
    "key": "2027-01-29-2027-italian-poker-open-saint-vincent",
@@ -2239,7 +1820,52 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1788034-2027-italian-poker-open-saint-vincent"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "top": {
+    "name": "No-Limit Hold'em",
+    "cur": "EUR",
+    "buy": 550,
+    "gtd": 500000,
+    "usd": 535455,
+    "day": "2027-01-30",
+    "days": 11
+   },
+   "at": "Saint-Vincent Resort & Casino · Saint-Vincent"
+  },
+  {
+   "key": "2027-02-04-2027-gukpt-manchester",
+   "title": "2027 GUKPT – Manchester",
+   "start": "2027-02-04",
+   "end": "2027-02-14",
+   "country": "영국",
+   "region": "WW",
+   "series": [
+    "gukpt"
+   ],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1776897-2027-gukpt-manchester"
+   ],
+   "official": false,
+   "days": 11,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 GUKPT – Manchester",
+     "s": "2027-02-04",
+     "e": "2027-02-14",
+     "c": "영국",
+     "u": "https://www.cardplayer.com/poker-tournaments/1776897-2027-gukpt-manchester"
+    }
+   ],
+   "tier": 3,
+   "at": "Grosvenor Casino & Manchester · Manchester"
   },
   {
    "key": "2027-02-08-polish-poker-masters-mystery-bounty",
@@ -2317,7 +1943,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1741448-2027-escalator-x-series"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Seminole Hard Rock Hotel & Casino Hollywood · Hollywood, FL"
   },
   {
    "key": "2027-02-10-2027-trailblazer-poker-tour-austin-season-finale",
@@ -2349,7 +1976,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1748955-2027-trailblazer-poker-tour-austin-season-finale"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "TCH Social & Austin · Austin, TX"
   },
   {
    "key": "2027-02-11-2027-super-high-roller-bowl-mixed-games",
@@ -2450,7 +2078,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1741437-2027-club-poker-championship"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Potawatomi Hotel & Casino · Milwaukee, WI"
   },
   {
    "key": "2027-02-17-jamul-casino-san-diego",
@@ -2527,7 +2156,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1788040-2027-grand-sapphire-poker-festival"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Grand Sapphire Resort & Casino · Yeni Iskele"
   },
   {
    "key": "2027-02-22-2027-the-partypoker-tour-bilbao",
@@ -2559,7 +2189,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1804677-2027-the-partypoker-tour-bilbao"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Casino Bilbao Luckia · Bilbao"
   },
   {
    "key": "2027-02-22-vamos-poker-tour",
@@ -2617,7 +2248,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1804678-2027-vamos-poker-tour-rozvadov"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Kings Casino · Rozvadov"
   },
   {
    "key": "2027-02-24-atlantis-casino-reno",
@@ -2705,7 +2337,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1795309-2027-deepstack-open-namur"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Circus Casino Resort Namur · Namur"
   },
   {
    "key": "2027-03-01-king-s-million",
@@ -2816,7 +2449,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1788049-2027-grosvenor-uk-poker-open"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Grosvenor Casino & Coventry · Coventry"
   },
   {
    "key": "2027-03-05-borgata-casino-atlantic-city",
@@ -2909,6 +2543,41 @@
    "tier": 3
   },
   {
+   "key": "2027-03-09-2027-mspt-south-bend",
+   "title": "2027 MSPT – South Bend",
+   "start": "2027-03-09",
+   "end": "2027-03-14",
+   "country": "",
+   "region": "",
+   "series": [
+    "mspt"
+   ],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1741441-2027-mspt-south-bend"
+   ],
+   "official": false,
+   "days": 6,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 MSPT – South Bend",
+     "s": "2027-03-09",
+     "e": "2027-03-14",
+     "c": "",
+     "u": "https://www.cardplayer.com/poker-tournaments/1741441-2027-mspt-south-bend"
+    }
+   ],
+   "tier": 3,
+   "at": "Four Winds Casino South Bend · South Bend, IN"
+  },
+  {
    "key": "2027-03-10-horseshoe-casino-tunica",
    "title": "Horseshoe Casino Tunica",
    "start": "2027-03-10",
@@ -2952,6 +2621,41 @@
     }
    ],
    "tier": 3
+  },
+  {
+   "key": "2027-03-16-2027-mspt-riverside",
+   "title": "2027 MSPT – Riverside",
+   "start": "2027-03-16",
+   "end": "2027-03-21",
+   "country": "",
+   "region": "",
+   "series": [
+    "mspt"
+   ],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1741442-2027-mspt-riverside"
+   ],
+   "official": false,
+   "days": 6,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 MSPT – Riverside",
+     "s": "2027-03-16",
+     "e": "2027-03-21",
+     "c": "",
+     "u": "https://www.cardplayer.com/poker-tournaments/1741442-2027-mspt-riverside"
+    }
+   ],
+   "tier": 3,
+   "at": "Riverside Casino & Golf Resort · Riverside, IA"
   },
   {
    "key": "2027-03-19-palace-poker-dallas",
@@ -3039,7 +2743,54 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1741450-2027-spring-poker-palooza"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Peppermill Hotel Casino · Reno, NV"
+  },
+  {
+   "key": "2027-03-31-2027-mspt-larchwood",
+   "title": "2027 MSPT – Larchwood",
+   "start": "2027-03-31",
+   "end": "2027-04-04",
+   "country": "",
+   "region": "",
+   "series": [
+    "mspt"
+   ],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood"
+   ],
+   "official": false,
+   "days": 5,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 MSPT – Larchwood",
+     "s": "2027-03-31",
+     "e": "2027-04-04",
+     "c": "",
+     "u": "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood"
+    },
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 MSPT – Larchwood",
+     "s": "2027-03-31",
+     "e": "2027-04-04",
+     "c": "",
+     "u": "https://www.cardplayer.com/poker-tournaments/1741443-2027-mspt-larchwood"
+    }
+   ],
+   "tier": 3,
+   "at": "Grand Falls Casino · Larchwood, IA"
   },
   {
    "key": "2027-04-06-2027-minnesota-poker-state-championship",
@@ -3071,7 +2822,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1741444-2027-minnesota-poker-state-championship"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Running Aces Card Room · Columbus, MN"
   },
   {
    "key": "2027-04-07-downstream-casino-joplin",
@@ -3193,7 +2945,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1804680-2027-missouri-poker-state-championship"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Ameristar Casino Resort & Spa & St. Charles · St Charles, MO"
   },
   {
    "key": "2027-04-21-hollywood-casino-penn-national",
@@ -3286,6 +3039,52 @@
    "tier": 3
   },
   {
+   "key": "2027-04-27-2027-mspt-milwaukee",
+   "title": "2027 MSPT – Milwaukee",
+   "start": "2027-04-27",
+   "end": "2027-05-02",
+   "country": "미국",
+   "region": "WW",
+   "series": [
+    "mspt"
+   ],
+   "sources": [
+    "cardplayer-cal"
+   ],
+   "links": [
+    "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee"
+   ],
+   "official": false,
+   "days": 6,
+   "first": "2026-12-23",
+   "by": [
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 MSPT – Milwaukee",
+     "s": "2027-04-27",
+     "e": "2027-05-02",
+     "c": "미국",
+     "u": "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee"
+    },
+    {
+     "src": "cardplayer-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "2027 MSPT – Milwaukee",
+     "s": "2027-04-27",
+     "e": "2027-05-02",
+     "c": "미국",
+     "u": "https://www.cardplayer.com/poker-tournaments/1741445-2027-mspt-milwaukee"
+    }
+   ],
+   "tier": 3,
+   "at": "Potawatomi Hotel & Casino · Milwaukee, WI"
+  },
+  {
    "key": "2027-04-28-caesars-southern-indiana",
    "title": "Caesars Southern Indiana",
    "start": "2027-04-28",
@@ -3360,7 +3159,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1741449-2027-may-deep-stack-series"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Seminole Hard Rock Hotel & Casino Hollywood · Hollywood, FL"
   },
   {
    "key": "2027-05-11-2027-michigan-poker-state-championship",
@@ -3392,7 +3192,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1741446-2027-michigan-poker-state-championship"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "FireKeepers Casino · Battle Creek, MI"
   },
   {
    "key": "2027-05-11-harrahs-pompano-beach",
@@ -3469,7 +3270,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1788010-2027-spring-poker-championship-series"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Canterbury Park Racetrack & Card Club · Shakopee, MN"
   },
   {
    "key": "2027-05-26-poker-tournaments",
@@ -3501,7 +3303,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1775199-2027-pokerstars-open-namur"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Circus Casino Resort Namur · Namur"
   },
   {
    "key": "2027-08-13-rgps-palace-poker",
@@ -3578,7 +3381,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1775188-2027-ept-barcelona"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Casino Barcelona · Barcelona"
   },
   {
    "key": "2027-08-18-rgps-caesars-southern-indiana",
@@ -3925,7 +3729,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1775191-2027-ept-malta"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Portomaso Casino · St. Julian's"
   },
   {
    "key": "2027-09-28-poker-tournaments",
@@ -3957,7 +3762,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1775191-2027-ept-malta"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Portomaso Casino · St. Julian's"
   },
   {
    "key": "2027-09-29-rgps-lake-erie-poker-room",
@@ -4034,7 +3840,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1775194-2027-ept-prague"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Hilton Hotel & Prague · Prague"
   },
   {
    "key": "2027-11-28-poker-tournaments",
@@ -4066,96 +3873,11 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1775194-2027-ept-prague"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Hilton Hotel & Prague · Prague"
   }
  ],
  "doubt": [
-  {
-   "key": "2027-08-12-wpt-prime-taiwan-2027-second-special",
-   "title": "WPT Prime Taiwan 2027 (second special)",
-   "start": "2027-08-12",
-   "end": "2027-08-23",
-   "country": "대만",
-   "sources": [
-    "pokerasiamanager",
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027-second-special",
-    "https://player.pokerasiamanager.com/en/tournament/259"
-   ],
-   "ours": [
-    "wpt-taiwan-2027-08"
-   ]
-  },
-  {
-   "key": "2027-01-22-wpt-prime-캄보디아-챔피언십-2027",
-   "title": "WPT Prime 캄보디아 챔피언십 2027",
-   "start": "2027-01-22",
-   "end": "2027-01-26",
-   "country": "캄보디아",
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.worldpokertour.com/event/schedule"
-   ],
-   "ours": [
-    "wpt-cambodia-2027"
-   ]
-  },
-  {
-   "key": "2027-01-27-wpt-캄보디아-챔피언십-2027",
-   "title": "WPT 캄보디아 챔피언십 2027",
-   "start": "2027-01-27",
-   "end": "2027-02-01",
-   "country": "캄보디아",
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.worldpokertour.com/event/schedule"
-   ],
-   "ours": [
-    "wpt-cambodia-2027"
-   ]
-  },
-  {
-   "key": "2026-12-13-pfgt-x-피망-쇼다운-홀덤-cl-2026-본선",
-   "title": "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
-   "start": "2026-12-13",
-   "end": "2026-12-28",
-   "country": "한국",
-   "sources": [
-    "pubfelt"
-   ],
-   "links": [
-    "https://pubfelt.com/event/pfgt-cl-2026/"
-   ],
-   "ours": [
-    "kr-pfgt-pmang-cl-2026"
-   ]
-  },
-  {
-   "key": "2026-11-30-events",
-   "title": "Events",
-   "start": "2026-11-30",
-   "end": "2027-01-31",
-   "country": "한국",
-   "sources": [
-    "hpt",
-    "mypokertrips",
-    "pubfelt"
-   ],
-   "links": [
-    "https://hangamepokertour.com/static/event/hpt/pc",
-    "https://mypokertrips.com/korea/hangame-hpt-7",
-    "https://pubfelt.com/event/hpt-7/"
-   ],
-   "ours": [
-    "kr-hpt-7-2027"
-   ]
-  },
   {
    "key": "2027-01-13-21st-taiwan-millions-tournament",
    "title": "21st Taiwan Millions Tournament",
@@ -4170,24 +3892,6 @@
    ],
    "ours": [
     "tmt-21-2027"
-   ]
-  },
-  {
-   "key": "2027-04-08-2027-aussie-millions-내년-4월-8일-개막-crown-melbourne서-17일간-개최",
-   "title": "2027 Aussie Millions, 내년 4월 8일 개막…Crown Melbourne서 17일간 개최",
-   "start": "2027-04-08",
-   "end": "2027-04-24",
-   "country": "호주",
-   "sources": [
-    "bluffcatch",
-    "lightthree"
-   ],
-   "links": [
-    "https://www.bluffcatch.com/article/2166",
-    "https://light-three.com/pokerevent-world-japan/"
-   ],
-   "ours": [
-    "aussie-millions-2027"
    ]
   },
   {
@@ -4223,22 +3927,6 @@
    ]
   },
   {
-   "key": "2027-08-12-wpt-taiwan-special-2027-仮称",
-   "title": "WPT Taiwan Special 2027（仮称）",
-   "start": "2027-08-12",
-   "end": "2027-08-23",
-   "country": "대만",
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://www.worldpokertour.com/"
-   ],
-   "ours": [
-    "wpt-taiwan-2027-08"
-   ]
-  },
-  {
    "key": "2027-09-04-rpt-regent-2027",
    "title": "RPT REGENT 2027",
    "start": "2027-09-04",
@@ -4268,203 +3956,6 @@
    ],
    "ours": [
     "rpt-grand-final-2-2027"
-   ]
-  },
-  {
-   "key": "2027-02-14-5-000-ept-main-event",
-   "title": "€5,000 EPT Main Event",
-   "start": "2027-02-14",
-   "end": "2027-02-20",
-   "country": "",
-   "sources": [
-    "pokernews-cal"
-   ],
-   "links": [
-    "https://www.pokernews.com/live-reporting/upcoming.htm"
-   ],
-   "ours": [
-    "ept-paris-2027"
-   ]
-  },
-  {
-   "key": "2027-01-06-2027-wsop-international-circuit-canada",
-   "title": "2027 WSOP International Circuit – Canada",
-   "start": "2027-01-06",
-   "end": "2027-01-18",
-   "country": "캐나다",
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1787988-2027-wsop-international-circuit-canada"
-   ],
-   "ours": [
-    "wsopc-deerfoot-2027-01"
-   ]
-  },
-  {
-   "key": "2027-01-14-2027-wsop-circuit-california",
-   "title": "2027 WSOP Circuit – California",
-   "start": "2027-01-14",
-   "end": "2027-01-25",
-   "country": "미국",
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1777152-2027-wsop-circuit-california"
-   ],
-   "ours": [
-    "wsopc-caesars-virginia-2027-01",
-    "wsopc-thunder-valley-2027-01"
-   ]
-  },
-  {
-   "key": "2027-01-28-diamond-5k-day-1a",
-   "title": "Diamond 5K - Day 1A",
-   "start": "2027-01-28",
-   "end": "2027-01-31",
-   "country": "조지아",
-   "sources": [
-    "cardplayer-cal",
-    "dps"
-   ],
-   "links": [
-    "https://diamondpokerseries.com/",
-    "https://diamondpokerseries.com/play-stay?venue=batumi&year=2027&way=tournament#request",
-    "https://www.cardplayer.com/poker-tournaments/1741436-2027-diamond-poker-championship"
-   ],
-   "ours": [
-    "diamond-poker-series-batumi-2027"
-   ]
-  },
-  {
-   "key": "2027-01-29-pokergo-cup-11-15-700-no-limit-hold-em",
-   "title": "PokerGO Cup #11: $15,700 No-Limit Hold'em",
-   "start": "2027-01-29",
-   "end": "2027-01-29",
-   "country": "미국",
-   "sources": [
-    "pgt"
-   ],
-   "links": [
-    "https://www.pgt.com/schedule"
-   ],
-   "ours": [
-    "pokergo-cup-2027"
-   ]
-  },
-  {
-   "key": "2026-11-30-online-to-offline",
-   "title": "Online to Offline",
-   "start": "2026-11-30",
-   "end": "2027-01-31",
-   "country": "한국",
-   "sources": [
-    "hpt"
-   ],
-   "links": [
-    "https://hangamepokertour.com/static/event/hpt/pc"
-   ],
-   "ours": [
-    "kr-hpt-7-2027"
-   ]
-  },
-  {
-   "key": "2026-11-30-새틀라이트",
-   "title": "새틀라이트",
-   "start": "2026-11-30",
-   "end": "2027-01-29",
-   "country": "한국",
-   "sources": [
-    "hpt"
-   ],
-   "links": [
-    "https://hangamepokertour.com/static/event/hpt/pc",
-    "https://royalholdem-inapp.hangame.com/"
-   ],
-   "ours": [
-    "kr-hpt-7-2027"
-   ]
-  },
-  {
-   "key": "2027-01-28-hw-컨벤션센터",
-   "title": "HW 컨벤션센터",
-   "start": "2027-01-28",
-   "end": "2027-01-31",
-   "country": "한국",
-   "sources": [
-    "hpt"
-   ],
-   "links": [
-    "https://hangamepokertour.com/static/event/hpt/pc"
-   ],
-   "ours": [
-    "kr-hpt-7-2027"
-   ]
-  },
-  {
-   "key": "2027-03-18-pr-ximas-etapas",
-   "title": "Próximas etapas",
-   "start": "2027-03-18",
-   "end": "2027-03-24",
-   "country": "브라질",
-   "sources": [
-    "bsop"
-   ],
-   "links": [
-    "https://bsop.com.br/proximas-etapas/"
-   ],
-   "ours": [
-    "bsop-sao-paulo-2027-03"
-   ]
-  },
-  {
-   "key": "2027-07-20-pr-ximas-etapas",
-   "title": "Próximas etapas",
-   "start": "2027-07-20",
-   "end": "2027-07-29",
-   "country": "브라질",
-   "sources": [
-    "bsop"
-   ],
-   "links": [
-    "https://bsop.com.br/proximas-etapas/"
-   ],
-   "ours": [
-    "bsop-sao-paulo-2027-07"
-   ]
-  },
-  {
-   "key": "2027-11-12-pr-ximas-etapas",
-   "title": "Próximas etapas",
-   "start": "2027-11-12",
-   "end": "2027-11-27",
-   "country": "브라질",
-   "sources": [
-    "bsop"
-   ],
-   "links": [
-    "https://bsop.com.br/proximas-etapas/"
-   ],
-   "ours": [
-    "bsop-sao-paulo-2027-11"
-   ]
-  },
-  {
-   "key": "2027-01-28-choose-this-way",
-   "title": "Choose this way",
-   "start": "2027-01-28",
-   "end": "2027-02-07",
-   "country": "",
-   "sources": [
-    "dps"
-   ],
-   "links": [
-    "https://diamondpokerseries.com/play-stay?venue=batumi&year=2027&way=series#request"
-   ],
-   "ours": [
-    "diamond-poker-series-batumi-2027"
    ]
   }
  ]
