@@ -61,11 +61,11 @@ def main():
         dm = C.domain(u)
         if dm in NO or C.host(u) in NO: return "", "연결하지 않기로 한 사이트"
         if dm not in OK and C.host(u) not in STORE: return "", "등록되지 않은 사이트(" + dm + ")"
-        s = state.get(u) or {}; k = s.get("state")
+        s = state.get(u) or {}; k = s.get("state"); f = s.get("final") or ""; fd = C.domain(f) if f else ""
         if k == "ok" or (k == "robots" and C.host(u) in STORE): return u, ""
-        if k == "moved":
-            f = s.get("final") or ""; fd = C.domain(f) if f else ""
-            return (f, "moved") if f.startswith("https://") and fd in OK and fd not in NO else (u, "")
+        # 우리가 확인하지 않은 다른 사이트로 넘어가면 바로 뺀다. 주인이 바뀐 주소가 도박 사이트나 엉뚱한 곳으로 이어질 수 있어 하루도 기다리지 않는다
+        if k in ("moved", "gone") and fd and fd != dm and (fd not in OK or fd in NO): return "", f"다른 사이트로 넘어감({fd})"
+        if k == "moved": return (f, "moved") if f.startswith("https://") and fd in OK and fd not in NO else (u, "")
         if k in ("blocked", "robots"): return (u, "") if hand else ("", "로봇이 확인할 수 없고 손으로 확인한 날짜도 오래됨")
         if k == "down" and s.get("lastOk", "") >= str(today - dt.timedelta(days=3)): return u, ""        # 잠깐 멈춘 것은 사흘까지 기다린다
         if k == "gone" and s.get("lastOk", "") >= str(today - dt.timedelta(days=1)) and s.get("bad", 0) < 2: return u, ""   # 어제까지 열리던 것은 하루 더 본다

@@ -53,8 +53,8 @@ def judge(u, o):
     if PARK.search((title + " " + text[:1500])): return "gone", "주인이 바뀌었거나 비어 있는 주소", title, text
     if GONE.search(title) or (len(text) < 1800 and GONE.search(text[:900])): return "gone", "열리지만 '없는 페이지'라고 나옴", title, text
     a, b = urlsplit(u), urlsplit(fin)
-    if len(a.path.strip("/")) > 1 and a.path.strip("/") != b.path.strip("/") and b.path.strip("/") in ("", "en", "ko", "kr", "home", "index.html") and not b.query: return "gone", "대회 페이지가 없어지고 첫 화면으로 넘어감", title, text
-    if C.norm(u).split("://")[1].replace("www.", "") != C.norm(fin).split("://")[1].replace("www.", "") and not same_page(u, fin): return "moved", "주소가 바뀜", title, text
+    if len(a.path.strip("/")) > 1 and a.path.strip("/") != b.path.strip("/") and b.path.strip("/") in ("", "en", "ko", "kr", "home", "index.html") and not b.query: return "gone", "대회 페이지가 없어지고 첫 화면으로 넘어감" if C.domain(u) == C.domain(fin) else f"다른 사이트로 넘어감({C.domain(fin)})", title, text
+    if C.norm(u).split("://")[1].replace("www.", "") != C.norm(fin).split("://")[1].replace("www.", "") and not same_page(u, fin): return "moved", "주소가 바뀜" if C.domain(u) == C.domain(fin) else f"다른 사이트로 넘어감({C.domain(fin)})", title, text
     return "ok", "", title, text
 
 def about(e, title, text):
