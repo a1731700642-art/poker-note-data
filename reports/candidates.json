@@ -1,7 +1,149 @@
 {
- "at": "2026-12-24 01:57:05+09:00",
- "known": 158,
- "new": [],
+ "at": "2026-12-25 01:55:38+09:00",
+ "known": 160,
+ "new": [
+  {
+   "key": "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan",
+   "title": "2027/2/26-28【韓国/釜山】 AJPC SAMURAI CIRCUIT BUSAN",
+   "start": "2027-05-11",
+   "end": "2027-05-18",
+   "country": "한국",
+   "region": "KR",
+   "series": [
+    "ajpc"
+   ],
+   "sources": [
+    "ajpc"
+   ],
+   "links": [
+    "https://samurai.ajpc.jp/category/event/"
+   ],
+   "official": true,
+   "days": 8,
+   "first": "2026-12-25",
+   "by": [
+    {
+     "src": "ajpc",
+     "role": "official",
+     "ser": "ajpc",
+     "low": false,
+     "t": "2027/2/26-28【韓国/釜山】 AJPC SAMURAI CIRCUIT BUSAN",
+     "s": "2027-05-11",
+     "e": "2027-05-18",
+     "c": "한국",
+     "u": "https://samurai.ajpc.jp/category/event/"
+    }
+   ],
+   "tier": 0
+  },
+  {
+   "key": "2026-12-25-公式の参加案内",
+   "title": "公式の参加案内",
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "country": "일본",
+   "region": "AS",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://lfes.jp/#entry"
+   ],
+   "official": false,
+   "days": 3,
+   "first": "2026-12-25",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "公式の参加案内",
+     "s": "2026-12-25",
+     "e": "2026-12-27",
+     "c": "일본",
+     "u": "https://lfes.jp/#entry"
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "key": "2027-01-06-wwp-1st-anniversary-2027",
+   "title": "WWP 1st Anniversary 2027",
+   "start": "2027-01-06",
+   "end": "2027-01-10",
+   "country": "대만",
+   "region": "AS",
+   "series": [],
+   "sources": [
+    "somuchpoker"
+   ],
+   "links": [
+    "https://somuchpoker.com/events-calendar/wwp/2027/wwp-1st-anniversary-2027"
+   ],
+   "official": false,
+   "days": 5,
+   "first": "2026-12-25",
+   "by": [
+    {
+     "src": "somuchpoker",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "WWP 1st Anniversary 2027",
+     "s": "2027-01-06",
+     "e": "2027-01-10",
+     "c": "대만",
+     "u": "https://somuchpoker.com/events-calendar/wwp/2027/wwp-1st-anniversary-2027"
+    }
+   ],
+   "tier": 1
+  },
+  {
+   "key": "2027-02-19-p1-circuit-2027-osaka-winter-p1-apl",
+   "title": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
+   "start": "2027-02-19",
+   "end": "2027-02-23",
+   "country": "일본",
+   "region": "AS",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://light-three.com/pokerevent/"
+   ],
+   "official": false,
+   "days": 5,
+   "first": "2026-12-25",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
+     "s": "2027-02-19",
+     "e": "2027-02-23",
+     "c": "일본",
+     "u": "https://light-three.com/pokerevent/"
+    },
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
+     "s": "2027-02-19",
+     "e": "2027-02-23",
+     "c": "일본",
+     "u": "https://light-three.com/pokerevent/"
+    }
+   ],
+   "tier": 1
+  }
+ ],
  "moved": [],
  "lost": [],
  "local": [
@@ -1586,6 +1728,51 @@
    "tier": 3
   },
   {
+   "key": "2027-01-26-rgps-hard-rock-casino-tulsa",
+   "title": "RGPS: Hard Rock Casino Tulsa",
+   "start": "2027-01-26",
+   "end": "2027-01-31",
+   "country": "",
+   "region": "",
+   "series": [
+    "rgps"
+   ],
+   "sources": [
+    "rgps"
+   ],
+   "links": [
+    "https://www.rungood.com/pages/2027-rgps-one-of-one-season-hard-rock-casino-tulsa"
+   ],
+   "official": true,
+   "days": 6,
+   "first": "2026-12-25",
+   "by": [
+    {
+     "src": "rgps",
+     "role": "official",
+     "ser": "rgps",
+     "low": true,
+     "t": "RGPS: Hard Rock Casino Tulsa",
+     "s": "2027-01-26",
+     "e": "2027-01-31",
+     "c": "",
+     "u": "https://www.rungood.com/pages/2027-rgps-one-of-one-season-hard-rock-casino-tulsa"
+    },
+    {
+     "src": "rgps",
+     "role": "official",
+     "ser": "rgps",
+     "low": true,
+     "t": "RGPS: Hard Rock Casino Tulsa",
+     "s": "2027-01-26",
+     "e": "2027-01-31",
+     "c": "",
+     "u": "https://www.rungood.com/pages/2027-rgps-one-of-one-season-hard-rock-casino-tulsa"
+    }
+   ],
+   "tier": 3
+  },
+  {
    "key": "2027-01-27-2027-winter-poker-fest",
    "title": "2027 Winter Poker Fest",
    "start": "2027-01-27",
@@ -1831,6 +2018,51 @@
     "days": 11
    },
    "at": "Saint-Vincent Resort & Casino · Saint-Vincent"
+  },
+  {
+   "key": "2027-02-02-rgps-caesars-southern-indiana",
+   "title": "RGPS: Caesars Southern Indiana",
+   "start": "2027-02-02",
+   "end": "2027-02-07",
+   "country": "미국",
+   "region": "WW",
+   "series": [
+    "rgps"
+   ],
+   "sources": [
+    "rgps"
+   ],
+   "links": [
+    "https://www.rungood.com/pages/events"
+   ],
+   "official": true,
+   "days": 6,
+   "first": "2026-12-25",
+   "by": [
+    {
+     "src": "rgps",
+     "role": "official",
+     "ser": "rgps",
+     "low": true,
+     "t": "RGPS: Caesars Southern Indiana",
+     "s": "2027-02-02",
+     "e": "2027-02-07",
+     "c": "미국",
+     "u": "https://www.rungood.com/pages/events"
+    },
+    {
+     "src": "rgps",
+     "role": "official",
+     "ser": "rgps",
+     "low": true,
+     "t": "RGPS: Caesars Southern Indiana",
+     "s": "2027-02-02",
+     "e": "2027-02-07",
+     "c": "미국",
+     "u": "https://www.rungood.com/pages/events"
+    }
+   ],
+   "tier": 3
   },
   {
    "key": "2027-02-04-2027-gukpt-manchester",

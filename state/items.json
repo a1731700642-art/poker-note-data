@@ -56,46 +56,6 @@
   "https://pubfelt.com/event/pfgt-cl-2026/"
  ],
  [
-  "somuchpoker",
-  "CPG Masters 2026",
-  "2026-12-18",
-  "2026-12-24",
-  "중국",
-  "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
- ],
- [
-  "somuchpoker",
-  "CPG Masters 2026",
-  "2026-12-18",
-  "2026-12-24",
-  "중국",
-  "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
- ],
- [
-  "pokerasiamanager",
-  "CPG Masters 2026",
-  "2026-12-18",
-  "2026-12-24",
-  "중국",
-  "https://player.pokerasiamanager.com/en/tournament/266"
- ],
- [
-  "lightthree",
-  "CPG Masters 2026",
-  "2026-12-18",
-  "2026-12-24",
-  "중국",
-  "https://light-three.com/pokerevent-world-japan/"
- ],
- [
-  "somuchpoker",
-  "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-  "2026-12-18",
-  "2026-12-24",
-  "중국",
-  "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
- ],
- [
   "kings",
   "Czech Poker Master \"Christmas Edition\"",
   "2026-12-21",
@@ -176,14 +136,6 @@
   "https://acepokerleague.com/event/?series_id=32"
  ],
  [
-  "pokerasiamanager",
-  "APL Winter Games 2026",
-  "2026-12-23",
-  "2026-12-27",
-  "한국",
-  "https://player.pokerasiamanager.com/en/tournament/271"
- ],
- [
   "holdemmaster",
   "APL Winter Games 2026",
   "2026-12-23",
@@ -206,6 +158,14 @@
   "2026-12-27",
   "한국",
   "https://mypokertrips.com/korea/apl-winter-games-2026-2026-12-23"
+ ],
+ [
+  "pokerasiamanager",
+  "APL Winter Games 2026",
+  "2026-12-23",
+  "2026-12-27",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/271"
  ],
  [
   "cardplayer-cal",
@@ -264,28 +224,12 @@
   "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
  ],
  [
-  "pokerasiamanager",
-  "JOPT 2027 Tokyo #01",
-  "2026-12-24",
-  "2027-01-03",
-  "일본",
-  "https://player.pokerasiamanager.com/en/tournament/131"
- ],
- [
   "holdemmaster",
   "JOPT 2027 Tokyo #01",
   "2026-12-24",
   "2027-01-03",
   "일본",
   "https://japanopenpoker.com/events/"
- ],
- [
-  "bluffcatch",
-  "JOPT 2027 Tokyo #01",
-  "2026-12-24",
-  "2027-01-03",
-  "일본",
-  "https://www.bluffcatch.com/tournament/594"
  ],
  [
   "pokerroute",
@@ -312,20 +256,20 @@
   "https://events.japanopenpoker.com/jopt-2027-tokyo-01"
  ],
  [
+  "pokerasiamanager",
+  "JOPT 2027 Tokyo #01",
+  "2026-12-24",
+  "2027-01-03",
+  "일본",
+  "https://player.pokerasiamanager.com/en/tournament/131"
+ ],
+ [
   "holdemmaster",
   "JOPT 2027 東京 #01",
   "2026-12-24",
   "2027-01-03",
   "일본",
   "https://japanopenpoker.com/events/"
- ],
- [
-  "lightthree",
-  "【総額1億円】JOPT 2027 Tokyo #01が2026年12月24日から開幕！",
-  "2026-12-24",
-  "2027-01-03",
-  "일본",
-  "https://light-three.com/jopt/"
  ],
  [
   "lightthree",
@@ -352,12 +296,12 @@
   "https://light-three.com/pokerevent/"
  ],
  [
-  "lightthree",
-  "LFES POKER TOURNAMENT",
+  "pokerroute",
+  "LFES POKER TOURNAMENT 2026",
   "2026-12-25",
   "2026-12-27",
   "일본",
-  "https://light-three.com/pokerevent/"
+  "https://pokerroute.app/events/lfes-2026-12"
  ],
  [
   "pokerroute",
@@ -366,6 +310,14 @@
   "2026-12-27",
   "일본",
   "https://pokerroute.app/events/lfes-2026-12"
+ ],
+ [
+  "lightthree",
+  "公式の参加案内",
+  "2026-12-25",
+  "2026-12-27",
+  "일본",
+  "https://lfes.jp/#entry"
  ],
  [
   "cardplayer-cal",
@@ -441,7 +393,7 @@
  ],
  [
   "lightthree",
-  "I LOVE POKER（らぶぽ）",
+  "I LOVE POKER(らぶぽ)",
   "2026-12-26",
   "2027-01-03",
   "일본",
@@ -465,19 +417,19 @@
  ],
  [
   "rgps",
-  "RGPS Upcoming Events",
+  "RGPS: Japan Open Poker Tour",
   "2026-12-28",
   "2026-12-30",
   "일본",
-  "https://www.rungood.com/pages/events"
+  "https://www.rungood.com/blogs/tour-news-1/rungood-poker-series-returns-to-japan-for-fourth-collaboration-with-japan-open-poker-tour"
  ],
  [
   "rgps",
-  "RunGood Poker Series",
+  "RGPS: Japan Open Poker Tour",
   "2026-12-28",
   "2026-12-30",
   "일본",
-  "https://www.rungood.com/pages/events"
+  "https://www.rungood.com/blogs/tour-news-1/rungood-poker-series-returns-to-japan-for-fourth-collaboration-with-japan-open-poker-tour"
  ],
  [
   "pokerroute",
@@ -616,14 +568,6 @@
   "https://somuchpoker.com/events-calendar/kpc-poker/2027/kpc-poker-series-january-2027"
  ],
  [
-  "pokerasiamanager",
-  "KPC Poker Series January 2027",
-  "2027-01-02",
-  "2027-01-13",
-  "한국",
-  "https://player.pokerasiamanager.com/en/tournament/262"
- ],
- [
   "lightthree",
   "KPC Poker Series January 2027",
   "2027-01-02",
@@ -638,6 +582,14 @@
   "2027-01-13",
   "한국",
   "https://light-three.com/korea-poker-event/"
+ ],
+ [
+  "pokerasiamanager",
+  "KPC Poker Series January 2027",
+  "2027-01-02",
+  "2027-01-13",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/262"
  ],
  [
   "bluffcatch",
@@ -664,14 +616,6 @@
   "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
  ],
  [
-  "pokerasiamanager",
-  "WPT Prime Taiwan 2027",
-  "2027-01-02",
-  "2027-01-11",
-  "대만",
-  "https://player.pokerasiamanager.com/en/tournament/246"
- ],
- [
   "lightthree",
   "WPT Prime Taiwan 2027",
   "2027-01-02",
@@ -686,6 +630,14 @@
   "2027-01-11",
   "대만",
   "https://ctpclub.app/en/festivals/wpt-prime-taiwan-2027"
+ ],
+ [
+  "pokerasiamanager",
+  "WPT Prime Taiwan 2027",
+  "2027-01-02",
+  "2027-01-11",
+  "대만",
+  "https://player.pokerasiamanager.com/en/tournament/246"
  ],
  [
   "bluffcatch",
@@ -862,6 +814,14 @@
   "2027-01-18",
   "캐나다",
   "https://www.wsop.com/tournaments/wsop-circuit-deerfoot-inn-and-casino-january-2027/"
+ ],
+ [
+  "somuchpoker",
+  "WWP 1st Anniversary 2027",
+  "2027-01-06",
+  "2027-01-10",
+  "대만",
+  "https://somuchpoker.com/events-calendar/wwp/2027/wwp-1st-anniversary-2027"
  ],
  [
   "lightthree",
@@ -1264,14 +1224,6 @@
   "https://somuchpoker.com/events-calendar/pd/2027/poker-dream-27-sri-lanka-2027"
  ],
  [
-  "pokerasiamanager",
-  "Poker Dream 27 Sri Lanka",
-  "2027-01-11",
-  "2027-01-17",
-  "스리랑카",
-  "https://player.pokerasiamanager.com/en/tournament/264"
- ],
- [
   "bluffcatch",
   "Poker Dream 27 Sri Lanka",
   "2027-01-11",
@@ -1286,6 +1238,14 @@
   "2027-01-17",
   "스리랑카",
   "https://www.poker-dream.com/en/tournaments/874c3b8f-df87-4fbc-88e9-cf9fe73ff460"
+ ],
+ [
+  "pokerasiamanager",
+  "Poker Dream 27 Sri Lanka",
+  "2027-01-11",
+  "2027-01-17",
+  "스리랑카",
+  "https://player.pokerasiamanager.com/en/tournament/264"
  ],
  [
   "wynn",
@@ -1392,20 +1352,20 @@
   "https://somuchpoker.com/events-calendar/wpt/2027/wpt-cambodia-2027"
  ],
  [
-  "pokerasiamanager",
-  "WPT Cambodia 2027",
-  "2027-01-12",
-  "2027-02-02",
-  "캄보디아",
-  "https://player.pokerasiamanager.com/en/tournament/242"
- ],
- [
   "lightthree",
   "WPT Cambodia 2027",
   "2027-01-12",
   "2027-02-02",
   "캄보디아",
   "https://www.worldpokertour.com/"
+ ],
+ [
+  "pokerasiamanager",
+  "WPT Cambodia 2027",
+  "2027-01-12",
+  "2027-02-02",
+  "캄보디아",
+  "https://player.pokerasiamanager.com/en/tournament/242"
  ],
  [
   "lightthree",
@@ -1832,6 +1792,14 @@
   "https://www.pgt.com/schedule"
  ],
  [
+  "bluffcatch",
+  "WPT Cambodia 2027",
+  "2027-01-21",
+  "2027-02-02",
+  "캄보디아",
+  "https://www.bluffcatch.com/tournament/620"
+ ],
+ [
   "wsop",
   "WSOP Circuit - Horseshoe Tunica",
   "2027-01-21",
@@ -1904,14 +1872,6 @@
   "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
  ],
  [
-  "pokerasiamanager",
-  "APT Jeju Classic 2027",
-  "2027-01-22",
-  "2027-01-31",
-  "한국",
-  "https://player.pokerasiamanager.com/en/tournament/247"
- ],
- [
   "mypokertrips",
   "APT Jeju Classic 2027",
   "2027-01-22",
@@ -1934,6 +1894,22 @@
   "2027-01-31",
   "한국",
   "https://light-three.com/korea-poker-event/"
+ ],
+ [
+  "pokerasiamanager",
+  "APT Jeju Classic 2027",
+  "2027-01-22",
+  "2027-01-31",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/247"
+ ],
+ [
+  "somuchpoker",
+  "APT Jeju Classic 2027 Jeju, LES A Casino",
+  "2027-01-22",
+  "2027-01-31",
+  "한국",
+  "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
  ],
  [
   "lightthree",
@@ -2064,14 +2040,6 @@
   "https://somuchpoker.com/events-calendar/pslive/2027/manila-super-series-25"
  ],
  [
-  "pokerasiamanager",
-  "Manila Super Series 25",
-  "2027-01-22",
-  "2027-01-31",
-  "필리핀",
-  "https://player.pokerasiamanager.com/en/tournament/188"
- ],
- [
   "lightthree",
   "Manila Super Series 25",
   "2027-01-22",
@@ -2086,6 +2054,14 @@
   "2027-01-31",
   "필리핀",
   "https://www.pokerstarslive.com/appt/"
+ ],
+ [
+  "pokerasiamanager",
+  "Manila Super Series 25",
+  "2027-01-22",
+  "2027-01-31",
+  "필리핀",
+  "https://player.pokerasiamanager.com/en/tournament/188"
  ],
  [
   "pgt",
@@ -2254,6 +2230,22 @@
   "2027-01-26",
   "미국",
   "https://www.pgt.com/schedule"
+ ],
+ [
+  "rgps",
+  "RGPS: Hard Rock Casino Tulsa",
+  "2027-01-26",
+  "2027-01-31",
+  "",
+  "https://www.rungood.com/pages/2027-rgps-one-of-one-season-hard-rock-casino-tulsa"
+ ],
+ [
+  "rgps",
+  "RGPS: Hard Rock Casino Tulsa",
+  "2027-01-26",
+  "2027-01-31",
+  "",
+  "https://www.rungood.com/pages/2027-rgps-one-of-one-season-hard-rock-casino-tulsa"
  ],
  [
   "cardplayer-cal",
@@ -2544,6 +2536,38 @@
   "https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival"
  ],
  [
+  "pgt",
+  "PGT Mixed Games #1: $5,300 H.O.R.S.E.",
+  "2027-02-01",
+  "2027-02-01",
+  "미국",
+  "https://www.pgt.com/schedule"
+ ],
+ [
+  "pgt",
+  "PGT Mixed Games #2: $5,300 8-Game",
+  "2027-02-02",
+  "2027-02-02",
+  "미국",
+  "https://www.pgt.com/schedule"
+ ],
+ [
+  "rgps",
+  "RGPS: Caesars Southern Indiana",
+  "2027-02-02",
+  "2027-02-07",
+  "미국",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
+  "rgps",
+  "RGPS: Caesars Southern Indiana",
+  "2027-02-02",
+  "2027-02-07",
+  "미국",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
   "pokerroute",
   "AMATERAS INVITATION 2027",
   "2027-02-03",
@@ -2614,6 +2638,14 @@
   "2027-02-07",
   "일본",
   "https://pokerroute.app/events/spadie-fukuoka-2027"
+ ],
+ [
+  "lightthree",
+  "SPADIE FUKUOKA 2nd",
+  "2027-02-04",
+  "2027-02-07",
+  "일본",
+  "https://light-three.com/pokerevent/"
  ],
  [
   "lightthree",
@@ -2880,14 +2912,6 @@
   "https://somuchpoker.com/events-calendar/gop/2027/gop-taipei-2027"
  ],
  [
-  "pokerasiamanager",
-  "GOP Taipei 2027",
-  "2027-02-12",
-  "2027-02-22",
-  "대만",
-  "https://player.pokerasiamanager.com/en/tournament/263"
- ],
- [
   "lightthree",
   "GOP Taipei 2027",
   "2027-02-12",
@@ -2898,6 +2922,22 @@
  [
   "gop",
   "GOP Taipei 2027",
+  "2027-02-12",
+  "2027-02-22",
+  "대만",
+  "https://godsofpoker.com/series/taipei-2027"
+ ],
+ [
+  "pokerasiamanager",
+  "GOP Taipei 2027",
+  "2027-02-12",
+  "2027-02-22",
+  "대만",
+  "https://player.pokerasiamanager.com/en/tournament/263"
+ ],
+ [
+  "ctp",
+  "Gods Of Poker Taipei 2027",
   "2027-02-12",
   "2027-02-22",
   "대만",
@@ -3017,6 +3057,22 @@
  ],
  [
   "lightthree",
+  "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
+  "2027-02-19",
+  "2027-02-23",
+  "일본",
+  "https://light-three.com/pokerevent/"
+ ],
+ [
+  "lightthree",
+  "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
+  "2027-02-19",
+  "2027-02-23",
+  "일본",
+  "https://light-three.com/pokerevent/"
+ ],
+ [
+  "lightthree",
   "Poker Dream 29 Taiwan",
   "2027-02-19",
   "2027-03-01",
@@ -3120,14 +3176,6 @@
   "https://somuchpoker.com/events-calendar/pslive/2027/manila-megastack-26"
  ],
  [
-  "pokerasiamanager",
-  "Manila Megastack 26",
-  "2027-02-22",
-  "2027-03-07",
-  "필리핀",
-  "https://player.pokerasiamanager.com/en/tournament/187"
- ],
- [
   "lightthree",
   "Manila Megastack 26",
   "2027-02-22",
@@ -3142,6 +3190,14 @@
   "2027-03-07",
   "필리핀",
   "https://www.pokerstarslive.com/appt/"
+ ],
+ [
+  "pokerasiamanager",
+  "Manila Megastack 26",
+  "2027-02-22",
+  "2027-03-07",
+  "필리핀",
+  "https://player.pokerasiamanager.com/en/tournament/187"
  ],
  [
   "kings",
@@ -3208,20 +3264,20 @@
   "https://www.rungood.com/pages/passport-season-atlantis-reno-reno-nv-february-24th-march-1st-2026"
  ],
  [
-  "pokerasiamanager",
-  "QPC Spring 2027",
-  "2027-02-24",
-  "2027-03-07",
-  "베트남",
-  "https://player.pokerasiamanager.com/en/tournament/186"
- ],
- [
   "lightthree",
   "QPC Spring 2027",
   "2027-02-24",
   "2027-03-07",
   "베트남",
   "https://quadspoker.vn/"
+ ],
+ [
+  "pokerasiamanager",
+  "QPC Spring 2027",
+  "2027-02-24",
+  "2027-03-07",
+  "베트남",
+  "https://player.pokerasiamanager.com/en/tournament/186"
  ],
  [
   "triton",
@@ -3248,14 +3304,6 @@
   "https://somuchpoker.com/events-calendar/triton/2027/triton-one-jeju-2027"
  ],
  [
-  "pokerasiamanager",
-  "Triton ONE Jeju 2027",
-  "2027-02-25",
-  "2027-03-07",
-  "한국",
-  "https://player.pokerasiamanager.com/en/tournament/282"
- ],
- [
   "mypokertrips",
   "Triton ONE Jeju 2027",
   "2027-02-25",
@@ -3280,6 +3328,14 @@
   "https://light-three.com/korea-poker-event/"
  ],
  [
+  "pokerasiamanager",
+  "Triton ONE Jeju 2027",
+  "2027-02-25",
+  "2027-03-07",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/282"
+ ],
+ [
   "cardplayer-cal",
   "2027 DeepStack Open Namur",
   "2027-02-26",
@@ -3294,6 +3350,14 @@
   "2027-03-07",
   "벨기에",
   "https://www.cardplayer.com/poker-tournaments/1795309-2027-deepstack-open-namur"
+ ],
+ [
+  "ajpc",
+  "2027/2/26-28【韓国/釜山】 AJPC SAMURAI CIRCUIT BUSAN",
+  "2027-02-26",
+  "2027-02-28",
+  "한국",
+  "https://samurai.ajpc.jp/?page_id=4628"
  ],
  [
   "lightthree",
@@ -3302,6 +3366,14 @@
   "2027-02-28",
   "한국",
   "https://samurai.ajpc.jp/"
+ ],
+ [
+  "mypokertrips",
+  "AJPC Samurai Circuit - Busan 2027",
+  "2027-02-26",
+  "2027-02-28",
+  "한국",
+  "https://mypokertrips.com/korea/ajpc-samurai-circuit-busan-2027-2027-02-26"
  ],
  [
   "lightthree",
@@ -3480,14 +3552,6 @@
   "https://www.rungood.com/pages/passport-season-graton-casino-rohnert-park-ca-march-5th-15th-2026"
  ],
  [
-  "pokerasiamanager",
-  "Infinity Poker Incheon 2027",
-  "2027-03-05",
-  "2027-03-14",
-  "한국",
-  "https://player.pokerasiamanager.com/en/tournament/250"
- ],
- [
   "lightthree",
   "Infinity Poker Incheon 2027",
   "2027-03-05",
@@ -3510,6 +3574,14 @@
   "2027-03-14",
   "한국",
   "https://infinitypoker.co/editions/incheon"
+ ],
+ [
+  "pokerasiamanager",
+  "Infinity Poker Incheon 2027",
+  "2027-03-05",
+  "2027-03-14",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/250"
  ],
  [
   "somuchpoker",
@@ -3584,20 +3656,20 @@
   "https://somuchpoker.com/events-calendar/triton/2027/triton-super-high-roller-series-jeju-2027"
  ],
  [
-  "pokerasiamanager",
-  "Triton Super High Roller Series Jeju 2027",
-  "2027-03-07",
-  "2027-03-20",
-  "한국",
-  "https://player.pokerasiamanager.com/en/tournament/283"
- ],
- [
   "lightthree",
   "Triton Super High Roller Series Jeju 2027",
   "2027-03-07",
   "2027-03-20",
   "한국",
   "https://light-three.com/korea-poker-event/"
+ ],
+ [
+  "pokerasiamanager",
+  "Triton Super High Roller Series Jeju 2027",
+  "2027-03-07",
+  "2027-03-20",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/283"
  ],
  [
   "metro",
@@ -3760,14 +3832,6 @@
   "https://somuchpoker.com/events-calendar/jopt/2027/jopt-2027-osaka-01"
  ],
  [
-  "pokerasiamanager",
-  "JOPT 2027 Osaka #01",
-  "2027-03-18",
-  "2027-03-22",
-  "일본",
-  "https://player.pokerasiamanager.com/en/tournament/133"
- ],
- [
   "holdemmaster",
   "JOPT 2027 Osaka #01",
   "2027-03-18",
@@ -3806,6 +3870,14 @@
   "2027-03-22",
   "일본",
   "https://japanopenpoker.com/"
+ ],
+ [
+  "pokerasiamanager",
+  "JOPT 2027 Osaka #01",
+  "2027-03-18",
+  "2027-03-22",
+  "일본",
+  "https://player.pokerasiamanager.com/en/tournament/133"
  ],
  [
   "holdemmaster",
@@ -4177,7 +4249,7 @@
  ],
  [
   "lightthree",
-  "AJPC SAMURAI CIRCUIT INCHEON 2027（4月）",
+  "AJPC SAMURAI CIRCUIT INCHEON 2027(4月)",
   "2027-04-16",
   "2027-04-25",
   "한국",
@@ -4272,20 +4344,20 @@
   "https://somuchpoker.com/events-calendar/apt/2027/apt-taipei-2027"
  ],
  [
-  "pokerasiamanager",
-  "APT Taipei 2027",
-  "2027-04-21",
-  "2027-05-03",
-  "대만",
-  "https://player.pokerasiamanager.com/en/tournament/251"
- ],
- [
   "lightthree",
   "APT Taipei 2027",
   "2027-04-21",
   "2027-05-03",
   "대만",
   "https://www.theasianpokertour.com/"
+ ],
+ [
+  "pokerasiamanager",
+  "APT Taipei 2027",
+  "2027-04-21",
+  "2027-05-03",
+  "대만",
+  "https://player.pokerasiamanager.com/en/tournament/251"
  ],
  [
   "pokerstarslive",
@@ -4424,20 +4496,20 @@
   "https://somuchpoker.com/events-calendar/pslive/2027/okada-manila-millions-2027"
  ],
  [
-  "pokerasiamanager",
-  "Okada Manila Millions 2027",
-  "2027-04-26",
-  "2027-05-09",
-  "필리핀",
-  "https://player.pokerasiamanager.com/en/tournament/244"
- ],
- [
   "lightthree",
   "Okada Manila Millions 2027",
   "2027-04-26",
   "2027-05-09",
   "필리핀",
   "https://light-three.com/pokerevent-world-japan/"
+ ],
+ [
+  "pokerasiamanager",
+  "Okada Manila Millions 2027",
+  "2027-04-26",
+  "2027-05-09",
+  "필리핀",
+  "https://player.pokerasiamanager.com/en/tournament/244"
  ],
  [
   "cardplayer-cal",
@@ -4517,15 +4589,15 @@
   "2027-04-28",
   "2027-05-09",
   "일본",
-  "https://light-three.com/pokerevent/"
+  "https://japanopenpoker.com/events/"
  ],
  [
   "lightthree",
   "JOPT 2027 Grand Final",
-  "2027-04-28",
-  "2027-05-09",
+  "2027-05-01",
+  "2027-05-05",
   "일본",
-  "https://japanopenpoker.com/events/"
+  "https://light-three.com/pokerevent/"
  ],
  [
   "meritpoker",
@@ -4552,20 +4624,20 @@
   "https://somuchpoker.com/events-calendar/qpc/2027/qpc-summer-2027"
  ],
  [
-  "pokerasiamanager",
-  "QPC Summer 2027",
-  "2027-05-07",
-  "2027-05-18",
-  "베트남",
-  "https://player.pokerasiamanager.com/en/tournament/185"
- ],
- [
   "lightthree",
   "QPC Summer 2027",
   "2027-05-07",
   "2027-05-18",
   "베트남",
   "https://quadspoker.vn/"
+ ],
+ [
+  "pokerasiamanager",
+  "QPC Summer 2027",
+  "2027-05-07",
+  "2027-05-18",
+  "베트남",
+  "https://player.pokerasiamanager.com/en/tournament/185"
  ],
  [
   "triton",
@@ -4614,6 +4686,14 @@
   "2027-05-16",
   "미국",
   "https://www.cardplayer.com/poker-tournaments/1741446-2027-michigan-poker-state-championship"
+ ],
+ [
+  "ajpc",
+  "2027/2/26-28【韓国/釜山】 AJPC SAMURAI CIRCUIT BUSAN",
+  "2027-05-11",
+  "2027-05-18",
+  "한국",
+  "https://samurai.ajpc.jp/category/event/"
  ],
  [
   "rgps",
@@ -4728,14 +4808,6 @@
   "https://somuchpoker.com/events-calendar/jopt/2027/jopt-2027-fukuoka-01"
  ],
  [
-  "pokerasiamanager",
-  "JOPT 2027 Fukuoka #01",
-  "2027-05-27",
-  "2027-05-30",
-  "일본",
-  "https://player.pokerasiamanager.com/en/tournament/273"
- ],
- [
   "holdemmaster",
   "JOPT 2027 Fukuoka #01",
   "2027-05-27",
@@ -4776,6 +4848,14 @@
   "https://japanopenpoker.com/"
  ],
  [
+  "pokerasiamanager",
+  "JOPT 2027 Fukuoka #01",
+  "2027-05-27",
+  "2027-05-30",
+  "일본",
+  "https://player.pokerasiamanager.com/en/tournament/273"
+ ],
+ [
   "holdemmaster",
   "JOPT 2027 福岡 #01",
   "2027-05-27",
@@ -4806,6 +4886,14 @@
   "2027-06-13",
   "베트남",
   "https://www.instagram.com/royalpoker.hn/"
+ ],
+ [
+  "thefestival",
+  "The Festival Rozvadov 2027 - The Festival",
+  "2027-06-08",
+  "2027-06-14",
+  "체코",
+  "https://www.thefestival.com/the-festival-series-rozvadov-2027"
  ],
  [
   "metro",
@@ -4936,14 +5024,6 @@
   "https://somuchpoker.com/events-calendar/apt/2027/apt-incheon-2027"
  ],
  [
-  "pokerasiamanager",
-  "APT Incheon 2027",
-  "2027-08-11",
-  "2027-08-22",
-  "한국",
-  "https://player.pokerasiamanager.com/en/tournament/279"
- ],
- [
   "mypokertrips",
   "APT Incheon 2027",
   "2027-08-11",
@@ -4966,6 +5046,14 @@
   "2027-08-22",
   "한국",
   "https://light-three.com/korea-poker-event/"
+ ],
+ [
+  "pokerasiamanager",
+  "APT Incheon 2027",
+  "2027-08-11",
+  "2027-08-22",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/279"
  ],
  [
   "apt",
@@ -5001,7 +5089,7 @@
  ],
  [
   "lightthree",
-  "WPT Taiwan Special 2027（仮称）",
+  "WPT Taiwan Special 2027(仮称)",
   "2027-08-12",
   "2027-08-23",
   "대만",
@@ -5129,7 +5217,7 @@
  ],
  [
   "lightthree",
-  "AJPC SAMURAI CIRCUIT INCHEON 2027（8月）",
+  "AJPC SAMURAI CIRCUIT INCHEON 2027(8月)",
   "2027-08-27",
   "2027-09-05",
   "한국",
@@ -5262,6 +5350,14 @@
   "2027-09-12",
   "일본",
   "https://japanopenpoker.com/events/"
+ ],
+ [
+  "thefestival",
+  "The Festival Malta 2027 - The Festival",
+  "2027-09-13",
+  "2027-09-19",
+  "몰타",
+  "https://www.thefestival.com/the-festival-series-malta-2027"
  ],
  [
   "rgps",
@@ -5456,14 +5552,6 @@
   "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-2027"
  ],
  [
-  "pokerasiamanager",
-  "APT Jeju 2027",
-  "2027-10-01",
-  "2027-10-10",
-  "한국",
-  "https://player.pokerasiamanager.com/en/tournament/252"
- ],
- [
   "mypokertrips",
   "APT Jeju 2027",
   "2027-10-01",
@@ -5488,6 +5576,14 @@
   "https://light-three.com/korea-poker-event/"
  ],
  [
+  "pokerasiamanager",
+  "APT Jeju 2027",
+  "2027-10-01",
+  "2027-10-10",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/252"
+ ],
+ [
   "apt",
   "Jeju, South Korea 2027",
   "2027-10-01",
@@ -5510,6 +5606,14 @@
   "2027-10-11",
   "일본",
   "https://japanopenpoker.com/events/"
+ ],
+ [
+  "lightthree",
+  "JOPT 2027 Tokyo #03",
+  "2027-10-07",
+  "2027-10-11",
+  "일본",
+  "https://light-three.com/pokerevent/"
  ],
  [
   "lightthree",
@@ -5608,20 +5712,20 @@
   "https://somuchpoker.com/events-calendar/apt/2027/apt-championship-2027"
  ],
  [
-  "pokerasiamanager",
-  "APT Championship Taipei 2027",
-  "2027-11-12",
-  "2027-11-28",
-  "대만",
-  "https://player.pokerasiamanager.com/en/tournament/253"
- ],
- [
   "lightthree",
   "APT Championship Taipei 2027",
   "2027-11-12",
   "2027-11-28",
   "대만",
   "https://www.theasianpokertour.com/"
+ ],
+ [
+  "pokerasiamanager",
+  "APT Championship Taipei 2027",
+  "2027-11-12",
+  "2027-11-28",
+  "대만",
+  "https://player.pokerasiamanager.com/en/tournament/253"
  ],
  [
   "apt",
@@ -5686,6 +5790,14 @@
   "2027-11-21",
   "일본",
   "https://japanopenpoker.com/events/"
+ ],
+ [
+  "thefestival",
+  "The Festival Tallinn 2027 - The Festival",
+  "2027-11-19",
+  "2027-11-28",
+  "에스토니아",
+  "https://www.thefestival.com/the-festival-series-tallinn-2027"
  ],
  [
   "pokernews-cal",
@@ -5785,7 +5897,7 @@
  ],
  [
   "lightthree",
-  "AJPC SAMURAI CIRCUIT INCHEON 2027（12月）",
+  "AJPC SAMURAI CIRCUIT INCHEON 2027(12月)",
   "2027-12-03",
   "2027-12-12",
   "한국",
@@ -5816,20 +5928,20 @@
   "https://somuchpoker.com/events-calendar/qpc/2027/qpc-winter-2027"
  ],
  [
-  "pokerasiamanager",
-  "QPC Winter 2027",
-  "2027-12-12",
-  "2027-12-23",
-  "베트남",
-  "https://player.pokerasiamanager.com/en/tournament/183"
- ],
- [
   "lightthree",
   "QPC Winter 2027",
   "2027-12-12",
   "2027-12-23",
   "베트남",
   "https://quadspoker.vn/"
+ ],
+ [
+  "pokerasiamanager",
+  "QPC Winter 2027",
+  "2027-12-12",
+  "2027-12-23",
+  "베트남",
+  "https://player.pokerasiamanager.com/en/tournament/183"
  ],
  [
   "jopt",

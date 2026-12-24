@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24 01:58:24+09:00",
+ "at": "2026-12-25 01:55:39+09:00",
  "history": 663,
  "gaps": [
   {
@@ -273,6 +273,36 @@
    "page": "https://somuchpoker.com/events-calendar/apc/2026/apc-taipei-ii-2026"
   },
   {
+   "key": "next-cpg",
+   "tour": "cpg",
+   "series": [
+    "cpg"
+   ],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "CPG Championship Final Sanya 2026",
+     "start": "2026-08-19",
+     "end": "2026-08-28",
+     "country": "중국"
+    },
+    {
+     "name": "CCL Chongli CPG 2026",
+     "start": "2026-11-21",
+     "end": "2026-11-26",
+     "country": "중국"
+    },
+    {
+     "name": "CPG Masters 2026",
+     "start": "2026-12-18",
+     "end": "2026-12-24",
+     "country": "중국"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+  },
+  {
    "key": "next-crm",
    "tour": "crm",
    "series": [],
@@ -531,28 +561,6 @@
    "page": "https://somuchpoker.com/events-calendar/wpc/2026/won-poker-cup-iv"
   },
   {
-   "key": "next-wwp",
-   "tour": "wwp",
-   "series": [],
-   "why": "다음 대회가 일정에 없음",
-   "kr": false,
-   "last": [
-    {
-     "name": "WWP Series 4 - Born to Win",
-     "start": "2026-07-25",
-     "end": "2026-08-02",
-     "country": "대만"
-    },
-    {
-     "name": "WWP Series 6",
-     "start": "2026-12-03",
-     "end": "2026-12-13",
-     "country": "대만"
-    }
-   ],
-   "page": "https://somuchpoker.com/events-calendar/wwp/2026/wwp-series-6"
-  },
-  {
    "key": "year-apl-2026-02",
    "tour": "apl",
    "series": [
@@ -781,6 +789,22 @@
     }
    ],
    "page": "https://somuchpoker.com/events-calendar/wpt/2026/wpt-cambodia-passport-to-the-world-championship-2026"
+  },
+  {
+   "key": "year-wwp-2026-07",
+   "tour": "wwp",
+   "series": [],
+   "why": "작년 7월에 대만에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "WWP Series 4 - Born to Win",
+     "start": "2026-07-25",
+     "end": "2026-08-02",
+     "country": "대만"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/wwp/2026/wwp-series-4-born-to-win"
   }
  ]
 }
