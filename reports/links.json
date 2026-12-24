@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24 05:40:58+09:00",
+ "at": "2026-12-25 01:55:50+09:00",
  "count": {
   "ok": 160,
   "robots": 2,
@@ -12,7 +12,7 @@
    "state": "gone",
    "why": "다른 사이트로 넘어감(google.com)",
    "final": "https://www.google.com/",
-   "bad": 1,
+   "bad": 2,
    "lastOk": "2026-12-23",
    "events": [
     "grand-loyal-7-2027",
@@ -24,10 +24,10 @@
   {
    "u": "https://grandloyal.vn/",
    "state": "moved",
-   "why": "주소가 바뀜",
+   "why": "다른 사이트로 넘어감(google.com)",
    "final": "https://www.google.com/",
    "bad": 0,
-   "lastOk": "2026-12-24",
+   "lastOk": "2026-12-25",
    "events": []
   }
  ],
