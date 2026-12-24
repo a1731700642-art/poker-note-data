@@ -2557,7 +2557,7 @@
   "state": "gone",
   "why": "다른 사이트로 넘어감(google.com)",
   "st": 200,
-  "at": "2026-12-25 01:55:50+09:00",
+  "at": "2026-12-25 08:18:21+09:00",
   "title": "Google",
   "final": "https://www.google.com/",
   "lastOk": "2026-12-23",
@@ -2759,6 +2759,118 @@
   "about": {
    "rgps-japan-2026-12": [
     0.5,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.winwinpoker.com.tw/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-25 08:18:21+09:00",
+  "title": "Win Win Poker",
+  "lastOk": "2026-12-25",
+  "bad": 0,
+  "about": {
+   "wwp-1st-anniversary-2027": [
+    0.43,
+    "match",
+    false
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/wwp/2027/wwp-1st-anniversary-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-25 08:18:21+09:00",
+  "title": "WWP 1st Anniversary 2027 / WWP | 2027.01.06 - 2027.01.10",
+  "lastOk": "2026-12-25",
+  "bad": 0,
+  "about": {
+   "wwp-1st-anniversary-2027": [
+    0.43,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://somuchpoker.com/news/poker-dream-28-malaysia-2027-schedule-guarantees": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-25 08:18:21+09:00",
+  "title": "Poker Dream 28 Malaysia 2027: MYR 6.1 Million Guaranteed",
+  "lastOk": "2026-12-25",
+  "bad": 0,
+  "about": {
+   "poker-dream-28-malaysia-2027": [
+    0.6,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://runnerpoker.com/ko/notice/826": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-25 08:18:21+09:00",
+  "title": "[공지] 러너원 새틀라이트 토너먼트 운영방식 변경 안내 | 공지사항 | 러너포커",
+  "lastOk": "2026-12-25",
+  "bad": 0,
+  "about": {
+   "kr-r1-runner-one-s2-2027": [
+    0.75,
+    "none",
+    false
+   ]
+  }
+ },
+ "https://samurai.ajpc.jp/2026/12/4628/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-25 08:18:21+09:00",
+  "title": "2027/2/26-28【韓国/釜山】 AJPC SAMURAI CIRCUIT BUSAN - AJPC SAMURAI CIRCUIT",
+  "lastOk": "2026-12-25",
+  "bad": 0,
+  "about": {
+   "ajpc-busan-2027-02": [
+    0.67,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://playreddragon.com/index.html": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-25 08:18:21+09:00",
+  "title": "Red Dragon Poker Tour",
+  "lastOk": "2026-12-25",
+  "bad": 0,
+  "about": {
+   "rdpt-taiwan-2027": [
+    0.25,
+    "none",
+    true
+   ]
+  }
+ },
+ "https://somuchpoker.com/news/rdpt-taiwan-2027-asia-poker-arena-taipei": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-25 08:18:21+09:00",
+  "title": "RDPT Taiwan 2027: Nine Days of Trophy Poker at Asia Poker Arena",
+  "lastOk": "2026-12-25",
+  "bad": 0,
+  "about": {
+   "rdpt-taiwan-2027": [
+    0.25,
     "match",
     true
    ]

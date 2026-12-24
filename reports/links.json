@@ -1,26 +1,12 @@
 {
- "at": "2026-12-25 01:55:50+09:00",
+ "at": "2026-12-25 08:18:21+09:00",
  "count": {
-  "ok": 160,
+  "ok": 166,
   "robots": 2,
-  "gone": 1,
-  "moved": 1
+  "moved": 1,
+  "gone": 1
  },
  "problems": [
-  {
-   "u": "https://grandloyal.vn/series",
-   "state": "gone",
-   "why": "다른 사이트로 넘어감(google.com)",
-   "final": "https://www.google.com/",
-   "bad": 2,
-   "lastOk": "2026-12-23",
-   "events": [
-    "grand-loyal-7-2027",
-    "grand-loyal-8-2027",
-    "grand-loyal-9-2027",
-    "grand-loyal-10-2027"
-   ]
-  },
   {
    "u": "https://grandloyal.vn/",
    "state": "moved",
@@ -28,6 +14,15 @@
    "final": "https://www.google.com/",
    "bad": 0,
    "lastOk": "2026-12-25",
+   "events": []
+  },
+  {
+   "u": "https://grandloyal.vn/series",
+   "state": "gone",
+   "why": "다른 사이트로 넘어감(google.com)",
+   "final": "https://www.google.com/",
+   "bad": 2,
+   "lastOk": "2026-12-23",
    "events": []
   }
  ],
