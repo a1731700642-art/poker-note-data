@@ -1,6 +1,6 @@
 {
- "at": "2026-12-25 01:55:38+09:00",
- "known": 160,
+ "at": "2026-12-26 01:50:27+09:00",
+ "known": 163,
  "new": [
   {
    "key": "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan",
@@ -37,70 +37,6 @@
    "tier": 0
   },
   {
-   "key": "2026-12-25-公式の参加案内",
-   "title": "公式の参加案内",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://lfes.jp/#entry"
-   ],
-   "official": false,
-   "days": 3,
-   "first": "2026-12-25",
-   "by": [
-    {
-     "src": "lightthree",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "公式の参加案内",
-     "s": "2026-12-25",
-     "e": "2026-12-27",
-     "c": "일본",
-     "u": "https://lfes.jp/#entry"
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "key": "2027-01-06-wwp-1st-anniversary-2027",
-   "title": "WWP 1st Anniversary 2027",
-   "start": "2027-01-06",
-   "end": "2027-01-10",
-   "country": "대만",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/wwp/2027/wwp-1st-anniversary-2027"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-25",
-   "by": [
-    {
-     "src": "somuchpoker",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "WWP 1st Anniversary 2027",
-     "s": "2027-01-06",
-     "e": "2027-01-10",
-     "c": "대만",
-     "u": "https://somuchpoker.com/events-calendar/wwp/2027/wwp-1st-anniversary-2027"
-    }
-   ],
-   "tier": 1
-  },
-  {
    "key": "2027-02-19-p1-circuit-2027-osaka-winter-p1-apl",
    "title": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
    "start": "2027-02-19",
@@ -109,15 +45,28 @@
    "region": "AS",
    "series": [],
    "sources": [
-    "lightthree"
+    "lightthree",
+    "pokerroute"
    ],
    "links": [
+    "https://pokerroute.app/events/p1-circuit-osaka-2027-02",
     "https://light-three.com/pokerevent/"
    ],
    "official": false,
    "days": 5,
    "first": "2026-12-25",
    "by": [
+    {
+     "src": "pokerroute",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
+     "s": "2027-02-19",
+     "e": "2027-02-23",
+     "c": "일본",
+     "u": "https://pokerroute.app/events/p1-circuit-osaka-2027-02"
+    },
     {
      "src": "lightthree",
      "role": "list",
@@ -142,10 +91,80 @@
     }
    ],
    "tier": 1
+  },
+  {
+   "key": "2027-12-24-jopt-2027-tokyo-01",
+   "title": "JOPT 2027 Tokyo #01",
+   "start": "2027-12-24",
+   "end": "2027-12-26",
+   "country": "일본",
+   "region": "AS",
+   "series": [
+    "jopt"
+   ],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://light-three.com/pokerevent/"
+   ],
+   "official": false,
+   "days": 3,
+   "first": "2026-12-26",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "JOPT 2027 Tokyo #01",
+     "s": "2027-12-24",
+     "e": "2027-12-26",
+     "c": "일본",
+     "u": "https://light-three.com/pokerevent/"
+    }
+   ],
+   "tier": 1
   }
  ],
  "moved": [],
- "lost": [],
+ "lost": [
+  {
+   "id": "center-p-poker-master-5-2027",
+   "src": "aps",
+   "last": "2026-12-23"
+  },
+  {
+   "id": "wsopc-horseshoe-tunica-2027-01",
+   "src": "appt",
+   "last": "2026-12-23"
+  },
+  {
+   "id": "manila-super-series-25-2027",
+   "src": "wsop",
+   "last": "2026-12-23"
+  },
+  {
+   "id": "wsop-super-circuit-latam-2027",
+   "src": "appt",
+   "last": "2026-12-23"
+  },
+  {
+   "id": "wsopc-pompano-beach-2027-01",
+   "src": "appt",
+   "last": "2026-12-23"
+  },
+  {
+   "id": "kr-r1-runner-one-s2-2027",
+   "src": "triton",
+   "last": "2026-12-23"
+  },
+  {
+   "id": "aussie-millions-2027",
+   "src": "auspt",
+   "last": "2026-12-23"
+  }
+ ],
  "local": [
   {
    "key": "2026-12-21-czech-poker-master-christmas-edition",
@@ -273,6 +292,38 @@
     "day": "2026-12-25",
     "days": 5
    }
+  },
+  {
+   "key": "2026-12-25-公式の参加案内",
+   "title": "公式の参加案内",
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "country": "일본",
+   "region": "AS",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://lfes.jp/#entry"
+   ],
+   "official": false,
+   "days": 3,
+   "first": "2026-12-25",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "公式の参加案内",
+     "s": "2026-12-25",
+     "e": "2026-12-27",
+     "c": "일본",
+     "u": "https://lfes.jp/#entry"
+    }
+   ],
+   "tier": 3
   },
   {
    "key": "2026-12-26-2026-chips-cheer-holiday-poker-festival",
@@ -4038,6 +4089,51 @@
      "e": "2027-10-04",
      "c": "",
      "u": "https://www.rungood.com/pages/rgps-golden-expedition-lake-erie-elyria"
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "key": "2027-10-06-rgps-hollywood-st-louis",
+   "title": "RGPS: Hollywood St Louis",
+   "start": "2027-10-06",
+   "end": "2027-10-11",
+   "country": "",
+   "region": "",
+   "series": [
+    "rgps"
+   ],
+   "sources": [
+    "rgps"
+   ],
+   "links": [
+    "https://www.rungood.com/pages/rgps-golden-expedition-hollywood-st-louis"
+   ],
+   "official": true,
+   "days": 6,
+   "first": "2026-12-26",
+   "by": [
+    {
+     "src": "rgps",
+     "role": "official",
+     "ser": "rgps",
+     "low": true,
+     "t": "RGPS: Hollywood St Louis",
+     "s": "2027-10-06",
+     "e": "2027-10-11",
+     "c": "",
+     "u": "https://www.rungood.com/pages/rgps-golden-expedition-hollywood-st-louis"
+    },
+    {
+     "src": "rgps",
+     "role": "official",
+     "ser": "rgps",
+     "low": true,
+     "t": "RGPS: Hollywood St Louis",
+     "s": "2027-10-06",
+     "e": "2027-10-11",
+     "c": "",
+     "u": "https://www.rungood.com/pages/rgps-golden-expedition-hollywood-st-louis"
     }
    ],
    "tier": 3
