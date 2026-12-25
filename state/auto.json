@@ -1,22 +1,42 @@
 {
- "at": "2026-12-25 01:55:49+09:00",
- "add": {},
+ "at": "2026-12-26 01:50:35+09:00",
+ "add": {
+  "all-japan-poker-championship-2-26-28-busan-2027": {
+   "e": {
+    "name": "AJPC 사무라이 서킷 /2/26-28【韓国/부산】 부산",
+    "en": "2027/2/26-28【韓国/釜山】 AJPC SAMURAI CIRCUIT BUSAN",
+    "series": "ajpc",
+    "tour": "ETC",
+    "organizer": "AJPC(전일본 포커 선수권)",
+    "city": "부산",
+    "country": "한국",
+    "start": "2027-05-11",
+    "end": "2027-05-18",
+    "buyin": "",
+    "prize": "",
+    "entry": "",
+    "url": "https://samurai.ajpc.jp/category/event/",
+    "source": "https://samurai.ajpc.jp/category/event/",
+    "sourceName": "AJPC 사무라이 서킷 공식",
+    "checked": "2026-12-26",
+    "korea": true,
+    "note": "주최사 공식 일정에서 찾아 자동으로 실은 대회입니다. 참가비와 상금은 아직 확인하지 못했습니다. 국내 카지노는 대부분 외국인 전용입니다. 한국 국적자는 참가 자격을 주최사에 먼저 확인하세요.",
+    "id": "all-japan-poker-championship-2-26-28-busan-2027"
+   },
+   "key": "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan",
+   "src": "ajpc",
+   "first": "2026-12-26",
+   "seen": "2026-12-26"
+  }
+ },
  "fix": {},
  "held": [
   {
-   "key": "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan",
-   "why": "오늘 처음 보임. 내일 한 번 더 보고 싣는다"
-  },
-  {
-   "key": "2026-12-25-公式の参加案内",
-   "why": "주최사 공식 일정에는 없음"
-  },
-  {
-   "key": "2027-01-06-wwp-1st-anniversary-2027",
-   "why": "주최사 공식 일정에는 없음"
-  },
-  {
    "key": "2027-02-19-p1-circuit-2027-osaka-winter-p1-apl",
+   "why": "주최사 공식 일정에는 없음"
+  },
+  {
+   "key": "2027-12-24-jopt-2027-tokyo-01",
    "why": "주최사 공식 일정에는 없음"
   }
  ]
