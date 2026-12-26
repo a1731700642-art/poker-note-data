@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26 01:50:35+09:00",
+ "at": "2026-12-27 01:47:14+09:00",
  "add": {
   "all-japan-poker-championship-2-26-28-busan-2027": {
    "e": {
@@ -18,7 +18,7 @@
     "url": "https://samurai.ajpc.jp/category/event/",
     "source": "https://samurai.ajpc.jp/category/event/",
     "sourceName": "AJPC 사무라이 서킷 공식",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "korea": true,
     "note": "주최사 공식 일정에서 찾아 자동으로 실은 대회입니다. 참가비와 상금은 아직 확인하지 못했습니다. 국내 카지노는 대부분 외국인 전용입니다. 한국 국적자는 참가 자격을 주최사에 먼저 확인하세요.",
     "id": "all-japan-poker-championship-2-26-28-busan-2027"
@@ -26,7 +26,7 @@
    "key": "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan",
    "src": "ajpc",
    "first": "2026-12-26",
-   "seen": "2026-12-26"
+   "seen": "2026-12-27"
   }
  },
  "fix": {},
