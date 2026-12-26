@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26 01:50:28+09:00",
+ "at": "2026-12-27 01:47:13+09:00",
  "history": 663,
  "gaps": [
   {
@@ -503,6 +503,36 @@
     }
    ],
    "page": "https://somuchpoker.com/events-calendar/usc/2026/u-series-champ-osaka-q3-2026"
+  },
+  {
+   "key": "next-usop",
+   "tour": "usop",
+   "series": [
+    "usop"
+   ],
+   "why": "다음 대회가 일정에 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "USOP Vietnam HaLong Bay 2026",
+     "start": "2026-05-19",
+     "end": "2026-06-01",
+     "country": "베트남"
+    },
+    {
+     "name": "USOP Vietnam HaLong Bay II 2026",
+     "start": "2026-08-27",
+     "end": "2026-09-09",
+     "country": "베트남"
+    },
+    {
+     "name": "[Moved] USOP Grand Championship Vietnam 2026",
+     "start": "2026-10-22",
+     "end": "2026-11-04",
+     "country": "베트남"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/usop/2026/usop-grand-championship-vietnam-2026"
   },
   {
    "key": "next-vpl",

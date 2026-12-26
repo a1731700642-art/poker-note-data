@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26 01:50:27+09:00",
+ "at": "2026-12-27 01:47:12+09:00",
  "known": 163,
  "new": [
   {
@@ -907,6 +907,38 @@
     "day": "2027-01-10",
     "days": 8
    }
+  },
+  {
+   "key": "2027-01-11-banco-casino-masters-47",
+   "title": "Banco Casino Masters #47",
+   "start": "2027-01-11",
+   "end": "2027-01-18",
+   "country": "슬로바키아",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://www.bancocasino.sk/ba/en/event/banco-casino-masters-47-kicks-2027-style-eu250000-main-event-just-eu170"
+   ],
+   "official": false,
+   "days": 8,
+   "first": "2026-12-27",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "Banco Casino Masters #47",
+     "s": "2027-01-11",
+     "e": "2027-01-18",
+     "c": "슬로바키아",
+     "u": "https://www.bancocasino.sk/ba/en/event/banco-casino-masters-47-kicks-2027-style-eu250000-main-event-just-eu170"
+    }
+   ],
+   "tier": 3
   },
   {
    "key": "2027-01-11-dutch-poker-masters",
@@ -2451,10 +2483,12 @@
    "region": "",
    "series": [],
    "sources": [
-    "cardplayer-cal"
+    "cardplayer-cal",
+    "lightthree"
    ],
    "links": [
-    "https://www.cardplayer.com/poker-tournaments/1804677-2027-the-partypoker-tour-bilbao"
+    "https://www.cardplayer.com/poker-tournaments/1804677-2027-the-partypoker-tour-bilbao",
+    "https://www.google.com/maps/search/?api=1&query=Casino%20Bilbao%20Luckia%20Bilbao"
    ],
    "official": false,
    "days": 7,
@@ -2470,6 +2504,17 @@
      "e": "2027-02-28",
      "c": "",
      "u": "https://www.cardplayer.com/poker-tournaments/1804677-2027-the-partypoker-tour-bilbao"
+    },
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "partypoker Tour Bilbao 2027",
+     "s": "2027-02-22",
+     "e": "2027-02-28",
+     "c": "",
+     "u": "https://www.google.com/maps/search/?api=1&query=Casino%20Bilbao%20Luckia%20Bilbao"
     }
    ],
    "tier": 3,
@@ -3076,6 +3121,38 @@
    "at": "Grand Falls Casino · Larchwood, IA"
   },
   {
+   "key": "2027-04-05-partypoker-tour-seville-2027",
+   "title": "partypoker Tour Seville 2027",
+   "start": "2027-04-05",
+   "end": "2027-04-11",
+   "country": "스페인",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=Casino%20Admiral%20Seville%20Seville"
+   ],
+   "official": false,
+   "days": 7,
+   "first": "2026-12-27",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "partypoker Tour Seville 2027",
+     "s": "2027-04-05",
+     "e": "2027-04-11",
+     "c": "스페인",
+     "u": "https://www.google.com/maps/search/?api=1&query=Casino%20Admiral%20Seville%20Seville"
+    }
+   ],
+   "tier": 3
+  },
+  {
    "key": "2027-04-06-2027-minnesota-poker-state-championship",
    "title": "2027 Minnesota Poker State Championship",
    "start": "2027-04-06",
@@ -3194,6 +3271,38 @@
      "e": "2027-04-19",
      "c": "",
      "u": "https://www.rungood.com/pages/passport-season-mgm-national-harbor-washington-dc-april-14th-april-19th-2026"
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "key": "2027-04-19-partypoker-tour-leeds-2027",
+   "title": "partypoker Tour Leeds 2027",
+   "start": "2027-04-19",
+   "end": "2027-04-25",
+   "country": "영국",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=MERKUR%20Casino%20Leeds%20Leeds"
+   ],
+   "official": false,
+   "days": 7,
+   "first": "2026-12-27",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "partypoker Tour Leeds 2027",
+     "s": "2027-04-19",
+     "e": "2027-04-25",
+     "c": "영국",
+     "u": "https://www.google.com/maps/search/?api=1&query=MERKUR%20Casino%20Leeds%20Leeds"
     }
    ],
    "tier": 3
@@ -3557,6 +3666,38 @@
    "at": "Canterbury Park Racetrack & Card Club · Shakopee, MN"
   },
   {
+   "key": "2027-05-24-partypoker-tour-cork-2027",
+   "title": "partypoker Tour Cork 2027",
+   "start": "2027-05-24",
+   "end": "2027-05-30",
+   "country": "아일랜드",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=Macau%20Sporting%20Club%20Cork"
+   ],
+   "official": false,
+   "days": 7,
+   "first": "2026-12-27",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "partypoker Tour Cork 2027",
+     "s": "2027-05-24",
+     "e": "2027-05-30",
+     "c": "아일랜드",
+     "u": "https://www.google.com/maps/search/?api=1&query=Macau%20Sporting%20Club%20Cork"
+    }
+   ],
+   "tier": 3
+  },
+  {
    "key": "2027-05-26-poker-tournaments",
    "title": "Poker Tournaments",
    "start": "2027-05-26",
@@ -3588,6 +3729,70 @@
    ],
    "tier": 3,
    "at": "Circus Casino Resort Namur · Namur"
+  },
+  {
+   "key": "2027-07-05-partypoker-tour-madrid-2027",
+   "title": "partypoker Tour Madrid 2027",
+   "start": "2027-07-05",
+   "end": "2027-07-11",
+   "country": "스페인",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=Casino%20Gran%20V%C3%ADa%20Madrid"
+   ],
+   "official": false,
+   "days": 7,
+   "first": "2026-12-27",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "partypoker Tour Madrid 2027",
+     "s": "2027-07-05",
+     "e": "2027-07-11",
+     "c": "스페인",
+     "u": "https://www.google.com/maps/search/?api=1&query=Casino%20Gran%20V%C3%ADa%20Madrid"
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "key": "2027-08-02-partypoker-tour-glasgow-2027",
+   "title": "partypoker Tour Glasgow 2027",
+   "start": "2027-08-02",
+   "end": "2027-08-08",
+   "country": "영국",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=Alea%20Casino%20Glasgow%20Glasgow"
+   ],
+   "official": false,
+   "days": 7,
+   "first": "2026-12-27",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "partypoker Tour Glasgow 2027",
+     "s": "2027-08-02",
+     "e": "2027-08-08",
+     "c": "영국",
+     "u": "https://www.google.com/maps/search/?api=1&query=Alea%20Casino%20Glasgow%20Glasgow"
+    }
+   ],
+   "tier": 3
   },
   {
    "key": "2027-08-13-rgps-palace-poker",
@@ -3630,6 +3835,38 @@
      "e": "2027-08-23",
      "c": "",
      "u": "https://www.rungood.com/pages/rgps-golden-expedition-palace-poker-dallas"
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "key": "2027-08-14-partypoker-tour-qu-bec-2027",
+   "title": "partypoker Tour Québec 2027",
+   "start": "2027-08-14",
+   "end": "2027-08-22",
+   "country": "",
+   "region": "",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=Grand%20Royal%20W%C3%B4linak%20Casino%20W%C3%B4linak"
+   ],
+   "official": false,
+   "days": 9,
+   "first": "2026-12-27",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "partypoker Tour Québec 2027",
+     "s": "2027-08-14",
+     "e": "2027-08-22",
+     "c": "",
+     "u": "https://www.google.com/maps/search/?api=1&query=Grand%20Royal%20W%C3%B4linak%20Casino%20W%C3%B4linak"
     }
    ],
    "tier": 3
@@ -3983,6 +4220,38 @@
    "tier": 3
   },
   {
+   "key": "2027-09-27-partypoker-tour-barcelona-2027",
+   "title": "partypoker Tour Barcelona 2027",
+   "start": "2027-09-27",
+   "end": "2027-10-03",
+   "country": "스페인",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=Casino%20Barcelona%20Barcelona"
+   ],
+   "official": false,
+   "days": 7,
+   "first": "2026-12-27",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "partypoker Tour Barcelona 2027",
+     "s": "2027-09-27",
+     "e": "2027-10-03",
+     "c": "스페인",
+     "u": "https://www.google.com/maps/search/?api=1&query=Casino%20Barcelona%20Barcelona"
+    }
+   ],
+   "tier": 3
+  },
+  {
    "key": "2027-09-28-poker-tournaments",
    "title": "Poker Tournaments",
    "start": "2027-09-28",
@@ -4134,6 +4403,38 @@
      "e": "2027-10-11",
      "c": "",
      "u": "https://www.rungood.com/pages/rgps-golden-expedition-hollywood-st-louis"
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "key": "2027-11-15-partypoker-tour-dublin-2027",
+   "title": "partypoker Tour Dublin 2027",
+   "start": "2027-11-15",
+   "end": "2027-11-21",
+   "country": "아일랜드",
+   "region": "WW",
+   "series": [],
+   "sources": [
+    "lightthree"
+   ],
+   "links": [
+    "https://www.google.com/maps/search/?api=1&query=JP%20Poker%20Club%20Dublin"
+   ],
+   "official": false,
+   "days": 7,
+   "first": "2026-12-27",
+   "by": [
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "partypoker Tour Dublin 2027",
+     "s": "2027-11-15",
+     "e": "2027-11-21",
+     "c": "아일랜드",
+     "u": "https://www.google.com/maps/search/?api=1&query=JP%20Poker%20Club%20Dublin"
     }
    ],
    "tier": 3
