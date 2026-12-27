@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 01:47:12+09:00",
- "known": 163,
+ "at": "2026-12-28 01:46:10+09:00",
+ "known": 161,
  "new": [
   {
    "key": "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan",
@@ -292,38 +292,6 @@
     "day": "2026-12-25",
     "days": 5
    }
-  },
-  {
-   "key": "2026-12-25-公式の参加案内",
-   "title": "公式の参加案内",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://lfes.jp/#entry"
-   ],
-   "official": false,
-   "days": 3,
-   "first": "2026-12-25",
-   "by": [
-    {
-     "src": "lightthree",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "公式の参加案内",
-     "s": "2026-12-25",
-     "e": "2026-12-27",
-     "c": "일본",
-     "u": "https://lfes.jp/#entry"
-    }
-   ],
-   "tier": 3
   },
   {
    "key": "2026-12-26-2026-chips-cheer-holiday-poker-festival",

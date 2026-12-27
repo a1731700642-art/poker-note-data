@@ -4056,7 +4056,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/crown-resorts-melbourne": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -4068,20 +4069,12 @@
     "link": "https://somuchpoker.com/events-calendar/crm/2026/victorian-poker-championship-2026"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -4100,6 +4093,14 @@
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
    },
    {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
+   },
+   {
     "title": "Crown Resorts Melbourne",
     "start": "2026-10-12",
     "end": "2026-10-27",
@@ -4110,7 +4111,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/danang-poker-tour-dpt": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -4138,20 +4140,12 @@
     "link": "https://somuchpoker.com/events-calendar/dpt/2025/danang-poker-tournament-2025"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -4168,6 +4162,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "NCPC Poker Championship 2025 Da Nang, Golden Bay Hotel Total Prize Pool : 585.4K USD Number of Events : 60 Number of Entries : 1,222",
@@ -4196,24 +4198,17 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/dream-poker-da-nang": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -4232,6 +4227,14 @@
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
    },
    {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
+   },
+   {
     "title": "Dream Poker Danang related news",
     "start": "2025-03-28",
     "end": "2025-04-06",
@@ -4242,7 +4245,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/european-poker-tour": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -4414,20 +4418,12 @@
     "link": "https://somuchpoker.com/events-calendar/ept/2020/european-poker-tour-ept-sochi-2020"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -4444,6 +4440,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "EPT Paris 2027",
@@ -4624,7 +4628,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/gods-of-poker": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -4692,20 +4697,12 @@
     "link": "https://somuchpoker.com/events-calendar/gop/2025/eden-awakens-gop-jeju-2025"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -4722,6 +4719,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "Asia Poker Arena & Red Space",
@@ -4822,7 +4827,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/gpi-asia": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -4850,20 +4856,12 @@
     "link": "https://somuchpoker.com/events-calendar/gpia/2021/2021-gpi-asia-poker-festival-and-award-ceremony"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -4880,6 +4878,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "GPIA 2025 Festival Statistics",
@@ -4908,7 +4914,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/grand-loyal-poker-championship": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -4968,20 +4975,12 @@
     "link": "https://somuchpoker.com/events-calendar/glpc/2026/grand-loyal-poker-championship-iv-2026"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -4998,6 +4997,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "Grand Loyal Poker Club",
@@ -5098,24 +5105,17 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/hai-phong-poker-tour": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -5132,11 +5132,20 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    }
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/hanoi-series-of-poker": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -5188,20 +5197,12 @@
     "link": "https://somuchpoker.com/events-calendar/hsop/2024/hanoi-series-of-poker-hsop-grinder-ii-grand-loyal-poker-club-2024"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -5220,6 +5221,14 @@
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
    },
    {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
+   },
+   {
     "title": "HSOP Grinder Series III 2026 Hanoi, Grand Plaza Hotel Hanoi Total Prize Pool : 3.2M USD Guaranteed Prize Pool : 70B USD Number of Events",
     "start": "2026-10-28",
     "end": "2026-11-08",
@@ -5236,7 +5245,7 @@
     "link": "https://somuchpoker.com/events-calendar/hsop/2026/hsop-grinder-series-ii-2026"
    },
    {
-    "title": "HSOP Grinder Series 2026 Hanoi, Grand Plaza Hotel Hanoi Guaranteed Prize Pool : 50B VND Number of Events : 102 (78",
+    "title": "HSOP Grinder Series 2026 Hanoi, Grand Plaza Hotel Hanoi Guaranteed Prize Pool : 50B VND Number of Events : 102 (78)",
     "start": "2026-07-02",
     "end": "2026-07-13",
     "country": "베트남",
@@ -5278,7 +5287,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/hong-kong-poker-players-association": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -5314,20 +5324,12 @@
     "link": "https://somuchpoker.com/events-calendar/hkppa/2019/hkppa-premier-league-taiwan"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -5344,6 +5346,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "HKPPA 2026 Festival Statistics",
@@ -5364,7 +5374,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/huione-poker-tour": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -5376,20 +5387,12 @@
     "link": "https://somuchpoker.com/events-calendar/hpt/2025/hpt-season-2"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -5406,6 +5409,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "Huione Poker Tour (HPT) - SOMUCHPOKER",
@@ -5418,7 +5429,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/infinity-poker": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -5430,20 +5442,12 @@
     "link": "https://somuchpoker.com/events-calendar/ip/2027/infinity-poker-incheon-2027-schedule-venue-and-event-guide"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -5460,6 +5464,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "Paradise City Incheon",
@@ -5512,7 +5524,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/irish-open": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -5532,20 +5545,12 @@
     "link": "https://somuchpoker.com/events-calendar/io/2026/irish-open-sydney-2026"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -5562,6 +5567,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "Irish Poker Open 2027",
@@ -5598,7 +5611,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/japan-open-poker-tour": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -5818,20 +5832,12 @@
     "link": "https://somuchpoker.com/events-calendar/jopt/2018/japan-open-poker-tour-season-13-grand-final"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -5850,12 +5856,20 @@
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
    },
    {
-    "title": "Belle Salle Takadanobaba",
-    "start": "2026-12-24",
-    "end": "2027-01-03",
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
+   },
+   {
+    "title": "JOPT 2027 Osaka #01",
+    "start": "2027-03-18",
+    "end": "2027-03-22",
     "country": "일본",
     "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2026-osaka-02"
+    "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
    },
    {
     "title": "JOPT 2027 Fukuoka #01 Fukuoka , United Lab",
@@ -6116,7 +6130,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/jeju-international-poker-tour": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -6128,20 +6143,12 @@
     "link": "https://somuchpoker.com/events-calendar/jipt/2024/jeju-international-poker-tour-jipt-jeju-2024"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -6160,6 +6167,14 @@
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
    },
    {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
+   },
+   {
     "title": "Jeju International Poker Tour",
     "start": "2024-04-07",
     "end": "2024-04-14",
@@ -6170,7 +6185,8 @@
   ]
  },
  "page:https://somuchpoker.com/events-calendar/tour/jeju-poker-festival": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
+  "ok": true,
   "why": "",
   "items": [
    {
@@ -6190,20 +6206,12 @@
     "link": "https://somuchpoker.com/events-calendar/jpf/2025/jeju-poker-festival-2025"
    },
    {
-    "title": "QPC Winter 2026 Hanoi, Quads Hanoi Poker Club",
-    "start": "2026-12-12",
-    "end": "2026-12-23",
-    "country": "베트남",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/qpc/2026/qpc-winter-2026"
-   },
-   {
-    "title": "CPG Masters 2026 Sanya, JW Marriott Sanya Dadonghai Bay",
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "country": "중국",
-    "region": "AS",
-    "link": "https://somuchpoker.com/events-calendar/cpg/2026/cpg-masters-2026"
+    "title": "APT Jeju Classic 2027 Jeju, LES A Casino",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "country": "한국",
+    "region": "KR",
+    "link": "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
    },
    {
     "title": "APL WINTER GAMES 2026 * multiple venues *",
@@ -6220,6 +6228,14 @@
     "country": "일본",
     "region": "AS",
     "link": "https://somuchpoker.com/events-calendar/jopt/2026/jopt-2027-tokyo-01"
+   },
+   {
+    "title": "WPT Prime Taiwan 2027 Taipei City, CTP Asia Poker Arena",
+    "start": "2027-01-02",
+    "end": "2027-01-11",
+    "country": "대만",
+    "region": "AS",
+    "link": "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
    },
    {
     "title": "JPF 2026 Festival Statistics",
@@ -14260,7 +14276,7 @@
   "src": "pokerstarslive"
  },
  "https://www.pokerstarslive.com/ept/paris/": {
-  "at": "2026-12-26",
+  "at": "2026-12-28",
   "item": {
    "title": "European Poker Tour – EPT Paris",
    "start": "2027-02-09",
@@ -14274,7 +14290,7 @@
   "src": "pokerstarslive"
  },
  "https://www.pokerstarslive.com/ept/barcelona/": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": {
    "title": "EPT Barcelona",
    "start": "2027-08-15",
@@ -14288,7 +14304,7 @@
   "src": "pokerstarslive"
  },
  "https://www.pokerstarslive.com/pokerstarsopen/namur/": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": {
    "title": "PokerStars Open Namur",
    "start": "2027-05-26",
@@ -14302,7 +14318,7 @@
   "src": "pokerstarslive"
  },
  "https://www.pokerstarslive.com/ept/prague-2/": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": {
    "title": "EPT Prague",
    "start": "2027-11-28",
@@ -14344,7 +14360,7 @@
   "src": "pokerstarslive"
  },
  "https://www.pokerstarslive.com/ept/malta/": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": {
    "title": "European Poker Tour - EPT Malta",
    "start": "2027-09-28",
@@ -14372,7 +14388,7 @@
   "src": "pokerstarslive"
  },
  "https://www.pokerstarslive.com/ept/montecarlo/": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": {
    "title": "EPT Monte-Carlo",
    "start": "2027-04-21",
@@ -14518,7 +14534,7 @@
   "src": "thefestival"
  },
  "https://www.thefestival.com/the-festival-series-rozvadov-2027": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": {
    "title": "The Festival Rozvadov 2027 - The Festival",
    "start": "2027-06-08",
@@ -14532,13 +14548,13 @@
   "src": "thefestival"
  },
  "https://www.thefestival.com/the-festival-weekend-tallinn-2027": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": null,
   "why": "날짜 없음",
   "src": "thefestival"
  },
  "https://www.thefestival.com/the-festival-series-malta-2027": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": {
    "title": "The Festival Malta 2027 - The Festival",
    "start": "2027-09-13",
@@ -14552,7 +14568,7 @@
   "src": "thefestival"
  },
  "https://www.thefestival.com/the-festival-series-tallinn-2027": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": {
    "title": "The Festival Tallinn 2027 - The Festival",
    "start": "2027-11-19",
@@ -14566,9 +14582,17 @@
   "src": "thefestival"
  },
  "https://www.thefestival.com/the-festival-series-tallinn-2026": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 502",
+  "at": "2026-12-28",
+  "item": {
+   "title": "The Festival Tallinn 2026 - The Festival",
+   "start": "2026-11-20",
+   "end": "2026-11-29",
+   "country": "에스토니아",
+   "region": "WW",
+   "link": "https://www.thefestival.com/the-festival-series-tallinn-2026",
+   "ctx": "The Festival Tallinn 2026 - The Festival Upcoming Events Upcoming Events The Festival Bratislava 2027 The Festival Rozvadov 2027 The Festival Weekend Tallinn 2027 The Festival Malta 2027 The Festival "
+  },
+  "why": "",
   "src": "thefestival"
  },
  "https://www.thefestival.com/the-festival-series-malta-2026": {
@@ -14614,7 +14638,7 @@
   "src": "thefestival"
  },
  "https://www.thefestival.com/the-festival-series-rozvadov-2026": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "item": null,
   "why": "날짜 없음",
   "src": "thefestival"
@@ -14648,123 +14672,283 @@
   "src": "thefestival"
  },
  "https://www.wsop.com/tournaments/2026-wsop-europe/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "2026 WSOP Europe",
+   "start": "2026-03-31",
+   "end": "2026-04-12",
+   "country": "체코",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/2026-wsop-europe/",
+   "ctx": "2026 WSOP Europe | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ BRACELETS Online Tickets GGPoker Qualifiers ClubGG Qualifiers YouTube Stream 2026 WSOP Europe Mar 31 2026 - Apr 12 2"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/2026-wsop-paradise/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "2026 WSOP Paradise",
+   "start": "2026-12-02",
+   "end": "2026-12-17",
+   "country": "바하마",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/2026-wsop-paradise/",
+   "ctx": "2026 WSOP Paradise | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ BRACELETS Online Tickets GGPoker Qualifiers YouTube Stream 2026 WSOP Paradise Dec 02 2026 - Dec 17 2026 Baha Mar R"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/2027-wsop-europe/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "2027 WSOP Europe",
+   "start": "2027-03-22",
+   "end": "2027-04-05",
+   "country": "체코",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/2027-wsop-europe/",
+   "ctx": "2027 WSOP Europe | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ BRACELETS 2027 WSOP Europe Mar 22 2027 - Apr 05 2027 King's Casino / Hilton Prague Prague, Czechia Event Schedule Da"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-caesars-virginia-january-2027/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Caesars Virginia",
+   "start": "2027-01-14",
+   "end": "2027-01-25",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-caesars-virginia-january-2027/",
+   "ctx": "WSOP Circuit - Caesars Virginia | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets ClubGG Qualifiers WSOP Circuit - Caesars Virginia Jan 14 2027 - Jan 25 2027 Ca"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-card-casino-february-2027/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Card Casino",
+   "start": "2027-02-05",
+   "end": "2027-02-15",
+   "country": "슬로바키아",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-card-casino-february-2027/",
+   "ctx": "WSOP Circuit - Card Casino | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT WSOP Circuit - Card Casino Feb 05 2027 - Feb 15 2027 Card Casino Bratislava, Slovakia Event Schedu"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-choctaw-durant-january-2027/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Choctaw Durant",
+   "start": "2027-01-06",
+   "end": "2027-01-18",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-choctaw-durant-january-2027/",
+   "ctx": "WSOP Circuit - Choctaw Durant | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets WSOP Circuit - Choctaw Durant Jan 06 2027 - Jan 18 2027 Choctaw Casino Resort Du"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-choctaw-durant-october-2026/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Choctaw Durant",
+   "start": "2026-10-28",
+   "end": "2026-11-09",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-choctaw-durant-october-2026/",
+   "ctx": "WSOP Circuit - Choctaw Durant | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets WSOP Circuit - Choctaw Durant Oct 28 2026 - Nov 09 2026 Choctaw Casino Resort Du"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-deerfoot-inn-and-casino-2026/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Deerfoot Inn & Casino",
+   "start": "2026-09-30",
+   "end": "2026-10-12",
+   "country": "캐나다",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-deerfoot-inn-and-casino-2026/",
+   "ctx": "WSOP Circuit - Deerfoot Inn & Casino | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT WSOP Circuit - Deerfoot Inn & Casino Sep 30 2026 - Oct 12 2026 Deerfoot Inn & Casino Cal"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-deerfoot-inn-and-casino-january-2027/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Deerfoot Inn & Casino",
+   "start": "2027-01-06",
+   "end": "2027-01-18",
+   "country": "캐나다",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-deerfoot-inn-and-casino-january-2027/",
+   "ctx": "WSOP Circuit - Deerfoot Inn & Casino | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT WSOP Circuit - Deerfoot Inn & Casino Jan 06 2027 - Jan 18 2027 Deerfoot Inn & Casino Cal"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-atlantic-city-2026/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Harrah's Atlantic City",
+   "start": "2026-08-13",
+   "end": "2026-08-24",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-atlantic-city-2026/",
+   "ctx": "WSOP Circuit - Harrah's Atlantic City | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets WSOP Circuit - Harrah's Atlantic City Aug 13 2026 - Aug 24 2026 Harrah's"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-cherokee-november-2026/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Harrah's Cherokee",
+   "start": "2026-11-26",
+   "end": "2026-12-07",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-cherokee-november-2026/",
+   "ctx": "WSOP Circuit - Harrah's Cherokee | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets ClubGG Qualifiers WSOP Circuit - Harrah's Cherokee Nov 26 2026 - Dec 07 2026 "
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-2026/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Harrah's Pompano Beach",
+   "start": "2026-10-01",
+   "end": "2026-10-12",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-2026/",
+   "ctx": "WSOP Circuit - Harrah's Pompano Beach | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets ClubGG Qualifiers WSOP Circuit - Harrah's Pompano Beach Oct 01 2026 - Oc"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-january-2027/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Harrah's Pompano Beach",
+   "start": "2027-01-28",
+   "end": "2027-02-08",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-january-2027/",
+   "ctx": "WSOP Circuit - Harrah's Pompano Beach | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets ClubGG Qualifiers WSOP Circuit - Harrah's Pompano Beach Jan 28 2027 - Fe"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-holland-casino-may-2026/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Holland Casino Venlo",
+   "start": "2026-05-08",
+   "end": "2026-05-16",
+   "country": "네덜란드",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-holland-casino-may-2026/",
+   "ctx": "WSOP Circuit - Holland Casino Venlo | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets GGPoker Qualifiers ClubGG Qualifiers WSOP Circuit - Holland Casino Venlo M"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-las-vegas-2026-july/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Horseshoe Las Vegas",
+   "start": "2026-07-14",
+   "end": "2026-07-25",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-las-vegas-2026-july/",
+   "ctx": "WSOP Circuit - Horseshoe Las Vegas | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets ClubGG Qualifiers WSOP Circuit - Horseshoe Las Vegas Jul 14 2026 - Jul 25 2"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-las-vegas-january-2027/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Horseshoe Las Vegas",
+   "start": "2027-01-01",
+   "end": "2027-01-12",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-las-vegas-january-2027/",
+   "ctx": "WSOP Circuit - Horseshoe Las Vegas | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets ClubGG Qualifiers WSOP Circuit - Horseshoe Las Vegas Jan 01 2027 - Jan 12 2"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-tunica-january-2027/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Horseshoe Tunica",
+   "start": "2027-01-21",
+   "end": "2027-02-01",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-tunica-january-2027/",
+   "ctx": "WSOP Circuit - Horseshoe Tunica | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets WSOP Circuit - Horseshoe Tunica Jan 21 2027 - Feb 01 2027 Horseshoe Casino Tun"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-olympic-park-casino-2026/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Olympic Park Casino",
+   "start": "2026-07-24",
+   "end": "2026-08-02",
+   "country": "에스토니아",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-olympic-park-casino-2026/",
+   "ctx": "WSOP Circuit - Olympic Park Casino | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets ClubGG Qualifiers WSOP Circuit - Olympic Park Casino Jul 24 2026 - Aug 02 2"
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-playground-may-2026/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Playground",
+   "start": "2026-05-10",
+   "end": "2026-05-25",
+   "country": "캐나다",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-playground-may-2026/",
+   "ctx": "WSOP Circuit - Playground | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets GGPoker Qualifiers ClubGG Qualifiers WSOP Circuit - Playground May 10 2026 - May 25 "
+  },
+  "why": "",
   "src": "wsop"
  },
  "https://www.wsop.com/tournaments/wsop-circuit-thunder-valley-january-2027/": {
-  "at": "2026-12-23",
-  "item": null,
-  "why": "응답 403",
+  "at": "2026-12-28",
+  "item": {
+   "title": "WSOP Circuit - Thunder Valley",
+   "start": "2027-01-14",
+   "end": "2027-01-25",
+   "country": "미국",
+   "region": "WW",
+   "link": "https://www.wsop.com/tournaments/wsop-circuit-thunder-valley-january-2027/",
+   "ctx": "WSOP Circuit - Thunder Valley | WSOP.com News Tournaments Players Play Online Hall of Fame WSOP+ CIRCUIT Online Tickets ClubGG Qualifiers WSOP Circuit - Thunder Valley Jan 14 2027 - Jan 25 2027 Thunde"
+  },
+  "why": "",
   "src": "wsop"
  },
  "page:https://www.cardplayer.com/poker-tournaments/monthly/2026/12": {
@@ -16243,7 +16427,7 @@
   ]
  },
  "page:https://www.cardplayer.com/poker-tournaments/monthly/2027/12": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "ok": true,
   "why": "",
   "items": [
@@ -16258,13 +16442,13 @@
   ]
  },
  "page:https://www.cardplayer.com/poker-tournaments/monthly/2028/01": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "ok": true,
   "why": "",
   "items": []
  },
  "page:https://www.cardplayer.com/poker-tournaments/monthly/2028/02": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "ok": true,
   "why": "",
   "items": []
