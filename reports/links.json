@@ -1,9 +1,9 @@
 {
- "at": "2026-12-28 01:46:13+09:00",
+ "at": "2026-12-29 02:00:32+09:00",
  "count": {
-  "ok": 165,
+  "ok": 166,
   "robots": 2,
-  "down": 2,
+  "down": 1,
   "moved": 1,
   "gone": 1
  },
@@ -11,23 +11,12 @@
   {
    "u": "https://www.thefestival.com/the-festival-series-rozvadov-2027",
    "state": "down",
-   "why": "응답 없음",
+   "why": "응답 502",
    "final": "",
-   "bad": 2,
+   "bad": 3,
    "lastOk": "2026-12-26",
    "events": [
     "the-festival-rozvadov-2027"
-   ]
-  },
-  {
-   "u": "https://www.thefestival.com/the-festival-series-malta-2027",
-   "state": "down",
-   "why": "응답 없음",
-   "final": "",
-   "bad": 1,
-   "lastOk": "2026-12-27",
-   "events": [
-    "the-festival-malta-2027"
    ]
   },
   {
@@ -36,7 +25,7 @@
    "why": "다른 사이트로 넘어감(google.com)",
    "final": "https://www.google.com/",
    "bad": 0,
-   "lastOk": "2026-12-28",
+   "lastOk": "2026-12-29",
    "events": []
   },
   {
@@ -44,7 +33,7 @@
    "state": "gone",
    "why": "다른 사이트로 넘어감(google.com)",
    "final": "https://www.google.com/",
-   "bad": 5,
+   "bad": 6,
    "lastOk": "2026-12-23",
    "events": []
   }

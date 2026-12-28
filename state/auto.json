@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28 01:46:12+09:00",
+ "at": "2026-12-29 02:00:32+09:00",
  "add": {
   "all-japan-poker-championship-2-26-28-busan-2027": {
    "e": {
@@ -18,7 +18,7 @@
     "url": "https://samurai.ajpc.jp/category/event/",
     "source": "https://samurai.ajpc.jp/category/event/",
     "sourceName": "AJPC 사무라이 서킷 공식",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "korea": true,
     "note": "주최사 공식 일정에서 찾아 자동으로 실은 대회입니다. 참가비와 상금은 아직 확인하지 못했습니다. 국내 카지노는 대부분 외국인 전용입니다. 한국 국적자는 참가 자격을 주최사에 먼저 확인하세요.",
     "id": "all-japan-poker-championship-2-26-28-busan-2027"
@@ -26,17 +26,29 @@
    "key": "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan",
    "src": "ajpc",
    "first": "2026-12-26",
-   "seen": "2026-12-28"
+   "seen": "2026-12-29"
   }
  },
  "fix": {},
  "held": [
   {
+   "key": "2027-01-01-제11회-홀덤-마스터스",
+   "why": "오늘 처음 보임. 내일 한 번 더 보고 싣는다"
+  },
+  {
    "key": "2027-02-19-p1-circuit-2027-osaka-winter-p1-apl",
    "why": "주최사 공식 일정에는 없음"
   },
   {
-   "key": "2027-12-24-jopt-2027-tokyo-01",
+   "key": "2027-02-10-関連記事",
+   "why": "주최사 공식 일정에는 없음"
+  },
+  {
+   "key": "2027-03-31-hsop-grinder-series-2027",
+   "why": "주최사 공식 일정에는 없음"
+  },
+  {
+   "key": "2027-05-05-sydney-champs-2027",
    "why": "주최사 공식 일정에는 없음"
   }
  ]
