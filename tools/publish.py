@@ -20,6 +20,8 @@ TOURS = {"WSOP", "WPT", "EPT", "APT", "KR", "ETC"}
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 STORE = {"play.google.com", "apps.apple.com"}
 
+TEMP = re.compile(r"maintenance|/maint\b|under-?construction|점검|[?&](?:sdate|edate)=", re.I)
+
 def registry():
     d = C.load("domains.json", {}) or {}; ok = set(d.get("ok", {})); no = set(d.get("no", {}))
     for s in M.series(): ok |= {C.domain(s[k]) for k in ("official", "schedule") if s.get(k)} | set(s.get("domains", []))
@@ -65,6 +67,7 @@ def main():
         if k == "ok" or (k == "robots" and C.host(u) in STORE): return u, ""
         # 우리가 확인하지 않은 다른 사이트로 넘어가면 바로 뺀다. 주인이 바뀐 주소가 도박 사이트나 엉뚱한 곳으로 이어질 수 있어 하루도 기다리지 않는다
         if k in ("moved", "gone") and fd and fd != dm and (fd not in OK or fd in NO): return "", f"다른 사이트로 넘어감({fd})"
+        if k == "moved" and TEMP.search(f): return u, ""        # 점검 안내로 잠깐 넘어간 것이다. 새 주소로 바꾸면 점검이 끝난 뒤에도 점검 안내로 이어진다
         if k == "moved": return (f, "moved") if f.startswith("https://") and fd in OK and fd not in NO else (u, "")
         if k in ("blocked", "robots"): return (u, "") if hand else ("", "로봇이 확인할 수 없고 손으로 확인한 날짜도 오래됨")
         if k == "down" and s.get("lastOk", "") >= str(today - dt.timedelta(days=3)): return u, ""        # 잠깐 멈춘 것은 사흘까지 기다린다
