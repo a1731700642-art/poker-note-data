@@ -1,12 +1,10 @@
 {
- "at": "2026-12-29 08:25:04+09:00",
+ "at": "2026-12-29 08:27:03+09:00",
  "ok": true,
  "from": "2026-12-29",
  "stamp": "20261229082427",
  "errors": [],
- "fixed": [
-  "kr-wpl-holdem-masters-11-2027: 주소가 바뀌어 새 주소로 고침 → https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40"
- ],
+ "fixed": [],
  "dropped": [
   "wwp-1st-anniversary-2027: 연결 뺌(등록되지 않은 사이트(winwinpoker.com.tw)) https://www.winwinpoker.com.tw/",
   "p1-circuit-osaka-winter-2027: 연결 뺌(등록되지 않은 사이트(p1gp.jp)) https://p1gp.jp/events/p1-circuit-2027-osaka/",
