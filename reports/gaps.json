@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28 01:46:11+09:00",
- "history": 663,
+ "at": "2026-12-29 02:00:25+09:00",
+ "history": 664,
  "gaps": [
   {
    "key": "next-jpf",
@@ -72,17 +72,6 @@
     }
    ],
    "page": "https://somuchpoker.com/events-calendar/tlpt/2026/the-lord-poker-tournament-jeju-2026"
-  },
-  {
-   "key": "next-wpl",
-   "tour": "WPL 홀덤 마스터스",
-   "series": [
-    "wpl"
-   ],
-   "why": "다음 대회가 일정에 없음",
-   "kr": true,
-   "last": [],
-   "page": "https://wpl.winjoygame.com/News"
   },
   {
    "key": "next-zsop",
@@ -349,34 +338,6 @@
     }
    ],
    "page": "https://somuchpoker.com/events-calendar/hkppa/2026/harbour-poker-cup-autumn-2026"
-  },
-  {
-   "key": "next-hsop",
-   "tour": "hsop",
-   "series": [],
-   "why": "다음 대회가 일정에 없음",
-   "kr": false,
-   "last": [
-    {
-     "name": "HSOP Grinder Series 2026",
-     "start": "2026-07-02",
-     "end": "2026-07-13",
-     "country": "베트남"
-    },
-    {
-     "name": "HSOP Grinder Series II 2026",
-     "start": "2026-08-19",
-     "end": "2026-08-29",
-     "country": "베트남"
-    },
-    {
-     "name": "HSOP Grinder Series III 2026",
-     "start": "2026-10-28",
-     "end": "2026-11-08",
-     "country": "베트남"
-    }
-   ],
-   "page": "https://somuchpoker.com/events-calendar/hsop/2026/hsop-grinder-series-iii-2026"
   },
   {
    "key": "next-mgm",
@@ -697,6 +658,38 @@
     }
    ],
    "page": "https://somuchpoker.com/events-calendar/gop/2026/the-arena-of-champions-gop-manila-2026"
+  },
+  {
+   "key": "year-hsop-2026-07",
+   "tour": "hsop",
+   "series": [],
+   "why": "작년 7월에 베트남에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "HSOP Grinder Series 2026",
+     "start": "2026-07-02",
+     "end": "2026-07-13",
+     "country": "베트남"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/hsop/2026/hsop-grinder-series-2026"
+  },
+  {
+   "key": "year-hsop-2026-08",
+   "tour": "hsop",
+   "series": [],
+   "why": "작년 8월에 베트남에서 열렸는데 올해 일정이 없음",
+   "kr": false,
+   "last": [
+    {
+     "name": "HSOP Grinder Series II 2026",
+     "start": "2026-08-19",
+     "end": "2026-08-29",
+     "country": "베트남"
+    }
+   ],
+   "page": "https://somuchpoker.com/events-calendar/hsop/2026/hsop-grinder-series-ii-2026"
   },
   {
    "key": "year-pd-2026-04",

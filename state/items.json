@@ -40,22 +40,6 @@
   "https://wpl.winjoygame.com/holdem-masters-10"
  ],
  [
-  "pubfelt",
-  "PFGT x 피망 쇼다운 홀덤 CL 2026 본선",
-  "2026-12-13",
-  "2026-12-28",
-  "한국",
-  "https://pubfelt.com/event/pfgt-cl-2026/"
- ],
- [
-  "kings",
-  "Czech Poker Master \"Christmas Edition\"",
-  "2026-12-21",
-  "2026-12-28",
-  "체코",
-  "https://www.kings-resort.com/poker/festival/czech-poker-master-christmas-edition-297"
- ],
- [
   "cardplayer-cal",
   "2026 DeepStack Extravaganza (NYE)",
   "2026-12-24",
@@ -160,14 +144,6 @@
   "https://japanopenpoker.com/events/"
  ],
  [
-  "lightthree",
-  "聖夜限定のステンドグラストロフィーが登場！JOPT 2027 Tokyo #01のクリスマストーナメント情報",
-  "2026-12-24",
-  "2027-01-03",
-  "일본",
-  "https://light-three.com/jopt-2027-tokyo-01-xmas-trophy/"
- ],
- [
   "cardplayer-cal",
   "2026 Pure Grind Series – December",
   "2026-12-25",
@@ -264,14 +240,6 @@
   "https://light-three.com/pokerevent/"
  ],
  [
-  "pokernews-cal",
-  "2026 RGPS Golden Expedition Japan",
-  "2026-12-28",
-  "2026-12-30",
-  "일본",
-  "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/"
- ],
- [
   "rgps",
   "RGPS: Japan Open Poker Tour",
   "2026-12-28",
@@ -286,6 +254,14 @@
   "2026-12-30",
   "일본",
   "https://www.rungood.com/blogs/tour-news-1/rungood-poker-series-returns-to-japan-for-fourth-collaboration-with-japan-open-poker-tour"
+ ],
+ [
+  "pokerroute",
+  "ポーカー戦国乱世 天下布武 by P1 CIRCUIT",
+  "2026-12-29",
+  "2027-01-03",
+  "일본",
+  "https://pokerroute.app/events/p1-circuit-nagoya-2026-12"
  ],
  [
   "pokerroute",
@@ -352,6 +328,14 @@
   "https://www.cardplayer.com/poker-tournaments/1787980-2027-wsop-circuit-las-vegas-winter"
  ],
  [
+  "holdemmaster",
+  "EPM Euro Poker Million €3MILLION",
+  "2027-01-01",
+  "2027-01-11",
+  "체코",
+  "https://kings-resort.com/de/poker/festival/epm-euro-poker-million-3million-301"
+ ],
+ [
   "kings",
   "EPM Euro Poker Million €3Million",
   "2027-01-01",
@@ -374,6 +358,30 @@
   "2027-01-12",
   "미국",
   "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-las-vegas-january-2027/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit Horseshoe ラスベガス（2027年1月）",
+  "2027-01-01",
+  "2027-01-12",
+  "미국",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit 호스슈 라스베이거스 (2027년 1월)",
+  "2027-01-01",
+  "2027-01-12",
+  "미국",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "wpl",
+  "제11회 홀덤 마스터스",
+  "2027-01-01",
+  "2027-02-09",
+  "한국",
+  "https://wpl.winjoygame.com/holdem-masters-11"
  ],
  [
   "cardplayer-cal",
@@ -456,6 +464,14 @@
   "https://light-three.com/korea-poker-event/"
  ],
  [
+  "somuchpoker",
+  "KPC Poker Series January 2027 Jeju, LES A Casino",
+  "2027-01-02",
+  "2027-01-13",
+  "한국",
+  "https://somuchpoker.com/events-calendar/kpc-poker/2027/kpc-poker-series-january-2027"
+ ],
+ [
   "bluffcatch",
   "Special Event : WPT Prime Taiwan",
   "2027-01-02",
@@ -512,6 +528,22 @@
   "https://somuchpoker.com/events-calendar/wpt/2027/wpt-prime-taiwan-2027"
  ],
  [
+  "holdemmaster",
+  "WPT Prime 台湾 2027",
+  "2027-01-02",
+  "2027-01-11",
+  "대만",
+  "https://ctpclub.app/en/festivals/wpt-prime-taiwan-2027"
+ ],
+ [
+  "holdemmaster",
+  "WPT Prime 대만 2027",
+  "2027-01-02",
+  "2027-01-11",
+  "대만",
+  "https://ctpclub.app/en/festivals/wpt-prime-taiwan-2027"
+ ],
+ [
   "bluffcatch",
   "WPT 프라임 타이완, 2027년 1월 개최 확정…메인이벤트 약 14억 원 개런티",
   "2027-01-02",
@@ -566,6 +598,14 @@
   "2027-01-12",
   "프랑스",
   "https://www.wsop.com/tournaments/wsop-circuit-lyon/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit Lyon",
+  "2027-01-03",
+  "2027-01-12",
+  "프랑스",
+  "https://www.wsop.com/schedule/"
  ],
  [
   "cardplayer-cal",
@@ -704,12 +744,52 @@
   "https://www.wsop.com/tournaments/wsop-circuit-deerfoot-inn-and-casino-january-2027/"
  ],
  [
+  "holdemmaster",
+  "WSOP Circuit Choctaw デュラント（2027年1月）",
+  "2027-01-06",
+  "2027-01-18",
+  "",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit Deerfoot Inn & Casino（2027年1月）",
+  "2027-01-06",
+  "2027-01-18",
+  "",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit 초크토 (2027년 1월)",
+  "2027-01-06",
+  "2027-01-18",
+  "미국",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit 캘거리 (2027년 1월)",
+  "2027-01-06",
+  "2027-01-18",
+  "캐나다",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
   "somuchpoker",
   "WWP 1st Anniversary 2027",
   "2027-01-06",
   "2027-01-10",
   "대만",
   "https://somuchpoker.com/events-calendar/wwp/2027/wwp-1st-anniversary-2027"
+ ],
+ [
+  "pokerasiamanager",
+  "WWP 1st Anniversary 2027",
+  "2027-01-06",
+  "2027-01-10",
+  "대만",
+  "https://player.pokerasiamanager.com/en/tournament/284"
  ],
  [
   "lightthree",
@@ -880,12 +960,28 @@
   "https://www.pokerstarslive.com/pokerstarsopen/campione/"
  ],
  [
+  "holdemmaster",
+  "PokerStars Open Campione 2027",
+  "2027-01-08",
+  "2027-01-17",
+  "이탈리아",
+  "https://www.pokerstarslive.com/pokerstarsopen/campione/"
+ ],
+ [
   "lightthree",
   "PokerStars Open Campione 2027",
   "2027-01-08",
   "2027-01-17",
   "이탈리아",
   "https://light-three.com/pokerevent-world-japan/"
+ ],
+ [
+  "holdemmaster",
+  "PokerStars Open 캄피오네 2027",
+  "2027-01-08",
+  "2027-01-17",
+  "이탈리아",
+  "https://www.pokerstarslive.com/pokerstarsopen/campione/"
  ],
  [
   "lightthree",
@@ -1086,6 +1182,14 @@
   "2027-01-18",
   "슬로바키아",
   "https://www.bancocasino.sk/ba/en/event/banco-casino-masters-47-kicks-2027-style-eu250000-main-event-just-eu170"
+ ],
+ [
+  "holdemmaster",
+  "Dutch Poker Masters",
+  "2027-01-11",
+  "2027-01-18",
+  "체코",
+  "https://kings-resort.com/de/poker/festival/dutch-poker-masters-302"
  ],
  [
   "kings",
@@ -1336,6 +1440,14 @@
   "https://ctpclub.app/en/festivals/taiwan-millions-tournament-21"
  ],
  [
+  "holdemmaster",
+  "Taiwan Millions Tournament TMT 21",
+  "2027-01-13",
+  "2027-02-01",
+  "대만",
+  "https://ctpclub.app/en/festivals/taiwan-millions-tournament-21"
+ ],
+ [
   "pokernews-cal",
   "€888 Main Event",
   "2027-01-13",
@@ -1462,6 +1574,30 @@
   "2027-01-25",
   "미국",
   "https://www.wsop.com/tournaments/wsop-circuit-thunder-valley-january-2027/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit Caesars Virginia",
+  "2027-01-14",
+  "2027-01-25",
+  "미국",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit Thunder Valley（2027年1月）",
+  "2027-01-14",
+  "2027-01-25",
+  "",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit 썬더밸리 (2027년 1월)",
+  "2027-01-14",
+  "2027-01-25",
+  "미국",
+  "https://www.wsop.com/schedule/"
  ],
  [
   "pokernews-cal",
@@ -1608,6 +1744,14 @@
   "https://www.cardplayer.com/poker-tournaments/1788033-2027-smart-poker-tour-high-stakes"
  ],
  [
+  "holdemmaster",
+  "EPSC European Poker Sport Championship",
+  "2027-01-20",
+  "2027-01-24",
+  "체코",
+  "https://kings-resort.com/de/poker/festival/epsc-european-poker-sport-championship-303"
+ ],
+ [
   "kings",
   "EPSC European Poker Sport Championship",
   "2027-01-20",
@@ -1736,6 +1880,14 @@
   "https://www.wsop.com/tournaments/wsop-circuit-horseshoe-tunica-january-2027/"
  ],
  [
+  "holdemmaster",
+  "WSOP Circuit Horseshoe Tunica",
+  "2027-01-21",
+  "2027-02-01",
+  "미국",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
   "cardplayer-cal",
   "2027 APT Jeju Classic",
   "2027-01-22",
@@ -1838,6 +1990,22 @@
   "2027-01-31",
   "한국",
   "https://somuchpoker.com/events-calendar/apt/2027/apt-jeju-classic-2027"
+ ],
+ [
+  "holdemmaster",
+  "APT 済州 Classic 2027",
+  "2027-01-22",
+  "2027-01-31",
+  "한국",
+  "https://www.theasianpokertour.com/series/apt-jeju-classic-south-korea-2027"
+ ],
+ [
+  "holdemmaster",
+  "APT 제주 클래식 2027",
+  "2027-01-22",
+  "2027-01-31",
+  "한국",
+  "https://www.theasianpokertour.com/series/apt-jeju-classic-south-korea-2027"
  ],
  [
   "lightthree",
@@ -2029,6 +2197,14 @@
   "2027-01-22",
   "2027-01-26",
   "캄보디아",
+  "https://www.worldpokertour.com/event/schedule"
+ ],
+ [
+  "holdemmaster",
+  "WPT Seminole Hard Rock Poker Showdown Championship",
+  "2027-01-22",
+  "2027-01-27",
+  "",
   "https://www.worldpokertour.com/event/schedule"
  ],
  [
@@ -2400,14 +2576,6 @@
   "https://hangamepokertour.com/static/event/hpt/pc"
  ],
  [
-  "pokerasiamanager",
-  "JOPT 2027 Sapporo #01",
-  "2027-01-28",
-  "2027-01-31",
-  "일본",
-  "https://player.pokerasiamanager.com/en/tournament/272"
- ],
- [
   "pgt",
   "PokerGO Cup #10: $10,500 No-Limit Hold'em",
   "2027-01-28",
@@ -2430,6 +2598,22 @@
   "2027-02-08",
   "미국",
   "https://www.wsop.com/tournaments/wsop-circuit-harrah-s-pompano-beach-january-2027/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit Harrah's ポンパノビーチ（2027年1月）",
+  "2027-01-28",
+  "2027-02-08",
+  "미국",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit 폼파노비치 (2027년 1월)",
+  "2027-01-28",
+  "2027-02-08",
+  "미국",
+  "https://www.wsop.com/schedule/"
  ],
  [
   "pubfelt",
@@ -2616,6 +2800,22 @@
   "https://www.wsop.com/tournaments/wsop-circuit-card-casino-february-2027/"
  ],
  [
+  "holdemmaster",
+  "WSOP Circuit Card Casino ブラチスラバ（2027年2月）",
+  "2027-02-05",
+  "2027-02-15",
+  "",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Circuit 브라티슬라바 (2027년 2월)",
+  "2027-02-05",
+  "2027-02-15",
+  "슬로바키아",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
   "cardplayer-cal",
   "2027 The Festival Series – Bratislava",
   "2027-02-08",
@@ -2704,6 +2904,22 @@
   "https://www.pokerstarslive.com/ept/paris/"
  ],
  [
+  "holdemmaster",
+  "EPT パリ 2027",
+  "2027-02-09",
+  "2027-02-20",
+  "",
+  "https://www.pokerstarslive.com/ept/paris/"
+ ],
+ [
+  "holdemmaster",
+  "EPT 파리 2027",
+  "2027-02-09",
+  "2027-02-20",
+  "프랑스",
+  "https://www.pokerstarslive.com/ept/paris/"
+ ],
+ [
   "pokerstarslive",
   "European Poker Tour – EPT Paris",
   "2027-02-09",
@@ -2784,6 +3000,14 @@
   "https://spadie.japanopenpoker.com/"
  ],
  [
+  "lightthree",
+  "関連記事",
+  "2027-02-10",
+  "2027-02-14",
+  "일본",
+  "https://light-three.com/poker-ekiden/"
+ ],
+ [
   "cardplayer-cal",
   "2027 Dublin Poker Festival",
   "2027-02-11",
@@ -2836,6 +3060,14 @@
   "XPT -YAMAGUCHI- 3rd",
   "2027-02-11",
   "2027-02-14",
+  "일본",
+  "https://light-three.com/pokerevent/"
+ ],
+ [
+  "lightthree",
+  "XPT -YAMAGUCHI- 3rd",
+  "2027-02-11",
+  "2027-02-13",
   "일본",
   "https://light-three.com/pokerevent/"
  ],
@@ -2950,6 +3182,38 @@
   "2027-02-21",
   "체코",
   "https://www.kings-resort.com/poker/festival/austrian-poker-masters-306"
+ ],
+ [
+  "rgps",
+  "RGPS: Harrah's Kansas City",
+  "2027-02-15",
+  "2027-02-21",
+  "",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
+  "rgps",
+  "RGPS: Harrah's Kansas City",
+  "2027-02-15",
+  "2027-02-21",
+  "",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
+  "rgps",
+  "RGPS: Jamul Casino San Diego",
+  "2027-02-15",
+  "2027-02-21",
+  "",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
+  "rgps",
+  "RGPS: Jamul Casino San Diego",
+  "2027-02-15",
+  "2027-02-21",
+  "",
+  "https://www.rungood.com/pages/events"
  ],
  [
   "cardplayer-cal",
@@ -3344,6 +3608,14 @@
   "https://samurai.ajpc.jp/"
  ],
  [
+  "pokerasiamanager",
+  "AJPC Samurai Circuit - Busan 2027",
+  "2027-02-26",
+  "2027-02-28",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/285"
+ ],
+ [
   "mypokertrips",
   "AJPC Samurai Circuit - Busan 2027",
   "2027-02-26",
@@ -3365,6 +3637,14 @@
   "2027-02-26",
   "2027-02-28",
   "일본",
+  "https://nippon-series.jp/event-go-utsunomiya.html"
+ ],
+ [
+  "holdemmaster",
+  "GO by NIPPON SERIES Utsunomiya 2027",
+  "2027-02-26",
+  "2027-02-28",
+  "",
   "https://nippon-series.jp/event-go-utsunomiya.html"
  ],
  [
@@ -3390,6 +3670,30 @@
   "2027-02-28",
   "일본",
   "https://light-three.com/pokerevent/"
+ ],
+ [
+  "holdemmaster",
+  "GO by NIPPON SERIES 우쓰노미야 2027",
+  "2027-02-26",
+  "2027-02-28",
+  "일본",
+  "https://nippon-series.jp/event-go-utsunomiya.html"
+ ],
+ [
+  "somuchpoker",
+  "WPT LAPC Championship",
+  "2027-02-26",
+  "2027-03-03",
+  "",
+  "https://somuchpoker.com/events-calendar/wpt/2027/wpt-lapc-championship-2027"
+ ],
+ [
+  "holdemmaster",
+  "WPT LAPC Championship",
+  "2027-02-26",
+  "2027-03-03",
+  "",
+  "https://www.worldpokertour.com/event/schedule"
  ],
  [
   "wpt",
@@ -3470,6 +3774,22 @@
   "2027-03-16",
   "체코",
   "https://www.kings-resort.com/poker/festival/kings-million-308"
+ ],
+ [
+  "rgps",
+  "RG Events: Hollywood Casino St Louis",
+  "2027-03-02",
+  "2027-03-07",
+  "",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
+  "rgps",
+  "RG Events: Hollywood Casino St Louis",
+  "2027-03-02",
+  "2027-03-07",
+  "",
+  "https://www.rungood.com/pages/events"
  ],
  [
   "rgps",
@@ -3560,9 +3880,25 @@
   "https://infinitypoker.co/editions/incheon"
  ],
  [
+  "lightthree",
+  "SPT Final 2026",
+  "2027-03-05",
+  "2027-03-06",
+  "일본",
+  "https://light-three.com/pokerevent/"
+ ],
+ [
+  "lightthree",
+  "SPT Final 2026",
+  "2027-03-05",
+  "2027-03-06",
+  "일본",
+  "https://light-three.com/pokerevent/"
+ ],
+ [
   "somuchpoker",
   "QPC Spring 2027",
-  "2027-03-05",
+  "2027-03-06",
   "2027-03-17",
   "베트남",
   "https://somuchpoker.com/events-calendar/qpc/2027/qpc-spring-2027"
@@ -3570,26 +3906,10 @@
  [
   "somuchpoker",
   "QPC Spring 2027",
-  "2027-03-05",
-  "2027-03-16",
+  "2027-03-06",
+  "2027-03-17",
   "베트남",
   "https://somuchpoker.com/events-calendar/qpc/2027/qpc-spring-2027"
- ],
- [
-  "lightthree",
-  "SPT Final 2026",
-  "2027-03-05",
-  "2027-03-06",
-  "일본",
-  "https://light-three.com/pokerevent/"
- ],
- [
-  "lightthree",
-  "SPT Final 2026",
-  "2027-03-05",
-  "2027-03-06",
-  "일본",
-  "https://light-three.com/pokerevent/"
  ],
  [
   "triton",
@@ -3665,6 +3985,38 @@
  ],
  [
   "rgps",
+  "RGPS: Atlantis Casino Reno",
+  "2027-03-09",
+  "2027-03-14",
+  "",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
+  "rgps",
+  "RGPS: Atlantis Casino Reno",
+  "2027-03-09",
+  "2027-03-14",
+  "",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
+  "rgps",
+  "RGPS: Horseshoe Casino Tunica",
+  "2027-03-09",
+  "2027-03-14",
+  "미국",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
+  "rgps",
+  "RGPS: Horseshoe Casino Tunica",
+  "2027-03-09",
+  "2027-03-14",
+  "미국",
+  "https://www.rungood.com/pages/events"
+ ],
+ [
+  "rgps",
   "Horseshoe Casino Tunica",
   "2027-03-10",
   "2027-03-15",
@@ -3702,14 +4054,6 @@
   "2027-03-28",
   "키프로스",
   "https://meritpoker.com/tournament-calendar/"
- ],
- [
-  "somuchpoker",
-  "RPT Championship VI",
-  "2027-03-17",
-  "2027-03-28",
-  "베트남",
-  "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-v"
  ],
  [
   "pokerasiamanager",
@@ -3757,6 +4101,14 @@
   "2027-03-18",
   "2027-03-29",
   "",
+  "https://www.pokerstarslive.com/irishopen/"
+ ],
+ [
+  "holdemmaster",
+  "Irish Open 2027",
+  "2027-03-18",
+  "2027-03-29",
+  "아일랜드",
   "https://www.pokerstarslive.com/irishopen/"
  ],
  [
@@ -3880,6 +4232,14 @@
   "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-v"
  ],
  [
+  "somuchpoker",
+  "RPT Championship VI",
+  "2027-03-18",
+  "2027-03-30",
+  "베트남",
+  "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-v"
+ ],
+ [
   "pokerroute",
   "SPADIE POKER LEAGUE TOKYO 44th",
   "2027-03-18",
@@ -3926,6 +4286,14 @@
   "2027-03-24",
   "브라질",
   "https://bsop.com.br/proximas-etapas/"
+ ],
+ [
+  "holdemmaster",
+  "아이리시 오픈 2027",
+  "2027-03-18",
+  "2027-03-29",
+  "아일랜드",
+  "https://www.pokerstarslive.com/irishopen/"
  ],
  [
   "pokerroute",
@@ -4008,6 +4376,22 @@
   "https://www.wsop.com/tournaments/2027-wsop-europe/"
  ],
  [
+  "holdemmaster",
+  "WSOP Europe 2027",
+  "2027-03-22",
+  "2027-04-05",
+  "체코",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
+  "holdemmaster",
+  "WSOP Europe 2027",
+  "2027-03-22",
+  "2027-04-05",
+  "체코",
+  "https://www.wsop.com/schedule/"
+ ],
+ [
   "bluffcatch",
   "WSOP Europe 2027",
   "2027-03-22",
@@ -4072,6 +4456,14 @@
   "https://somuchpoker.com/events-calendar/pslive/2027/pokerstars-live-manila-special-2027"
  ],
  [
+  "pokerasiamanager",
+  "PokerStars Live Manila Special 2027",
+  "2027-03-29",
+  "2027-04-04",
+  "필리핀",
+  "https://player.pokerasiamanager.com/en/tournament/291"
+ ],
+ [
   "cardplayer-cal",
   "2027 MSPT – Larchwood",
   "2027-03-31",
@@ -4089,6 +4481,14 @@
  ],
  [
   "somuchpoker",
+  "HSOP Grinder Series 2027",
+  "2027-03-31",
+  "2027-04-11",
+  "베트남",
+  "https://somuchpoker.com/events-calendar/hsop/2027/hsop-grinder-series-2027"
+ ],
+ [
+  "somuchpoker",
   "APPT Korea 2027",
   "2027-04-01",
   "2027-04-12",
@@ -4102,6 +4502,14 @@
   "2027-04-12",
   "한국",
   "https://somuchpoker.com/events-calendar/appt/2027/appt-korea-2027"
+ ],
+ [
+  "pokerasiamanager",
+  "APPT Korea 2027",
+  "2027-04-01",
+  "2027-04-12",
+  "한국",
+  "https://player.pokerasiamanager.com/en/tournament/292"
  ],
  [
   "mypokertrips",
@@ -4192,6 +4600,14 @@
   "https://metrocardclub.com/big-events/"
  ],
  [
+  "somuchpoker",
+  "2027 Aussie Millions",
+  "2027-04-08",
+  "2027-04-24",
+  "호주",
+  "https://somuchpoker.com/events-calendar/am/2027/aussie-millions-2027"
+ ],
+ [
   "bluffcatch",
   "2027 Aussie Millions, 내년 4월 8일 개막…Crown Melbourne서 17일간 개최",
   "2027-04-08",
@@ -4238,6 +4654,14 @@
   "2027-04-26",
   "베트남",
   "https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-6"
+ ],
+ [
+  "pokerasiamanager",
+  "Center-P Poker Master Season 6",
+  "2027-04-15",
+  "2027-04-26",
+  "베트남",
+  "https://player.pokerasiamanager.com/en/tournament/294"
  ],
  [
   "lightthree",
@@ -4352,12 +4776,28 @@
   "https://player.pokerasiamanager.com/en/tournament/251"
  ],
  [
+  "holdemmaster",
+  "APT Taipei 2027",
+  "2027-04-21",
+  "2027-05-03",
+  "대만",
+  "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2027"
+ ],
+ [
   "lightthree",
   "APT Taipei 2027",
   "2027-04-21",
   "2027-05-03",
   "대만",
   "https://www.theasianpokertour.com/"
+ ],
+ [
+  "holdemmaster",
+  "APT 台北 2027",
+  "2027-04-21",
+  "2027-05-03",
+  "대만",
+  "https://www.theasianpokertour.com/series/apt-taipei-taiwan-2027"
  ],
  [
   "pokerstarslive",
@@ -4410,6 +4850,22 @@
  [
   "lightthree",
   "EPT Monte-Carlo 2027",
+  "2027-04-21",
+  "2027-05-01",
+  "모나코",
+  "https://www.pokerstarslive.com/ept/montecarlo/"
+ ],
+ [
+  "holdemmaster",
+  "EPT モンテカルロ 2027",
+  "2027-04-21",
+  "2027-05-01",
+  "모나코",
+  "https://www.pokerstarslive.com/ept/montecarlo/"
+ ],
+ [
+  "holdemmaster",
+  "EPT 몬테카를로 2027",
   "2027-04-21",
   "2027-05-01",
   "모나코",
@@ -4552,6 +5008,14 @@
   "https://www.rungood.com/pages/passport-season-caesars-southern-indiana-elizabeth-in-april-28th-may-3rd-2026"
  ],
  [
+  "pokerasiamanager",
+  "JOPT 2027 Grand Final",
+  "2027-04-28",
+  "2027-05-09",
+  "일본",
+  "https://player.pokerasiamanager.com/en/tournament/286"
+ ],
+ [
   "holdemmaster",
   "JOPT 2027 Grand Final",
   "2027-04-28",
@@ -4566,6 +5030,14 @@
   "2027-05-09",
   "일본",
   "https://japanopenpoker.com/events/"
+ ],
+ [
+  "pokerroute",
+  "JOPT 2027 Grand Final",
+  "2027-04-28",
+  "2027-05-09",
+  "일본",
+  "https://pokerroute.app/events/jopt-2027-grand-final"
  ],
  [
   "lightthree",
@@ -4606,6 +5078,22 @@
   "2027-05-11",
   "키프로스",
   "https://meritpoker.com/tournament-calendar/"
+ ],
+ [
+  "somuchpoker",
+  "Sydney Champs 2027",
+  "2027-05-05",
+  "2027-05-18",
+  "호주",
+  "https://somuchpoker.com/events-calendar/star/2027/sydney-champs-2027"
+ ],
+ [
+  "somuchpoker",
+  "Sydney Champs 2027",
+  "2027-05-05",
+  "2027-05-18",
+  "호주",
+  "https://somuchpoker.com/events-calendar/star/2027/sydney-champs-2027"
  ],
  [
   "somuchpoker",
@@ -4929,6 +5417,14 @@
  ],
  [
   "pokerasiamanager",
+  "Center-P Poker Master Season 7",
+  "2027-06-17",
+  "2027-06-28",
+  "베트남",
+  "https://player.pokerasiamanager.com/en/tournament/295"
+ ],
+ [
+  "pokerasiamanager",
   "RPT Championship VII",
   "2027-07-02",
   "2027-07-13",
@@ -4958,6 +5454,14 @@
   "2027-07-26",
   "베트남",
   "https://light-three.com/pokerevent-world-japan/"
+ ],
+ [
+  "pokerasiamanager",
+  "JOPT 2027 Tokyo #02",
+  "2027-07-15",
+  "2027-07-19",
+  "일본",
+  "https://player.pokerasiamanager.com/en/tournament/287"
  ],
  [
   "holdemmaster",
@@ -5024,6 +5528,14 @@
   "https://somuchpoker.com/events-calendar/appt/2027/appt-manila-2027"
  ],
  [
+  "pokerasiamanager",
+  "APPT Manila 2027",
+  "2027-07-26",
+  "2027-08-09",
+  "필리핀",
+  "https://player.pokerasiamanager.com/en/tournament/293"
+ ],
+ [
   "lightthree",
   "partypoker Tour Glasgow 2027",
   "2027-08-02",
@@ -5078,6 +5590,22 @@
   "2027-08-22",
   "한국",
   "https://light-three.com/korea-poker-event/"
+ ],
+ [
+  "holdemmaster",
+  "APT 仁川 2027",
+  "2027-08-11",
+  "2027-08-22",
+  "",
+  "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2027"
+ ],
+ [
+  "holdemmaster",
+  "APT 인천 2027",
+  "2027-08-11",
+  "2027-08-22",
+  "한국",
+  "https://www.theasianpokertour.com/series/apt-incheon-south-korea-2027"
  ],
  [
   "apt",
@@ -5192,6 +5720,22 @@
   "https://www.pokerstarslive.com/ept/barcelona/"
  ],
  [
+  "holdemmaster",
+  "EPT バルセロナ 2027",
+  "2027-08-15",
+  "2027-08-28",
+  "스페인",
+  "https://www.pokerstarslive.com/ept/barcelona/"
+ ],
+ [
+  "holdemmaster",
+  "EPT 바르셀로나 2027",
+  "2027-08-15",
+  "2027-08-28",
+  "스페인",
+  "https://www.pokerstarslive.com/ept/barcelona/"
+ ],
+ [
   "cardplayer-cal",
   "Poker Tournaments",
   "2027-08-15",
@@ -5230,6 +5774,14 @@
   "2027-08-30",
   "베트남",
   "https://somuchpoker.com/events-calendar/glpc/2027/grand-loyal-poker-championship-ix-2027"
+ ],
+ [
+  "pokerasiamanager",
+  "Infinity Poker Manila 2027",
+  "2027-08-20",
+  "2027-08-29",
+  "필리핀",
+  "https://player.pokerasiamanager.com/en/tournament/297"
  ],
  [
   "lightthree",
@@ -5342,6 +5894,14 @@
   "2027-09-12",
   "일본",
   "https://japanopenpoker.com/events/"
+ ],
+ [
+  "pokerasiamanager",
+  "JOPT 2027 Osaka #02",
+  "2027-09-09",
+  "2027-09-12",
+  "일본",
+  "https://player.pokerasiamanager.com/en/tournament/288"
  ],
  [
   "holdemmaster",
@@ -5528,8 +6088,24 @@
   "https://somuchpoker.com/events-calendar/ept/2027/ept-malta-2027"
  ],
  [
+  "holdemmaster",
+  "EPT Malta 2027",
+  "2027-09-28",
+  "2027-10-09",
+  "몰타",
+  "https://www.pokerstarslive.com/ept/malta/"
+ ],
+ [
   "lightthree",
   "EPT Malta 2027",
+  "2027-09-28",
+  "2027-10-09",
+  "몰타",
+  "https://www.pokerstarslive.com/ept/malta/"
+ ],
+ [
+  "holdemmaster",
+  "EPT 몰타 2027",
   "2027-09-28",
   "2027-10-09",
   "몰타",
@@ -5624,6 +6200,22 @@
   "https://light-three.com/korea-poker-event/"
  ],
  [
+  "holdemmaster",
+  "APT 済州 2027（秋）",
+  "2027-10-01",
+  "2027-10-10",
+  "한국",
+  "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2027"
+ ],
+ [
+  "holdemmaster",
+  "APT 제주 2027 (가을)",
+  "2027-10-01",
+  "2027-10-10",
+  "한국",
+  "https://www.theasianpokertour.com/series/apt-jeju-south-korea-2027"
+ ],
+ [
   "apt",
   "Jeju, South Korea 2027",
   "2027-10-01",
@@ -5656,20 +6248,20 @@
   "https://japanopenpoker.com/events/"
  ],
  [
+  "pokerasiamanager",
+  "JOPT 2027 Tokyo #03",
+  "2027-10-07",
+  "2027-10-11",
+  "일본",
+  "https://player.pokerasiamanager.com/en/tournament/289"
+ ],
+ [
   "holdemmaster",
   "JOPT 2027 Tokyo #03",
   "2027-10-07",
   "2027-10-11",
   "일본",
   "https://japanopenpoker.com/events/"
- ],
- [
-  "lightthree",
-  "JOPT 2027 Tokyo #03",
-  "2027-10-07",
-  "2027-10-11",
-  "일본",
-  "https://light-three.com/pokerevent/"
  ],
  [
   "lightthree",
@@ -5720,6 +6312,14 @@
   "https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-8"
  ],
  [
+  "pokerasiamanager",
+  "Center-P Poker Master Season 8",
+  "2027-10-16",
+  "2027-10-26",
+  "베트남",
+  "https://player.pokerasiamanager.com/en/tournament/296"
+ ],
+ [
   "lightthree",
   "OLA POKER TOUR 2027 TAIPEI",
   "2027-10-27",
@@ -5730,6 +6330,22 @@
  [
   "ola",
   "OLA POKER TOUR 2027 TAIPEI",
+  "2027-10-27",
+  "2027-11-01",
+  "대만",
+  "https://olapokertour.com/series/ola-poker-tour-2027-taipei/"
+ ],
+ [
+  "holdemmaster",
+  "OLA Poker Tour: Taipei 2027",
+  "2027-10-27",
+  "2027-11-01",
+  "대만",
+  "https://olapokertour.com/series/ola-poker-tour-2027-taipei/"
+ ],
+ [
+  "holdemmaster",
+  "OLA Poker Tour: 台北 2027",
   "2027-10-27",
   "2027-11-01",
   "대만",
@@ -5768,6 +6384,14 @@
   "https://somuchpoker.com/events-calendar/apt/2027/apt-championship-2027"
  ],
  [
+  "holdemmaster",
+  "APT Championship 2027",
+  "2027-11-12",
+  "2027-11-28",
+  "대만",
+  "https://www.theasianpokertour.com/series/apt-championship-taiwan-2027"
+ ],
+ [
   "pokerasiamanager",
   "APT Championship Taipei 2027",
   "2027-11-12",
@@ -5786,6 +6410,14 @@
  [
   "apt",
   "APT Championship, Taipei 2027",
+  "2027-11-12",
+  "2027-11-28",
+  "대만",
+  "https://www.theasianpokertour.com/series/apt-championship-taiwan-2027"
+ ],
+ [
+  "holdemmaster",
+  "APT 챔피언십 2027",
   "2027-11-12",
   "2027-11-28",
   "대만",
@@ -5814,6 +6446,30 @@
   "2027-11-21",
   "일본",
   "https://japanopenpoker.com/events/"
+ ],
+ [
+  "holdemmaster",
+  "CAPT Million 2027",
+  "2027-11-18",
+  "2027-11-29",
+  "독일",
+  "https://www.ots.at/presseaussendung/OTS_20261202_OTS0146/capt-million-2026-matthias-auer-holt-den-titel-mit-131282-euro-preisgeld"
+ ],
+ [
+  "holdemmaster",
+  "CAPT 밀리언 2027",
+  "2027-11-18",
+  "2027-11-29",
+  "오스트리아",
+  "https://www.ots.at/presseaussendung/OTS_20261202_OTS0146/capt-million-2026-matthias-auer-holt-den-titel-mit-131282-euro-preisgeld"
+ ],
+ [
+  "pokerasiamanager",
+  "JOPT 2027 Fukuoka #02",
+  "2027-11-18",
+  "2027-11-21",
+  "일본",
+  "https://player.pokerasiamanager.com/en/tournament/290"
  ],
  [
   "holdemmaster",
@@ -5906,6 +6562,22 @@
  [
   "lightthree",
   "EPT Prague 2027",
+  "2027-11-28",
+  "2027-12-09",
+  "체코",
+  "https://www.pokerstarslive.com/ept/prague-2/"
+ ],
+ [
+  "holdemmaster",
+  "EPT プラハ 2027",
+  "2027-11-28",
+  "2027-12-09",
+  "체코",
+  "https://www.pokerstarslive.com/ept/prague-2/"
+ ],
+ [
+  "holdemmaster",
+  "EPT 프라하 2027",
   "2027-11-28",
   "2027-12-09",
   "체코",
@@ -6008,14 +6680,6 @@
   "https://quadspoker.vn/"
  ],
  [
-  "lightthree",
-  "JOPT 2027 Tokyo #01",
-  "2027-12-24",
-  "2027-12-26",
-  "일본",
-  "https://light-three.com/pokerevent/"
- ],
- [
   "jopt",
   "2028 Tokyo #01",
   "2027-12-30",
@@ -6070,5 +6734,13 @@
   "2028-01-10",
   "일본",
   "https://japanopenpoker.com/events/"
+ ],
+ [
+  "lightthree",
+  "JOPT 2028 Tokyo #01",
+  "2028-01-08",
+  "2028-01-10",
+  "일본",
+  "https://light-three.com/pokerevent/"
  ]
 ]
