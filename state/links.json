@@ -2065,14 +2065,20 @@
   }
  },
  "https://www.thefestival.com/the-festival-series-rozvadov-2027": {
-  "state": "down",
-  "why": "응답 502",
-  "st": 502,
-  "at": "2026-12-29 02:00:32+09:00",
-  "title": "thefestival.com | 502: Bad gateway",
-  "lastOk": "2026-12-26",
-  "bad": 3,
-  "about": {}
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-29 08:24:45+09:00",
+  "title": "The Festival Rozvadov 2027 - The Festival",
+  "lastOk": "2026-12-29",
+  "bad": 0,
+  "about": {
+   "the-festival-rozvadov-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
  },
  "https://somuchpoker.com/events-calendar/appt/2027/appt-manila-2027": {
   "state": "ok",
@@ -2546,7 +2552,7 @@
   "state": "gone",
   "why": "다른 사이트로 넘어감(google.com)",
   "st": 200,
-  "at": "2026-12-29 02:00:32+09:00",
+  "at": "2026-12-29 08:24:45+09:00",
   "title": "Google",
   "final": "https://www.google.com/",
   "lastOk": "2026-12-23",
@@ -2877,6 +2883,121 @@
    "all-japan-poker-championship-2-26-28-busan-2027": [
     0.8,
     "other",
+    true
+   ]
+  }
+ },
+ "https://wpl.winjoygame.com/NewsDetail/1694": {
+  "state": "moved",
+  "why": "주소가 바뀜",
+  "st": 200,
+  "at": "2026-12-29 08:24:45+09:00",
+  "title": "윈조이게임",
+  "final": "https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40",
+  "lastOk": "2026-12-29",
+  "bad": 0,
+  "about": {
+   "kr-wpl-holdem-masters-10-2026": [
+    0.0,
+    "none",
+    false
+   ]
+  }
+ },
+ "https://meritpoker.com/event/western-series-11-22-january/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-29 08:24:45+09:00",
+  "title": "Western Series | 11-22 January - Merit Poker",
+  "lastOk": "2026-12-29",
+  "bad": 0,
+  "about": {
+   "merit-western-2027-01": [
+    0.5,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://wpl.winjoygame.com/holdem-masters-11": {
+  "state": "moved",
+  "why": "주소가 바뀜",
+  "st": 200,
+  "at": "2026-12-29 08:24:45+09:00",
+  "title": "윈조이게임",
+  "final": "https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40",
+  "lastOk": "2026-12-29",
+  "bad": 0,
+  "about": {
+   "kr-wpl-holdem-masters-11-2027": [
+    0.33,
+    "none",
+    false
+   ]
+  }
+ },
+ "https://wpl.winjoygame.com/NewsDetail/1700": {
+  "state": "moved",
+  "why": "주소가 바뀜",
+  "st": 200,
+  "at": "2026-12-29 08:24:45+09:00",
+  "title": "윈조이게임",
+  "final": "https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40",
+  "lastOk": "2026-12-29",
+  "bad": 0,
+  "about": {
+   "kr-wpl-holdem-masters-11-2027": [
+    0.33,
+    "none",
+    false
+   ]
+  }
+ },
+ "https://p1gp.jp/events/p1-circuit-2027-osaka/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-29 08:24:45+09:00",
+  "title": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL – P1-Poker No.1- P1 GRANDPRIX / P1 CIRCUIT",
+  "lastOk": "2026-12-29",
+  "bad": 0,
+  "about": {
+   "p1-circuit-osaka-winter-2027": [
+    0.57,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/hsop/2027/hsop-grinder-series-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-29 08:24:45+09:00",
+  "title": "HSOP Grinder Series 2027 / HSOP | 2027.03.31 - 2027.04.11",
+  "lastOk": "2026-12-29",
+  "bad": 0,
+  "about": {
+   "hsop-grinder-series-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.pokernews.com/news/2026/12/aussie-millions-2027-returns-crown-melbourne-april-8-24-52980.htm": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-29 08:24:45+09:00",
+  "title": "Aussie Millions 2027 Returns to Crown Melbourne April 8-24 | PokerNews",
+  "lastOk": "2026-12-29",
+  "bad": 0,
+  "about": {
+   "aussie-millions-2027": [
+    0.33,
+    "match",
     true
    ]
   }

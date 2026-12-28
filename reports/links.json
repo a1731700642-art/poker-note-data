@@ -1,22 +1,43 @@
 {
- "at": "2026-12-29 02:00:32+09:00",
+ "at": "2026-12-29 08:24:45+09:00",
  "count": {
-  "ok": 166,
+  "ok": 170,
+  "moved": 4,
   "robots": 2,
-  "down": 1,
-  "moved": 1,
   "gone": 1
  },
  "problems": [
   {
-   "u": "https://www.thefestival.com/the-festival-series-rozvadov-2027",
-   "state": "down",
-   "why": "응답 502",
-   "final": "",
-   "bad": 3,
-   "lastOk": "2026-12-26",
+   "u": "https://wpl.winjoygame.com/NewsDetail/1694",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40",
+   "bad": 0,
+   "lastOk": "2026-12-29",
    "events": [
-    "the-festival-rozvadov-2027"
+    "kr-wpl-holdem-masters-10-2026"
+   ]
+  },
+  {
+   "u": "https://wpl.winjoygame.com/holdem-masters-11",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40",
+   "bad": 0,
+   "lastOk": "2026-12-29",
+   "events": [
+    "kr-wpl-holdem-masters-11-2027"
+   ]
+  },
+  {
+   "u": "https://wpl.winjoygame.com/NewsDetail/1700",
+   "state": "moved",
+   "why": "주소가 바뀜",
+   "final": "https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40",
+   "bad": 0,
+   "lastOk": "2026-12-29",
+   "events": [
+    "kr-wpl-holdem-masters-11-2027"
    ]
   },
   {
