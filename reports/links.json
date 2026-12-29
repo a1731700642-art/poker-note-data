@@ -1,52 +1,19 @@
 {
- "at": "2026-12-29 08:26:57+09:00",
+ "at": "2026-12-30 02:00:58+09:00",
  "count": {
-  "ok": 170,
-  "moved": 4,
+  "ok": 173,
   "robots": 2,
+  "moved": 1,
   "gone": 1
  },
  "problems": [
-  {
-   "u": "https://wpl.winjoygame.com/NewsDetail/1694",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40",
-   "bad": 0,
-   "lastOk": "2026-12-29",
-   "events": [
-    "kr-wpl-holdem-masters-10-2026"
-   ]
-  },
-  {
-   "u": "https://wpl.winjoygame.com/holdem-masters-11",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40",
-   "bad": 0,
-   "lastOk": "2026-12-29",
-   "events": [
-    "kr-wpl-holdem-masters-11-2027"
-   ]
-  },
-  {
-   "u": "https://wpl.winjoygame.com/NewsDetail/1700",
-   "state": "moved",
-   "why": "주소가 바뀜",
-   "final": "https://static.winjoygame.com/maintenance/notice.html?sdate=12-29_07:00&edate=12-29_11:40",
-   "bad": 0,
-   "lastOk": "2026-12-29",
-   "events": [
-    "kr-wpl-holdem-masters-11-2027"
-   ]
-  },
   {
    "u": "https://grandloyal.vn/",
    "state": "moved",
    "why": "다른 사이트로 넘어감(google.com)",
    "final": "https://www.google.com/",
    "bad": 0,
-   "lastOk": "2026-12-29",
+   "lastOk": "2026-12-30",
    "events": []
   },
   {
@@ -54,7 +21,7 @@
    "state": "gone",
    "why": "다른 사이트로 넘어감(google.com)",
    "final": "https://www.google.com/",
-   "bad": 6,
+   "bad": 7,
    "lastOk": "2026-12-23",
    "events": []
   }
