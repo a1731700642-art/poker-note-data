@@ -2547,7 +2547,7 @@
   "state": "gone",
   "why": "다른 사이트로 넘어감(google.com)",
   "st": 200,
-  "at": "2026-12-30 02:00:58+09:00",
+  "at": "2026-12-30 06:08:35+09:00",
   "title": "Google",
   "final": "https://www.google.com/",
   "lastOk": "2026-12-23",
@@ -2989,6 +2989,38 @@
   "about": {
    "aussie-millions-2027": [
     0.33,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.pokernews.com/news/promotions/2026/11/play-your-way-to-2027-dublin-poker-festival-at-wpt-global-52908.htm": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-30 06:08:35+09:00",
+  "title": "Play Your Way to the 2027 Dublin Poker Festival From $0.88 at WPT Global | PokerNews",
+  "lastOk": "2026-12-30",
+  "bad": 0,
+  "about": {
+   "dublin-poker-festival-2027": [
+    0.25,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/star/2027/sydney-champs-2027": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-30 06:08:35+09:00",
+  "title": "Sydney Champs 2027 / STAR | 2027.05.05 - 2027.05.18",
+  "lastOk": "2026-12-30",
+  "bad": 0,
+  "about": {
+   "sydney-champs-2027": [
+    0.5,
     "match",
     true
    ]
