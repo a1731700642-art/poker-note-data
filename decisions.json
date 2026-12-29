@@ -69,6 +69,13 @@
   "start": "2027-01-02",
   "id": "jopt-2027-tokyo-01"
  },
+ "2027-01-02-wpt-prime-taiwan-2027": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "WPT Prime Taiwan 2027",
+  "start": "2027-01-02",
+  "id": "wpt-prime-taiwan-2027-01"
+ },
  "2027-01-03-aps-vietnam-시즌2-총-상금-40억-gtd": {
   "do": "dup",
   "on": "2026-12-23",
@@ -82,6 +89,13 @@
   "title": "2027 WSOP International Circuit – Canada",
   "start": "2027-01-06",
   "id": "wsopc-deerfoot-2027-01"
+ },
+ "2027-01-06-wsop-circuit-초크토-2027년-1월": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "WSOP Circuit 초크토 (2027년 1월)",
+  "start": "2027-01-06",
+  "id": "wsopc-choctaw-2027-01"
  },
  "2027-01-07-ost-2027-1": {
   "do": "skip",
@@ -118,6 +132,13 @@
   "start": "2027-01-13",
   "id": "tmt-21-2027"
  },
+ "2027-01-13-21st-taiwan-millions-tournament": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "21st Taiwan Millions Tournament",
+  "start": "2027-01-13",
+  "id": "tmt-21-2027"
+ },
  "2027-01-14-2027-wpt-los-angeles-poker-classic": {
   "do": "dup",
   "on": "2026-12-23",
@@ -129,6 +150,13 @@
   "do": "dup",
   "on": "2026-12-23",
   "title": "2027 WSOP Circuit – California",
+  "start": "2027-01-14",
+  "id": "wsopc-thunder-valley-2027-01"
+ },
+ "2027-01-14-wsop-circuit-썬더밸리-2027년-1월": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "WSOP Circuit 썬더밸리 (2027년 1월)",
   "start": "2027-01-14",
   "id": "wsopc-thunder-valley-2027-01"
  },
@@ -183,6 +211,13 @@
   "start": "2027-01-28",
   "id": "kr-hpt-7-2027"
  },
+ "2027-01-28-wsop-circuit-폼파노비치-2027년-1월": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "WSOP Circuit 폼파노비치 (2027년 1월)",
+  "start": "2027-01-28",
+  "id": "wsopc-pompano-beach-2027-01"
+ },
  "2027-02-03-amateras-invitation-amateras-season2": {
   "do": "skip",
   "on": "2026-12-23",
@@ -196,6 +231,27 @@
   "title": "WOLF SERIES of POKER 2027 #01",
   "start": "2027-02-03",
   "why": "일본 지역 점포 연합 대회"
+ },
+ "2027-02-05-wsop-circuit-card-casino-ブラチスラバ-2027年2月": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "WSOP Circuit Card Casino ブラチスラバ（2027年2月）",
+  "start": "2027-02-05",
+  "id": "wsopc-bratislava-2027-02"
+ },
+ "2027-02-05-2027-wsop-international-circuit-slovakia": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "2027 WSOP International Circuit – Slovakia",
+  "start": "2027-02-05",
+  "id": "wsopc-bratislava-2027-02"
+ },
+ "2027-02-10-関連記事": {
+  "do": "skip",
+  "on": "2026-12-30",
+  "title": "関連記事",
+  "start": "2027-02-10",
+  "why": "대회 안내가 아닌 기사"
  },
  "2027-02-11-xpt-yamaguchi-3rd": {
   "do": "skip",
@@ -225,6 +281,13 @@
   "start": "2027-03-05",
   "why": "참가 자격이 정해진 결선"
  },
+ "2027-03-17-rpt-paladin-2027": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "RPT PALADIN 2027",
+  "start": "2027-03-17",
+  "id": "rpt-championship-6-2027"
+ },
  "2027-03-19-fst6-0": {
   "do": "skip",
   "on": "2026-12-23",
@@ -232,12 +295,41 @@
   "start": "2027-03-19",
   "why": "일본 지역 점포 연합 대회"
  },
+ "2027-03-27-aps-x-fulpot-1billion-championship-2027": {
+  "do": "add",
+  "on": "2026-12-30",
+  "title": "APS X FULPOT 1BILLION CHAMPIONSHIP 2027",
+  "start": "2027-03-27",
+  "id": "kr-aps-fulpot-1billion-2027"
+ },
  "2027-04-08-2027-aussie-millions-내년-4월-8일-개막-crown-melbourne서-17일간-개최": {
   "do": "dup",
   "on": "2026-12-23",
   "title": "2027 Aussie Millions, 내년 4월 8일 개막…Crown Melbourne서 17일간 개최",
   "start": "2027-04-08",
   "id": "aussie-millions-2027"
+ },
+ "2027-05-05-sydney-champs-2027": {
+  "do": "add",
+  "on": "2026-12-30",
+  "title": "Sydney Champs 2027",
+  "start": "2027-05-05",
+  "id": "sydney-champs-2027"
+ },
+ "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "2027/2/26-28【韓国/釜山】 AJPC SAMURAI CIRCUIT BUSAN",
+  "start": "2027-05-11",
+  "id": "ajpc-busan-2027-02",
+  "why": "2월 26~28일 부산 대회 글이고 날짜가 잘못 읽힘"
+ },
+ "2027-06-02-rpt-marshal-2027": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "RPT MARSHAL 2027",
+  "start": "2027-06-02",
+  "id": "rpt-championship-7-2027"
  },
  "2027-07-02-rpt-championship-vii": {
   "do": "dup",
@@ -266,6 +358,20 @@
   "title": "QPC Autumn 2027",
   "start": "2027-08-31",
   "id": "qpc-autumn-2027"
+ },
+ "2027-09-04-rpt-regent-2027": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "RPT REGENT 2027",
+  "start": "2027-09-04",
+  "id": "rpt-championship-8-2027"
+ },
+ "2027-11-30-rpt-emperor-2027": {
+  "do": "dup",
+  "on": "2026-12-30",
+  "title": "RPT EMPEROR 2027",
+  "start": "2027-11-30",
+  "id": "rpt-grand-final-2-2027"
  },
  "2027-12-30-asia-millions-high-roller-series": {
   "do": "later",
