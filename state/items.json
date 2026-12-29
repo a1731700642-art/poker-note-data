@@ -145,14 +145,6 @@
  ],
  [
   "cardplayer-cal",
-  "2026 Pure Grind Series – December",
-  "2026-12-25",
-  "2026-12-29",
-  "미국",
-  "https://www.cardplayer.com/poker-tournaments/1787989-2026-pure-grind-series-december"
- ],
- [
-  "cardplayer-cal",
   "2026 Chips & Cheer Holiday Poker Festival",
   "2026-12-26",
   "2026-12-31",
@@ -446,6 +438,14 @@
   "2027-01-13",
   "한국",
   "https://player.pokerasiamanager.com/en/tournament/262"
+ ],
+ [
+  "mypokertrips",
+  "KPC Poker Series January 2027",
+  "2027-01-02",
+  "2027-01-13",
+  "한국",
+  "https://mypokertrips.com/korea/kpc-poker-series-january-2027-2027-01-02"
  ],
  [
   "lightthree",
@@ -784,6 +784,14 @@
   "https://somuchpoker.com/events-calendar/wwp/2027/wwp-1st-anniversary-2027"
  ],
  [
+  "somuchpoker",
+  "WWP 1st Anniversary 2027",
+  "2027-01-06",
+  "2027-01-10",
+  "대만",
+  "https://somuchpoker.com/events-calendar/wwp/2027/wwp-1st-anniversary-2027"
+ ],
+ [
   "pokerasiamanager",
   "WWP 1st Anniversary 2027",
   "2027-01-06",
@@ -798,6 +806,14 @@
   "2027-01-10",
   "대만",
   "https://winwinpoker.com.tw/"
+ ],
+ [
+  "bluffcatch",
+  "WWP 1st Anniversary Special",
+  "2027-01-06",
+  "2027-01-10",
+  "대만",
+  "https://www.bluffcatch.com/tournament/659"
  ],
  [
   "lightthree",
@@ -1070,6 +1086,14 @@
   "2027-01-09",
   "미국",
   "https://www.pgt.com/schedule"
+ ],
+ [
+  "nippon",
+  "お知らせ",
+  "2027-01-09",
+  "2027-01-11",
+  "일본",
+  "https://nippon-series.jp/event-nippon-series-tokyo-2027.html"
  ],
  [
   "mypokertrips",
@@ -1504,6 +1528,14 @@
   "https://www.cardplayer.com/poker-tournaments/1751857-2027-wpt-los-angeles-poker-classic"
  ],
  [
+  "pokernews-cal",
+  "2027 WSOP Circuit Marrakech",
+  "2027-01-14",
+  "2027-01-24",
+  "모로코",
+  "https://www.pokernews.com/poker-rooms/casino-de-marrakech.htm#casinosTournaments"
+ ],
+ [
   "cardplayer-cal",
   "2027 WSOP Circuit – California",
   "2027-01-14",
@@ -1664,6 +1696,14 @@
   "https://player.pokerasiamanager.com/en/tournament/275"
  ],
  [
+  "pgt",
+  "PokerGO Cup - $360 NL Hold'em Satellite to Event #1 [5 SEATS GTD]",
+  "2027-01-17",
+  "2027-01-17",
+  "미국",
+  "https://www.pgt.com/schedule"
+ ],
+ [
   "pokernews-cal",
   "2027 Battle of Malta Barcelona Edition",
   "2027-01-18",
@@ -1698,6 +1738,14 @@
  [
   "pgt",
   "PokerGO Cup #1: $3,300 No-Limit Hold'em",
+  "2027-01-18",
+  "2027-01-18",
+  "미국",
+  "https://www.pgt.com/schedule"
+ ],
+ [
+  "pgt",
+  "PokerGO Cup - $560 NL Hold'em Satellite to Event #2 [5 SEATS GTD]",
   "2027-01-18",
   "2027-01-18",
   "미국",
@@ -1784,6 +1832,14 @@
   "https://www.pokernews.com/live-reporting/upcoming.htm"
  ],
  [
+  "pokernews-cal",
+  "16,000 MAD Main Event",
+  "2027-01-21",
+  "2027-01-24",
+  "",
+  "https://www.pokernews.com/live-reporting/upcoming.htm"
+ ],
+ [
   "cardplayer-cal",
   "2027 WSOP Circuit – Tunica",
   "2027-01-21",
@@ -1821,7 +1877,7 @@
   "2027-01-21",
   "2027-02-01",
   "말레이시아",
-  "https://www.poker-dream.com/en"
+  "https://www.poker-dream.com/en/tournaments/f4bc73b5-202e-495b-b191-e9b56df0ecec"
  ],
  [
   "somuchpoker",
@@ -1854,14 +1910,6 @@
   "2027-01-21",
   "미국",
   "https://www.pgt.com/schedule"
- ],
- [
-  "bluffcatch",
-  "WPT Cambodia 2027",
-  "2027-01-21",
-  "2027-02-02",
-  "캄보디아",
-  "https://www.bluffcatch.com/tournament/620"
  ],
  [
   "wsop",
@@ -2006,6 +2054,14 @@
   "2027-01-31",
   "한국",
   "https://www.theasianpokertour.com/series/apt-jeju-classic-south-korea-2027"
+ ],
+ [
+  "mypokertrips",
+  "ASPT KOREA 2027",
+  "2027-01-22",
+  "2027-01-31",
+  "한국",
+  "https://mypokertrips.com/korea/aspt-korea-2027-2027-01-22"
  ],
  [
   "lightthree",
@@ -2656,22 +2712,6 @@
   "https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival"
  ],
  [
-  "pgt",
-  "PGT Mixed Games #1: $5,300 H.O.R.S.E.",
-  "2027-02-01",
-  "2027-02-01",
-  "미국",
-  "https://www.pgt.com/schedule"
- ],
- [
-  "pgt",
-  "PGT Mixed Games #2: $5,300 8-Game",
-  "2027-02-02",
-  "2027-02-02",
-  "미국",
-  "https://www.pgt.com/schedule"
- ],
- [
   "rgps",
   "RGPS: Caesars Southern Indiana",
   "2027-02-02",
@@ -3005,7 +3045,7 @@
   "2027-02-10",
   "2027-02-14",
   "일본",
-  "https://light-three.com/poker-ekiden/"
+  "https://light-three.com/jopt-tokyo-lawmakers/"
  ],
  [
   "cardplayer-cal",
@@ -3272,6 +3312,14 @@
   "https://www.cardplayer.com/poker-tournaments/1788040-2027-grand-sapphire-poker-festival"
  ],
  [
+  "lightthree",
+  "APL OSAKA 2027",
+  "2027-02-19",
+  "2027-02-23",
+  "일본",
+  "https://p1gp.jp/news/osaka-2027-winter/"
+ ],
+ [
   "pokerroute",
   "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
   "2027-02-19",
@@ -3504,20 +3552,20 @@
   "https://player.pokerasiamanager.com/en/tournament/186"
  ],
  [
-  "lightthree",
-  "QPC Spring 2027",
-  "2027-02-24",
-  "2027-03-07",
-  "베트남",
-  "https://quadspoker.vn/"
- ],
- [
   "triton",
   "Jeju 2027",
   "2027-02-25",
   "2027-03-07",
   "한국",
   "https://tritonpokerseries.com/en-US/events"
+ ],
+ [
+  "mypokertrips",
+  "R1 러너원 포커 시리즈 시즌2",
+  "2027-02-25",
+  "2027-03-07",
+  "한국",
+  "https://mypokertrips.com/korea/r1-runner-one-poker-series-season-2-2027-02-25"
  ],
  [
   "lightthree",
@@ -3712,6 +3760,14 @@
   "https://www.worldpokertour.com/event/main-tour-wpt-lapc-championship-season-2027"
  ],
  [
+  "nippon",
+  "お知らせ",
+  "2027-02-26",
+  "2027-02-28",
+  "일본",
+  "https://nippon-series.jp/event-go-utsunomiya.html"
+ ],
+ [
   "cardplayer-cal",
   "2027 Red Dragon Poker Tour – Taiwan",
   "2027-02-27",
@@ -3878,6 +3934,14 @@
   "2027-03-14",
   "한국",
   "https://infinitypoker.co/editions/incheon"
+ ],
+ [
+  "lightthree",
+  "QPC Spring 2027",
+  "2027-03-05",
+  "2027-03-17",
+  "베트남",
+  "https://quadspoker.vn/"
  ],
  [
   "lightthree",
@@ -4392,14 +4456,6 @@
   "https://www.wsop.com/schedule/"
  ],
  [
-  "bluffcatch",
-  "WSOP Europe 2027",
-  "2027-03-22",
-  "2027-04-05",
-  "체코",
-  "https://www.bluffcatch.com/article/2191"
- ],
- [
   "lightthree",
   "WSOP Europe 2027",
   "2027-03-22",
@@ -4438,6 +4494,14 @@
   "2027-04-04",
   "",
   "https://www.cardplayer.com/poker-tournaments/1741450-2027-spring-poker-palooza"
+ ],
+ [
+  "aps",
+  "APS X FULPOT 1BILLION CHAMPIONSHIP 2027",
+  "2027-03-27",
+  "2027-03-28",
+  "한국",
+  "https://www.apokerseries.com/index.php"
  ],
  [
   "somuchpoker",

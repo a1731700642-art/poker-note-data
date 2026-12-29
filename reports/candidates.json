@@ -1,37 +1,37 @@
 {
- "at": "2026-12-29 02:00:25+09:00",
- "known": 170,
+ "at": "2026-12-30 01:58:56+09:00",
+ "known": 173,
  "new": [
   {
-   "key": "2027-01-01-제11회-홀덤-마스터스",
-   "title": "제11회 홀덤 마스터스",
-   "start": "2027-01-01",
-   "end": "2027-02-09",
+   "key": "2027-03-27-aps-x-fulpot-1billion-championship-2027",
+   "title": "APS X FULPOT 1BILLION CHAMPIONSHIP 2027",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
    "country": "한국",
    "region": "KR",
    "series": [
-    "wpl"
+    "aps"
    ],
    "sources": [
-    "wpl"
+    "aps"
    ],
    "links": [
-    "https://wpl.winjoygame.com/holdem-masters-11"
+    "https://www.apokerseries.com/index.php"
    ],
    "official": true,
-   "days": 40,
-   "first": "2026-12-29",
+   "days": 2,
+   "first": "2026-12-30",
    "by": [
     {
-     "src": "wpl",
+     "src": "aps",
      "role": "official",
-     "ser": "wpl",
+     "ser": "aps",
      "low": false,
-     "t": "제11회 홀덤 마스터스",
-     "s": "2027-01-01",
-     "e": "2027-02-09",
+     "t": "APS X FULPOT 1BILLION CHAMPIONSHIP 2027",
+     "s": "2027-03-27",
+     "e": "2027-03-28",
      "c": "한국",
-     "u": "https://wpl.winjoygame.com/holdem-masters-11"
+     "u": "https://www.apokerseries.com/index.php"
     }
    ],
    "tier": 0
@@ -71,62 +71,6 @@
    "tier": 0
   },
   {
-   "key": "2027-02-19-p1-circuit-2027-osaka-winter-p1-apl",
-   "title": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
-   "start": "2027-02-19",
-   "end": "2027-02-23",
-   "country": "일본",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "lightthree",
-    "pokerroute"
-   ],
-   "links": [
-    "https://pokerroute.app/events/p1-circuit-osaka-2027-02",
-    "https://light-three.com/pokerevent/"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-25",
-   "by": [
-    {
-     "src": "pokerroute",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
-     "s": "2027-02-19",
-     "e": "2027-02-23",
-     "c": "일본",
-     "u": "https://pokerroute.app/events/p1-circuit-osaka-2027-02"
-    },
-    {
-     "src": "lightthree",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
-     "s": "2027-02-19",
-     "e": "2027-02-23",
-     "c": "일본",
-     "u": "https://light-three.com/pokerevent/"
-    },
-    {
-     "src": "lightthree",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "P1 CIRCUIT 2027 OSAKA WINTER P1 × APL",
-     "s": "2027-02-19",
-     "e": "2027-02-23",
-     "c": "일본",
-     "u": "https://light-three.com/pokerevent/"
-    }
-   ],
-   "tier": 1
-  },
-  {
    "key": "2027-02-10-関連記事",
    "title": "関連記事",
    "start": "2027-02-10",
@@ -138,7 +82,7 @@
     "lightthree"
    ],
    "links": [
-    "https://light-three.com/poker-ekiden/"
+    "https://light-three.com/jopt-tokyo-lawmakers/"
    ],
    "official": false,
    "days": 5,
@@ -153,39 +97,7 @@
      "s": "2027-02-10",
      "e": "2027-02-14",
      "c": "일본",
-     "u": "https://light-three.com/poker-ekiden/"
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "key": "2027-03-31-hsop-grinder-series-2027",
-   "title": "HSOP Grinder Series 2027",
-   "start": "2027-03-31",
-   "end": "2027-04-11",
-   "country": "베트남",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/hsop/2027/hsop-grinder-series-2027"
-   ],
-   "official": false,
-   "days": 12,
-   "first": "2026-12-29",
-   "by": [
-    {
-     "src": "somuchpoker",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "HSOP Grinder Series 2027",
-     "s": "2027-03-31",
-     "e": "2027-04-11",
-     "c": "베트남",
-     "u": "https://somuchpoker.com/events-calendar/hsop/2027/hsop-grinder-series-2027"
+     "u": "https://light-three.com/jopt-tokyo-lawmakers/"
     }
    ],
    "tier": 1
@@ -323,47 +235,6 @@
     "usd": 400000,
     "day": "2027-01-01",
     "days": 4
-   }
-  },
-  {
-   "key": "2026-12-25-2026-pure-grind-series-december",
-   "title": "2026 Pure Grind Series – December",
-   "start": "2026-12-25",
-   "end": "2026-12-29",
-   "country": "미국",
-   "region": "WW",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1787989-2026-pure-grind-series-december"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2026 Pure Grind Series – December",
-     "s": "2026-12-25",
-     "e": "2026-12-29",
-     "c": "미국",
-     "u": "https://www.cardplayer.com/poker-tournaments/1787989-2026-pure-grind-series-december"
-    }
-   ],
-   "tier": 3,
-   "top": {
-    "name": "No-Limit Hold'em",
-    "cur": "USD",
-    "buy": 350,
-    "gtd": 200000,
-    "usd": 200000,
-    "day": "2026-12-25",
-    "days": 5
    }
   },
   {
@@ -649,7 +520,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1749309-2026-rpt-casino-state-championship"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Spirit Lake Casino & Resort · St. Michael, ND"
   },
   {
    "key": "2027-01-01-2027-new-year-s-poker-open",
@@ -681,7 +553,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1804702-2027-new-years-poker-open"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Talking Stick Resort · Scottsdale, AZ"
   },
   {
    "key": "2027-01-02-2027-uncork-champagne-series",
@@ -722,7 +595,8 @@
     "usd": 500000,
     "day": "2027-01-07",
     "days": 4
-   }
+   },
+   "at": "Thunder Valley Casino Resort · Lincoln, CA"
   },
   {
    "key": "2027-01-05-2027-chicago-winter-showdown",
@@ -763,7 +637,8 @@
     "usd": 300000,
     "day": "2027-01-07",
     "days": 4
-   }
+   },
+   "at": "Ameristar Casino Hotel East Chicago · East Chicago, IN"
   },
   {
    "key": "2027-01-06-2027-winter-showdown-series",
@@ -804,7 +679,8 @@
     "usd": 300000,
     "day": "2027-01-14",
     "days": 4
-   }
+   },
+   "at": "Bally-s Black Hawk · Black Hawk, CO"
   },
   {
    "key": "2027-01-09-pgt-last-chance-6-10-500-no-limit-hold-em-single-day",
@@ -917,7 +793,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1766019-2027-pgt-last-chance"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "ARIA PokerGO Studio · Las Vegas, NV"
   },
   {
    "key": "2027-01-10-2027-the-opener-series",
@@ -958,7 +835,8 @@
     "usd": 189000,
     "day": "2027-01-10",
     "days": 8
-   }
+   },
+   "at": "Circus Casino Resort Namur · Namur"
   },
   {
    "key": "2027-01-11-2027-pokergo-tour-championship",
@@ -1107,7 +985,8 @@
     "usd": 160200,
     "day": "2027-01-12",
     "days": 3
-   }
+   },
+   "at": "Holland Casino & Breda · Breda"
   },
   {
    "key": "2027-01-12-2027-mid-atlantic-poker-open",
@@ -1148,7 +1027,8 @@
     "usd": 500000,
     "day": "2027-01-21",
     "days": 4
-   }
+   },
+   "at": "Live! Casino & Hotel · Hanover, MD"
   },
   {
    "key": "2027-01-12-2027-ohio-poker-state-championship",
@@ -1189,7 +1069,8 @@
     "usd": 500000,
     "day": "2027-01-21",
     "days": 4
-   }
+   },
+   "at": "Jack Cleveland Casino · Cleveland, OH"
   },
   {
    "key": "2027-01-12-2027-sycuan-socal-classic-series",
@@ -1230,7 +1111,8 @@
     "usd": 100000,
     "day": "2027-01-15",
     "days": 4
-   }
+   },
+   "at": "Sycuan Resort & Casino · El Cajon, CA"
   },
   {
    "key": "2027-01-13-888-main-event",
@@ -1303,7 +1185,8 @@
     "usd": 40000,
     "day": "2027-01-14",
     "days": 3
-   }
+   },
+   "at": "Foxwoods Resort Casino · Mashantucket, CT"
   },
   {
    "key": "2027-01-14-2027-fpn-vegas-national-championship",
@@ -1378,7 +1261,8 @@
     "usd": 386600,
     "day": "2027-01-21",
     "days": 4
-   }
+   },
+   "at": "The Poker Room- formerly the Vic · London"
   },
   {
    "key": "2027-01-15-7-500-high-roller",
@@ -1474,7 +1358,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1800687-2027-european-championship-of-poker"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Partouche Casino Club · Paris"
   },
   {
    "key": "2027-01-20-2027-smart-poker-tour-high-stakes",
@@ -1515,7 +1400,8 @@
     "usd": 267969,
     "day": "2027-01-20",
     "days": 3
-   }
+   },
+   "at": "Monte Casino · Sofia"
   },
   {
    "key": "2027-01-20-epsc-european-poker-sport-championship",
@@ -1642,6 +1528,38 @@
    "tier": 3
   },
   {
+   "key": "2027-01-21-16-000-mad-main-event",
+   "title": "16,000 MAD Main Event",
+   "start": "2027-01-21",
+   "end": "2027-01-24",
+   "country": "",
+   "region": "",
+   "series": [],
+   "sources": [
+    "pokernews-cal"
+   ],
+   "links": [
+    "https://www.pokernews.com/live-reporting/upcoming.htm"
+   ],
+   "official": false,
+   "days": 4,
+   "first": "2026-12-30",
+   "by": [
+    {
+     "src": "pokernews-cal",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "16,000 MAD Main Event",
+     "s": "2027-01-21",
+     "e": "2027-01-24",
+     "c": "",
+     "u": "https://www.pokernews.com/live-reporting/upcoming.htm"
+    }
+   ],
+   "tier": 3
+  },
+  {
    "key": "2027-01-22-2027-balkan-poker-championship",
    "title": "2027 Balkan Poker Championship",
    "start": "2027-01-22",
@@ -1691,7 +1609,8 @@
     "usd": 326571,
     "day": "2027-01-24",
     "days": 9
-   }
+   },
+   "at": "Apollonia Casino Hotel · Gevgelija"
   },
   {
    "key": "2027-01-22-2027-unibet-open-aix-en-provence",
@@ -1757,7 +1676,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1804683-2027-chainsaw-mixed-series-of-poker"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Caesars Palace Las Vegas · Las Vegas, NV"
   },
   {
    "key": "2027-01-26-2027-winter-poker-open",
@@ -1798,7 +1718,8 @@
     "usd": 300000,
     "day": "2027-02-04",
     "days": 4
-   }
+   },
+   "at": "Seminole Hard Rock Casino & Tampa · Tampa, FL"
   },
   {
    "key": "2027-01-26-2027-winter-poker-open",
@@ -1839,7 +1760,8 @@
     "usd": 300000,
     "day": "2027-02-04",
     "days": 4
-   }
+   },
+   "at": "Seminole Hard Rock Casino & Tampa · Tampa, FL"
   },
   {
    "key": "2027-01-26-ips-2million-winter-edition",
@@ -1961,7 +1883,8 @@
      "u": "https://www.cardplayer.com/poker-tournaments/1788009-2027-winter-poker-fest"
     }
    ],
-   "tier": 3
+   "tier": 3,
+   "at": "Canterbury Park Racetrack & Card Club · Shakopee, MN"
   },
   {
    "key": "2027-01-27-lodge-card-club-austin",
