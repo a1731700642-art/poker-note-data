@@ -1,10 +1,17 @@
 # 새 자료처를 등록하기 전에 여기 적어 올리면 reports/explore.json 에 읽히는지 나온다
-https://www.cardplayer.com/poker-tournaments/1748953-2026-playlive-melbourne-millions-2 find=venue|crown|address|million_gtd|website
-https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival find=gtd|studio|las_vegas|starts_days
-https://www.cardplayer.com/poker-tournaments/1806887-2027-wynn-millions find=million_gtd|wynn_las|championship
-https://www.cardplayer.com/poker-tournaments/1788000-2027-borgata-winter-open find=atlantic|million_gtd
-https://www.cardplayer.com/poker-tournaments/1776886-2027-the-heater-series find=biloxi|million_gtd|resort
-https://www.cardplayer.com/poker-tournaments/1800685-2027-euro-poker-million find=million_gtd|rozvadov
-https://www.kings-resort.com/poker find=euro_poker_million|EPM
-https://www.pgt.com/schedule find=mixed_games|festival
-https://www.wynnlasvegas.com/casino/poker/tournaments find=millions|2027
+https://p1gp.jp/events/p1-circuit-2027-osaka/ find=2027|2月19|会場|参加費|賞金|運営|株式会社
+https://p1gp.jp/ find=運営|株式会社|会社概要|CIRCUIT
+https://www.winwinpoker.com.tw/ find=1/6|周年|Win Win|有限公司|保證|錦標賽
+https://somuchpoker.com/events-calendar/rpt/2027/rpt-paladin find=2027|main event|gtd|guarantee|buy-in|hanoi
+https://somuchpoker.com/events-calendar/rpt/2027/rpt-marshal find=2027|main event|gtd|guarantee|buy-in|hanoi
+https://somuchpoker.com/events-calendar/rpt/2027/rpt-regent find=2027|main event|gtd|guarantee|buy-in|hanoi
+https://somuchpoker.com/events-calendar/rpt/2027/rpt-emperor find=2027|main event|gtd|guarantee|buy-in|hanoi
+https://somuchpoker.com/events-calendar/cpm/2027/center-p-poker-master-season-5 find=january|main event|gtd|moved|cancel|postpone
+https://somuchpoker.com/news/january-poker-in-asia-2027-festivals-schedule find=january|main event|guarantee|festival
+https://somuchpoker.com/news/kpc-poker-jeju-2027-festival-preview find=january|main event|guarantee|billion|KRW
+https://acepokerleague.com/event/?series_id=33 find=CIRCUIT|2027|서울|장소|venue|TBA
+https://light-three.com/sengoku-poker/ find=主催|会場|参加費|賞金|2人1組|公式
+https://www.oricon.co.jp/pressrelease/3142136/ find=開催日|会場|主催|参加費|賞金|2027年2月
+https://www.thefestival.com/ find=bratislava|2027
+https://www.pokernews.com/news/2026/12/888live-heads-back-to-madrid-to-open-2027-poker-season-53066.htm find=guarantee|main event|january
+https://www.wsop.com/circuit/ find=tunica|pompano|2027
