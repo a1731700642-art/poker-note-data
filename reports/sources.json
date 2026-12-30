@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30 01:58:56+09:00",
+ "at": "2026-12-31 04:04:32+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
@@ -8,45 +8,45 @@
    "n": 142,
    "st": 200,
    "title": "2026 Poker Calendar: The Ultimate Asia-Pacific Tournament Schedule",
-   "text": 9582,
+   "text": 9548,
    "why": "",
    "by": "글",
    "id": "somuchpoker",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 142
   },
   {
    "u": "https://somuchpoker.com/poker-calendar/2027",
    "how": "auto",
    "ok": true,
-   "n": 61,
+   "n": 62,
    "st": 200,
    "title": "Poker Calendar | Somuchpoker",
-   "text": 5677,
+   "text": 5643,
    "why": "",
    "by": "글",
    "id": "somuchpoker",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 61
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 62
   },
   {
    "u": "https://somuchpoker.com/sitemap.xml",
    "how": "pages",
    "ok": true,
-   "n": 665,
+   "n": 667,
    "st": 200,
    "why": "",
    "opened": 16,
    "wait": 8,
    "id": "somuchpoker",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 5360
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 5252
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -57,25 +57,23 @@
    "why": "",
    "id": "somuchpoker",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 80
   },
   {
    "u": "https://player.pokerasiamanager.com/en/tournaments",
    "how": "js",
-   "ok": true,
-   "n": 54,
-   "st": 200,
-   "title": "PokerAsia Manager",
-   "text": 7396,
-   "why": "",
+   "ok": false,
+   "n": 0,
+   "st": null,
+   "why": "Error",
    "by": "화면",
    "id": "pokerasiamanager",
    "role": "list",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "lastOk": "2026-12-30",
-   "best": 54
+   "best": 52
   },
   {
    "u": "https://www.holdemmaster.com/tournaments",
@@ -84,13 +82,13 @@
    "n": 211,
    "st": 200,
    "title": "⚡ 홀덤 대회 일정 2026 — APT 제주 클래식 2027 1/22 개막 | 홀덤마스터",
-   "text": 32605,
+   "text": 32631,
    "why": "",
    "by": "글",
    "id": "holdemmaster",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 211
   },
   {
@@ -100,13 +98,13 @@
    "n": 194,
    "st": 200,
    "title": "【2026年最新】ポーカー大会スケジュール｜国内・海外の日程一覧｜ホールデムマスター",
-   "text": 26768,
+   "text": 26749,
    "why": "",
    "by": "글",
    "id": "holdemmaster",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 194
   },
   {
@@ -121,8 +119,8 @@
    "by": "글",
    "id": "pubfelt",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 7
   },
   {
@@ -134,25 +132,25 @@
    "why": "",
    "id": "pubfelt",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 23
   },
   {
    "u": "https://mypokertrips.com/korea",
    "how": "auto",
    "ok": true,
-   "n": 13,
+   "n": 14,
    "st": 200,
    "title": "국내 홀덤 대회 일정 — 마이포커트립스",
-   "text": 3924,
+   "text": 4274,
    "why": "",
    "by": "글+화면",
    "id": "mypokertrips",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 13
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 14
   },
   {
    "u": "https://holdemlens.com/events/",
@@ -166,25 +164,25 @@
    "by": "글",
    "id": "holdemlens",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 2
   },
   {
    "u": "https://www.bluffcatch.com/home",
    "how": "auto",
    "ok": true,
-   "n": 9,
+   "n": 10,
    "st": 200,
    "title": "Bluff&Catch | Asia-Pacific Poker News & Tournament",
-   "text": 9137,
+   "text": 9143,
    "why": "",
    "by": "글+화면",
    "id": "bluffcatch",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 9
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 10
   },
   {
    "u": "https://pokerroute.app/",
@@ -198,25 +196,25 @@
    "by": "글",
    "id": "pokerroute",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 29
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 28
   },
   {
    "u": "https://light-three.com/pokerevent/",
    "how": "auto",
    "ok": true,
-   "n": 53,
+   "n": 56,
    "st": 200,
    "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
-   "text": 17295,
+   "text": 18490,
    "why": "",
    "by": "글",
    "id": "lightthree",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 53
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 56
   },
   {
    "u": "https://light-three.com/pokerevent-world-japan/",
@@ -225,13 +223,13 @@
    "n": 89,
    "st": 200,
    "title": "【2026年最新版】世界のポーカーイベント完全ガイド！",
-   "text": 48332,
+   "text": 48336,
    "why": "",
    "by": "글",
    "id": "lightthree",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 89
   },
   {
@@ -241,13 +239,13 @@
    "n": 14,
    "st": 200,
    "title": "【2026年最新版】韓国開催ポーカー大会スケジュール一覧！",
-   "text": 16285,
+   "text": 14268,
    "why": "",
    "by": "글",
    "id": "lightthree",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 14
   },
   {
@@ -262,8 +260,8 @@
    "by": "글",
    "id": "pokernews-cal",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 21
   },
   {
@@ -271,13 +269,13 @@
    "how": "months",
    "ok": true,
    "n": 175,
-   "opened": 6,
+   "opened": 3,
    "wait": 0,
    "why": "",
    "id": "cardplayer-cal",
    "role": "list",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 175
   },
   {
@@ -292,8 +290,8 @@
    "by": "글",
    "id": "wsop",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 12
   },
   {
@@ -303,12 +301,12 @@
    "n": 685,
    "st": 200,
    "why": "",
-   "opened": 8,
+   "opened": 0,
    "wait": 0,
    "id": "wsop",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 685
   },
   {
@@ -323,22 +321,22 @@
    "by": "글",
    "id": "wpt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 11
   },
   {
    "u": "https://www.worldpokertour.com/sitemap.xml",
    "how": "sitemap",
-   "ok": false,
-   "n": 0,
+   "ok": true,
+   "n": 965,
    "st": 200,
-   "why": "주소가 하나도 읽히지 않음",
+   "why": "",
    "id": "wpt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-29",
-   "best": 945
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 965
   },
   {
    "u": "https://www.pokerstarslive.com/",
@@ -352,8 +350,8 @@
    "by": "글",
    "id": "pokerstarslive",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 8
   },
   {
@@ -368,8 +366,8 @@
    "by": "글",
    "id": "pokerstarslive",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 5
   },
   {
@@ -383,8 +381,8 @@
    "wait": 0,
    "id": "pokerstarslive",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 116
   },
   {
@@ -399,8 +397,8 @@
    "by": "글",
    "id": "appt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 9
   },
   {
@@ -415,22 +413,22 @@
    "by": "글",
    "id": "apt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 28
   },
   {
    "u": "https://www.theasianpokertour.com/sitemap.xml",
    "how": "sitemap",
    "ok": true,
-   "n": 639,
+   "n": 640,
    "st": 200,
    "why": "",
    "id": "apt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 1494
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 1464
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -444,8 +442,8 @@
    "by": "글+화면",
    "id": "triton",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 3
   },
   {
@@ -460,8 +458,8 @@
    "by": "글",
    "id": "pgt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 19
   },
   {
@@ -476,41 +474,41 @@
    "by": "글",
    "id": "wynn",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 4
   },
   {
    "u": "https://acepokerleague.com/series/",
    "how": "js",
    "ok": true,
-   "n": 17,
+   "n": 19,
    "st": 200,
    "title": "Series Ace Poker League",
-   "text": 1912,
+   "text": 2205,
    "why": "",
    "by": "화면",
    "id": "apl",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 17
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 19
   },
   {
    "u": "https://acepokerleague.com/",
    "how": "posts",
    "ok": true,
-   "n": 4,
+   "n": 8,
    "st": 200,
    "title": "APL (에이피엘) - Ace Poker League",
-   "text": 1095,
+   "text": 1656,
    "why": "",
    "by": "글+화면",
    "id": "apl",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 4
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 8
   },
   {
    "u": "https://wpl.winjoygame.com/News",
@@ -519,13 +517,13 @@
    "n": 10,
    "st": 200,
    "title": "윈조이 홀덤 게임 뉴스(소식) - WPL",
-   "text": 1896,
+   "text": 1880,
    "why": "",
    "by": "글",
    "id": "wpl",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 10
   },
   {
@@ -537,8 +535,8 @@
    "why": "",
    "id": "wpl",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 2
   },
   {
@@ -553,8 +551,8 @@
    "by": "글+화면",
    "id": "hpt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 7
   },
   {
@@ -569,8 +567,8 @@
    "by": "글",
    "id": "hpt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 4
   },
   {
@@ -585,8 +583,8 @@
    "by": "글+화면",
    "id": "runner1",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 10
   },
   {
@@ -596,13 +594,13 @@
    "n": 15,
    "st": 200,
    "title": "피망 - 대한민국 No.1 게임포털 피망!",
-   "text": 1908,
+   "text": 1910,
    "why": "",
    "by": "글+화면",
    "id": "pmang",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 15
   },
   {
@@ -617,8 +615,8 @@
    "by": "글+화면",
    "id": "kphf",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 1
   },
   {
@@ -633,8 +631,8 @@
    "by": "글",
    "id": "aps",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 9
   },
   {
@@ -647,13 +645,13 @@
    "text": 336,
    "why": "",
    "by": "화면",
-   "opened": 0,
+   "opened": 1,
    "wait": 0,
    "links": 1,
    "id": "kpc",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 1
   },
   {
@@ -668,8 +666,8 @@
    "by": "글",
    "id": "rdpt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 1
   },
   {
@@ -684,8 +682,8 @@
    "by": "글",
    "id": "ola",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 6
   },
   {
@@ -700,8 +698,8 @@
    "by": "글",
    "id": "ajpc",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 2
   },
   {
@@ -716,8 +714,8 @@
    "by": "글",
    "id": "pps",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 5
   },
   {
@@ -732,8 +730,8 @@
    "by": "글",
    "id": "ctp",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 43
   },
   {
@@ -746,13 +744,13 @@
    "text": 1413,
    "why": "",
    "by": "글",
-   "opened": 0,
+   "opened": 1,
    "wait": 0,
    "links": 7,
    "id": "aspt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 7
   },
   {
@@ -767,8 +765,8 @@
    "by": "글",
    "id": "gop",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 8
   },
   {
@@ -783,8 +781,8 @@
    "by": "글",
    "id": "infip",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 2
   },
   {
@@ -799,8 +797,8 @@
    "by": "글",
    "id": "jopt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 54
   },
   {
@@ -815,8 +813,8 @@
    "by": "화면",
    "id": "spadie",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 2
   },
   {
@@ -831,8 +829,8 @@
    "by": "글",
    "id": "nippon",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 17
   },
   {
@@ -847,8 +845,8 @@
    "by": "글+화면",
    "id": "pokerdream",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 3
   },
   {
@@ -863,8 +861,8 @@
    "by": "글",
    "id": "qpc",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 3
   },
   {
@@ -879,25 +877,25 @@
    "by": "글+화면",
    "id": "glpc",
    "role": "official",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "lastOk": "2026-12-23",
-   "best": 5
+   "best": 4
   },
   {
    "u": "https://australianpokertour.com.au/",
    "how": "auto",
    "ok": true,
-   "n": 18,
+   "n": 19,
    "st": 200,
    "title": "Australian Poker Tour",
-   "text": 21330,
+   "text": 19588,
    "why": "",
    "by": "글+화면",
    "id": "auspt",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 18
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 19
   },
   {
    "u": "https://www.playapl.com/news/2027-apl-poker-calendar",
@@ -911,8 +909,8 @@
    "by": "글",
    "id": "auleague",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 4
   },
   {
@@ -927,8 +925,8 @@
    "by": "글",
    "id": "metro",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 7
   },
   {
@@ -938,13 +936,13 @@
    "n": 18,
    "st": 200,
    "title": "Tournament Calendar - Merit Poker",
-   "text": 11347,
+   "text": 11348,
    "why": "",
    "by": "글",
    "id": "meritpoker",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 18
   },
   {
@@ -959,8 +957,8 @@
    "by": "글",
    "id": "kings",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 8
   },
   {
@@ -973,13 +971,13 @@
    "text": 8076,
    "why": "",
    "by": "글",
-   "opened": 0,
+   "opened": 1,
    "wait": 0,
    "links": 12,
    "id": "thefestival",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 10
   },
   {
@@ -994,8 +992,8 @@
    "by": "글",
    "id": "bom",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 2
   },
   {
@@ -1010,8 +1008,8 @@
    "by": "글",
    "id": "dps",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 17
   },
   {
@@ -1026,8 +1024,8 @@
    "by": "글",
    "id": "dublin",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 2
   },
   {
@@ -1042,8 +1040,8 @@
    "by": "글",
    "id": "bsop",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 5
   },
   {
@@ -1058,8 +1056,8 @@
    "by": "글",
    "id": "rgps",
    "role": "official",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 266
   },
   {
@@ -1071,8 +1069,8 @@
    "why": "",
    "id": "pokernews",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 20
   },
   {
@@ -1084,8 +1082,8 @@
    "why": "",
    "id": "cardplayer",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 30
   },
   {
@@ -1097,8 +1095,8 @@
    "why": "",
    "id": "agbrief",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 10
   },
   {
@@ -1110,8 +1108,8 @@
    "why": "",
    "id": "iag",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 10
   },
   {
@@ -1123,8 +1121,8 @@
    "why": "",
    "id": "ggrasia",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 10
   },
   {
@@ -1136,8 +1134,8 @@
    "why": "",
    "id": "asports",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 50
   },
   {
@@ -1149,8 +1147,8 @@
    "why": "",
    "id": "gametoc",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 50
   },
   {
@@ -1162,8 +1160,8 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 12
   },
   {
@@ -1175,22 +1173,22 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 10
   },
   {
    "u": "https://www.bing.com/news/search?q=%ED%8F%AC%EC%BB%A4%20%ED%88%AC%EC%96%B4%20%EC%A0%9C%EC%A3%BC%20%EC%9D%B8%EC%B2%9C&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
    "how": "rss",
    "ok": true,
-   "n": 1,
+   "n": 2,
    "st": 200,
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 1
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 2
   },
   {
    "u": "https://www.bing.com/news/search?q=poker%20festival%20Korea%202027&setmkt=en-US&qft=interval%3d%229%22&format=rss",
@@ -1201,8 +1199,8 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 12
   },
   {
@@ -1214,8 +1212,8 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 11
   },
   {
@@ -1227,8 +1225,8 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 10
   },
   {
@@ -1240,22 +1238,22 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 11
   },
   {
    "u": "https://www.bing.com/news/search?q=%E6%92%B2%E5%85%8B%20%E9%8C%A6%E6%A8%99%E8%B3%BD%202027&setmkt=zh-TW&qft=interval%3d%229%22&format=rss",
    "how": "rss",
    "ok": true,
-   "n": 5,
+   "n": 6,
    "st": 200,
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 5
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 6
   },
   {
    "u": "https://www.khgames.co.kr/rss/allArticle.xml",
@@ -1266,8 +1264,8 @@
    "why": "",
    "id": "khgames",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 50
   },
   {
@@ -1279,8 +1277,8 @@
    "why": "",
    "id": "gameple",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
    "best": 50
   },
   {
@@ -1292,9 +1290,9 @@
    "why": "",
    "id": "pcbang",
    "role": "news",
-   "checked": "2026-12-30",
-   "lastOk": "2026-12-30",
-   "best": 48
+   "checked": "2026-12-31",
+   "lastOk": "2026-12-31",
+   "best": 47
   }
  ]
 }

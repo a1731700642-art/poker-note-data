@@ -1,720 +1,725 @@
 {
  "wpt-prime-taiwan-2027-01": {
-  "bluffcatch": "2026-12-30",
-  "somuchpoker": "2026-12-30",
+  "bluffcatch": "2026-12-31",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "wpt": "2026-12-30",
-  "ctp": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "wpt": "2026-12-31",
+  "ctp": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "wsopc-horseshoe-las-vegas-2027-01": {
-  "wsop": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "wsop": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "wsopc-choctaw-2027-01": {
-  "wsop": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "wsop": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "wsopc-lyon-2027-01": {
-  "wsop": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "wsop": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "wsopc-deerfoot-2027-01": {
-  "wsop": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "wsop": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "wsopc-caesars-virginia-2027-01": {
-  "wsop": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "wsop": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "wsopc-thunder-valley-2027-01": {
-  "wsop": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "wsop": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "wsopc-marrakech-2027-01": {
-  "wsop": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "pokernews-cal": "2026-12-30"
+  "wsop": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "pokernews-cal": "2026-12-31"
  },
  "wsopc-horseshoe-tunica-2027-01": {
-  "wsop": "2026-12-30",
+  "wsop": "2026-12-31",
   "somuchpoker": "2026-12-23",
   "pokerasiamanager": "2026-12-23",
-  "holdemmaster": "2026-12-30",
+  "holdemmaster": "2026-12-31",
   "lightthree": "2026-12-23",
   "appt": "2026-12-23",
-  "cardplayer-cal": "2026-12-30"
+  "cardplayer-cal": "2026-12-31"
  },
  "wsop-super-circuit-latam-2027": {
-  "wsop": "2026-12-30",
+  "wsop": "2026-12-31",
   "somuchpoker": "2026-12-23",
   "pokerasiamanager": "2026-12-23",
   "holdemmaster": "2026-12-23",
-  "lightthree": "2026-12-30",
+  "lightthree": "2026-12-31",
   "appt": "2026-12-23",
-  "cardplayer-cal": "2026-12-30"
+  "cardplayer-cal": "2026-12-31"
  },
  "wsopc-pompano-beach-2027-01": {
-  "wsop": "2026-12-30",
+  "wsop": "2026-12-31",
   "somuchpoker": "2026-12-23",
   "pokerasiamanager": "2026-12-23",
-  "holdemmaster": "2026-12-30",
+  "holdemmaster": "2026-12-31",
   "lightthree": "2026-12-23",
   "appt": "2026-12-23",
-  "cardplayer-cal": "2026-12-30"
+  "cardplayer-cal": "2026-12-31"
  },
  "ps-open-campione-2027": {
-  "pokerstarslive": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "pokerstarslive": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "ept-paris-2027": {
-  "pokerstarslive": "2026-12-30",
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "pokernews-cal": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "pokerstarslive": "2026-12-31",
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "pokernews-cal": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "irish-open-2027": {
-  "pokerstarslive": "2026-12-30",
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "pokerstarslive": "2026-12-31",
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "ept-monte-carlo-2027": {
-  "pokerstarslive": "2026-12-30",
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "pokernews-cal": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "pokerstarslive": "2026-12-31",
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "pokernews-cal": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "apt-championship-2027": {
-  "apt": "2026-12-30",
-  "somuchpoker": "2026-12-30",
+  "apt": "2026-12-31",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "kr-wpl-holdem-masters-10-2026": {
-  "wpl": "2026-12-30",
+  "wpl": "2026-12-31",
   "pubfelt": "2026-12-23"
  },
  "infinity-poker-incheon-2027": {
-  "infip": "2026-12-30",
+  "infip": "2026-12-31",
   "somuchpoker": "2026-12-23",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "kr-kpc-jeju-2027-01": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
   "holdemmaster": "2026-12-23",
-  "lightthree": "2026-12-30",
-  "kpc": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "mypokertrips": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "kpc": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "mypokertrips": "2026-12-31"
  },
  "wpt-cambodia-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "wpt": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "wpt": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
   "bluffcatch": "2026-12-29"
  },
  "apt-jeju-classic-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "apt": "2026-12-30",
-  "mypokertrips": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "apt": "2026-12-31",
+  "mypokertrips": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "kr-r1-runner-one-s2-2027": {
   "somuchpoker": "2026-12-23",
   "pokerasiamanager": "2026-12-23",
-  "lightthree": "2026-12-30",
+  "lightthree": "2026-12-31",
   "triton": "2026-12-23",
   "pubfelt": "2026-12-23",
-  "mypokertrips": "2026-12-30"
+  "mypokertrips": "2026-12-31"
  },
  "triton-jeju-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "triton": "2026-12-30",
+  "lightthree": "2026-12-31",
+  "triton": "2026-12-31",
   "holdemmaster": "2026-12-23",
-  "mypokertrips": "2026-12-30"
+  "mypokertrips": "2026-12-31"
  },
  "wsop-europe-2027": {
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "wsop": "2026-12-30",
-  "bluffcatch": "2026-12-29",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "wsop": "2026-12-31",
+  "bluffcatch": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "apt-taipei-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "apt": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "apt": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "triton-montenegro-2027": {
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "triton": "2026-12-30"
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "triton": "2026-12-31"
  },
  "apt-incheon-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "apt": "2026-12-30",
-  "mypokertrips": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "apt": "2026-12-31",
+  "mypokertrips": "2026-12-31"
  },
  "wpt-taiwan-2027-08": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "ept-barcelona-2027": {
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "pokernews-cal": "2026-12-30",
-  "pokerstarslive": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "pokernews-cal": "2026-12-31",
+  "pokerstarslive": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "ept-malta-2027": {
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "pokernews-cal": "2026-12-30",
-  "pokerstarslive": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "pokernews-cal": "2026-12-31",
+  "pokerstarslive": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "apt-jeju-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "apt": "2026-12-30",
-  "mypokertrips": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "apt": "2026-12-31",
+  "mypokertrips": "2026-12-31"
  },
  "ept-prague-2027": {
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "pokernews-cal": "2026-12-30",
-  "pokerstarslive": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "pokernews-cal": "2026-12-31",
+  "pokerstarslive": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "wsopc-bratislava-2027-02": {
-  "wsop": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "wsop": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "wpt-seminole-showdown-2027": {
-  "wpt": "2026-12-30",
+  "wpt": "2026-12-31",
   "somuchpoker": "2026-12-23",
   "pokerasiamanager": "2026-12-23",
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "wpt-lapc-2027": {
-  "wpt": "2026-12-30",
-  "somuchpoker": "2026-12-30",
+  "wpt": "2026-12-31",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-23",
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "ps-open-namur-2027": {
-  "pokerstarslive": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "pokerstarslive": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "kr-hpt-7-2027": {
-  "hpt": "2026-12-30",
-  "pubfelt": "2026-12-30",
-  "mypokertrips": "2026-12-30"
+  "hpt": "2026-12-31",
+  "pubfelt": "2026-12-31",
+  "mypokertrips": "2026-12-31"
  },
  "jopt-2027-tokyo-01": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "holdemmaster": "2026-12-30",
+  "holdemmaster": "2026-12-31",
   "bluffcatch": "2026-12-24",
-  "pokerroute": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "jopt": "2026-12-30",
-  "pubfelt": "2026-12-30",
+  "pokerroute": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "jopt": "2026-12-31",
+  "pubfelt": "2026-12-31",
   "pokernews-cal": "2026-12-28",
   "rgps": "2026-12-30"
  },
  "center-p-poker-master-5-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30",
+  "lightthree": "2026-12-31",
   "aps": "2026-12-23"
  },
  "australian-poker-tour-melbourne-2027-01": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "auspt": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "auspt": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "poker-dream-27-sri-lanka-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "bluffcatch": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "pokerdream": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "bluffcatch": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "pokerdream": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "tmt-21-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "bluffcatch": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "ctp": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "bluffcatch": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "ctp": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "poker-dream-28-malaysia-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "bluffcatch": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "pokerdream": "2026-12-30"
+  "bluffcatch": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "pokerdream": "2026-12-31"
  },
  "aspt-korea-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "aspt": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "mypokertrips": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "aspt": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "mypokertrips": "2026-12-31"
  },
  "manila-super-series-25-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
   "wsop": "2026-12-23",
-  "appt": "2026-12-30"
+  "appt": "2026-12-31"
  },
  "gop-taipei-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "gop": "2026-12-30",
-  "ctp": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "gop": "2026-12-31",
+  "ctp": "2026-12-31"
  },
  "grand-loyal-7-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "poker-dream-29-taiwan-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "manila-megastack-26-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "appt": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "appt": "2026-12-31"
  },
  "apl-million-sydney-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "auleague": "2026-12-30"
+  "auleague": "2026-12-31"
  },
  "rdpt-taiwan-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "bluffcatch": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "bluffcatch": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "qpc-spring-2027": {
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31"
  },
  "rpt-championship-6-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
   "lightthree": "2026-12-30"
  },
  "jopt-2027-osaka-01": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "holdemmaster": "2026-12-30",
-  "pokerroute": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "jopt": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "pokerroute": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "jopt": "2026-12-31"
  },
  "ps-live-manila-special-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "appt-korea-2027": {
-  "somuchpoker": "2026-12-30",
-  "mypokertrips": "2026-12-30",
+  "somuchpoker": "2026-12-31",
+  "mypokertrips": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "asia-millions-circuit-2027-04": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "center-p-poker-master-6-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "okada-manila-millions-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "appt": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "appt": "2026-12-31"
  },
  "qpc-summer-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "grand-loyal-8-2027": {
-  "somuchpoker": "2026-12-30"
+  "somuchpoker": "2026-12-31"
  },
  "jopt-2027-fukuoka-01": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "holdemmaster": "2026-12-30",
-  "pokerroute": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "jopt": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "pokerroute": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "jopt": "2026-12-31"
  },
  "rpt-championship-7-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "lightthree": "2026-12-30"
  },
  "center-p-poker-master-7-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "appt-manila-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "grand-loyal-9-2027": {
-  "somuchpoker": "2026-12-30"
+  "somuchpoker": "2026-12-31"
  },
  "rpt-championship-8-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
   "lightthree": "2026-12-30"
  },
  "qpc-autumn-2027": {
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31"
  },
  "center-p-poker-master-8-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "grand-loyal-10-2027": {
-  "somuchpoker": "2026-12-30"
+  "somuchpoker": "2026-12-31"
  },
  "rpt-grand-final-2-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "qpc-winter-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "nippon-series-tokyo-2027": {
-  "holdemmaster": "2026-12-30",
-  "pokerroute": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "nippon": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "pokerroute": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "nippon": "2026-12-31"
  },
  "jopt-2027-grand-final": {
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "jopt": "2026-12-30",
-  "rgps": "2026-12-30",
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "jopt": "2026-12-31",
+  "rgps": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "pokerroute": "2026-12-30"
+  "pokerroute": "2026-12-31"
  },
  "jopt-2027-tokyo-02": {
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "jopt": "2026-12-30",
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "jopt": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "jopt-2027-osaka-02": {
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "jopt": "2026-12-30",
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "jopt": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "jopt-2027-tokyo-03": {
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "jopt": "2026-12-30",
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "jopt": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "jopt-2027-fukuoka-02": {
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "jopt": "2026-12-30",
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "jopt": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "jopt-2028-tokyo-01": {
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "jopt": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "jopt": "2026-12-31"
  },
  "bsop-summer-2027": {
-  "holdemmaster": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "bsop": "2026-12-30"
+  "holdemmaster": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "bsop": "2026-12-31"
  },
  "kr-aps-fulpot-3-2027": {
-  "mypokertrips": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "aps": "2026-12-30"
+  "mypokertrips": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "aps": "2026-12-31"
  },
  "aussie-millions-2027": {
-  "bluffcatch": "2026-12-30",
-  "lightthree": "2026-12-30",
+  "bluffcatch": "2026-12-31",
+  "lightthree": "2026-12-31",
   "auspt": "2026-12-23",
-  "somuchpoker": "2026-12-30"
+  "somuchpoker": "2026-12-31"
  },
  "ajpc-busan-2027-02": {
-  "lightthree": "2026-12-30",
-  "mypokertrips": "2026-12-30",
-  "ajpc": "2026-12-30",
-  "pokerasiamanager": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "mypokertrips": "2026-12-31",
+  "ajpc": "2026-12-31",
+  "pokerasiamanager": "2026-12-30",
+  "somuchpoker": "2026-12-31"
  },
  "pps-6-incheon-2027": {
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "ajpc-incheon-2027-04": {
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "infinity-poker-manila-2027": {
-  "lightthree": "2026-12-30",
-  "infip": "2026-12-30",
+  "lightthree": "2026-12-31",
+  "infip": "2026-12-31",
   "pokerasiamanager": "2026-12-30"
  },
  "ajpc-incheon-2027-08": {
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "ajpc-incheon-2027-12": {
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "live888-madrid-2027": {
-  "pokernews-cal": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "pokernews-cal": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "the-festival-bratislava-2027": {
-  "thefestival": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "thefestival": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "the-festival-rozvadov-2027": {
-  "thefestival": "2026-12-30"
+  "thefestival": "2026-12-31"
  },
  "the-festival-malta-2027": {
-  "thefestival": "2026-12-30"
+  "thefestival": "2026-12-31"
  },
  "the-festival-tallinn-2027": {
-  "thefestival": "2026-12-30"
- },
- "rgps-japan-2026-12": {
-  "pokernews-cal": "2026-12-28",
-  "rgps": "2026-12-30"
+  "thefestival": "2026-12-31"
  },
  "pokergo-cup-2027": {
-  "pgt": "2026-12-30"
+  "pgt": "2026-12-31"
  },
  "merit-western-2027-01": {
-  "meritpoker": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "pokernews-cal": "2026-12-30"
+  "meritpoker": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "pokernews-cal": "2026-12-31"
  },
  "merit-carmen-2027-03": {
-  "meritpoker": "2026-12-30"
+  "meritpoker": "2026-12-31"
  },
  "wsop-merit-cyprus-2027-05": {
-  "meritpoker": "2026-12-30"
+  "meritpoker": "2026-12-31"
  },
  "merit-classic-2027-09": {
-  "meritpoker": "2026-12-30"
+  "meritpoker": "2026-12-31"
  },
  "spadie-fukuoka-2-2027": {
-  "pokerroute": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "pokerroute": "2026-12-31",
+  "lightthree": "2026-12-31"
  },
  "nippon-go-utsunomiya-2027": {
-  "pokerroute": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "nippon": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "pokerroute": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "nippon": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "spadie-tokyo-44-2027": {
-  "pokerroute": "2026-12-30",
-  "lightthree": "2026-12-30",
-  "spadie": "2026-12-30"
+  "pokerroute": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "spadie": "2026-12-31"
  },
  "spadie-osaka-4-2027": {
-  "lightthree": "2026-12-30",
-  "spadie": "2026-12-30",
-  "pokerroute": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "spadie": "2026-12-31",
+  "pokerroute": "2026-12-31"
  },
  "metro-million-showdown-2027-01": {
-  "lightthree": "2026-12-30",
-  "metro": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "metro": "2026-12-31"
  },
  "ppt-manila-2027-02": {
-  "lightthree": "2026-12-30",
-  "metro": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "metro": "2026-12-31"
  },
  "metro-summer-event-2027": {
-  "lightthree": "2026-12-30",
-  "metro": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "metro": "2026-12-31"
  },
  "sigma-poker-tour-manila-2027": {
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "ajpc-taipei-2027": {
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "metro-walk-to-a-million-2027": {
-  "lightthree": "2026-12-30",
-  "metro": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "metro": "2026-12-31"
  },
  "asia-millions-super-circuit-2027": {
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "asia-millions-championship-2027": {
-  "lightthree": "2026-12-30"
+  "lightthree": "2026-12-31"
  },
  "ola-taipei-2027": {
-  "lightthree": "2026-12-30",
-  "ola": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "lightthree": "2026-12-31",
+  "ola": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "metro-million-showdown-2027-03": {
-  "metro": "2026-12-30"
+  "metro": "2026-12-31"
  },
  "dublin-poker-festival-2027": {
-  "dublin": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "dublin": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "kr-super-cup-8-jeju-2027": {
-  "somuchpoker": "2026-12-30",
+  "somuchpoker": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "mypokertrips": "2026-12-30"
+  "mypokertrips": "2026-12-31"
  },
  "wynn-signature-series-2027-01": {
-  "wynn": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "wynn": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "ola-bratislava-2027": {
-  "ola": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "ola": "2026-12-31",
+  "lightthree": "2026-12-31"
  },
  "diamond-poker-series-batumi-2027": {
-  "dps": "2026-12-30",
-  "cardplayer-cal": "2026-12-30"
+  "dps": "2026-12-31",
+  "cardplayer-cal": "2026-12-31"
  },
  "australian-poker-tour-melbourne-2027-04": {
   "bluffcatch": "2026-12-23",
-  "auspt": "2026-12-30"
+  "auspt": "2026-12-31"
  },
  "australian-poker-tour-adelaide-2027-02": {
-  "auspt": "2026-12-30"
+  "auspt": "2026-12-31"
  },
  "australian-poker-tour-sydney-2027-03": {
-  "auspt": "2026-12-30"
+  "auspt": "2026-12-31"
  },
  "aplpt-queensland-2027-01": {
-  "auleague": "2026-12-30"
+  "auleague": "2026-12-31"
  },
  "apl600-sydney-2027-01": {
-  "auleague": "2026-12-30"
+  "auleague": "2026-12-31"
  },
  "apl600-gold-coast-2027-05": {
-  "auleague": "2026-12-30"
+  "auleague": "2026-12-31"
  },
  "battle-of-malta-barcelona-2027": {
-  "pokernews-cal": "2026-12-30",
-  "bom": "2026-12-30",
-  "cardplayer-cal": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "pokernews-cal": "2026-12-31",
+  "bom": "2026-12-31",
+  "cardplayer-cal": "2026-12-31",
+  "lightthree": "2026-12-31"
  },
  "bsop-sao-paulo-2027-03": {
-  "bsop": "2026-12-30"
+  "bsop": "2026-12-31"
  },
  "bsop-sao-paulo-2027-07": {
-  "bsop": "2026-12-30"
+  "bsop": "2026-12-31"
  },
  "bsop-sao-paulo-2027-11": {
-  "bsop": "2026-12-30"
+  "bsop": "2026-12-31"
  },
  "euro-poker-million-2027-01": {
-  "cardplayer-cal": "2026-12-30",
-  "kings": "2026-12-30",
-  "holdemmaster": "2026-12-30"
+  "cardplayer-cal": "2026-12-31",
+  "kings": "2026-12-31",
+  "holdemmaster": "2026-12-31"
  },
  "heater-series-biloxi-2027": {
-  "cardplayer-cal": "2026-12-30"
+  "cardplayer-cal": "2026-12-31"
  },
  "borgata-winter-open-2027": {
-  "cardplayer-cal": "2026-12-30"
+  "cardplayer-cal": "2026-12-31"
  },
  "playlive-melbourne-millions-2027": {
-  "cardplayer-cal": "2026-12-30"
+  "cardplayer-cal": "2026-12-31"
  },
  "pgt-mixed-games-festival-2027": {
-  "cardplayer-cal": "2026-12-30",
+  "cardplayer-cal": "2026-12-31",
   "pgt": "2026-12-29"
  },
  "wynn-millions-2027": {
-  "cardplayer-cal": "2026-12-30"
+  "cardplayer-cal": "2026-12-31"
  },
  "wwp-1st-anniversary-2027": {
-  "somuchpoker": "2026-12-30",
-  "lightthree": "2026-12-30",
+  "somuchpoker": "2026-12-31",
+  "lightthree": "2026-12-31",
   "pokerasiamanager": "2026-12-30",
-  "bluffcatch": "2026-12-30"
+  "bluffcatch": "2026-12-31"
  },
  "hsop-grinder-series-2027": {
-  "somuchpoker": "2026-12-30"
+  "somuchpoker": "2026-12-31"
  },
  "p1-circuit-osaka-winter-2027": {
-  "pokerroute": "2026-12-30",
-  "lightthree": "2026-12-30"
+  "pokerroute": "2026-12-31",
+  "lightthree": "2026-12-31",
+  "apl": "2026-12-31"
  },
  "kr-wpl-holdem-masters-11-2027": {
-  "wpl": "2026-12-30"
+  "wpl": "2026-12-31",
+  "mypokertrips": "2026-12-31"
+ },
+ "sydney-champs-2027": {
+  "somuchpoker": "2026-12-31"
+ },
+ "kr-aps-fulpot-1billion-2027": {
+  "aps": "2026-12-31"
  }
 }

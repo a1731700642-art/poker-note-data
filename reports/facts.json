@@ -1,89 +1,72 @@
 {
- "at": "2026-12-30 02:00:56+09:00",
+ "at": "2026-12-31 04:05:58+09:00",
  "facts": {
-  "2027-03-27-aps-x-fulpot-1billion-championship-2027": {
-   "at": "2026-12-30",
+  "2027-01-22-apl-seoul-2027-circuit-i": {
+   "at": "2026-12-31",
    "links": [
-    "https://www.apokerseries.com/index.php"
+    "https://acepokerleague.com/event/?series_id=33"
    ],
    "pages": [
     {
-     "u": "https://www.apokerseries.com/index.php",
-     "title": "APOKERSERIES",
+     "u": "https://acepokerleague.com/event/?series_id=33",
+     "title": "Event Ace Poker League",
      "when": [
-      "2027-03-27~2027-03-28",
-      "2027-01-15~2027-01-17",
-      "2027-01-03~2027-01-14",
-      "2026-10-30~2026-11-01"
+      "2027-01-22~2027-01-24"
      ],
-     "venue": [],
+     "venue": [
+      "TBA Search No events available for this series."
+     ],
+     "money": []
+    }
+   ]
+  },
+  "2027-02-19-戦国ポ-カ-ツア-2027-春の陣-開催-日程-会場と注目ポイントを紹介": {
+   "at": "2026-12-31",
+   "links": [
+    "https://light-three.com/sengoku-poker/",
+    "https://light-three.com/pokerevent/",
+    "https://sengoku-poker.netlify.app/"
+   ],
+   "pages": [
+    {
+     "u": "https://light-three.com/sengoku-poker/",
+     "title": "【戦国ポーカーツアー2027-春の陣-】2月19日〜23日開催！日程・会場と注目ポイントを紹介",
+     "when": [
+      "2027-02-19~2027-02-23",
+      "2027-02-19~2027-02-23",
+      "2027-02-19~2027-02-23",
+      "2027-02-19~2027-02-23"
+     ],
+     "venue": [
+      "と注目ポイントを紹介 MENU ポーカー大会を探す ポーカーニュース 国内ポーカー大会 ポーカーde遊び隊 LightTHREE Leaks",
+      "と注目ポイントを紹介 【戦国ポーカーツアー2027-春の陣-】2月19日〜23日開催！日程・会場と注目ポイントを紹介 2026 12/15"
+     ],
+     "money": []
+    },
+    {
+     "u": "https://light-three.com/pokerevent/",
+     "title": "【2026年最新】国内ポーカーイベント完全ガイド！「次に出るイベント」が必ず見つかる",
+     "when": [
+      "2027-02-19~2027-02-23",
+      "2027-02-19~2027-02-23",
+      "2027-02-26~2027-02-28",
+      "2027-03-05~2027-03-06"
+     ],
+     "venue": [
+      "と注目ポイントを紹介 「戦国ポーカーツアー2027-春の陣-」が、2027年2月19日(金)から23日(火・祝)までの5日間、ベルサール新宿",
+      "開催地"
+     ],
      "money": [
-      "P 2027 2027.03.27 - 2027.03.28 서울 뉴스톤아레나 강남 POWERED BY KAKAOGAMES 총상금 11억원 / 메인이벤트 10억원 예정 APS X FULPOT CHAMPION",
-      "027.01.17 서울 뉴스톤아레나 강남 총 상금 5.3억원 / 메인이벤트 4억원 예정 APS VIETNAM 시즌2 총 상금 40억 GTD 2027.01.03 - 2027.01.14 베트남 하노이 센터",
-      "PS X FULPOT CHAMPIONSHIP 시즌2 2026.10.30 - 2026.11.01 서울 강남 뉴스톤아레나 총상금 5억원 GTD 메인이벤트 / 팀매치 / 클라이맥스 지난 대회 APS X CP"
+      "2人1組、18歳以上(高校生不可)・定員あり ファンイベント：会場受付でチケットを購入(中学生以下は保護者の同伴必須) 参加費 メイン：1組33,000円(税込) ファンイベント：チケット5枚1セット8,250円(税込) 1",
+      "ベントへの出場を目指せる 公式アプリです。 トライアルは基本無料ですが、サテライトステージ以降は Silver以上のサブスクリプション(月額980円〜) とエントリー用チケットが必要です。 各ステージで使えるチケットの獲得方"
      ]
-    }
-   ]
-  },
-  "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan": {
-   "at": "2026-12-25",
-   "links": [
-    "https://samurai.ajpc.jp/category/event/"
-   ],
-   "pages": [
+    },
     {
-     "u": "https://samurai.ajpc.jp/category/event/",
-     "title": "EVENT - AJPC SAMURAI CIRCUIT",
-     "when": [
-      "2026-02-26~2026-02-28",
-      "2026-12-04~2026-12-13",
-      "2026-08-21~2026-08-30",
-      "2026-04-10~2026-04-19"
-     ],
-     "venue": [],
-     "money": []
-    }
-   ]
-  },
-  "2027-02-10-関連記事": {
-   "at": "2026-12-30",
-   "links": [
-    "https://light-three.com/jopt-tokyo-lawmakers/"
-   ],
-   "pages": [
-    {
-     "u": "https://light-three.com/jopt-tokyo-lawmakers/",
-     "title": "都議の山口花さんがJOPTを視察｜ポーカーの可能性と課題、地域社会との共存に注目",
-     "when": [
-      "2026-12-30~2027-01-03",
-      "2027-02-10~2027-02-14"
-     ],
+     "u": "https://sengoku-poker.netlify.app/",
+     "title": "戦国ポーカーツアー",
+     "when": [],
      "venue": [
-      "には若い参加者がたくさん。新しいエンタメの広がりを肌で感じました。大会では、年齢・本人確認に関するルールや不正行為の防止、反社会的勢力の排除",
-      "の活気がとても印象的でした！ゲストで来ていた #教育番組 のタマにも会えて嬉しい☺️ — 山口 花 (@panyachan_jp) Dece"
-     ],
-     "money": []
-    }
-   ]
-  },
-  "2027-05-05-sydney-champs-2027": {
-   "at": "2026-12-29",
-   "links": [
-    "https://somuchpoker.com/events-calendar/star/2027/sydney-champs-2027"
-   ],
-   "pages": [
-    {
-     "u": "https://somuchpoker.com/events-calendar/star/2027/sydney-champs-2027",
-     "title": "Sydney Champs 2027 / STAR | 2027.05.05 - 2027.05.18",
-     "when": [
-      "2027-05-05~2027-05-18",
-      "2027-05-05~2027-05-18",
-      "2026-03-18~2026-03-31",
-      "2027-02-24~2027-03-15"
-     ],
-     "venue": [
-      "before booking travel. Previous Editions Sydney Champs 2026 was held a",
-      "also hosts APL Million Sydney 2027 from February 24 to March 15, 2027,"
+      "で当日中の契約のお手続きが必要です。詳しくはJOPTウェブページ「プライズ（選手契約）について」をご覧ください。 予め決められた為替レートで"
      ],
      "money": []
     }

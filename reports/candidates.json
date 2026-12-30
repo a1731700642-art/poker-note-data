@@ -1,146 +1,117 @@
 {
- "at": "2026-12-30 01:58:56+09:00",
- "known": 173,
+ "at": "2026-12-31 04:04:32+09:00",
+ "known": 172,
  "new": [
   {
-   "key": "2027-03-27-aps-x-fulpot-1billion-championship-2027",
-   "title": "APS X FULPOT 1BILLION CHAMPIONSHIP 2027",
-   "start": "2027-03-27",
-   "end": "2027-03-28",
+   "key": "2027-01-22-apl-seoul-2027-circuit-i",
+   "title": "APL SEOUL 2027 CIRCUIT I",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
    "country": "한국",
    "region": "KR",
    "series": [
-    "aps"
+    "apl"
    ],
    "sources": [
-    "aps"
+    "apl"
    ],
    "links": [
-    "https://www.apokerseries.com/index.php"
+    "https://acepokerleague.com/event/?series_id=33"
    ],
    "official": true,
-   "days": 2,
-   "first": "2026-12-30",
+   "days": 3,
+   "first": "2026-12-31",
    "by": [
     {
-     "src": "aps",
+     "src": "apl",
      "role": "official",
-     "ser": "aps",
+     "ser": "apl",
      "low": false,
-     "t": "APS X FULPOT 1BILLION CHAMPIONSHIP 2027",
-     "s": "2027-03-27",
-     "e": "2027-03-28",
+     "t": "APL SEOUL 2027 CIRCUIT I",
+     "s": "2027-01-22",
+     "e": "2027-01-24",
      "c": "한국",
-     "u": "https://www.apokerseries.com/index.php"
+     "u": "https://acepokerleague.com/event/?series_id=33"
     }
    ],
    "tier": 0
   },
   {
-   "key": "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan",
-   "title": "2027/2/26-28【韓国/釜山】 AJPC SAMURAI CIRCUIT BUSAN",
-   "start": "2027-05-11",
-   "end": "2027-05-18",
-   "country": "한국",
-   "region": "KR",
-   "series": [
-    "ajpc"
-   ],
-   "sources": [
-    "ajpc"
-   ],
-   "links": [
-    "https://samurai.ajpc.jp/category/event/"
-   ],
-   "official": true,
-   "days": 8,
-   "first": "2026-12-25",
-   "by": [
-    {
-     "src": "ajpc",
-     "role": "official",
-     "ser": "ajpc",
-     "low": false,
-     "t": "2027/2/26-28【韓国/釜山】 AJPC SAMURAI CIRCUIT BUSAN",
-     "s": "2027-05-11",
-     "e": "2027-05-18",
-     "c": "한국",
-     "u": "https://samurai.ajpc.jp/category/event/"
-    }
-   ],
-   "tier": 0
-  },
-  {
-   "key": "2027-02-10-関連記事",
-   "title": "関連記事",
-   "start": "2027-02-10",
-   "end": "2027-02-14",
+   "key": "2027-02-19-戦国ポ-カ-ツア-2027-春の陣-開催-日程-会場と注目ポイントを紹介",
+   "title": "【戦国ポーカーツアー2027-春の陣-】 開催！日程・会場と注目ポイントを紹介",
+   "start": "2027-02-19",
+   "end": "2027-02-23",
    "country": "일본",
    "region": "AS",
    "series": [],
    "sources": [
-    "lightthree"
+    "lightthree",
+    "pokerroute"
    ],
    "links": [
-    "https://light-three.com/jopt-tokyo-lawmakers/"
+    "https://light-three.com/sengoku-poker/",
+    "https://light-three.com/pokerevent/",
+    "https://sengoku-poker.netlify.app/",
+    "https://pokerroute.app/events/sengoku-poker-tour-2027-spring"
    ],
    "official": false,
    "days": 5,
-   "first": "2026-12-29",
+   "first": "2026-12-23",
    "by": [
     {
      "src": "lightthree",
      "role": "list",
      "ser": "",
      "low": false,
-     "t": "関連記事",
-     "s": "2027-02-10",
-     "e": "2027-02-14",
+     "t": "【戦国ポーカーツアー2027-春の陣-】 開催！日程・会場と注目ポイントを紹介",
+     "s": "2027-02-19",
+     "e": "2027-02-23",
      "c": "일본",
-     "u": "https://light-three.com/jopt-tokyo-lawmakers/"
-    }
-   ],
-   "tier": 1
-  },
-  {
-   "key": "2027-05-05-sydney-champs-2027",
-   "title": "Sydney Champs 2027",
-   "start": "2027-05-05",
-   "end": "2027-05-18",
-   "country": "호주",
-   "region": "AS",
-   "series": [],
-   "sources": [
-    "somuchpoker"
-   ],
-   "links": [
-    "https://somuchpoker.com/events-calendar/star/2027/sydney-champs-2027"
-   ],
-   "official": false,
-   "days": 14,
-   "first": "2026-12-29",
-   "by": [
-    {
-     "src": "somuchpoker",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "Sydney Champs 2027",
-     "s": "2027-05-05",
-     "e": "2027-05-18",
-     "c": "호주",
-     "u": "https://somuchpoker.com/events-calendar/star/2027/sydney-champs-2027"
+     "u": "https://light-three.com/sengoku-poker/"
     },
     {
-     "src": "somuchpoker",
+     "src": "lightthree",
      "role": "list",
      "ser": "",
      "low": false,
-     "t": "Sydney Champs 2027",
-     "s": "2027-05-05",
-     "e": "2027-05-18",
-     "c": "호주",
-     "u": "https://somuchpoker.com/events-calendar/star/2027/sydney-champs-2027"
+     "t": "戦国ポーカーツアー 2027 -春の陣",
+     "s": "2027-02-19",
+     "e": "2027-02-23",
+     "c": "일본",
+     "u": "https://light-three.com/pokerevent/"
+    },
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "戦国ポーカーツアー 2027 -春の陣",
+     "s": "2027-02-19",
+     "e": "2027-02-23",
+     "c": "일본",
+     "u": "https://light-three.com/pokerevent/"
+    },
+    {
+     "src": "lightthree",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "戦国ポーカーツアー2027 -春の陣-",
+     "s": "2027-02-19",
+     "e": "2027-02-23",
+     "c": "일본",
+     "u": "https://sengoku-poker.netlify.app/"
+    },
+    {
+     "src": "pokerroute",
+     "role": "list",
+     "ser": "",
+     "low": false,
+     "t": "戦国ポーカーツアー2027 -春の陣",
+     "s": "2027-02-19",
+     "e": "2027-02-23",
+     "c": "일본",
+     "u": "https://pokerroute.app/events/sengoku-poker-tour-2027-spring"
     }
    ],
    "tier": 1
@@ -275,47 +246,6 @@
     "gtd": 100000,
     "usd": 100000,
     "day": "2026-12-27",
-    "days": 2
-   }
-  },
-  {
-   "key": "2026-12-26-2026-fun-in-the-sun-poker-open",
-   "title": "2026 Fun in the Sun Poker Open",
-   "start": "2026-12-26",
-   "end": "2026-12-30",
-   "country": "",
-   "region": "",
-   "series": [],
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1638988-2026-fun-in-the-sun-poker-open"
-   ],
-   "official": false,
-   "days": 5,
-   "first": "2026-12-23",
-   "by": [
-    {
-     "src": "cardplayer-cal",
-     "role": "list",
-     "ser": "",
-     "low": false,
-     "t": "2026 Fun in the Sun Poker Open",
-     "s": "2026-12-26",
-     "e": "2026-12-30",
-     "c": "",
-     "u": "https://www.cardplayer.com/poker-tournaments/1638988-2026-fun-in-the-sun-poker-open"
-    }
-   ],
-   "tier": 3,
-   "top": {
-    "name": "No-Limit Hold'em Triple Stack",
-    "cur": "USD",
-    "buy": 1100,
-    "gtd": 100000,
-    "usd": 100000,
-    "day": "2026-12-28",
     "days": 2
    }
   },
@@ -4749,185 +4679,5 @@
    "at": "Hilton Hotel & Prague · Prague"
   }
  ],
- "doubt": [
-  {
-   "key": "2027-01-02-wpt-prime-taiwan-2027",
-   "title": "WPT Prime Taiwan 2027",
-   "start": "2027-01-02",
-   "end": "2027-01-11",
-   "country": "대만",
-   "sources": [
-    "ctp",
-    "holdemmaster"
-   ],
-   "links": [
-    "https://ctpclub.app/en/festivals/wpt-prime-taiwan-2027"
-   ],
-   "ours": [
-    "wpt-prime-taiwan-2027-01"
-   ]
-  },
-  {
-   "key": "2027-01-06-wsop-circuit-초크토-2027년-1월",
-   "title": "WSOP Circuit 초크토 (2027년 1월)",
-   "start": "2027-01-06",
-   "end": "2027-01-18",
-   "country": "미국",
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "ours": [
-    "wsopc-horseshoe-las-vegas-2027-01",
-    "wsopc-choctaw-2027-01"
-   ]
-  },
-  {
-   "key": "2027-01-14-wsop-circuit-썬더밸리-2027년-1월",
-   "title": "WSOP Circuit 썬더밸리 (2027년 1월)",
-   "start": "2027-01-14",
-   "end": "2027-01-25",
-   "country": "미국",
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "ours": [
-    "wsopc-caesars-virginia-2027-01",
-    "wsopc-thunder-valley-2027-01"
-   ]
-  },
-  {
-   "key": "2027-01-28-wsop-circuit-폼파노비치-2027년-1월",
-   "title": "WSOP Circuit 폼파노비치 (2027년 1월)",
-   "start": "2027-01-28",
-   "end": "2027-02-08",
-   "country": "미국",
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "ours": [
-    "wsopc-pompano-beach-2027-01"
-   ]
-  },
-  {
-   "key": "2027-02-05-wsop-circuit-card-casino-ブラチスラバ-2027年2月",
-   "title": "WSOP Circuit Card Casino ブラチスラバ（2027年2月）",
-   "start": "2027-02-05",
-   "end": "2027-02-15",
-   "country": "",
-   "sources": [
-    "holdemmaster"
-   ],
-   "links": [
-    "https://www.wsop.com/schedule/"
-   ],
-   "ours": [
-    "wsopc-bratislava-2027-02"
-   ]
-  },
-  {
-   "key": "2027-01-13-21st-taiwan-millions-tournament",
-   "title": "21st Taiwan Millions Tournament",
-   "start": "2027-01-13",
-   "end": "2027-02-01",
-   "country": "대만",
-   "sources": [
-    "bluffcatch"
-   ],
-   "links": [
-    "https://www.bluffcatch.com/tournament/643"
-   ],
-   "ours": [
-    "tmt-21-2027"
-   ]
-  },
-  {
-   "key": "2027-03-17-rpt-paladin-2027",
-   "title": "RPT PALADIN 2027",
-   "start": "2027-03-17",
-   "end": "2027-03-28",
-   "country": "베트남",
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "ours": [
-    "rpt-championship-6-2027"
-   ]
-  },
-  {
-   "key": "2027-06-02-rpt-marshal-2027",
-   "title": "RPT MARSHAL 2027",
-   "start": "2027-06-02",
-   "end": "2027-06-13",
-   "country": "베트남",
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "ours": [
-    "rpt-championship-7-2027"
-   ]
-  },
-  {
-   "key": "2027-09-04-rpt-regent-2027",
-   "title": "RPT REGENT 2027",
-   "start": "2027-09-04",
-   "end": "2027-09-15",
-   "country": "베트남",
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "ours": [
-    "rpt-championship-8-2027"
-   ]
-  },
-  {
-   "key": "2027-11-30-rpt-emperor-2027",
-   "title": "RPT EMPEROR 2027",
-   "start": "2027-11-30",
-   "end": "2027-12-11",
-   "country": "베트남",
-   "sources": [
-    "lightthree"
-   ],
-   "links": [
-    "https://www.instagram.com/royalpoker.hn/"
-   ],
-   "ours": [
-    "rpt-grand-final-2-2027"
-   ]
-  },
-  {
-   "key": "2027-02-05-2027-wsop-international-circuit-slovakia",
-   "title": "2027 WSOP International Circuit – Slovakia",
-   "start": "2027-02-05",
-   "end": "2027-02-15",
-   "country": "슬로바키아",
-   "sources": [
-    "cardplayer-cal"
-   ],
-   "links": [
-    "https://www.cardplayer.com/poker-tournaments/1796938-2027-wsop-international-circuit-slovakia"
-   ],
-   "ours": [
-    "wsopc-bratislava-2027-02"
-   ]
-  }
- ]
+ "doubt": []
 }
