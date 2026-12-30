@@ -1,76 +1,10 @@
 {
- "at": "2026-12-31 04:05:59+09:00",
+ "at": "2026-12-31 05:49:11+09:00",
  "count": {
-  "ok": 170,
-  "robots": 2,
-  "down": 1,
-  "gone": 4,
-  "moved": 1
+  "ok": 178,
+  "robots": 2
  },
- "problems": [
-  {
-   "u": "https://www.thefestival.com/the-festival-series-bratislava-2027",
-   "state": "down",
-   "why": "응답 없음",
-   "final": "",
-   "bad": 1,
-   "lastOk": "2026-12-30",
-   "events": [
-    "the-festival-bratislava-2027"
-   ]
-  },
-  {
-   "u": "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-v",
-   "state": "gone",
-   "why": "페이지 없음(404)",
-   "final": "",
-   "bad": 1,
-   "lastOk": "2026-12-30",
-   "events": [
-    "rpt-championship-6-2027"
-   ]
-  },
-  {
-   "u": "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-vi",
-   "state": "gone",
-   "why": "페이지 없음(404)",
-   "final": "",
-   "bad": 1,
-   "lastOk": "2026-12-30",
-   "events": [
-    "rpt-championship-7-2027"
-   ]
-  },
-  {
-   "u": "https://somuchpoker.com/events-calendar/rpt/2027/rpt-championship-vii",
-   "state": "gone",
-   "why": "페이지 없음(404)",
-   "final": "",
-   "bad": 1,
-   "lastOk": "2026-12-30",
-   "events": [
-    "rpt-championship-8-2027"
-   ]
-  },
-  {
-   "u": "https://grandloyal.vn/",
-   "state": "moved",
-   "why": "다른 사이트로 넘어감(google.com)",
-   "final": "https://www.google.com/",
-   "bad": 0,
-   "lastOk": "2026-12-31",
-   "events": []
-  },
-  {
-   "u": "https://grandloyal.vn/series",
-   "state": "gone",
-   "why": "다른 사이트로 넘어감(google.com)",
-   "final": "https://www.google.com/",
-   "bad": 8,
-   "lastOk": "2026-12-23",
-   "events": []
-  }
- ],
+ "problems": [],
  "unseen": [
   {
    "u": "https://play.google.com/store/search?q=%ED%94%BC%EB%A7%9D%20%EC%87%BC%EB%8B%A4%EC%9A%B4%20%ED%99%80%EB%8D%A4&c=apps",

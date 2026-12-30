@@ -1787,14 +1787,20 @@
   }
  },
  "https://www.thefestival.com/the-festival-series-bratislava-2027": {
-  "state": "down",
-  "why": "응답 없음",
-  "st": null,
-  "at": "2026-12-31 04:05:59+09:00",
-  "title": "",
-  "lastOk": "2026-12-30",
-  "bad": 1,
-  "about": {}
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-31 05:49:11+09:00",
+  "title": "The Festival Bratislava 2027 - The Festival",
+  "lastOk": "2026-12-31",
+  "bad": 0,
+  "about": {
+   "the-festival-bratislava-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
  },
  "https://godsofpoker.com/series/taipei-2027": {
   "state": "ok",
@@ -3006,5 +3012,105 @@
     true
    ]
   }
+ },
+ "https://acepokerleague.com/event/?series_id=33": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-31 05:49:11+09:00",
+  "title": "Event Ace Poker League",
+  "lastOk": "2026-12-31",
+  "bad": 0,
+  "about": {
+   "kr-apl-seoul-circuit-1-2027": [
+    0.67,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/rpt/2027/rpt-paladin": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-31 05:49:11+09:00",
+  "title": "RPT PALADIN / RPT | 2027.03.18 - 2027.03.30",
+  "lastOk": "2026-12-31",
+  "bad": 0,
+  "about": {
+   "rpt-championship-6-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/rpt/2027/rpt-marshal": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-31 05:49:11+09:00",
+  "title": "RPT MARSHAL / RPT | 2027.06.02 - 2027.06.13",
+  "lastOk": "2026-12-31",
+  "bad": 0,
+  "about": {
+   "rpt-championship-7-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/rpt/2027/rpt-regent": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-31 05:49:11+09:00",
+  "title": "RPT REGENT / RPT | 2027.09.04 - 2027.09.15",
+  "lastOk": "2026-12-31",
+  "bad": 0,
+  "about": {
+   "rpt-championship-8-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://somuchpoker.com/events-calendar/rpt/2027/rpt-emperor": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-31 05:49:11+09:00",
+  "title": "RPT EMPEROR / RPT | 2027.11.30 - 2027.12.11",
+  "lastOk": "2026-12-31",
+  "bad": 0,
+  "about": {
+   "rpt-grand-final-2-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://p1gp.jp/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-31 05:49:11+09:00",
+  "title": "P1-Poker No.1- P1 GRANDPRIX / P1 CIRCUIT",
+  "lastOk": "2026-12-31",
+  "bad": 0,
+  "about": {}
+ },
+ "https://p1gp.jp/events/": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2026-12-31 05:49:11+09:00",
+  "title": "大会情報 – P1-Poker No.1- P1 GRANDPRIX / P1 CIRCUIT",
+  "lastOk": "2026-12-31",
+  "bad": 0,
+  "about": {}
  }
 }

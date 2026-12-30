@@ -1,15 +1,11 @@
 {
- "at": "2026-12-31 04:08:58+09:00",
+ "at": "2026-12-31 05:49:20+09:00",
  "ok": true,
- "from": "2026-12-30",
- "stamp": "20261230060816",
+ "from": "2026-12-31",
+ "stamp": "20261231054851",
  "errors": [],
  "fixed": [],
- "dropped": [
-  "wwp-1st-anniversary-2027: 연결 뺌(등록되지 않은 사이트(winwinpoker.com.tw)) https://www.winwinpoker.com.tw/",
-  "p1-circuit-osaka-winter-2027: 연결 뺌(등록되지 않은 사이트(p1gp.jp)) https://p1gp.jp/events/p1-circuit-2027-osaka/",
-  "p1-circuit-osaka-winter-2027: 출처 연결 뺌(등록되지 않은 사이트(p1gp.jp))"
- ],
+ "dropped": [],
  "warn": [],
  "auto": [
   "wynn-signature-series-2027-01: 참가비와 보장 상금을 채움 보장 상금이 가장 큰 이벤트 $800 · 1/21 시작 · 가장 큰 이벤트 $30만 개런티",
@@ -18,6 +14,6 @@
   "wsopc-pompano-beach-2027-01: 안내를 덧붙임",
   "kr-r1-runner-one-s2-2027: 안내를 덧붙임"
  ],
- "count": 152,
+ "count": 153,
  "changed": true
 }
