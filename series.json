@@ -416,8 +416,6 @@
   ],
   "tour": "ETC",
   "region": "AS",
-  "official": "https://grandloyal.vn/",
-  "schedule": "https://grandloyal.vn/series",
   "label": "그랜드 로열 포커 챔피언십",
   "abbr": [
    "grand loyal",
@@ -792,7 +790,15 @@
   "aliases": [
    "rpt championship",
    "rpt grand final",
-   "royal poker tour"
+   "royal poker tour",
+   "rpt paladin",
+   "rpt marshal",
+   "rpt regent",
+   "rpt emperor",
+   "rpt 팔라딘",
+   "rpt 마셜",
+   "rpt 리젠트",
+   "rpt 엠퍼러"
   ],
   "tour": "ETC",
   "region": "AS",
@@ -912,5 +918,31 @@
    "wynn summer classic",
    "wynn fall classic"
   ]
+ },
+ {
+  "id": "p1",
+  "name": "P1 CIRCUIT",
+  "aliases": [
+   "p1 circuit",
+   "p1 grandprix",
+   "p1 서킷"
+  ],
+  "tour": "ETC",
+  "region": "AS",
+  "official": "https://p1gp.jp/",
+  "schedule": "https://p1gp.jp/events/",
+  "label": "P1 서킷"
+ },
+ {
+  "id": "wwp",
+  "name": "Win Win Poker (WWP)",
+  "aliases": [
+   "wwp",
+   "win win poker"
+  ],
+  "tour": "ETC",
+  "region": "AS",
+  "official": "https://www.winwinpoker.com.tw/",
+  "label": "WWP"
  }
 ]
