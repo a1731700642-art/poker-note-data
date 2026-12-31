@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31",
- "note": "추가 1 · 수정 11 · 삭제 0 · 신고 처리 0건",
+ "updated": "2027-01-01",
+ "note": "추가 0 · 수정 2 · 삭제 0 · 신고 처리 0건",
  "linksAt": "2027-01-01",
  "events": [
   {
@@ -1594,9 +1594,9 @@
    "url": "https://www.pgt.com/schedule",
    "source": "https://www.cardplayer.com/poker-tournaments/1779709-2027-pgt-mixed-games-festival",
    "sourceName": "Card Player",
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "korea": false,
-   "note": "날짜는 Card Player 일정표 기준이며 공식 일정에는 아직 이벤트별 내용이 없습니다.",
+   "note": "날짜는 Card Player 일정표와 PokerTube 보도(12/29)가 같습니다. 공식 일정에는 아직 1월 대회까지만 올라와 있습니다.",
    "en": "PGT Mixed Games Festival 2027",
    "series": "pgt",
    "id": "pgt-mixed-games-festival-2027",
@@ -2014,11 +2014,11 @@
    "end": "2027-03-07",
    "buyin": "러너포커 앱에서 얻은 러너원 티켓으로 참가. 이벤트별 바이인(필요 티켓 수)과 스트럭처는 1월 공개 예정",
    "prize": "총상금 20억 원 GTD (메인 이벤트·하이롤러 등 15개 이벤트)",
-   "entry": "러너포커 앱의 온라인 새틀라이트(매일)와 무료 프리롤(매일 15:00, 상위권은 같은 날 16:30 새틀라이트 참가권)에서 러너원 티켓 획득. 대회는 8일간 진행(3/2~4는 쉼). 만 19세 이상, 신분증 필요",
+   "entry": "러너포커 앱의 온라인 새틀라이트(매일)와 무료 프리롤(매일 15:00, 상위권은 같은 날 16:30 새틀라이트 참가권)에서 러너원 티켓 획득. 메인 이벤트·하이롤러·슈퍼 하이롤러 시트가 걸린 '로드 투' 새틀라이트도 있음. 대회는 8일간 진행(3/2~4는 쉼). 만 19세 이상, 신분증 필요",
    "url": "https://runnerpoker.com/ko/notice/630",
-   "source": "https://runnerpoker.com/ko/notice/826",
+   "source": "https://runnerpoker.com/ko/notice/630",
    "sourceName": "러너포커 공지",
-   "checked": "2026-12-25",
+   "checked": "2027-01-01",
    "korea": true,
    "note": "공식 공지에 코인·티켓은 현금 가치가 없고 환금·환불이 안 되며, 티켓을 남에게 넘기거나 받으면 자격을 잃는다고 적혀 있습니다. 일별 일정·바이인·스트럭처는 1월 공개 예정입니다. 상금 지급 방식은 확인하지 못했습니다.",
    "links": [
