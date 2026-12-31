@@ -19,26 +19,6 @@
    "days": 4
   }
  },
- "https://www.cardplayer.com/poker-tournaments/1804712-2026-chips-cheer-holiday-poker-festival": {
-  "title": "2026 Chips & Cheer Holiday Poker Festival",
-  "start": "2026-12-26",
-  "end": "2026-12-31",
-  "country": "",
-  "series": "",
-  "at": "2026-12-30",
-  "venue": "",
-  "at_city": "",
-  "n": 10,
-  "top": {
-   "name": "No-Limit Hold'em",
-   "cur": "USD",
-   "buy": 600,
-   "gtd": 100000,
-   "usd": 100000,
-   "day": "2026-12-27",
-   "days": 2
-  }
- },
  "https://www.cardplayer.com/poker-tournaments/1804745-2026-horseshoe-poker-classic": {
   "title": "2026 Horseshoe Poker Classic",
   "start": "2026-12-26",
@@ -1548,6 +1528,18 @@
   "at": "2026-12-31",
   "venue": "Hilton Hotel & Prague",
   "at_city": "Prague",
+  "n": 0,
+  "top": null
+ },
+ "https://www.cardplayer.com/poker-tournaments/1810280-2026-mini-monster-tournament": {
+  "title": "2027 Mini Monster Tournament",
+  "start": "2027-01-20",
+  "end": "2027-02-08",
+  "country": "",
+  "series": "",
+  "at": "2027-01-01",
+  "venue": "The Lodge Card Club- Austin",
+  "at_city": "Round Rock, TX",
   "n": 0,
   "top": null
  }
