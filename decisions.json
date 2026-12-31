@@ -83,6 +83,20 @@
   "start": "2027-01-03",
   "id": "center-p-poker-master-5-2027"
  },
+ "2027-01-03-center-p-poker-master-season-5-aps-vietnam-season-2": {
+  "do": "dup",
+  "on": "2027-01-01",
+  "title": "Center-P Poker Master Season 5 × APS VIETNAM Season 2",
+  "start": "2027-01-03",
+  "id": "center-p-poker-master-5-2027"
+ },
+ "2027-01-03-kpc-x-lpt-series-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "KPC x LPT Series 2026",
+  "start": "2027-01-03",
+  "why": "2026년에 끝난 대회. 날짜가 한 해 뒤로 읽힘"
+ },
  "2027-01-06-2027-wsop-international-circuit-canada": {
   "do": "dup",
   "on": "2026-12-23",
@@ -117,6 +131,13 @@
   "title": "SPT × U-30 学生ポーカー選手権 2026 WINTER",
   "start": "2027-01-08",
   "why": "학생 대상 대회"
+ },
+ "2027-01-08-gods-of-poker-taipei-2026-the-titan-assembly": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "Gods of Poker Taipei 2026 — The Titan Assembly",
+  "start": "2027-01-08",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
  },
  "2027-01-10-2027-super-cup-in-jeju": {
   "do": "add",
@@ -160,6 +181,13 @@
   "start": "2027-01-14",
   "id": "wsopc-thunder-valley-2027-01"
  },
+ "2027-01-14-wsop-circuit-시저스-버지니아": {
+  "do": "dup",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 시저스 버지니아",
+  "start": "2027-01-14",
+  "id": "wsopc-caesars-virginia-2027-01"
+ },
  "2027-01-18-battle-of-malta-heads-to-spain-barcelona-edition-2027-full-s": {
   "do": "dup",
   "on": "2026-12-23",
@@ -187,6 +215,21 @@
   "title": "APL SEOUL 2027 CIRCUIT I",
   "start": "2027-01-22",
   "id": "kr-apl-seoul-circuit-1-2027"
+ },
+ "2027-01-22-taiwan-millions-tournament-tmt-19": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "Taiwan Millions Tournament TMT 19",
+  "start": "2027-01-22",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-01-22-wpt-세미놀-하드록-포커-쇼다운-챔피언십": {
+  "do": "dup",
+  "on": "2027-01-01",
+  "title": "WPT 세미놀 하드록 포커 쇼다운 챔피언십",
+  "start": "2027-01-22",
+  "id": "wpt-seminole-showdown-2027"
  },
  "2027-01-23-onyx-hrs": {
   "do": "later",
@@ -224,6 +267,13 @@
   "title": "WSOP Circuit 폼파노비치 (2027년 1월)",
   "start": "2027-01-28",
   "id": "wsopc-pompano-beach-2027-01"
+ },
+ "2027-01-30-apt-제주-클래식-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "APT 제주 클래식 2026",
+  "start": "2027-01-30",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
  },
  "2027-02-03-amateras-invitation-amateras-season2": {
   "do": "skip",
@@ -267,6 +317,13 @@
   "start": "2027-02-11",
   "why": "일본 지역 점포 연합 대회"
  },
+ "2027-02-18-ps-championship-iii-taipei-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "PS Championship III Taipei 2026",
+  "start": "2027-02-18",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
  "2027-02-19-戦国ポ-カ-ツア-2027-春の陣": {
   "do": "skip",
   "on": "2026-12-23",
@@ -281,12 +338,26 @@
   "start": "2027-02-19",
   "why": "전에 넣지 않기로 한 대회와 같음(일본 지역 점포 연합 대회)"
  },
+ "2027-02-23-ept-파리-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "EPT 파리 2026",
+  "start": "2027-02-23",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
  "2027-02-24-qpc-spring-2027": {
   "do": "dup",
   "on": "2026-12-23",
   "title": "QPC Spring 2027",
   "start": "2027-02-24",
   "id": "qpc-spring-2027"
+ },
+ "2027-02-26-ps-championship-iii-taipei-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "PS Championship III Taipei 2026",
+  "start": "2027-02-26",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
  },
  "2027-03-05-spt-final-2026": {
   "do": "skip",
@@ -295,11 +366,33 @@
   "start": "2027-03-05",
   "why": "참가 자격이 정해진 결선"
  },
+ "2027-03-05-ace-poker-league-apl-taipei-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "Ace Poker League: APL Taipei 2026",
+  "start": "2027-03-05",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-03-12-zodiac-series-of-poker-the-horse-awakens": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "Zodiac Series of Poker: The Horse Awakens",
+  "start": "2027-03-12",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
  "2027-03-17-rpt-paladin-2027": {
   "do": "dup",
   "on": "2026-12-30",
   "title": "RPT PALADIN 2027",
   "start": "2027-03-17",
+  "id": "rpt-championship-6-2027"
+ },
+ "2027-03-18-rpt-championship-vi": {
+  "do": "dup",
+  "on": "2027-01-01",
+  "title": "RPT Championship VI",
+  "start": "2027-03-18",
   "id": "rpt-championship-6-2027"
  },
  "2027-03-19-fst6-0": {
@@ -316,6 +409,20 @@
   "start": "2027-03-27",
   "id": "kr-aps-fulpot-1billion-2027"
  },
+ "2027-03-31-wsop-europe-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "WSOP Europe 2026",
+  "start": "2027-03-31",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-04-03-ace-poker-league-apl-taipei-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "Ace Poker League: APL Taipei 2026",
+  "start": "2027-04-03",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
  "2027-04-08-2027-aussie-millions-내년-4월-8일-개막-crown-melbourne서-17일간-개최": {
   "do": "dup",
   "on": "2026-12-23",
@@ -323,12 +430,34 @@
   "start": "2027-04-08",
   "id": "aussie-millions-2027"
  },
+ "2027-04-10-ajpc-사무라이-서킷-인천-1차": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "AJPC 사무라이 서킷 인천 1차",
+  "start": "2027-04-10",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-04-30-ept-몬테카를로-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "EPT 몬테카를로 2026",
+  "start": "2027-04-30",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
  "2027-05-05-sydney-champs-2027": {
   "do": "add",
   "on": "2026-12-30",
   "title": "Sydney Champs 2027",
   "start": "2027-05-05",
   "id": "sydney-champs-2027"
+ },
+ "2027-05-05-asia-poker-championship-taipei-ii": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "Asia Poker Championship Taipei II",
+  "start": "2027-05-05",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
  },
  "2027-05-11-2027-2-26-28-韓国-釜山-ajpc-samurai-circuit-busan": {
   "do": "dup",
@@ -338,6 +467,62 @@
   "id": "ajpc-busan-2027-02",
   "why": "2월 26~28일 부산 대회 글이고 날짜가 잘못 읽힘"
  },
+ "2027-05-11-ajpc-사무라이-서킷-타이베이": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "AJPC 사무라이 서킷 타이베이",
+  "start": "2027-05-11",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-05-13-triton-shr-몬테네그로-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "Triton SHR 몬테네그로 2026",
+  "start": "2027-05-13",
+  "why": "2026년에 끝난 대회. 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-05-15-gop-인천-2026-the-prophecy-unfolds": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "GOP 인천 2026 (The Prophecy Unfolds)",
+  "start": "2027-05-15",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-05-23-world-poker-games-taiwan-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "World Poker Games: Taiwan 2026",
+  "start": "2027-05-23",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-05-26-wsop-world-series-of-poker": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "WSOP (World Series of Poker)",
+  "start": "2027-05-26",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-05-26-ポ-カ-の三大大会は": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "ポーカーの三大大会は？",
+  "start": "2027-05-26",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-05-26-제57회-wsop-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "제57회 WSOP 2026",
+  "start": "2027-05-26",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-05-29-제7회-홀덤-마스터스": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "제7회 홀덤 마스터스",
+  "start": "2027-05-29",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
  "2027-06-02-rpt-marshal-2027": {
   "do": "dup",
   "on": "2026-12-30",
@@ -345,12 +530,94 @@
   "start": "2027-06-02",
   "id": "rpt-championship-7-2027"
  },
+ "2027-06-02-rpt-championship-vii": {
+  "do": "dup",
+  "on": "2027-01-01",
+  "title": "RPT Championship VII",
+  "start": "2027-06-02",
+  "id": "rpt-championship-7-2027"
+ },
+ "2027-06-19-apl-제주-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "APL 제주 2026",
+  "start": "2027-06-19",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
  "2027-07-02-rpt-championship-vii": {
   "do": "dup",
   "on": "2026-12-23",
   "title": "RPT Championship VII",
   "start": "2027-07-02",
   "id": "rpt-championship-7-2027"
+ },
+ "2027-07-08-taiwan-millions-tournament-tmt-20": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "Taiwan Millions Tournament TMT 20",
+  "start": "2027-07-08",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-07-10-제5회-hpt-hangame-poker-tour": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "제5회 HPT (Hangame Poker Tour)",
+  "start": "2027-07-10",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-07-21-bsop-winter": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "BSOP Winter",
+  "start": "2027-07-21",
+  "why": "2026년에 끝난 대회. 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-07-24-wsop-circuit-탈린": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 탈린",
+  "start": "2027-07-24",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-07-25-17日間のフェスティバル-総額20億ウォンgtd-がk-poker-cup-8-3からking-poker-cup-メイ": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "17日間のフェスティバル · 総額20億ウォンGTD · がK Poker Cup → 8/3からKing Poker Cup（メイン11億ウォンGTD）",
+  "start": "2027-07-25",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-07-30-jopt-2026-fukuoka-01": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "JOPT 2026 Fukuoka #01",
+  "start": "2027-07-30",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-07-31-wsop-circuit-브라티슬라바": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 브라티슬라바",
+  "start": "2027-07-31",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-08-03-제8회-홀덤-마스터스": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "제8회 홀덤 마스터스",
+  "start": "2027-08-03",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-08-06-wsop-circuit-체로키-8월": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 체로키 (8월)",
+  "start": "2027-08-06",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
  },
  "2027-08-12-wpt-prime-taiwan-2027-second-special": {
   "do": "dup",
@@ -366,12 +633,111 @@
   "start": "2027-08-12",
   "id": "wpt-taiwan-2027-08"
  },
+ "2027-08-13-wsop-circuit-애틀랜틱시티": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 애틀랜틱시티",
+  "start": "2027-08-13",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-08-19-ps-championship-iv-taipei-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "PS Championship IV Taipei 2026",
+  "start": "2027-08-19",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-08-20-wsop-circuit-튜니카": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 튜니카",
+  "start": "2027-08-20",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-08-21-gop-manila-2026-the-arena-of-champions": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "GOP Manila 2026 (The Arena of Champions)",
+  "start": "2027-08-21",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-08-21-ajpc-사무라이-서킷-인천-2차": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "AJPC 사무라이 서킷 인천 2차",
+  "start": "2027-08-21",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-08-26-wsop-super-circuit-캐나다": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Super Circuit 캐나다",
+  "start": "2027-08-26",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-08-26-wsop-circuit-털사": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 털사",
+  "start": "2027-08-26",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-08-27-usop-vietnam-2026-하롱베이": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "USOP Vietnam 2026 (하롱베이)",
+  "start": "2027-08-27",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
  "2027-08-31-qpc-autumn-2027": {
   "do": "dup",
   "on": "2026-12-23",
   "title": "QPC Autumn 2027",
   "start": "2027-08-31",
   "id": "qpc-autumn-2027"
+ },
+ "2027-08-31-wsop-circuit-멕시코시티": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 멕시코시티",
+  "start": "2027-08-31",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-01-wsop-circuit-파리": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 파리",
+  "start": "2027-09-01",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-03-appt-코리아-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "APPT 코리아 2026",
+  "start": "2027-09-03",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-09-03-zodiac-series-of-poker-the-final-horse": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "Zodiac Series of Poker: The Final Horse",
+  "start": "2027-09-03",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-03-wsop-circuit-버지니아": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 버지니아",
+  "start": "2027-09-03",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
  },
  "2027-09-04-rpt-regent-2027": {
   "do": "dup",
@@ -380,12 +746,496 @@
   "start": "2027-09-04",
   "id": "rpt-championship-8-2027"
  },
+ "2027-09-04-triton-shr-제주-ii-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "Triton SHR 제주 II 2026",
+  "start": "2027-09-04",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-09-04-go-by-nippon-series-나가사키-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "GO by NIPPON SERIES 나가사키 2026",
+  "start": "2027-09-04",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-09-04-wpt-bestbet-scramble-챔피언십": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WPT bestbet Scramble 챔피언십",
+  "start": "2027-09-04",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-04-rpt-championship-viii": {
+  "do": "dup",
+  "on": "2027-01-01",
+  "title": "RPT Championship VIII",
+  "start": "2027-09-04",
+  "id": "rpt-championship-8-2027"
+ },
+ "2027-09-10-wpt-australia-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "WPT Australia 2026",
+  "start": "2027-09-10",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-09-10-wsop-circuit-리히텐슈타인": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 리히텐슈타인",
+  "start": "2027-09-10",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-10-wsop-circuit-오스틴": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 오스틴",
+  "start": "2027-09-10",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-11-hpt-hangame-poker-tour": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "HPT (Hangame Poker Tour)",
+  "start": "2027-09-11",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-17-wsop-circuit-카운슬블러프스": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 카운슬블러프스",
+  "start": "2027-09-17",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-18-gop-taipei-ii-the-trial-of-wisdom": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "GOP Taipei II (The Trial of Wisdom)",
+  "start": "2027-09-18",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-09-18-jopt-2026-sapporo-02": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "JOPT 2026 Sapporo #02",
+  "start": "2027-09-18",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-09-18-manila-super-series-24": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "Manila Super Series 24",
+  "start": "2027-09-18",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-20-ajpc-2026-전일본-포커-선수권": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "AJPC 2026 전일본 포커 선수권",
+  "start": "2027-09-20",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-09-24-wsop-circuit-썬더밸리": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 썬더밸리",
+  "start": "2027-09-24",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-25-wsop-circuit-몰타": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 몰타",
+  "start": "2027-09-25",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-09-30-harbour-poker-cup-ii-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "Harbour Poker Cup II 2026",
+  "start": "2027-09-30",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-09-30-wsop-circuit-캘거리": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 캘거리",
+  "start": "2027-09-30",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-01-wsop-circuit-폼파노비치": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 폼파노비치",
+  "start": "2027-10-01",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-04-wwp-series-5": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WWP Series 5",
+  "start": "2027-10-04",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-05-ctp-11th-anniversary": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "CTP 11th Anniversary",
+  "start": "2027-10-05",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-08-appt-manila-championship": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "APPT Manila Championship",
+  "start": "2027-10-08",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-08-wpt-prime-lodge-챔피언십": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WPT Prime Lodge 챔피언십",
+  "start": "2027-10-08",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-11-総額24億ウォンgtd-wplメインイベント20億-ミニメインイベント4億-day1は30回-final-12-13": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "総額24億ウォンGTD（WPLメインイベント20億＋ミニメインイベント4億）· DAY1は30回（ ）· FINAL 12/13",
+  "start": "2027-10-11",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-10-15-wsop-circuit-터닝스톤": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 터닝스톤",
+  "start": "2027-10-15",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-15-wpt-prime-키프로스-챔피언십": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WPT Prime 키프로스 챔피언십",
+  "start": "2027-10-15",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-16-taiwan-millions-tournament-championship-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "Taiwan Millions Tournament Championship 2026",
+  "start": "2027-10-16",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-10-22-wsop-circuit-레이크타호": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 레이크타호",
+  "start": "2027-10-22",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-22-wsop-circuit-서던인디애나": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 서던인디애나",
+  "start": "2027-10-22",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-23-apl-서울-winter-prelims-circuit-i": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "APL 서울 Winter Prelims · Circuit I",
+  "start": "2027-10-23",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-10-23-wsop-circuit-마드리드": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 마드리드",
+  "start": "2027-10-23",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-23-wpt-bay-101-shooting-star-챔피언십": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WPT Bay 101 Shooting Star 챔피언십",
+  "start": "2027-10-23",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-28-wsop-circuit-초크토": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 초크토",
+  "start": "2027-10-28",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-29-jopt-2026-osaka-02": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "JOPT 2026 Osaka #02",
+  "start": "2027-10-29",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-10-29-wsop-circuit-톨레도": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 톨레도",
+  "start": "2027-10-29",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-10-30-wpt-seoul-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "WPT Seoul 2026",
+  "start": "2027-10-30",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-10-30-gop-incheon-ii-the-labyrinth-trail": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "GOP Incheon II (The Labyrinth Trail)",
+  "start": "2027-10-30",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-01-pokerstars-open-엑상프로방스": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "PokerStars Open 엑상프로방스",
+  "start": "2027-11-01",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-02-wsop-circuit-플레이그라운드-11월": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 플레이그라운드 (11월)",
+  "start": "2027-11-02",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-05-triton-one-북키프로스-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "Triton ONE 북키프로스 2026",
+  "start": "2027-11-05",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-11-05-wsop-circuit-토킹스틱": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 토킹스틱",
+  "start": "2027-11-05",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-05-wsop-circuit-그랜드빅토리아": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 그랜드빅토리아",
+  "start": "2027-11-05",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-05-wsop-circuit-파나마시티": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 파나마시티",
+  "start": "2027-11-05",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-05-wpt-베네시안-라스베이거스-fall-챔피언십": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WPT 베네시안 라스베이거스 Fall 챔피언십",
+  "start": "2027-11-05",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-06-wsop-circuit-미델케르케": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 미델케르케",
+  "start": "2027-11-06",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-12-apt-챔피언십-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "APT 챔피언십 2026",
+  "start": "2027-11-12",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-11-12-go-by-nippon-series-가고시마-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "GO by NIPPON SERIES 가고시마 2026",
+  "start": "2027-11-12",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-11-12-wsop-circuit-뉴올리언스": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 뉴올리언스",
+  "start": "2027-11-12",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-15-triton-shr-북키프로스-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "Triton SHR 북키프로스 2026",
+  "start": "2027-11-15",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-11-20-wsop-circuit-산레모": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 산레모",
+  "start": "2027-11-20",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-23-manila-megastack-warm-up": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "Manila Megastack Warm-up",
+  "start": "2027-11-23",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-11-26-wsop-circuit-체로키-11월": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "WSOP Circuit 체로키 (11월)",
+  "start": "2027-11-26",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
  "2027-11-30-rpt-emperor-2027": {
   "do": "dup",
   "on": "2026-12-30",
   "title": "RPT EMPEROR 2027",
   "start": "2027-11-30",
   "id": "rpt-grand-final-2-2027"
+ },
+ "2027-11-30-rpt-grand-final-ii-2027": {
+  "do": "dup",
+  "on": "2027-01-01",
+  "title": "RPT Grand Final II 2027",
+  "start": "2027-11-30",
+  "id": "rpt-grand-final-2-2027"
+ },
+ "2027-11-30-새틀라이트": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "새틀라이트",
+  "start": "2027-11-30",
+  "why": "제7회 HPT의 온라인 예선"
+ },
+ "2027-12-02-wsop-paradise-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "WSOP Paradise 2026",
+  "start": "2027-12-02",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-12-05-r1-본선": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "R1 본선",
+  "start": "2027-12-05",
+  "why": "2026년 12월에 끝난 대회. 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-12-05-총상금-11억-원-runner-one-poker-series-오는-12월-5일-개막": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "총상금 11억 원 ‘RUNNER ONE POKER SERIES' 오는 12월 5일 개막",
+  "start": "2027-12-05",
+  "why": "2026년 12월에 끝난 대회. 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-12-08-manila-december-special": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "Manila December Special",
+  "start": "2027-12-08",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-12-11-go-by-nippon-series-가가와-2026": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "GO by NIPPON SERIES 가가와 2026",
+  "start": "2027-12-11",
+  "why": "2026년 말에 시작한 대회. 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-12-11-제9회-wpl-홀덤-마스터스는-10월-2일에-시작했고-표의-기간은-대회-전체다-파이널-주간-은-사흘이다-jo": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "제9회 WPL 홀덤 마스터스는 10월 2일에 시작했고, 표의 기간은 대회 전체다. ‘파이널 주간’은 사흘이다. JOPT 기간 끝(1월 3일)은 도쿄 파이널 날짜다.",
+  "start": "2027-12-11",
+  "why": "2026년 말에 시작한 대회. 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-12-16-ola-poker-tour-taipei": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "OLA Poker Tour: Taipei",
+  "start": "2027-12-16",
+  "why": "2026년에 끝난 대회. 자료처에 연도가 없어 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-12-23-apl-winter-games-세종대-광개토관": {
+  "do": "later",
+  "on": "2027-01-01",
+  "title": "APL WINTER GAMES (세종대 광개토관)",
+  "start": "2027-12-23",
+  "why": "자료처에 연도가 없어 2026년 대회로 보임. 2027년 공식 발표가 확인되지 않음",
+  "until": "2027-01-31"
+ },
+ "2027-12-26-大阪府-なんばヒップス5f-dijest": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "大阪府 · なんばヒップス5F Dijest",
+  "start": "2027-12-26",
+  "why": "2026년 말에 시작한 대회. 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-12-28-rgps-japan-open-poker-tour": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "RGPS: Japan Open Poker Tour",
+  "start": "2027-12-28",
+  "why": "2026년에 끝난 대회. 날짜가 한 해 뒤로 읽힘"
+ },
+ "2027-12-29-ポ-カ-戦国乱世-天下布武-by-p1-circuit": {
+  "do": "skip",
+  "on": "2027-01-01",
+  "title": "ポーカー戦国乱世 天下布武 by P1 CIRCUIT",
+  "start": "2027-12-29",
+  "why": "2026년 말에 시작한 대회. 날짜가 한 해 뒤로 읽힘"
  },
  "2027-12-30-asia-millions-high-roller-series": {
   "do": "later",
