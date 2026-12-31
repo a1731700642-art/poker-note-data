@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-31",
  "note": "추가 1 · 수정 11 · 삭제 0 · 신고 처리 0건",
- "linksAt": "2026-12-31",
+ "linksAt": "2027-01-01",
  "events": [
   {
    "name": "제9회 WPL 홀덤 마스터스",
@@ -32,7 +32,7 @@
    "payout": "",
    "id": "kr-wpl-holdem-masters-9-2026",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WPT World Championship Festival 2026",
@@ -58,7 +58,7 @@
    "cur": "USD",
    "id": "wpt-world-championship-2026",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "EPT Prague 2026",
@@ -83,7 +83,7 @@
    "cur": "EUR",
    "id": "ept-prague-2026",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Paradise 2026",
@@ -109,7 +109,7 @@
    "cur": "USD",
    "id": "wsop-paradise-2026",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "R1 러너원 포커 시리즈 (RUNNER ONE)",
@@ -139,7 +139,7 @@
    "payout": "",
    "id": "kr-r1-runner-one-2026",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "CPG 마스터스 2026 싼야",
@@ -203,7 +203,7 @@
    "payout": "",
    "id": "kr-wpl-holdem-masters-10-2026",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APL Winter Games 2026 (APL Seoul 메인 이벤트)",
@@ -234,7 +234,7 @@
    "payout": "",
    "id": "kr-apl-winter-games-2026",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "PFGT x 피망 쇼다운 홀덤 Champions League 2026 메인 이벤트",
@@ -281,7 +281,7 @@
    "series": "pfgt",
    "id": "kr-pfgt-pmang-cl-2026",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "JOPT 2027 도쿄 #01",
@@ -304,7 +304,7 @@
    "series": "jopt",
    "id": "jopt-2027-tokyo-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "런굿 포커 시리즈 재팬 2026",
@@ -331,7 +331,7 @@
    "series": "rgps",
    "id": "rgps-japan-2026-12",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "유로 포커 밀리언 2027 (킹스 리조트)",
@@ -361,7 +361,7 @@
    "id": "euro-poker-million-2027-01",
    "added": "2026-12-23",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Circuit - Horseshoe Las Vegas",
@@ -387,7 +387,7 @@
    "cur": "USD",
    "id": "wsopc-horseshoe-las-vegas-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "KPC Poker Series 제주 (2027년 1월)",
@@ -422,7 +422,7 @@
    "series": "kpc",
    "id": "kr-kpc-jeju-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WPT Prime Taiwan 2027",
@@ -450,7 +450,7 @@
    "mainNet": 31800,
    "id": "wpt-prime-taiwan-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "센터피 포커 마스터 시즌5 (하노이)",
@@ -502,7 +502,7 @@
    "cur": "EUR",
    "id": "wsopc-lyon-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APL 포커 투어 퀸즐랜드 2027 (호주)",
@@ -526,7 +526,7 @@
    "series": "auleague",
    "id": "aplpt-queensland-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "메트로 밀리언 쇼다운 2027 (1월)",
@@ -556,7 +556,7 @@
    "series": "mpt",
    "id": "metro-million-showdown-2027-01",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "보르가타 윈터 포커 오픈 2027",
@@ -638,7 +638,7 @@
    "cur": "USD",
    "id": "wsopc-choctaw-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Circuit - Deerfoot Inn & Casino",
@@ -663,7 +663,7 @@
    "cur": "CAD",
    "id": "wsopc-deerfoot-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WWP 1주년 기념 시리즈 2027 (타이베이)",
@@ -695,7 +695,7 @@
    "id": "wwp-1st-anniversary-2027",
    "added": "2026-12-25",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "오스트레일리안 포커 투어 멜버른 2027",
@@ -724,7 +724,7 @@
    "series": "auspt",
    "id": "australian-poker-tour-melbourne-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "PokerStars Open Campione",
@@ -750,7 +750,7 @@
    "cur": "EUR",
    "id": "ps-open-campione-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "888LIVE 마드리드 2027",
@@ -798,7 +798,7 @@
    "series": "nippon",
    "id": "nippon-series-tokyo-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "SUPER CUP 8 제주 2027",
@@ -862,7 +862,7 @@
    "series": "merit",
    "id": "merit-western-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "포커 드림 27 스리랑카",
@@ -891,7 +891,7 @@
    "series": "pokerdream",
    "id": "poker-dream-27-sri-lanka-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "윈 시그니처 시리즈 2027 (1월)",
@@ -921,7 +921,7 @@
    "id": "wynn-signature-series-2027-01",
    "auto": "info",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WPT Cambodia 2027",
@@ -949,7 +949,7 @@
    "mainNet": 3275,
    "id": "wpt-cambodia-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WPT Seminole Hard Rock Poker Showdown 2027",
@@ -975,7 +975,7 @@
    "cur": "USD",
    "id": "wpt-seminole-showdown-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "타이완 밀리언스 토너먼트 21 (TMT 21)",
@@ -1003,7 +1003,7 @@
    "series": "tmt",
    "id": "tmt-21-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Circuit - Caesars Virginia",
@@ -1029,7 +1029,7 @@
    "cur": "USD",
    "id": "wsopc-caesars-virginia-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Circuit - Es Saadi Marrakech Resort",
@@ -1054,7 +1054,7 @@
    "cur": "DH",
    "id": "wsopc-marrakech-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Circuit - Thunder Valley",
@@ -1080,7 +1080,7 @@
    "cur": "USD",
    "id": "wsopc-thunder-valley-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APS X FULPOT CHAMPIONSHIP 시즌3",
@@ -1113,7 +1113,7 @@
    "series": "aps",
    "id": "kr-aps-fulpot-3-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "배틀 오브 몰타 바르셀로나 2027",
@@ -1141,7 +1141,7 @@
    "series": "bom",
    "id": "battle-of-malta-barcelona-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "PokerGO 컵 2027",
@@ -1164,7 +1164,7 @@
    "series": "pgt",
    "id": "pokergo-cup-2027",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "제11회 WPL 홀덤 마스터스",
@@ -1204,7 +1204,7 @@
    "id": "kr-wpl-holdem-masters-11-2027",
    "added": "2026-12-29",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "플레이라이브 멜버른 밀리언스 2027",
@@ -1260,7 +1260,7 @@
    "series": "pokerdream",
    "id": "poker-dream-28-malaysia-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Circuit - Horseshoe Tunica",
@@ -1279,7 +1279,6 @@
    "sourceName": "WSOP 공식",
    "checked": "2026-12-31",
    "korea": false,
-   "note": "요즘 주최사 일정 목록에서 이 대회가 보이지 않습니다. 참가 전에 주최사에 확인하세요.",
    "prizeType": "gtd",
    "mainName": "메인 이벤트",
    "mainBuyin": 1700,
@@ -1287,9 +1286,8 @@
    "cur": "USD",
    "series": "wsop",
    "id": "wsopc-horseshoe-tunica-2027-01",
-   "auto": "note",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APL600 시드니 2027 (호주)",
@@ -1313,7 +1311,7 @@
    "series": "auleague",
    "id": "apl600-sydney-2027-01",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APT Jeju Classic 2027",
@@ -1340,7 +1338,7 @@
    "cur": "KRW",
    "id": "apt-jeju-classic-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "ASPT Korea 2027",
@@ -1369,7 +1367,7 @@
    "series": "aspt",
    "id": "aspt-korea-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "BSOP 코스타두사우이페 2027 (1월)",
@@ -1392,7 +1390,7 @@
    "series": "bsop",
    "id": "bsop-summer-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APL 서울 2027 서킷 I",
@@ -1423,7 +1421,7 @@
    "id": "kr-apl-seoul-circuit-1-2027",
    "added": "2026-12-31",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "마닐라 슈퍼 시리즈 25",
@@ -1453,7 +1451,7 @@
    "series": "manila",
    "id": "manila-super-series-25-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Super Circuit LATAM",
@@ -1472,7 +1470,6 @@
    "sourceName": "WSOP 공식",
    "checked": "2026-12-31",
    "korea": false,
-   "note": "요즘 주최사 일정 목록에서 이 대회가 보이지 않습니다. 참가 전에 주최사에 확인하세요.",
    "prizeType": "gtd",
    "mainName": "메인 이벤트",
    "mainBuyin": 3500,
@@ -1480,9 +1477,8 @@
    "cur": "USD",
    "series": "wsop",
    "id": "wsop-super-circuit-latam-2027",
-   "auto": "note",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "다이아몬드 포커 시리즈 바투미 2027",
@@ -1510,7 +1506,7 @@
    "series": "dps",
    "id": "diamond-poker-series-batumi-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "제7회 HPT (한게임 로얄홀덤)",
@@ -1552,7 +1548,7 @@
    "payout": "공식 페이지 기준 2027-02-05 18:00에 빗썸 계좌로 원화 지급. 기타소득세 4.4% 원천징수. 2/3까지 고객 확인·계좌 연결 필요",
    "id": "kr-hpt-7-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Circuit - Harrah's Pompano Beach",
@@ -1571,7 +1567,7 @@
    "sourceName": "WSOP 공식",
    "checked": "2026-12-31",
    "korea": false,
-   "note": "공식 일정표에 전체 18개 이벤트가 올라왔습니다. 메인 이벤트 리엔트리 여부와 파이널 날짜는 일정표에서 확인하지 못했습니다. 요즘 주최사 일정 목록에서 이 대회가 보이지 않습니다. 참가 전에 주최사에 확인하세요.",
+   "note": "공식 일정표에 전체 18개 이벤트가 올라왔습니다. 메인 이벤트 리엔트리 여부와 파이널 날짜는 일정표에서 확인하지 못했습니다.",
    "prizeType": "gtd",
    "prizeNote": "공식 일정표에 메인 이벤트 $1M GTD로 적혀 있습니다.",
    "mainName": "메인 이벤트",
@@ -1580,9 +1576,8 @@
    "cur": "USD",
    "series": "wsop",
    "id": "wsopc-pompano-beach-2027-01",
-   "auto": "note",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "PGT 믹스드 게임 페스티벌 2027",
@@ -1607,7 +1602,7 @@
    "id": "pgt-mixed-games-festival-2027",
    "added": "2026-12-23",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "SPADIE 후쿠오카 2nd",
@@ -1631,7 +1626,7 @@
    "series": "spadie",
    "id": "spadie-fukuoka-2-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP Circuit - Card Casino",
@@ -1657,7 +1652,7 @@
    "cur": "EUR",
    "id": "wsopc-bratislava-2027-02",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "더 페스티벌 브라티슬라바 2027",
@@ -1686,7 +1681,7 @@
    "series": "thefestival",
    "id": "the-festival-bratislava-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "EPT Paris 2027",
@@ -1712,7 +1707,7 @@
    "cur": "EUR",
    "id": "ept-paris-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "SPADIE 오사카 4th",
@@ -1735,7 +1730,7 @@
    "series": "spadie",
    "id": "spadie-osaka-4-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "더블린 포커 페스티벌 2027",
@@ -1764,7 +1759,7 @@
    "series": "dublin",
    "id": "dublin-poker-festival-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "오스트레일리안 포커 투어 애들레이드 2027",
@@ -1788,7 +1783,7 @@
    "series": "auspt",
    "id": "australian-poker-tour-adelaide-2027-02",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "Gods of Poker 타이베이 2027",
@@ -1817,7 +1812,7 @@
    "series": "gop",
    "id": "gop-taipei-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "그랜드 로열 포커 챔피언십 VII (하노이)",
@@ -1870,7 +1865,7 @@
    "id": "wynn-millions-2027",
    "added": "2026-12-23",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "필리핀 포커 토너먼트 (PPT) 2027",
@@ -1900,7 +1895,7 @@
    "series": "ppt",
    "id": "ppt-manila-2027-02",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "P1 서킷 2027 오사카 윈터 (P1 × APL)",
@@ -1925,7 +1920,7 @@
    "id": "p1-circuit-osaka-winter-2027",
    "added": "2026-12-29",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "포커 드림 29 대만",
@@ -1948,7 +1943,7 @@
    "series": "pokerdream",
    "id": "poker-dream-29-taiwan-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "마닐라 메가스택 26",
@@ -1977,7 +1972,7 @@
    "series": "manila",
    "id": "manila-megastack-26-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APL 밀리언 시드니 2027",
@@ -2006,7 +2001,7 @@
    "series": "auleague",
    "id": "apl-million-sydney-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "R1 러너원 포커 시리즈 시즌2 (RUNNER ONE)",
@@ -2025,7 +2020,7 @@
    "sourceName": "러너포커 공지",
    "checked": "2026-12-25",
    "korea": true,
-   "note": "공식 공지에 코인·티켓은 현금 가치가 없고 환금·환불이 안 되며, 티켓을 남에게 넘기거나 받으면 자격을 잃는다고 적혀 있습니다. 일별 일정·바이인·스트럭처는 1월 공개 예정입니다. 상금 지급 방식은 확인하지 못했습니다. 요즘 주최사 일정 목록에서 이 대회가 보이지 않습니다. 참가 전에 주최사에 확인하세요.",
+   "note": "공식 공지에 코인·티켓은 현금 가치가 없고 환금·환불이 안 되며, 티켓을 남에게 넘기거나 받으면 자격을 잃는다고 적혀 있습니다. 일별 일정·바이인·스트럭처는 1월 공개 예정입니다. 상금 지급 방식은 확인하지 못했습니다.",
    "links": [
     {
      "t": "러너포커 앱 받기",
@@ -2048,9 +2043,8 @@
    "payout": "",
    "series": "runner1",
    "id": "kr-r1-runner-one-s2-2027",
-   "auto": "note",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "Triton Poker Series Jeju 2027",
@@ -2072,7 +2066,7 @@
    "note": "국내 카지노는 대부분 외국인 전용입니다. 한국 국적자는 참가 자격을 주최사에 먼저 확인하세요.",
    "id": "triton-jeju-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "AJPC 사무라이 서킷 부산 2027",
@@ -2099,7 +2093,7 @@
    "series": "ajpc",
    "id": "ajpc-busan-2027-02",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "GO by NIPPON SERIES 우쓰노미야 2027",
@@ -2122,7 +2116,7 @@
    "series": "nippon",
    "id": "nippon-go-utsunomiya-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WPT LAPC Championship 2027 (LA Poker Classic)",
@@ -2150,7 +2144,7 @@
    "mainNet": 9410,
    "id": "wpt-lapc-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "레드 드래곤 포커 투어 대만 2027",
@@ -2180,7 +2174,7 @@
    "series": "rdpt",
    "id": "rdpt-taiwan-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "Infinity Poker Incheon 2027",
@@ -2207,7 +2201,7 @@
    "cur": "KRW",
    "id": "infinity-poker-incheon-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "QPC 스프링 2027 (하노이)",
@@ -2231,7 +2225,7 @@
    "series": "qpc",
    "id": "qpc-spring-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "메트로 밀리언 쇼다운 2027 (3월)",
@@ -2261,7 +2255,7 @@
    "series": "mpt",
    "id": "metro-million-showdown-2027-03",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "메리트 포커 카르멘 시리즈 2027",
@@ -2284,7 +2278,7 @@
    "series": "merit",
    "id": "merit-carmen-2027-03",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "BSOP 상파울루 2027 (3월)",
@@ -2307,7 +2301,7 @@
    "series": "bsop",
    "id": "bsop-sao-paulo-2027-03",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "Irish Open 2027",
@@ -2334,7 +2328,7 @@
    "cur": "EUR",
    "id": "irish-open-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "JOPT 2027 오사카 #01",
@@ -2357,7 +2351,7 @@
    "series": "jopt",
    "id": "jopt-2027-osaka-01",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "파라다이스시티 포커 시리즈 시즌6",
@@ -2381,7 +2375,7 @@
    "series": "pps",
    "id": "pps-6-incheon-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "RPT 팔라딘 2027 (하노이)",
@@ -2427,7 +2421,7 @@
    "series": "spadie",
    "id": "spadie-tokyo-44-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "오스트레일리안 포커 투어 시드니 2027",
@@ -2451,7 +2445,7 @@
    "series": "auspt",
    "id": "australian-poker-tour-sydney-2027-03",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "2027 WSOP Europe",
@@ -2476,7 +2470,7 @@
    "cur": "EUR",
    "id": "wsop-europe-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APS X FULPOT 1BILLION CHAMPIONSHIP 2027",
@@ -2505,7 +2499,7 @@
    "id": "kr-aps-fulpot-1billion-2027",
    "added": "2026-12-30",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "PokerStars Live 마닐라 스페셜 2027",
@@ -2533,7 +2527,7 @@
    "series": "manila",
    "id": "ps-live-manila-special-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "HSOP 그라인더 시리즈 2027 (하노이)",
@@ -2579,7 +2573,7 @@
    "series": "manila",
    "id": "appt-korea-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "아시아 밀리언스 서킷 하노이 2027",
@@ -2637,7 +2631,7 @@
    "series": "mpt",
    "id": "metro-summer-event-2027",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "오지 밀리언스 2027",
@@ -2684,7 +2678,7 @@
    "series": "auspt",
    "id": "australian-poker-tour-melbourne-2027-04",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "센터피 포커 마스터 시즌6 (하노이)",
@@ -2730,7 +2724,7 @@
    "series": "ajpc",
    "id": "ajpc-incheon-2027-04",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "OLA 포커 투어 브라티슬라바 2027",
@@ -2754,7 +2748,7 @@
    "series": "ola",
    "id": "ola-bratislava-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APT Taipei 2027",
@@ -2781,7 +2775,7 @@
    "cur": "TWD",
    "id": "apt-taipei-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "EPT Monte-Carlo 2027",
@@ -2807,7 +2801,7 @@
    "cur": "EUR",
    "id": "ept-monte-carlo-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "오카다 마닐라 밀리언스 2027",
@@ -2836,7 +2830,7 @@
    "series": "manila",
    "id": "okada-manila-millions-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "JOPT 2027 그랜드 파이널",
@@ -2859,7 +2853,7 @@
    "series": "jopt",
    "id": "jopt-2027-grand-final",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WSOP 키프로스 2027 (메리트 포커)",
@@ -2883,7 +2877,7 @@
    "series": "wsop",
    "id": "wsop-merit-cyprus-2027-05",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "시드니 챔스 2027",
@@ -2929,7 +2923,7 @@
    "series": "qpc",
    "id": "qpc-summer-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "Triton Poker Series Montenegro 2027",
@@ -2950,7 +2944,7 @@
    "korea": false,
    "id": "triton-montenegro-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APL600 골드코스트 2027 (호주)",
@@ -2974,7 +2968,7 @@
    "series": "auleague",
    "id": "apl600-gold-coast-2027-05",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "그랜드 로열 포커 챔피언십 VIII (하노이)",
@@ -3020,7 +3014,7 @@
    "series": "ajpc",
    "id": "ajpc-taipei-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "PokerStars Open Namur",
@@ -3046,7 +3040,7 @@
    "cur": "EUR",
    "id": "ps-open-namur-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "SiGMA 포커 투어 마닐라 2027",
@@ -3092,7 +3086,7 @@
    "series": "jopt",
    "id": "jopt-2027-fukuoka-01",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "RPT 마셜 2027 (하노이)",
@@ -3138,7 +3132,7 @@
    "series": "thefestival",
    "id": "the-festival-rozvadov-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "메트로 워크 투 어 밀리언 2027",
@@ -3168,7 +3162,7 @@
    "series": "mpt",
    "id": "metro-walk-to-a-million-2027",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "센터피 포커 마스터 시즌7 (하노이)",
@@ -3236,7 +3230,7 @@
    "series": "jopt",
    "id": "jopt-2027-tokyo-02",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "BSOP 상파울루 2027 (7월)",
@@ -3259,7 +3253,7 @@
    "series": "bsop",
    "id": "bsop-sao-paulo-2027-07",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APPT Manila 2027",
@@ -3281,7 +3275,7 @@
    "series": "manila",
    "id": "appt-manila-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APT Incheon 2027",
@@ -3308,7 +3302,7 @@
    "cur": "KRW",
    "id": "apt-incheon-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "WPT Taiwan 2027 (8월, 대회명 미발표)",
@@ -3330,7 +3324,7 @@
    "note": "대회명과 형식은 추후 발표 예정.",
    "id": "wpt-taiwan-2027-08",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "EPT Barcelona 2027",
@@ -3356,7 +3350,7 @@
    "series": "ept",
    "id": "ept-barcelona-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "그랜드 로열 포커 챔피언십 IX (하노이)",
@@ -3400,7 +3394,7 @@
    "series": "infip",
    "id": "infinity-poker-manila-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "AJPC 사무라이 서킷 인천 2027 (8월)",
@@ -3424,7 +3418,7 @@
    "series": "ajpc",
    "id": "ajpc-incheon-2027-08",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "RPT 리젠트 2027 (하노이)",
@@ -3470,7 +3464,7 @@
    "series": "jopt",
    "id": "jopt-2027-osaka-02",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "더 페스티벌 몰타 2027",
@@ -3493,7 +3487,7 @@
    "series": "thefestival",
    "id": "the-festival-malta-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "메리트 포커 클래식 2027",
@@ -3516,7 +3510,7 @@
    "series": "merit",
    "id": "merit-classic-2027-09",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "QPC 오텀 2027 (하노이)",
@@ -3540,7 +3534,7 @@
    "series": "qpc",
    "id": "qpc-autumn-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "EPT Malta 2027",
@@ -3566,7 +3560,7 @@
    "series": "ept",
    "id": "ept-malta-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APT Jeju 2027",
@@ -3588,7 +3582,7 @@
    "note": "국내 카지노는 대부분 외국인 전용입니다. 한국 국적자는 참가 자격을 주최사에 먼저 확인하세요.",
    "id": "apt-jeju-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "JOPT 2027 도쿄 #03",
@@ -3611,7 +3605,7 @@
    "series": "jopt",
    "id": "jopt-2027-tokyo-03",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "아시아 밀리언스 챔피언십 2027",
@@ -3679,7 +3673,7 @@
    "series": "ola",
    "id": "ola-taipei-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "그랜드 로열 포커 챔피언십 X (하노이)",
@@ -3727,7 +3721,7 @@
    "cur": "USD",
    "id": "apt-championship-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "BSOP 상파울루 2027 (11월)",
@@ -3750,7 +3744,7 @@
    "series": "bsop",
    "id": "bsop-sao-paulo-2027-11",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "JOPT 2027 후쿠오카 #02",
@@ -3773,7 +3767,7 @@
    "series": "jopt",
    "id": "jopt-2027-fukuoka-02",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "더 페스티벌 탈린 2027",
@@ -3796,7 +3790,7 @@
    "series": "thefestival",
    "id": "the-festival-tallinn-2027",
    "urlKind": "event",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "EPT Prague 2027",
@@ -3821,7 +3815,7 @@
    "cur": "EUR",
    "id": "ept-prague-2027",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "RPT 엠퍼러 2027 (하노이)",
@@ -3868,7 +3862,7 @@
    "series": "ajpc",
    "id": "ajpc-incheon-2027-12",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "QPC 윈터 2027 (하노이)",
@@ -3891,7 +3885,7 @@
    "series": "qpc",
    "id": "qpc-winter-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "JOPT 2028 도쿄 #01",
@@ -3914,7 +3908,7 @@
    "series": "jopt",
    "id": "jopt-2028-tokyo-01",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APL 제주 2027 (4월 예정)",
@@ -3944,7 +3938,7 @@
    "series": "apl",
    "id": "apl-jeju-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APL 서울 2027 (9월 예정)",
@@ -3974,7 +3968,7 @@
    "series": "apl",
    "id": "apl-seoul-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "APL 타이베이 2027 (7월 예정)",
@@ -3998,7 +3992,7 @@
    "series": "apl",
    "id": "apl-taipei-2027",
    "urlKind": "home",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   },
   {
    "name": "2027 World Series of Poker (라스베이거스)",
@@ -4020,7 +4014,7 @@
    "note": "공식 날짜 미발표. 5월 말~7월 중순 개최가 예상되며, 날짜는 보통 12월이나 연초에 확정됩니다.",
    "id": "wsop-2027",
    "urlKind": "schedule",
-   "linkAt": "2026-12-31"
+   "linkAt": "2027-01-01"
   }
  ]
 }
