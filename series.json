@@ -944,5 +944,18 @@
   "region": "AS",
   "official": "https://www.winwinpoker.com.tw/",
   "label": "WWP"
+ },
+ {
+  "id": "venetian",
+  "name": "Venetian DeepStack",
+  "aliases": [
+   "deepstack showdown",
+   "venetian deepstack",
+   "베네치안 딥스택"
+  ],
+  "tour": "ETC",
+  "region": "WW",
+  "official": "https://www.venetianlasvegas.com/resort/casino/poker/deepstack-extravaganza-poker-tournament.html",
+  "label": ""
  }
 ]
