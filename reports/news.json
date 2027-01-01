@@ -1,6 +1,78 @@
 {
- "at": "2027-01-01 01:56:42+09:00",
+ "at": "2027-01-02 01:56:25+09:00",
  "items": [
+  {
+   "title": "A Look Back at OlyBet Poker's Biggest Moments of 2026",
+   "link": "https://www.pokernews.com/news/2026/12/olybet-poker-year-in-review-53089.htm?utm_medium=feed&utm_campaign=homefeed&utm_source=rss",
+   "src": "pokernews",
+   "first": "2027-01-02",
+   "when": []
+  },
+  {
+   "title": "한게임 로얄홀덤, 총상금 18억 ‘제7회 HPT’ 세부 구성 공개",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37daa4ad0b420a92a66411b2f3ae62&url=https%3a%2f%2fwww.gamemeca.com%2fsmart.php%3frts%3dboard%26gcode%3dmobile_free%26gid%3d1786677&c=16081101497598777884&mkt=ko-kr",
+   "src": "bingnews",
+   "first": "2027-01-02",
+   "when": []
+  },
+  {
+   "title": "러너원 시즌 2, 총상금 20억 원 GTD로 2월 25일 개막",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37daa4ad0b420a92a66411b2f3ae62&url=https%3a%2f%2fwww.mediabaro.com%2fnews%2f641971&c=17742046573118343754&mkt=ko-kr",
+   "src": "bingnews",
+   "first": "2027-01-02",
+   "when": [
+    "2027-02-25",
+    "2027-03-07"
+   ]
+  },
+  {
+   "title": "[APT] 국내 개최 확정…내년 1월 제주·8월 인천·10월 제주 시리즈 편성",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37daa663d848adb81e153a4a4a1529&url=https%3a%2f%2fwww.asportstv.kr%2fnews%2farticleView.html%3fidxno%3d2484&c=1667118971823605560&mkt=ko-kr",
+   "src": "bingnews",
+   "first": "2027-01-02",
+   "when": [
+    "2027-08-11",
+    "2027-08-22"
+   ]
+  },
+  {
+   "title": "2027 Trailblazer Tour Poker - Houston",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37daab60154e00822be1a6f7159813&url=https%3a%2f%2fwww.cardplayer.com%2fpoker-tournaments%2f1748952-2027-trailblazer-tour-poker-houston&c=7887770392062283469&mkt=en-us",
+   "src": "bingnews",
+   "first": "2027-01-02",
+   "when": []
+  },
+  {
+   "title": "PartyPoker Tour Announces 2027 Schedule With Five New Locations",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37daab60154e00822be1a6f7159813&url=https%3a%2f%2fwww.pokernews.com%2fnews%2f2026%2f12%2fpartypoker-tour-announces-2027-schedule-with-five-new-stops-53059.htm&c=14336589793707627466&mkt=en-us",
+   "src": "bingnews",
+   "first": "2027-01-02",
+   "when": [
+    "2027-08-14",
+    "2027-08-22"
+   ]
+  },
+  {
+   "title": "World Poker Tour's Return Could Rejuvenate Iconic LA Poker Classic",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37daab60154e00822be1a6f7159813&url=https%3a%2f%2fwww.pokernews.com%2fnews%2f2026%2f09%2fwpt-la-poker-classic-return-52488.htm&c=7009635020557105815&mkt=en-us",
+   "src": "bingnews",
+   "first": "2027-01-02",
+   "when": []
+  },
+  {
+   "title": "Grosvenor Revamps National Poker League With £400K Guaranteed for 2027",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37daaed56e456184bbe6e40b9e758b&url=https%3a%2f%2fwww.pokernews.com%2fnews%2f2026%2f12%2fgrosvenor-national-poker-league-2027-53074.htm&c=6770304286655481568&mkt=en-us",
+   "src": "bingnews",
+   "first": "2027-01-02",
+   "when": []
+  },
+  {
+   "title": "2027 World Series of Poker",
+   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37daaed56e456184bbe6e40b9e758b&url=https%3a%2f%2fwww.pokernews.com%2ftours%2fwsop%2f2027-wsop%2f&c=11270075540422878986&mkt=en-us",
+   "src": "bingnews",
+   "first": "2027-01-02",
+   "when": []
+  },
   {
    "title": "Poker in Memoriam: Poker Players and Industry Figures We Lost in 2026",
    "link": "https://somuchpoker.com/news/poker-players-and-industry-figures-we-lost-in-2026",
@@ -33,61 +105,6 @@
    "title": "Bryn Kenney Will Be Chasing $100 Million Poker Tournament Milestone in 2027",
    "link": "https://www.pokernews.com/news/2026/12/bryn-kenney-poker-all-time-leader-53078.htm?utm_medium=feed&utm_campaign=homefeed&utm_source=rss",
    "src": "pokernews",
-   "first": "2027-01-01",
-   "when": []
-  },
-  {
-   "title": "한게임 로얄홀덤, 총상금 18억 ‘제7회 HPT’ 세부 구성 공개",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b368933bb1c418fba13b4404821214f&url=https%3a%2f%2fwww.gamemeca.com%2fsmart.php%3frts%3dboard%26gcode%3dmobile_free%26gid%3d1786677&c=16081101497598777884&mkt=ko-kr",
-   "src": "bingnews",
-   "first": "2027-01-01",
-   "when": []
-  },
-  {
-   "title": "러너원 시즌 2, 총상금 20억 원 GTD로 2월 25일 개막",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b368933bb1c418fba13b4404821214f&url=https%3a%2f%2fwww.mediabaro.com%2fnews%2f641971&c=17742046573118343754&mkt=ko-kr",
-   "src": "bingnews",
-   "first": "2027-01-01",
-   "when": [
-    "2027-02-25",
-    "2027-03-07"
-   ]
-  },
-  {
-   "title": "[APT] 국내 개최 확정…내년 1월 제주·8월 인천·10월 제주 시리즈 편성",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b368935c7db483ba5f5384afad2fc9d&url=https%3a%2f%2fwww.asportstv.kr%2fnews%2farticleView.html%3fidxno%3d2484&c=1667118971823605560&mkt=ko-kr",
-   "src": "bingnews",
-   "first": "2027-01-01",
-   "when": [
-    "2027-08-11",
-    "2027-08-22"
-   ]
-  },
-  {
-   "title": "2027 Trailblazer Tour Poker - Houston",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36893b5b044f8abcf2088ea778dbf9&url=https%3a%2f%2fwww.cardplayer.com%2fpoker-tournaments%2f1748952-2027-trailblazer-tour-poker-houston&c=7887770392062283469&mkt=en-us",
-   "src": "bingnews",
-   "first": "2027-01-01",
-   "when": []
-  },
-  {
-   "title": "World Poker Tour's Return Could Rejuvenate Iconic LA Poker Classic",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36893b5b044f8abcf2088ea778dbf9&url=https%3a%2f%2fwww.pokernews.com%2fnews%2f2026%2f09%2fwpt-la-poker-classic-return-52488.htm&c=7009635020557105815&mkt=en-us",
-   "src": "bingnews",
-   "first": "2027-01-01",
-   "when": []
-  },
-  {
-   "title": "Grosvenor Revamps National Poker League With £400K Guaranteed for 2027",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36893d374a458b96b42e2d361ad001&url=https%3a%2f%2fwww.pokernews.com%2fnews%2f2026%2f12%2fgrosvenor-national-poker-league-2027-53074.htm&c=6770304286655481568&mkt=en-us",
-   "src": "bingnews",
-   "first": "2027-01-01",
-   "when": []
-  },
-  {
-   "title": "2027 World Series of Poker",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36893d374a458b96b42e2d361ad001&url=https%3a%2f%2fwww.pokernews.com%2ftours%2fwsop%2f2027-wsop%2f&c=11270075540422878986&mkt=en-us",
-   "src": "bingnews",
    "first": "2027-01-01",
    "when": []
   },
@@ -243,20 +260,6 @@
    "link": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-5-wsop-player-of-the-year-race-goes-down-52899.htm?utm_medium=feed&utm_campaign=homefeed&utm_source=rss",
    "src": "pokernews",
    "first": "2026-12-28",
-   "when": []
-  },
-  {
-   "title": "There Were Good Times and Bad Times: A 2026 Texas Poker Review",
-   "link": "https://www.pokernews.com/news/2026/12/texas-poker-year-in-review-53070.htm?utm_medium=feed&utm_campaign=homefeed&utm_source=rss",
-   "src": "pokernews",
-   "first": "2026-12-28",
-   "when": []
-  },
-  {
-   "title": "Top Stories of 2026; #6: Industry Searches for Answers to Unregulated Poker Sites",
-   "link": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-6-industry-searches-for-answers-to-unreg-52941.htm?utm_medium=feed&utm_campaign=homefeed&utm_source=rss",
-   "src": "pokernews",
-   "first": "2026-12-27",
    "when": []
   },
   {

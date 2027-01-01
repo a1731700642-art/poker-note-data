@@ -1,21 +1,21 @@
 {
- "at": "2027-01-01 01:56:42+09:00",
+ "at": "2027-01-02 01:56:25+09:00",
  "pages": [
   {
    "u": "https://somuchpoker.com/events-calendar",
    "how": "auto",
    "ok": true,
-   "n": 142,
+   "n": 62,
    "st": 200,
-   "title": "2026 Poker Calendar: The Ultimate Asia-Pacific Tournament Schedule",
-   "text": 9548,
+   "title": "Poker Calendar | Somuchpoker",
+   "text": 5669,
    "why": "",
    "by": "글",
    "id": "somuchpoker",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 142
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 139
   },
   {
    "u": "https://somuchpoker.com/poker-calendar/2028",
@@ -24,29 +24,29 @@
    "n": 4,
    "st": 200,
    "title": "Poker Calendar | Somuchpoker",
-   "text": 4851,
+   "text": 4871,
    "why": "",
    "by": "글+화면",
    "id": "somuchpoker",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 4
   },
   {
    "u": "https://somuchpoker.com/sitemap.xml",
    "how": "pages",
    "ok": true,
-   "n": 668,
+   "n": 669,
    "st": 200,
    "why": "",
    "opened": 16,
    "wait": 8,
    "id": "somuchpoker",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 5146
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 5043
   },
   {
    "u": "https://somuchpoker.com/feed",
@@ -57,8 +57,8 @@
    "why": "",
    "id": "somuchpoker",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 80
   },
   {
@@ -73,8 +73,8 @@
    "by": "화면",
    "id": "pokerasiamanager",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 54
   },
   {
@@ -84,13 +84,13 @@
    "n": 211,
    "st": 200,
    "title": "⚡ 홀덤 대회 일정 2027 — APT 제주 클래식 2027 1/22 개막 | 홀덤마스터",
-   "text": 33090,
+   "text": 33089,
    "why": "",
    "by": "글",
    "id": "holdemmaster",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 211
   },
   {
@@ -100,13 +100,13 @@
    "n": 194,
    "st": 200,
    "title": "【2027年最新】ポーカー大会スケジュール｜国内・海外の日程一覧｜ホールデムマスター",
-   "text": 26751,
+   "text": 26752,
    "why": "",
    "by": "글",
    "id": "holdemmaster",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 194
   },
   {
@@ -121,8 +121,8 @@
    "by": "글",
    "id": "pubfelt",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 7
   },
   {
@@ -134,8 +134,8 @@
    "why": "",
    "id": "pubfelt",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 23
   },
   {
@@ -145,13 +145,13 @@
    "n": 14,
    "st": 200,
    "title": "국내 홀덤 대회 일정 — 마이포커트립스",
-   "text": 4272,
+   "text": 4279,
    "why": "",
    "by": "글+화면",
    "id": "mypokertrips",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 14
   },
   {
@@ -166,8 +166,8 @@
    "by": "글",
    "id": "holdemlens",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 2
   },
   {
@@ -182,8 +182,8 @@
    "by": "글+화면",
    "id": "bluffcatch",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 10
   },
   {
@@ -193,14 +193,14 @@
    "n": 24,
    "st": 200,
    "title": "ポーカー大会・トーナメントのスケジュール 2026〜2027｜日程・会場・参加費 | ポーカールート",
-   "text": 5067,
+   "text": 5094,
    "why": "",
    "by": "글",
    "id": "pokerroute",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 27
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 26
   },
   {
    "u": "https://light-three.com/pokerevent/",
@@ -214,8 +214,8 @@
    "by": "글",
    "id": "lightthree",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 56
   },
   {
@@ -230,8 +230,8 @@
    "by": "글",
    "id": "lightthree",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 89
   },
   {
@@ -246,8 +246,8 @@
    "by": "글",
    "id": "lightthree",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 14
   },
   {
@@ -257,13 +257,13 @@
    "n": 20,
    "st": 200,
    "title": "Upcoming | Live reporting from tournaments all around the World | PokerNews",
-   "text": 8981,
+   "text": 8953,
    "why": "",
    "by": "글",
    "id": "pokernews-cal",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 20
   },
   {
@@ -276,9 +276,9 @@
    "why": "",
    "id": "cardplayer-cal",
    "role": "list",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 171
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 167
   },
   {
    "u": "https://www.wsop.com/schedule/",
@@ -292,8 +292,8 @@
    "by": "글",
    "id": "wsop",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 12
   },
   {
@@ -303,12 +303,12 @@
    "n": 685,
    "st": 200,
    "why": "",
-   "opened": 8,
+   "opened": 1,
    "wait": 0,
    "id": "wsop",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 685
   },
   {
@@ -318,13 +318,13 @@
    "n": 11,
    "st": 200,
    "title": "Event Schedule - World Poker Tour",
-   "text": 2803,
+   "text": 2797,
    "why": "",
    "by": "글",
    "id": "wpt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 11
   },
   {
@@ -336,8 +336,8 @@
    "why": "",
    "id": "wpt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 965
   },
   {
@@ -352,8 +352,8 @@
    "by": "글",
    "id": "pokerstarslive",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 8
   },
   {
@@ -368,8 +368,8 @@
    "by": "글",
    "id": "pokerstarslive",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 5
   },
   {
@@ -379,12 +379,12 @@
    "n": 116,
    "st": 200,
    "why": "",
-   "opened": 1,
+   "opened": 6,
    "wait": 0,
    "id": "pokerstarslive",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 116
   },
   {
@@ -399,8 +399,8 @@
    "by": "글",
    "id": "appt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 9
   },
   {
@@ -415,8 +415,8 @@
    "by": "글",
    "id": "apt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 28
   },
   {
@@ -428,9 +428,9 @@
    "why": "",
    "id": "apt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 1434
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 1405
   },
   {
    "u": "https://tritonpokerseries.com/en-US/events",
@@ -444,8 +444,8 @@
    "by": "글+화면",
    "id": "triton",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 3
   },
   {
@@ -460,8 +460,8 @@
    "by": "글",
    "id": "pgt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 19
   },
   {
@@ -476,8 +476,8 @@
    "by": "글",
    "id": "wynn",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 4
   },
   {
@@ -492,8 +492,8 @@
    "by": "화면",
    "id": "apl",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 19
   },
   {
@@ -508,8 +508,8 @@
    "by": "글+화면",
    "id": "apl",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 8
   },
   {
@@ -519,13 +519,13 @@
    "n": 10,
    "st": 200,
    "title": "윈조이 홀덤 게임 뉴스(소식) - WPL",
-   "text": 1863,
+   "text": 1864,
    "why": "",
    "by": "글",
    "id": "wpl",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 10
   },
   {
@@ -537,8 +537,8 @@
    "why": "",
    "id": "wpl",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 2
   },
   {
@@ -553,8 +553,8 @@
    "by": "글+화면",
    "id": "hpt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 7
   },
   {
@@ -569,8 +569,8 @@
    "by": "글",
    "id": "hpt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 4
   },
   {
@@ -585,8 +585,8 @@
    "by": "글+화면",
    "id": "runner1",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 10
   },
   {
@@ -596,13 +596,13 @@
    "n": 15,
    "st": 200,
    "title": "피망 - 대한민국 No.1 게임포털 피망!",
-   "text": 1923,
+   "text": 1925,
    "why": "",
    "by": "글+화면",
    "id": "pmang",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 15
   },
   {
@@ -617,8 +617,8 @@
    "by": "글+화면",
    "id": "kphf",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 1
   },
   {
@@ -633,8 +633,8 @@
    "by": "글",
    "id": "aps",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 9
   },
   {
@@ -647,13 +647,13 @@
    "text": 336,
    "why": "",
    "by": "화면",
-   "opened": 0,
+   "opened": 1,
    "wait": 0,
    "links": 1,
    "id": "kpc",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 1
   },
   {
@@ -668,8 +668,8 @@
    "by": "글",
    "id": "rdpt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 1
   },
   {
@@ -684,8 +684,8 @@
    "by": "글",
    "id": "ola",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 6
   },
   {
@@ -700,8 +700,8 @@
    "by": "글",
    "id": "ajpc",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 2
   },
   {
@@ -716,8 +716,8 @@
    "by": "글",
    "id": "pps",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 5
   },
   {
@@ -732,8 +732,8 @@
    "by": "글",
    "id": "ctp",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 43
   },
   {
@@ -746,13 +746,13 @@
    "text": 1413,
    "why": "",
    "by": "글",
-   "opened": 0,
+   "opened": 1,
    "wait": 0,
    "links": 7,
    "id": "aspt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 7
   },
   {
@@ -767,8 +767,8 @@
    "by": "글",
    "id": "gop",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 8
   },
   {
@@ -783,8 +783,8 @@
    "by": "글",
    "id": "infip",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 2
   },
   {
@@ -799,8 +799,8 @@
    "by": "글",
    "id": "jopt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 54
   },
   {
@@ -815,8 +815,8 @@
    "by": "화면",
    "id": "spadie",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 2
   },
   {
@@ -826,13 +826,13 @@
    "n": 17,
    "st": 200,
    "title": "NIPPON SERIES | ポーカー全国大会",
-   "text": 2282,
+   "text": 2300,
    "why": "",
    "by": "글",
    "id": "nippon",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 17
   },
   {
@@ -847,25 +847,25 @@
    "by": "글+화면",
    "id": "pokerdream",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 3
   },
   {
    "u": "https://quadspoker.vn/",
    "how": "auto",
    "ok": true,
-   "n": 3,
+   "n": 4,
    "st": 200,
    "title": "하노이 포커 클럽 | Quads Poker Club",
-   "text": 705,
+   "text": 741,
    "why": "",
    "by": "글",
    "id": "qpc",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 3
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 4
   },
   {
    "u": "https://grandloyal.vn/series",
@@ -879,25 +879,25 @@
    "by": "글+화면",
    "id": "glpc",
    "role": "official",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "lastOk": "2026-12-23",
-   "best": 3
+   "best": 2
   },
   {
    "u": "https://australianpokertour.com.au/",
    "how": "auto",
    "ok": true,
-   "n": 19,
+   "n": 20,
    "st": 200,
    "title": "Australian Poker Tour",
-   "text": 17741,
+   "text": 17329,
    "why": "",
    "by": "글+화면",
    "id": "auspt",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 19
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 20
   },
   {
    "u": "https://www.playapl.com/news/2027-apl-poker-calendar",
@@ -911,8 +911,8 @@
    "by": "글",
    "id": "auleague",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 4
   },
   {
@@ -927,25 +927,25 @@
    "by": "글",
    "id": "metro",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 7
   },
   {
    "u": "https://meritpoker.com/tournament-calendar/",
    "how": "auto",
    "ok": true,
-   "n": 18,
+   "n": 7,
    "st": 200,
    "title": "Tournament Calendar - Merit Poker",
-   "text": 11350,
+   "text": 7999,
    "why": "",
    "by": "글",
    "id": "meritpoker",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 18
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 17
   },
   {
    "u": "https://www.kings-resort.com/poker",
@@ -959,8 +959,8 @@
    "by": "글",
    "id": "kings",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 8
   },
   {
@@ -970,17 +970,17 @@
    "n": 4,
    "st": 200,
    "title": "The Festival Series | Poker, Blackjack, Roulette & Sports Betting",
-   "text": 8076,
+   "text": 8108,
    "why": "",
    "by": "글",
-   "opened": 0,
+   "opened": 5,
    "wait": 0,
    "links": 5,
    "id": "thefestival",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 9
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 8
   },
   {
    "u": "https://www.battleofmalta.com/",
@@ -994,8 +994,8 @@
    "by": "글",
    "id": "bom",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 2
   },
   {
@@ -1010,8 +1010,8 @@
    "by": "글",
    "id": "dps",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 17
   },
   {
@@ -1026,8 +1026,8 @@
    "by": "글",
    "id": "dublin",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 2
   },
   {
@@ -1042,8 +1042,8 @@
    "by": "글",
    "id": "bsop",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 5
   },
   {
@@ -1058,8 +1058,8 @@
    "by": "글",
    "id": "rgps",
    "role": "official",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 266
   },
   {
@@ -1071,8 +1071,8 @@
    "why": "",
    "id": "pokernews",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 20
   },
   {
@@ -1084,8 +1084,8 @@
    "why": "",
    "id": "cardplayer",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 30
   },
   {
@@ -1097,8 +1097,8 @@
    "why": "",
    "id": "agbrief",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 10
   },
   {
@@ -1110,8 +1110,8 @@
    "why": "",
    "id": "iag",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 10
   },
   {
@@ -1123,8 +1123,8 @@
    "why": "",
    "id": "ggrasia",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 10
   },
   {
@@ -1136,8 +1136,8 @@
    "why": "",
    "id": "asports",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 50
   },
   {
@@ -1149,8 +1149,8 @@
    "why": "",
    "id": "gametoc",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 50
   },
   {
@@ -1162,22 +1162,22 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 12
   },
   {
    "u": "https://www.bing.com/news/search?q=%ED%8F%AC%EC%BB%A4%20%EB%8C%80%ED%9A%8C%20%EA%B0%9C%EC%B5%9C&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
    "how": "rss",
    "ok": true,
-   "n": 9,
+   "n": 11,
    "st": 200,
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 9
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 11
   },
   {
    "u": "https://www.bing.com/news/search?q=%ED%8F%AC%EC%BB%A4%20%ED%88%AC%EC%96%B4%20%EC%A0%9C%EC%A3%BC%20%EC%9D%B8%EC%B2%9C&setmkt=ko-KR&qft=interval%3d%229%22&format=rss",
@@ -1188,8 +1188,8 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 2
   },
   {
@@ -1201,8 +1201,8 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 10
   },
   {
@@ -1214,8 +1214,8 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 12
   },
   {
@@ -1227,22 +1227,22 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 12
   },
   {
    "u": "https://www.bing.com/news/search?q=%E3%83%9D%E3%83%BC%E3%82%AB%E3%83%BC%20%E5%A4%A7%E4%BC%9A%202028%20%E9%96%8B%E5%82%AC&setmkt=ja-JP&qft=interval%3d%229%22&format=rss",
    "how": "rss",
    "ok": true,
-   "n": 3,
+   "n": 2,
    "st": 200,
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 3
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 2
   },
   {
    "u": "https://www.bing.com/news/search?q=%E6%92%B2%E5%85%8B%20%E9%8C%A6%E6%A8%99%E8%B3%BD%202028&setmkt=zh-TW&qft=interval%3d%229%22&format=rss",
@@ -1253,8 +1253,8 @@
    "why": "",
    "id": "bingnews",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 4
   },
   {
@@ -1266,8 +1266,8 @@
    "why": "",
    "id": "khgames",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 50
   },
   {
@@ -1279,8 +1279,8 @@
    "why": "",
    "id": "gameple",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
    "best": 50
   },
   {
@@ -1292,9 +1292,9 @@
    "why": "",
    "id": "pcbang",
    "role": "news",
-   "checked": "2027-01-01",
-   "lastOk": "2027-01-01",
-   "best": 46
+   "checked": "2027-01-02",
+   "lastOk": "2027-01-02",
+   "best": 45
   }
  ]
 }
