@@ -2159,14 +2159,20 @@
   }
  },
  "https://www.thefestival.com/the-festival-series-tallinn-2027": {
-  "state": "down",
-  "why": "응답 502",
-  "st": 502,
-  "at": "2027-01-02 01:56:35+09:00",
-  "title": "thefestival.com | 502: Bad gateway",
-  "lastOk": "2027-01-01",
-  "bad": 1,
-  "about": {}
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2027-01-02 06:19:45+09:00",
+  "title": "The Festival Tallinn 2027 - The Festival",
+  "lastOk": "2027-01-02",
+  "bad": 0,
+  "about": {
+   "the-festival-tallinn-2027": [
+    0.5,
+    "match",
+    true
+   ]
+  }
  },
  "https://www.pokernews.com/tours/rungood-poker-series/2026-rgps-golden-expedition-japan/": {
   "state": "ok",
@@ -3103,6 +3109,48 @@
   "st": 200,
   "at": "2027-01-02 01:56:35+09:00",
   "title": "大会情報 – P1-Poker No.1- P1 GRANDPRIX / P1 CIRCUIT",
+  "lastOk": "2027-01-02",
+  "bad": 0,
+  "about": {}
+ },
+ "https://www.venetianlasvegas.com/resort/casino/poker/deepstack-extravaganza-poker-tournament/dss-jan-2027.html": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2027-01-02 06:19:45+09:00",
+  "title": "DeepStack Showdown - January 11 – February 14, 2027 | Poker Tournament | The Venetian Resort Las Vegas",
+  "lastOk": "2027-01-02",
+  "bad": 0,
+  "about": {
+   "venetian-deepstack-showdown-2027-01": [
+    0.56,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.pokernews.com/news/2026/11/12m-guaranteed-during-the-onyx-high-roller-series-in-januar-52911.htm": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2027-01-02 06:19:45+09:00",
+  "title": "$12M Guaranteed During the Onyx High Roller Series in January | PokerNews",
+  "lastOk": "2027-01-02",
+  "bad": 0,
+  "about": {
+   "merit-poker-onyx-hrs-2027": [
+    0.8,
+    "match",
+    true
+   ]
+  }
+ },
+ "https://www.venetianlasvegas.com/resort/casino/poker/deepstack-extravaganza-poker-tournament.html": {
+  "state": "ok",
+  "why": "",
+  "st": 200,
+  "at": "2027-01-02 06:19:45+09:00",
+  "title": "DeepStack Poker Series Tournaments | The Venetian Resort Las Vegas",
   "lastOk": "2027-01-02",
   "bad": 0,
   "about": {}
