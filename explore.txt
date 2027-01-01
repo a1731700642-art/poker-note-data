@@ -1,8 +1,10 @@
-https://wpl.winjoygame.com/NewsDetail/1714?pageNo=1 find=홀덤 마스터스|총상금|초대권|DAY1|파이널|지급
-https://runnerpoker.com/ko/notice/959 find=러너원|시즌2|티켓|새틀라이트|바이인|GTD
-https://hangamepokertour.com/static/event/hpt/pc find=총상금|DAY1|참가권|양도|지급|사업자
-https://runnerpoker.com/ko/notice/630 find=러너원|시즌2|바이인|스트럭처|티켓
-https://somuchpoker.com/news/january-poker-in-asia-2027-festivals-schedule find=January|Taipei|Jeju|Manila|Hanoi|Tokyo|guarantee
-https://somuchpoker.com/news/kpc-poker-jeju-2027-festival-preview find=Main Event|guarantee|January|KRW|USD
-https://www.pgt.com/schedule find=Mixed|February|Feb
-https://www.wsop.com/schedule/ find=2027|Las Vegas
+https://meritpoker.com/tournament-calendar/ find=ONYX|HRS|Jan
+https://www.cardplayer.com/poker-tournaments/1800689-2027-onyx-high-roller-series find=Merit|Main Event|GTD
+https://somuchpoker.com/news/kpc-poker-jeju-2027-festival-preview find=Main Event|buy-in|KRW|January
+https://somuchpoker.com/news/january-poker-in-asia-2027-festivals-schedule find=January|2027
+https://www.pokernews.com/news/2026/12/partypoker-tour-announces-2027-schedule-with-five-new-stops-53059.htm find=2027|guarantee|January|February|March|April|May|August
+https://www.cardplayer.com/poker-tournaments/1748952-2027-trailblazer-tour-poker-houston find=Main Event|GTD|Houston
+https://www.thefestival.com/ find=Tallinn|2027
+https://www.thefestival.com/the-festival-series-tallinn-2027 find=Tallinn|November
+https://wpl.winjoygame.com/NewsDetail/1714?pageNo=1 find=홀덤 마스터스|상금|참가
+https://wpl.winjoygame.com/NewsDetail/1710?pageNo=1 find=눈꽃|참가|상금
