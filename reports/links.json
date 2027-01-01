@@ -1,10 +1,23 @@
 {
- "at": "2027-01-01 06:30:16+09:00",
+ "at": "2027-01-02 01:56:35+09:00",
  "count": {
-  "ok": 178,
-  "robots": 2
+  "ok": 177,
+  "robots": 2,
+  "down": 1
  },
- "problems": [],
+ "problems": [
+  {
+   "u": "https://www.thefestival.com/the-festival-series-tallinn-2027",
+   "state": "down",
+   "why": "응답 502",
+   "final": "",
+   "bad": 1,
+   "lastOk": "2027-01-01",
+   "events": [
+    "the-festival-tallinn-2027"
+   ]
+  }
+ ],
  "unseen": [
   {
    "u": "https://play.google.com/store/search?q=%ED%94%BC%EB%A7%9D%20%EC%87%BC%EB%8B%A4%EC%9A%B4%20%ED%99%80%EB%8D%A4&c=apps",
